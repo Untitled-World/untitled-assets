@@ -1,4 +1,489 @@
 {
   "schemaVersion": 1,
-  "repositories": {}
+  "catalogAssetVersion": "7.1.0.80",
+  "parents": [
+    {
+      "name": "untitled-master",
+      "status": "ready",
+      "url": "https://untitled-world.github.io/untitled-master/"
+    },
+    {
+      "name": "untitled-background",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-chara-thumbnail",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-chara",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-jacket",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-banner",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-event",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-honor",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-bonds-honor",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-mysekai",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-stamp",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-gacha",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-bgm",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-music",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-apk-assets",
+      "status": "ready",
+      "url": "https://untitled-world.github.io/untitled-apk-assets/"
+    }
+  ],
+  "categories": [
+    {
+      "prefix": "live_pv",
+      "bundles": 32616,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "mysekai",
+      "bundles": 11675,
+      "status": "planned",
+      "parent": "untitled-mysekai",
+      "coverage": "partial"
+    },
+    {
+      "prefix": "sound",
+      "bundles": 9263,
+      "status": "planned",
+      "parent": "untitled-bgm",
+      "coverage": "partial"
+    },
+    {
+      "prefix": "virtual_live",
+      "bundles": 5898,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "live",
+      "bundles": 5716,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "character",
+      "bundles": 5558,
+      "status": "planned",
+      "parent": "untitled-chara",
+      "coverage": "full"
+    },
+    {
+      "prefix": "music",
+      "bundles": 5217,
+      "status": "planned",
+      "parent": "untitled-music",
+      "coverage": "partial",
+      "alsoParents": [
+        "untitled-jacket"
+      ]
+    },
+    {
+      "prefix": "bonds_honor",
+      "bundles": 4194,
+      "status": "planned",
+      "parent": "untitled-bonds-honor",
+      "coverage": "full"
+    },
+    {
+      "prefix": "honor",
+      "bundles": 2940,
+      "status": "planned",
+      "parent": "untitled-honor",
+      "coverage": "full"
+    },
+    {
+      "prefix": "stamp",
+      "bundles": 2812,
+      "status": "planned",
+      "parent": "untitled-stamp",
+      "coverage": "full"
+    },
+    {
+      "prefix": "streaming_live",
+      "bundles": 2397,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "scenario",
+      "bundles": 1978,
+      "status": "planned",
+      "parent": "untitled-background",
+      "coverage": "partial"
+    },
+    {
+      "prefix": "gacha",
+      "bundles": 1574,
+      "status": "planned",
+      "parent": "untitled-gacha",
+      "coverage": "full"
+    },
+    {
+      "prefix": "home",
+      "bundles": 1333,
+      "status": "planned",
+      "parent": "untitled-banner",
+      "coverage": "full"
+    },
+    {
+      "prefix": "event",
+      "bundles": 1215,
+      "status": "planned",
+      "parent": "untitled-event",
+      "coverage": "partial"
+    },
+    {
+      "prefix": "live2d",
+      "bundles": 880,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "event_story",
+      "bundles": 807,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "movie",
+      "bundles": 583,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "area_sd",
+      "bundles": 355,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "player_frame",
+      "bundles": 312,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "paid_virtual_live",
+      "bundles": 278,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "honor_word",
+      "bundles": 208,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "loginbonus",
+      "bundles": 141,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "score_maker",
+      "bundles": 126,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "rank_live",
+      "bundles": 118,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "honor_frame",
+      "bundles": 112,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "model3d",
+      "bundles": 81,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "thumbnail",
+      "bundles": 72,
+      "status": "planned",
+      "parent": "untitled-chara-thumbnail",
+      "coverage": "partial"
+    },
+    {
+      "prefix": "tutorial",
+      "bundles": 61,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "areaitem",
+      "bundles": 57,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "stamp_mission",
+      "bundles": 55,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "honor_background",
+      "bundles": 52,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "area",
+      "bundles": 48,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "story",
+      "bundles": 39,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "custom_profile",
+      "bundles": 35,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "crystal_shop",
+      "bundles": 33,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "actionset",
+      "bundles": 31,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "title_screen",
+      "bundles": 29,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "unit_story",
+      "bundles": 20,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "lottery_game",
+      "bundles": 15,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "area_image",
+      "bundles": 12,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "campaign",
+      "bundles": 11,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "effect_asset",
+      "bundles": 11,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "worldmap",
+      "bundles": 11,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "shader",
+      "bundles": 7,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "character_icon",
+      "bundles": 5,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "ui",
+      "bundles": 5,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "multi_room",
+      "bundles": 4,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "rank_match",
+      "bundles": 3,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "character_archive",
+      "bundles": 2,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "exchange",
+      "bundles": 2,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "mission",
+      "bundles": 2,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "music_collabo",
+      "bundles": 2,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "character_sd_l",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "comic",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "common_icon",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "font",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "honor_medal",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "livetalk",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "serial_code",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "stamp_balloon",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "stamp_mission_campaign_home_button_icons",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "unit",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    },
+    {
+      "prefix": "unit_background",
+      "bundles": 1,
+      "status": "planned",
+      "parent": "untitled-background",
+      "coverage": "full"
+    },
+    {
+      "prefix": "virtual_live_booth_shop",
+      "bundles": 1,
+      "status": "catalog-only",
+      "parent": null
+    }
+  ]
 }

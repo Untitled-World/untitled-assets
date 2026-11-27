@@ -1,0 +1,95 @@
+{
+  "entries": [
+    {
+      "id": "unit-background",
+      "match": {
+        "type": "exact",
+        "value": "unit_background"
+      }
+    },
+    {
+      "id": "thumbnail-chara",
+      "match": {
+        "type": "exact",
+        "value": "thumbnail/chara"
+      }
+    },
+    {
+      "id": "home-banner",
+      "match": {
+        "type": "prefix",
+        "value": "home/banner"
+      }
+    },
+    {
+      "id": "music-jacket",
+      "match": {
+        "type": "prefix",
+        "value": "music/jacket"
+      }
+    },
+    {
+      "id": "honor",
+      "match": {
+        "type": "prefix",
+        "value": "honor"
+      }
+    },
+    {
+      "id": "bonds-honor",
+      "match": {
+        "type": "prefix",
+        "value": "bonds_honor"
+      }
+    },
+    {
+      "id": "honor-frame",
+      "match": {
+        "type": "prefix",
+        "value": "honor_frame"
+      }
+    },
+    {
+      "id": "player-frame",
+      "match": {
+        "type": "prefix",
+        "value": "player_frame"
+      }
+    },
+    {
+      "id": "mysekai-thumbnail",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/thumbnail"
+      }
+    },
+    {
+      "id": "event-screen",
+      "match": {
+        "type": "prefix",
+        "value": "event/"
+      }
+    },
+    {
+      "id": "character-member-cutout",
+      "match": {
+        "type": "prefix",
+        "value": "character/member_cutout"
+      }
+    },
+    {
+      "id": "stamp",
+      "match": {
+        "type": "prefix",
+        "value": "stamp"
+      }
+    },
+    {
+      "id": "character-member",
+      "match": {
+        "type": "prefix",
+        "value": "character/member"
+      }
+    }
+  ]
+}
