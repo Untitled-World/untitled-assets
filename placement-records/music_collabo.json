@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-music-collabo",
+  "kind": "music_collabo",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T21:45:26+09:00",
+  "repository": "Untitled-World/untitled-music-collabo",
+  "publicationCommit": "16aa2de154e84882b5e433f1d3a3d28469001a94",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "music_collabo/out_game/collabo_tt",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8987df35d4033bf1748d6916f30b60fb",
+      "catalogFileSize": 31481,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music_collabo/out_game/collabo_tt/music_collabo_toggle_background.png",
+          "sha256": "2b1bbbd2b13d0ebd7bf4e383f5e2c6063e77e0a6025f0cb47eee2551b13c05ef",
+          "size": 6665,
+          "width": 184,
+          "height": 112
+        },
+        {
+          "path": "music_collabo/out_game/collabo_tt/music_collabo_toggle_icon_off.png",
+          "sha256": "98520af9aebbbd0e08fce12125a80380425d29bd50ef69451199ff74ef1dc462",
+          "size": 3217,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "path": "music_collabo/out_game/collabo_tt/music_collabo_toggle_icon_on.png",
+          "sha256": "07a110a38fdbff3679288dca1c5389c1e4fa8b3d5659214ab8c4d0980b33654a",
+          "size": 3760,
+          "width": 64,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "bundleName": "music_collabo/rhythm_game/collabo_tt",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "549470af24b4d29dfca860be5cdf4438",
+      "catalogFileSize": 566244,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_connect; se_live_good; se_live_great; se_live_perfect; se_live_tap; se_live_tap_blank; se_live_trace.wav",
+          "sha256": "998d370223f6fe8b32e0683cfd0083c653e93e800a7556d62eba51c98210dd05",
+          "size": 231568
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_100.wav",
+          "sha256": "f36e37e843824198897a08239b609b3ef5b316f2f6d68a424782623b024d71b1",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1000.wav",
+          "sha256": "b935ce6118065049b96386659b1ea780a38a805eac7625bd3790f1a42c554829",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1100.wav",
+          "sha256": "1e63e3d53f2ed691c3d925d7bcaad0ccc560a14ac561cd9b55bf73997b9ceb8c",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1200.wav",
+          "sha256": "c830ad4fffc08178b4cbdd3e24a55200d42e4141af0f4e1dbde71b2879fae96c",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1300.wav",
+          "sha256": "f6c97dd43a601d632c13b04397e1daa7e1fa539083f8fa42be88c3799d8c8144",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1400.wav",
+          "sha256": "551afa36fe1da38161d523993c7c7ee3ce89bdc96ad6e3e0aba4413a74ca31d7",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1500.wav",
+          "sha256": "231ed0318e71fe9447722c9d4d8404c84b5fac1cdcc608d13d7cdf0d650b3d5a",
+          "size": 100536
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1600.wav",
+          "sha256": "735e618dd0e664ea04db24747699220806e211e988d6d2cf4e71dd1542ee6617",
+          "size": 91040
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1700.wav",
+          "sha256": "4abc15df967d48f44f5b3c4f9a7df59bd9eb95a7df0e5719d7280eb42df01b8e",
+          "size": 98396
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1800.wav",
+          "sha256": "cffdb8e8bb666bf958d13ec4f7e44d21340daf6de9f8091adc64f5fff8eb5abf",
+          "size": 95688
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_1900.wav",
+          "sha256": "22f6258ea445ac720b6723417dff5d06c11c7bdac428a23d9c6f98d1e6c5a4b8",
+          "size": 102126
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_200.wav",
+          "sha256": "692c37cf7ca641608b65e1689116d1a0b07981c3e26a41a1d063d54886d89095",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2000.wav",
+          "sha256": "143ffe57b72eef779f64655d7b10c0caa6d21e9f4c36000a1e76dbe61e0014f7",
+          "size": 187238
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2100.wav",
+          "sha256": "f0d17795e412f32430818976dfd9a83a8918524705c74f6e35c4b484c9a6e840",
+          "size": 88456
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2200.wav",
+          "sha256": "2d08e067676c02880776e3459a57707f46983e2e17d0b9495e21ae229d54fcb0",
+          "size": 101256
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2300.wav",
+          "sha256": "64099af3f4b6a243d925753b8f0a68a15098853819d6525cf45676f7e79e3760",
+          "size": 109890
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2400.wav",
+          "sha256": "2f7c14a96937fa1bd998f8a20c3105007c0bd739e52a829c0dd1c0416d761e7e",
+          "size": 115606
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2500.wav",
+          "sha256": "bb805a4a2a3dcc605d55f4d96c7502299e9e52e3882f338e21b32ce37c135fb6",
+          "size": 100528
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2600.wav",
+          "sha256": "d5089babf8c4b8ad125f0666a1aed9847fffc6f7bd88e2fe03467c6f78c56021",
+          "size": 114650
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2700.wav",
+          "sha256": "e2fbf82e0305f59011334a5b51427878d49667f274a0fab1884c2e812ccde060",
+          "size": 111778
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2800.wav",
+          "sha256": "69a114ba9babb04bb01cd2ed3f8212e5817bd7e67f05c35c889ca413cdf30ba6",
+          "size": 114288
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_2900.wav",
+          "sha256": "87f25a3d87e5370b37e0de19eb36a4b1dccac2568664394cd5ebf12749176738",
+          "size": 110824
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_300.wav",
+          "sha256": "b92408fa05d7214b2196395087e06865a564baa5b878d70761599605b22d3237",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_3000.wav",
+          "sha256": "d02529dd7e54b3f61ef84d373d8d458c79d3e0ef85484cc635654926cd40650b",
+          "size": 164628
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_3100.wav",
+          "sha256": "83269f8cfcc41c660394c03d85d5ac0cbbf224152a38dd3af39d47c2080c2890",
+          "size": 98982
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_3200.wav",
+          "sha256": "3fbdd65d9ed392cd51269234e22b0c1814659df9417cd30580f7df0cc9d04b77",
+          "size": 116780
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_3300.wav",
+          "sha256": "ed658b1ca90bcbd8eb61feb75c8cad9e48513a598414a7e08f83a6b6da095677",
+          "size": 125992
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_3400.wav",
+          "sha256": "e50d6b15d71f212c269288d264fd5e5fce9dae79f29498a27867b6e807176c1d",
+          "size": 119202
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_3500.wav",
+          "sha256": "5489c063b89b23aacc671bf0d73dd7ee97658ab15c95a85f77111ead634757ac",
+          "size": 115988
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_400.wav",
+          "sha256": "5695783256b7e8db53c312ca981c341a75b4f993d83225d6d6c05e1a098596b9",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_50.wav",
+          "sha256": "e6b6dcab29a958eb6457775c1afdd9c891839e72a3ab946a975e484fc2b85ce5",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_500.wav",
+          "sha256": "31d543bef45adf8f8cf530dd2d7510921f1fe4271dd5b6380bc4e631d5d735b9",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_600.wav",
+          "sha256": "d8d975e794a5bc9f26459853bea1ec13afe81dfb3d67867910842fea23bfa724",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_700.wav",
+          "sha256": "b8f0d99270cf7a698d43703a47a0a2ea33563fdcafc0f5ae29421dfc7d6ea7cb",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_800.wav",
+          "sha256": "661485b6b15cc0c7347d1af675f42fd7ed33abba8111011c1c8cb5fb4897d709",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_combo_voice_900.wav",
+          "sha256": "fc6341e310f26c2be002beed8fcbe4c1fef048c610d1fbc3f2b16e77335e61df",
+          "size": 133680
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_end_clear.wav",
+          "sha256": "d2aa58119b5fed4b8687d8b37c9a6ebe407807dc80f7c0f5549b1c0908a1b44a",
+          "size": 267188
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_end_finish.wav",
+          "sha256": "f42bf9add51cbbd553fe7cc5352d713acfecb415fab74c395802f90848b918b0",
+          "size": 244640
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_long; se_live_long_critical.wav",
+          "sha256": "2d2c34ab5614e8492a2da97b82bae49bc29e43eb199f5254c83732fda17ea03c",
+          "size": 512084
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_connect_critical; se_live_critical; se_live_flick; se_live_flick_critical; se_live_trace_critical.wav",
+          "sha256": "4982776d53ccefb8f3eea464f1cca2f2e6cc382d2e03e541d228f5a01e0782fb",
+          "size": 71560
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_end_all_perfect.wav",
+          "sha256": "8830877e56f3a969bc6d3fdfcdb63d902f7cd3b86f2cb3e9ebe568e8fe91ff61",
+          "size": 237516
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_end_perfect.wav",
+          "sha256": "8d21c600afa19c4ec0a572286da84c5cab83e768791f26ae7d8e4a4c4a33c8d8",
+          "size": 162046
+        },
+        {
+          "path": "music_collabo/rhythm_game/collabo_tt/se_live_start.wav",
+          "sha256": "11012d4c9072d5755796e67a2e48740864d24ab5eb3cdb5380bc0e257de6ff95",
+          "size": 173546
+        }
+      ]
+    }
+  ]
+}
