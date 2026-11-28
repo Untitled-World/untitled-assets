@@ -291,6 +291,11 @@
       "name": "untitled-loginbonus",
       "status": "ready",
       "url": "https://untitled-world.github.io/untitled-loginbonus/"
+    },
+    {
+      "name": "untitled-custom-profile",
+      "status": "ready",
+      "url": "https://untitled-world.github.io/untitled-custom-profile/"
     }
   ],
   "categories": [
@@ -1161,8 +1166,8 @@
     {
       "prefix": "custom_profile",
       "bundles": 35,
-      "status": "catalog-only",
-      "parent": null
+      "status": "ready",
+      "parent": "untitled-custom-profile"
     },
     {
       "prefix": "crystal_shop",
