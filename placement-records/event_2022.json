@@ -1,0 +1,4896 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-event-2022",
+  "kind": "event",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T05:01:44.223061+09:00",
+  "repository": "Untitled-World/untitled-event-2022",
+  "publicationCommit": "353131196dfabed16c7c4a4ad05131040f69a4d2",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "event/event_beyond_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "155a399304dbb28962181c3e8889a139",
+      "catalogFileSize": 996744,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_beyond_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f04baf7563e218a988b0b74681252e0d",
+      "catalogFileSize": 51989,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_beyond_2022/logo/logo.png",
+          "sha256": "203ff30a192a2ce41e307c9c6e3f7d0f5dc74886999fc8a9cc5f21d86ac81bc3",
+          "size": 113995,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_beyond_2022/logo/logo-2.png",
+          "sha256": "97c0d97631cb4e85bc05cec7435bd18e989db7c33dc5fd1d7bb761ba343206be",
+          "size": 108899,
+          "width": 551,
+          "height": 257
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_beyond_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0f26527b1e84c15b02b8a762eb1682b4",
+      "catalogFileSize": 1233837,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_beyond_2022/screen/bg.png",
+          "sha256": "b3a765cb42c974a5c347f17b49d0e40b629e171ae7a35168531fabbc9d39d60d",
+          "size": 2926558,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_beyond_2022/screen/bg-2.png",
+          "sha256": "b3a765cb42c974a5c347f17b49d0e40b629e171ae7a35168531fabbc9d39d60d",
+          "size": 2926558,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_beyond_2022/screen/character.png",
+          "sha256": "8b8f3f4f7ed634bd47efeb3c97314d1735809c69385d9d4c66c13488dcff4825",
+          "size": 507561,
+          "width": 608,
+          "height": 1014
+        },
+        {
+          "path": "event/event_beyond_2022/screen/character-2.png",
+          "sha256": "aa26955a86edca4cb21c7c0ee04586ab67316cfb2e7831c236613f3b614e7147",
+          "size": 535314,
+          "width": 1700,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_beyond_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d2267d5e9eb5b5605c30180015518787",
+      "catalogFileSize": 105848,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_beyond_2022/slide/deck/event_01.png",
+          "sha256": "4c6c75f53667eb36aef40b1654138dcddde4fd83cc30d3db35321b9ce986a187",
+          "size": 341088,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_beyond_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3bf89e4eff832cf868f966c071970a09",
+      "catalogFileSize": 398855,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_beyond_2022/slide/top/event_01.png",
+          "sha256": "72b5ad62f28b7098ff43205bf1f35070044ad4792716766ae5e8b2348e6d1222",
+          "size": 543528,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_beyond_2022/slide/top/event_02.png",
+          "sha256": "5ec8d818a3e262d698b27fbd9899b4ee0193fa195f525876dd7ebb2b7cbce9f6",
+          "size": 412009,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_beyond_2022/slide/top/event_03.png",
+          "sha256": "053aed7808812cf004a4a04609358d9d3d2b96bcf66816da70766154d41d9f8c",
+          "size": 341060,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_beyond_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "00bfcd055bbf6c04f833252ec994c39f",
+      "catalogFileSize": 24528,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_beyond_2022/team_image/event_beyond_2022_item_2.png",
+          "sha256": "cb155ebe012850c3d600a7417510421e71558fd23c3629bfbaffe014f9541b6f",
+          "size": 29277,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_beyond_2022/team_image/event_beyond_2022_item_1.png",
+          "sha256": "7d4f0fdc860322596bf6ccc80185222113d253d3a890de1587834716d91dc1c2",
+          "size": 21313,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_blue_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "36ae9174fc644e4ff68a2fc933dd17b3",
+      "catalogFileSize": 645199,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_blue_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bbe4e156421eaba2f37d54a6a5d608e2",
+      "catalogFileSize": 49003,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_blue_2022/logo/logo.png",
+          "sha256": "ac0bc601a2a0a64a5b30b0e9afef84e9f40e71ce863bee2a09a55a4b8e5036d1",
+          "size": 117097,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_blue_2022/logo/logo-2.png",
+          "sha256": "2b0c70f1bcf4dce48d0e5c5a89499024d48fe183b453104a47742d419bf4a2b7",
+          "size": 114628,
+          "width": 568,
+          "height": 285
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_blue_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1452660b440c3d911ca3c99dcd454fa2",
+      "catalogFileSize": 1467896,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_blue_2022/screen/bg.png",
+          "sha256": "dfa81d7394043c67dd9e28aa9f3915a1867e378a981c06abd3ff1276475ba9db",
+          "size": 2598356,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_blue_2022/screen/character.png",
+          "sha256": "ca8dcc5592bf3c3c7b640c4fc56e3fd5314a14cfd9013c0956914f1e1a8194c6",
+          "size": 1307802,
+          "width": 1700,
+          "height": 1081
+        },
+        {
+          "path": "event/event_blue_2022/screen/banner.png",
+          "sha256": "64a0b37d320ed7ac990f90620491696c29121b6b49479e24fa3cc887c6175717",
+          "size": 132065,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_blue_2022/screen/character-2.png",
+          "sha256": "835229b1f25ef8b431aec4252ad5d87f291afb53871031e6cce144ac9e6014e0",
+          "size": 1287400,
+          "width": 1497,
+          "height": 1081
+        },
+        {
+          "path": "event/event_blue_2022/screen/bg-2.png",
+          "sha256": "dfa81d7394043c67dd9e28aa9f3915a1867e378a981c06abd3ff1276475ba9db",
+          "size": 2598356,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_blue_2022/screen/banner-2.png",
+          "sha256": "64a0b37d320ed7ac990f90620491696c29121b6b49479e24fa3cc887c6175717",
+          "size": 132065,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_blue_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fd684d1293a658280174970d54e17a73",
+      "catalogFileSize": 105977,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_blue_2022/slide/deck/event_01.png",
+          "sha256": "da01dc4eee1fed45812baa27bbaddd0abda178a56349f956159ecfe4e76994c6",
+          "size": 339955,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_blue_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8efd128b8adc05707f258233a0c6cb6c",
+      "catalogFileSize": 480732,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_blue_2022/slide/top/event_02.png",
+          "sha256": "0b2a39cac359bb3b773913a56e1ae84ce3398ffc5786b6ef54f85e8479df1a94",
+          "size": 469976,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_blue_2022/slide/top/event_04.png",
+          "sha256": "da01dc4eee1fed45812baa27bbaddd0abda178a56349f956159ecfe4e76994c6",
+          "size": 339955,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_blue_2022/slide/top/event_03.png",
+          "sha256": "dbc98d85746e0fee62005cf9f6cdc4d6de4d3f125491e77f1ac1c395554e69f7",
+          "size": 246446,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_blue_2022/slide/top/event_01.png",
+          "sha256": "a89a46705f87e1d65f552a679ab4abe8bc1562c5b10c10e47b4da5c0ecf1eb2e",
+          "size": 499529,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_canvas_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4d3bc2d67d6b4959e2b2022599507ef4",
+      "catalogFileSize": 747816,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_canvas_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5d22720db094964331c6e087cacd5634",
+      "catalogFileSize": 58223,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_canvas_2022/logo/logo.png",
+          "sha256": "2e2e1039aeee7b9230a5174992a16e180f11d3b93d4bb9323140e56bf8ed06d5",
+          "size": 211010,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_canvas_2022/logo/logo-2.png",
+          "sha256": "82250d09bc5828846864eac2083519afebe4669bb6d48067129b2372dd03ee64",
+          "size": 204990,
+          "width": 508,
+          "height": 284
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_canvas_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ba51414a493a99ab6b41cf21ed7dfd3c",
+      "catalogFileSize": 1304090,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_canvas_2022/screen/bg.png",
+          "sha256": "6eef713d0e01ddcaf6f4ae7a100a65f3c598c33c1f922ddcd448dd4e62497918",
+          "size": 2221511,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_canvas_2022/screen/bg-2.png",
+          "sha256": "6eef713d0e01ddcaf6f4ae7a100a65f3c598c33c1f922ddcd448dd4e62497918",
+          "size": 2221511,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_canvas_2022/screen/banner.png",
+          "sha256": "a02239ba405f73305fdbd5771b36798319277ca02d92daf950e701fc247de34b",
+          "size": 127754,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_canvas_2022/screen/banner-2.png",
+          "sha256": "a02239ba405f73305fdbd5771b36798319277ca02d92daf950e701fc247de34b",
+          "size": 127754,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_canvas_2022/screen/character.png",
+          "sha256": "63da5fe861bed9895f9a6fed7302091b688c5ab2fcef22dbc7d4b475c240fea5",
+          "size": 722774,
+          "width": 825,
+          "height": 1016
+        },
+        {
+          "path": "event/event_canvas_2022/screen/character-2.png",
+          "sha256": "3246a24890ee0f7b0974ded1f388fd44e0672814ff403c9fd5bebda417a25eaf",
+          "size": 762363,
+          "width": 1700,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_canvas_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4dba140bef22b7405fb4990054b8bc55",
+      "catalogFileSize": 100523,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_canvas_2022/slide/deck/event_01.png",
+          "sha256": "130c390918b8b3d5a741ea392b998b40a888b64ca7b4e792951690557e649d85",
+          "size": 313602,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_canvas_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "89990e116c81b43c25e0fabc9d24ef83",
+      "catalogFileSize": 476256,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_canvas_2022/slide/top/event_03.png",
+          "sha256": "dbc98d85746e0fee62005cf9f6cdc4d6de4d3f125491e77f1ac1c395554e69f7",
+          "size": 246446,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_canvas_2022/slide/top/event_01.png",
+          "sha256": "6cd89a497ea1a9753b5009c4e5ee8697b489c48fe521019a1a903896db64155f",
+          "size": 478020,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_canvas_2022/slide/top/event_02.png",
+          "sha256": "74646b75add028d98a2ac2d93f704768ddf493890d9784c8eb4ce9f4ddcc7d77",
+          "size": 476940,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_canvas_2022/slide/top/event_04.png",
+          "sha256": "130c390918b8b3d5a741ea392b998b40a888b64ca7b4e792951690557e649d85",
+          "size": 313602,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_castspell_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8fb777a6ff796b09c743d7ea125f0720",
+      "catalogFileSize": 607051,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_castspell_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7ba400edbadbc6370dee34130b23cceb",
+      "catalogFileSize": 43372,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_castspell_2022/logo/logo.png",
+          "sha256": "fbe685ef7f6903417ddc0f2f2af699daad235243e3733c1b37404ea9c0b8e7ea",
+          "size": 128531,
+          "width": 475,
+          "height": 300
+        },
+        {
+          "path": "event/event_castspell_2022/logo/logo-2.png",
+          "sha256": "1627530317bda9b0bc6b220038c684364ec1a5fc5dc6366d6f3ae202a44daf7e",
+          "size": 131044,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_castspell_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c217f1fa20afb99edd63c129d0f29de3",
+      "catalogFileSize": 1303774,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_castspell_2022/screen/banner.png",
+          "sha256": "dbcaf0e3746425d64b83cbd72ebe6c1aac36cbd48d9079155c8f1d0c68972b4d",
+          "size": 127244,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_castspell_2022/screen/bg.png",
+          "sha256": "4a0d1a7f26d637ca230eb0d4b289fad147728b3ae3426aeca7ed663e0c265c0e",
+          "size": 1954040,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_castspell_2022/screen/character.png",
+          "sha256": "db1f82ce0f8d926797fad0b660ff62299110f24d6934ebc72f5a38a941433a85",
+          "size": 1151977,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_castspell_2022/screen/character-2.png",
+          "sha256": "eb25b9272066b4b673bd2c9ac078d781be385ffc964a8c39279d65610353d0ab",
+          "size": 1116445,
+          "width": 1165,
+          "height": 1029
+        },
+        {
+          "path": "event/event_castspell_2022/screen/banner-2.png",
+          "sha256": "dbcaf0e3746425d64b83cbd72ebe6c1aac36cbd48d9079155c8f1d0c68972b4d",
+          "size": 127244,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_castspell_2022/screen/bg-2.png",
+          "sha256": "4a0d1a7f26d637ca230eb0d4b289fad147728b3ae3426aeca7ed663e0c265c0e",
+          "size": 1954040,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_castspell_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "addd2213d820cc525eb4c1ab802f94ca",
+      "catalogFileSize": 104370,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_castspell_2022/slide/deck/event_01.png",
+          "sha256": "8dab8b62b3572c53c0c73f0080b983da27913075b51d96c762cb2641745af784",
+          "size": 336872,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_castspell_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e9fb135b7a3bdea83874149ac590fd21",
+      "catalogFileSize": 478818,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_castspell_2022/slide/top/event_04.png",
+          "sha256": "8dab8b62b3572c53c0c73f0080b983da27913075b51d96c762cb2641745af784",
+          "size": 336872,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_castspell_2022/slide/top/event_01.png",
+          "sha256": "a0cfa16e4fcbc5df49dff3f41cfc1fecd0cb8782514e501a247d352bbcd8dfe2",
+          "size": 412914,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_castspell_2022/slide/top/event_03.png",
+          "sha256": "471ef0165a65ecb27ddaeef2531873a2d4817e553a4112afdeb9a3ed6fb70ed8",
+          "size": 247887,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_castspell_2022/slide/top/event_02.png",
+          "sha256": "1e2b8aa7d72e5808fd4a2d02fc6f639429e9c2d262f1b3096a11e626c549dce6",
+          "size": 457063,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cheerteam_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cad1bafec07df8ebc44a02a0abd5866a",
+      "catalogFileSize": 1077986,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_cheerteam_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "067dbb0fca3da0c5888191ac34f26c79",
+      "catalogFileSize": 46403,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cheerteam_2022/logo/logo.png",
+          "sha256": "30520773dd56038101f2e296d1720081cf1f5a4eaaf6d60b0b4230b35070db70",
+          "size": 122032,
+          "width": 592,
+          "height": 292
+        },
+        {
+          "path": "event/event_cheerteam_2022/logo/logo-2.png",
+          "sha256": "8b9a207bc231855e0d49b0ea2a00e0e0a0ec63bc09e51dc5219345a686f2388b",
+          "size": 121545,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cheerteam_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "71a2307d9e19a6d22232cec7e87f33c6",
+      "catalogFileSize": 1280921,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cheerteam_2022/screen/bg.png",
+          "sha256": "b1adbce4257b7b92942f4e31b8560457b215231cd3f356c982255262c2e41ec9",
+          "size": 2258626,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_cheerteam_2022/screen/bg-2.png",
+          "sha256": "b1adbce4257b7b92942f4e31b8560457b215231cd3f356c982255262c2e41ec9",
+          "size": 2258626,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_cheerteam_2022/screen/character.png",
+          "sha256": "0904ade100c0c5e819b193b73d424f0d4a6520ef6188da6ab2a59528b357dd8a",
+          "size": 600989,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_cheerteam_2022/screen/character-2.png",
+          "sha256": "73076db64ece3d797bd2cdaf32bc4ed390d109a9c2955c756b56fab877ff6ba4",
+          "size": 565522,
+          "width": 769,
+          "height": 1021
+        },
+        {
+          "path": "event/event_cheerteam_2022/screen/banner.png",
+          "sha256": "48289e45f6144e06d58f4a29e45724f658e5fb3258adf72b72f96a386fbe412b",
+          "size": 114045,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_cheerteam_2022/screen/banner-2.png",
+          "sha256": "48289e45f6144e06d58f4a29e45724f658e5fb3258adf72b72f96a386fbe412b",
+          "size": 114045,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cheerteam_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "176aaa156a3a71cea0cd2261910df22d",
+      "catalogFileSize": 97125,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cheerteam_2022/slide/deck/event_01.png",
+          "sha256": "8075e29943d6a8a7b7482d784626b6cac524d14e0ee5e2cb8a6603a9b285ba6d",
+          "size": 296880,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cheerteam_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fc52c6ed15e3de9fd9974b588d9fb124",
+      "catalogFileSize": 465458,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cheerteam_2022/slide/top/event_02.png",
+          "sha256": "1fa6a27b309a74dab5b22e15e3b4fab5fbd2a3fc374c9c0e496b331a2bf9a1d9",
+          "size": 467315,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_cheerteam_2022/slide/top/event_03.png",
+          "sha256": "dbc98d85746e0fee62005cf9f6cdc4d6de4d3f125491e77f1ac1c395554e69f7",
+          "size": 246446,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_cheerteam_2022/slide/top/event_01.png",
+          "sha256": "455780b794202a0d29fb393f072f6d0b87c2cb4064a9478f0ecf9bde9cfd60c9",
+          "size": 462574,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_cheerteam_2022/slide/top/event_04.png",
+          "sha256": "8621fe5b5a50feee3930f578a582529e595b5ba3429e68c44cfec0bd3f53e758",
+          "size": 296925,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_curtaincall_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "684c16c0c38c7b2bc6af3bf94eec1b5e",
+      "catalogFileSize": 1732442,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_curtaincall_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a4ed324c2426f29dbcc33356f1232b4a",
+      "catalogFileSize": 46469,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_curtaincall_2022/logo/logo.png",
+          "sha256": "f218c7692969efa0c68fd263681a752ef4826e595b61ed04f44bff693537ce00",
+          "size": 145584,
+          "width": 542,
+          "height": 282
+        },
+        {
+          "path": "event/event_curtaincall_2022/logo/logo-2.png",
+          "sha256": "db65e5472665ea83ebe04ab714ab4fc82c0b0a7be858e7117b0ed2b07bb7790f",
+          "size": 147551,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_curtaincall_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e71afaec29cf84a2e0bc8bc629ce800",
+      "catalogFileSize": 1330087,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_curtaincall_2022/screen/character.png",
+          "sha256": "bac28908f1d2530f5527aa9a976c72a062b16f4022957d722b7b457a0faea744",
+          "size": 706943,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_curtaincall_2022/screen/character-2.png",
+          "sha256": "b4817ebcda74180667deebc1d4aad15453e0b1d245290b729a84ce36c9b11654",
+          "size": 670214,
+          "width": 737,
+          "height": 1045
+        },
+        {
+          "path": "event/event_curtaincall_2022/screen/banner.png",
+          "sha256": "f1a2800fcb309d3d074cb3783c2e9c751e2f02d949af228e64b9932be52c819f",
+          "size": 129946,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_curtaincall_2022/screen/banner-2.png",
+          "sha256": "f1a2800fcb309d3d074cb3783c2e9c751e2f02d949af228e64b9932be52c819f",
+          "size": 129946,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_curtaincall_2022/screen/bg.png",
+          "sha256": "f81a14c38dfe39dac01b3bdd179b3c4fdfc3551ecd2ac94b3ece6c13d0234bce",
+          "size": 2129112,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_curtaincall_2022/screen/bg-2.png",
+          "sha256": "f81a14c38dfe39dac01b3bdd179b3c4fdfc3551ecd2ac94b3ece6c13d0234bce",
+          "size": 2129112,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_curtaincall_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5bd2b3f186cd3a8fe2befb03c71eafdc",
+      "catalogFileSize": 105454,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_curtaincall_2022/slide/deck/event_01.png",
+          "sha256": "a55da13048bf90ca7f44caf789a11e213f4a7db75144aac64e7692a4b56c9fbe",
+          "size": 339581,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_curtaincall_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b1f9b6d2fb4c4e0c94f2ec68368fda56",
+      "catalogFileSize": 478293,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_curtaincall_2022/slide/top/event_02.png",
+          "sha256": "c13249f7e4297343db6789a22b53015d13ac7873ab2d971d06801e35cba125b7",
+          "size": 483476,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_curtaincall_2022/slide/top/event_03.png",
+          "sha256": "86bca9d464adea6a3e5da80b40030dc151b020bfce0934c3f77aa5f8a2a39b60",
+          "size": 246870,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_curtaincall_2022/slide/top/event_04.png",
+          "sha256": "a55da13048bf90ca7f44caf789a11e213f4a7db75144aac64e7692a4b56c9fbe",
+          "size": 339581,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_curtaincall_2022/slide/top/event_01.png",
+          "sha256": "f43b2c100541be88b416ce3ce41ce2ee041019c8e17ceedd31c9f2e83c1f5a64",
+          "size": 497513,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cyber_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "95448cee51381581b795adc564345e8d",
+      "catalogFileSize": 1381558,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_cyber_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6540089b8342eb86b0a2234462f3819c",
+      "catalogFileSize": 42878,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cyber_2022/logo/logo.png",
+          "sha256": "73072c61e8d5443f7e7c583ec79b5c610a72c3421c723d6e60bf51073f909f29",
+          "size": 93800,
+          "width": 524,
+          "height": 296
+        },
+        {
+          "path": "event/event_cyber_2022/logo/logo-2.png",
+          "sha256": "46ef1f3a6d770cc80dcb684566e64f9c09251306e5cf4156376a78422cf8ebbe",
+          "size": 98299,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cyber_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c61e98caf88b343871c107eb816a76b2",
+      "catalogFileSize": 1527543,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cyber_2022/screen/bg.png",
+          "sha256": "137eb88540a74d4b88d0198efef4d87982474840b317b153fdc4b23914f5c375",
+          "size": 3745342,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_cyber_2022/screen/character.png",
+          "sha256": "0f921717635ae85deb62797ba51950fc6acbebc27d785c42d9f59f5e43454fa2",
+          "size": 1581812,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_cyber_2022/screen/bg-2.png",
+          "sha256": "137eb88540a74d4b88d0198efef4d87982474840b317b153fdc4b23914f5c375",
+          "size": 3745342,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_cyber_2022/screen/character-2.png",
+          "sha256": "9ba29b50f6768796b389b1ec332478a61d5e12ab687bd157d1567d2f4f5d21d8",
+          "size": 1514640,
+          "width": 1367,
+          "height": 1078
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cyber_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cb85924b140daa469d5a10d2bab8f6b9",
+      "catalogFileSize": 97149,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cyber_2022/slide/deck/event_01.png",
+          "sha256": "bf903696b0a10c21893fca5a2607f46a5ce4a85a0688ab0a76110e6a5eb4d683",
+          "size": 298337,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cyber_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2421f39fd03fab6e9099d085d4c5de81",
+      "catalogFileSize": 393206,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cyber_2022/slide/top/event_03.png",
+          "sha256": "bf903696b0a10c21893fca5a2607f46a5ce4a85a0688ab0a76110e6a5eb4d683",
+          "size": 298337,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_cyber_2022/slide/top/event_02.png",
+          "sha256": "9a4aed0688e979066e662f20f818e75b7217a8e846acbb81d3536d47531e0165",
+          "size": 425315,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_cyber_2022/slide/top/event_01.png",
+          "sha256": "956cb9874d95ee7d9efa96f26ec0cdbf3ae0aa1c060b8ed1418405bf26fdb6e0",
+          "size": 569459,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_cyber_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d517ce784df5ab78d1244904d599ef49",
+      "catalogFileSize": 22635,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_cyber_2022/team_image/event_cyber_2022_item_2.png",
+          "sha256": "6f9bddd6e9a5b92fb88e344208dcc7bfefcb9662564fcadfd43bd31de32bc35c",
+          "size": 28169,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_cyber_2022/team_image/event_cyber_2022_item_1.png",
+          "sha256": "855a69237b09de62e2f4352d965a716f5fcf09016b092148448147911cbcac2b",
+          "size": 29256,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_echo_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b73b32253e1abcfe0164ead5c0b34765",
+      "catalogFileSize": 1006987,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_echo_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bd3ffe0b4242c1d6902ef78e4e08bbc7",
+      "catalogFileSize": 40934,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_echo_2022/logo/logo.png",
+          "sha256": "24fa8d4edf35106d8342fe1e15e6fac36d1f0c7da1396127fd5240899a6535f5",
+          "size": 121486,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_echo_2022/logo/logo-2.png",
+          "sha256": "373bfe240f162d5b672267610b3722b5329dcca21d619057175ae92804a76831",
+          "size": 117855,
+          "width": 477,
+          "height": 251
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_echo_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9945895dc0a60287c7fb3431b7b95b97",
+      "catalogFileSize": 1263972,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_echo_2022/screen/character.png",
+          "sha256": "b1bab94e498a7b2e860874fe857b96d5e5373e24c1437a85a5342918ff476ee3",
+          "size": 618054,
+          "width": 659,
+          "height": 1013
+        },
+        {
+          "path": "event/event_echo_2022/screen/bg.png",
+          "sha256": "e7dd85510091320e0fd80ccbc49b2e915cb3df280d43cf8c03cf294b5c72896e",
+          "size": 2136624,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_echo_2022/screen/character-2.png",
+          "sha256": "7377533a4afc75c1e861e0172e7f857c57a293ed6c5bae1ba213e02c09e0b53d",
+          "size": 655383,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_echo_2022/screen/banner.png",
+          "sha256": "1bc970960962f947bb3e67a00cdeda6240f3ba6b209540c3140a7580e8149502",
+          "size": 131736,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_echo_2022/screen/bg-2.png",
+          "sha256": "e7dd85510091320e0fd80ccbc49b2e915cb3df280d43cf8c03cf294b5c72896e",
+          "size": 2136624,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_echo_2022/screen/banner-2.png",
+          "sha256": "1bc970960962f947bb3e67a00cdeda6240f3ba6b209540c3140a7580e8149502",
+          "size": 131736,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_echo_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "54551c3891bdef87c457aa4ae4858e1d",
+      "catalogFileSize": 104445,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_echo_2022/slide/deck/event_01.png",
+          "sha256": "9f86ca075b5b8b067503a2c7ee411da38039bbefbe06178ed5f6d70c1025075a",
+          "size": 335248,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_echo_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "405059f3ef7b1ec0e1ea1f0191bd280c",
+      "catalogFileSize": 476546,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_echo_2022/slide/top/event_03.png",
+          "sha256": "2b20488753ac6ae0ae024e065fb57cd9722b48ab613dbaf2af14e8942fefca4c",
+          "size": 245781,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_echo_2022/slide/top/event_01.png",
+          "sha256": "e062e33a6810e2d895c4af8fd9e6a71ddff489ef271da4540a8fb53460466bdf",
+          "size": 490383,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_echo_2022/slide/top/event_02.png",
+          "sha256": "9062debd67d28b8115b3c25f23f2631f0e3b93ae421d64b99ae4eff44546e531",
+          "size": 474331,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_echo_2022/slide/top/event_04.png",
+          "sha256": "9f86ca075b5b8b067503a2c7ee411da38039bbefbe06178ed5f6d70c1025075a",
+          "size": 335248,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_faith_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "952985393162062ea1de006ca6930589",
+      "catalogFileSize": 821446,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_faith_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ea9aab0bf2beb4920f039faad039ad7",
+      "catalogFileSize": 57565,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_faith_2022/logo/logo.png",
+          "sha256": "87d677c725136fe832d611066b12646d2fa9ea5bd81d0a8885af36c59bdccdab",
+          "size": 206708,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_faith_2022/logo/logo-2.png",
+          "sha256": "71191d32578b52dc8f363a0860389dd6bc8577519fe002b40f1cbb8ae8e350ad",
+          "size": 206453,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_faith_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "83fe217bd05a28b88069c5afc326b109",
+      "catalogFileSize": 1366599,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_faith_2022/screen/bg.png",
+          "sha256": "5c8472289da08b6aa25b1f920e932e0ad0e7800e4387df2b138d1cf30ec948e5",
+          "size": 2897159,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_faith_2022/screen/bg-2.png",
+          "sha256": "5c8472289da08b6aa25b1f920e932e0ad0e7800e4387df2b138d1cf30ec948e5",
+          "size": 2897159,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_faith_2022/screen/character.png",
+          "sha256": "00012f786f5238a774288a0ed68bbac7d3bc954713395ed055de8198bb2ec4f0",
+          "size": 1051306,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_faith_2022/screen/character-2.png",
+          "sha256": "e37739e9b2d3239ae75885313b0cdafb3de761e513463a1fcd4148083e0f6bea",
+          "size": 1033974,
+          "width": 1550,
+          "height": 1040
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_faith_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "25e409ad881ad1a87ceedaa42d985856",
+      "catalogFileSize": 104457,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_faith_2022/slide/deck/event_01.png",
+          "sha256": "f01b5f0f31c9334cfa17e4a1a790818fc3f2a8e7a4ba79c572ed2e862147faef",
+          "size": 333424,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_faith_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9dd64a0763555c30be57cc16997573fe",
+      "catalogFileSize": 397852,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_faith_2022/slide/top/event_01.png",
+          "sha256": "68eb2e402577e2b0984c24aa4365142c52bd4a054995aef9b7627b3588560bc9",
+          "size": 544792,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_faith_2022/slide/top/event_03.png",
+          "sha256": "f01b5f0f31c9334cfa17e4a1a790818fc3f2a8e7a4ba79c572ed2e862147faef",
+          "size": 333424,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_faith_2022/slide/top/event_02.png",
+          "sha256": "2eea56be4ef67e7b3a81d256b3d2efe6b13587812114d21a368b9e601a469dc5",
+          "size": 413610,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_faith_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2dad89dcd97305740f93f8758466a0d8",
+      "catalogFileSize": 28851,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_faith_2022/team_image/event_faith_2022_item_2.png",
+          "sha256": "1c5f295934900b593d7b1f8c4dc820024e08a525a711c85ef77623a28940d791",
+          "size": 47456,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_faith_2022/team_image/event_faith_2022_item_1.png",
+          "sha256": "295bb28c56c9af853ceaa0dc47539adce0a2e81bc0c2577d5737556e67481c0e",
+          "size": 47424,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_festival_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "30ca82fecb10b12be4c3668e77e96eb7",
+      "catalogFileSize": 1652816,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_festival_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "61da3195256ec85b78321d34ff605ba6",
+      "catalogFileSize": 56773,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_festival_2022/logo/logo.png",
+          "sha256": "353967757e8903d005268f0308193bda9100b6e5e2e34f19bb1c2833bfe35d84",
+          "size": 188958,
+          "width": 537,
+          "height": 298
+        },
+        {
+          "path": "event/event_festival_2022/logo/logo-2.png",
+          "sha256": "7c25dce2963be4302d8df00efee29282d3a8406071f5f8c4f528e36a2376dc67",
+          "size": 190510,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_festival_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a4c95c9f58940530ea25439433109d1e",
+      "catalogFileSize": 1333567,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_festival_2022/screen/character.png",
+          "sha256": "66afd661a2f84e622144132e532bc17b6738fe8b01061ec6024afe067a323afb",
+          "size": 783641,
+          "width": 992,
+          "height": 1015
+        },
+        {
+          "path": "event/event_festival_2022/screen/bg.png",
+          "sha256": "a494be58df714bd74216ce986302f5f2947c4189941ab8e8c1e916c4d654c821",
+          "size": 2940571,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_festival_2022/screen/bg-2.png",
+          "sha256": "a494be58df714bd74216ce986302f5f2947c4189941ab8e8c1e916c4d654c821",
+          "size": 2940571,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_festival_2022/screen/character-2.png",
+          "sha256": "439bb9e9395912abda1d4fc3d7587c94bbce22b0f5fe722939939c98986bbeb7",
+          "size": 816035,
+          "width": 1700,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_festival_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9c9e4f29dd4e1b419334a8b8503c0823",
+      "catalogFileSize": 94723,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_festival_2022/slide/deck/event_01.png",
+          "sha256": "67e4c79126d15d9c9d2854d3e3052efe3e24a28d985a315278a6c47e0ccc7ec0",
+          "size": 299558,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_festival_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4080a50ebb5e8f241b1fcaaa97db145e",
+      "catalogFileSize": 380644,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_festival_2022/slide/top/event_01.png",
+          "sha256": "1b15107e6b3da2890e94073b8d5d9feb5b2323b380622677ca39df589901d0fe",
+          "size": 551076,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_festival_2022/slide/top/event_03.png",
+          "sha256": "67e4c79126d15d9c9d2854d3e3052efe3e24a28d985a315278a6c47e0ccc7ec0",
+          "size": 299558,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_festival_2022/slide/top/event_02.png",
+          "sha256": "b7fcf7adc488efa64c5f163810f572ec88cb1eabe5a7629aac94db2fa018d2af",
+          "size": 393585,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_festival_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f4a0bc1eddf15a376cb393ab48b60413",
+      "catalogFileSize": 14190,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_festival_2022/team_image/event_festival_2022_item_2.png",
+          "sha256": "833a55512f1777484e43b12a3136588f7bad3ccf14cefba9e4bb3690ba883a04",
+          "size": 16703,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_festival_2022/team_image/event_festival_2022_item_1.png",
+          "sha256": "825f342ef7c442e59f8b8003e786b08c7241b0f32832382c7bb516a9ff2eead1",
+          "size": 13577,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_happiness_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "40d00297df274690e886d9814c753744",
+      "catalogFileSize": 1854167,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_happiness_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c66f59ea07e9d238c5c5739ac4232fff",
+      "catalogFileSize": 51258,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_happiness_2022/logo/logo.png",
+          "sha256": "81043ae7347fc10c8508041bea610caafcd04933f8dc9c4c65d6b7ed19c2a701",
+          "size": 148734,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_happiness_2022/logo/logo-2.png",
+          "sha256": "6912cd978b2b985c4c26e0741e5ce3ec10a6e64bc42436c4bcd8af2bb988b89b",
+          "size": 148702,
+          "width": 590,
+          "height": 297
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_happiness_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "684e850ba3acce84fb928b9877110c36",
+      "catalogFileSize": 1194582,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_happiness_2022/screen/character.png",
+          "sha256": "b06c8ade2f459caea13c5c0b389fd73c555a005e5c3b80c40a7c5c77ae9f9e20",
+          "size": 657764,
+          "width": 604,
+          "height": 1029
+        },
+        {
+          "path": "event/event_happiness_2022/screen/bg.png",
+          "sha256": "34f0fd8524ed227f42b9bf9198bf3a252ab6a7f688965cbb95cb3c060288f894",
+          "size": 2334341,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_happiness_2022/screen/character-2.png",
+          "sha256": "054bbf6f5169abad1f7de23aa722a8ae73e6217b95d7cf0d23ef8767ab10917a",
+          "size": 698717,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_happiness_2022/screen/bg-2.png",
+          "sha256": "34f0fd8524ed227f42b9bf9198bf3a252ab6a7f688965cbb95cb3c060288f894",
+          "size": 2334341,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_happiness_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6ebc51c6e95a69fc618e74f04c7950a0",
+      "catalogFileSize": 97267,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_happiness_2022/slide/deck/event_01.png",
+          "sha256": "bfd81183a694b9d28e24fde2bce74c7100afa28dda51e7ebd580bbd35dea016d",
+          "size": 298814,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_happiness_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "17559025cf320744c3caa299973318d8",
+      "catalogFileSize": 391429,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_happiness_2022/slide/top/event_01.png",
+          "sha256": "f36d969a46a790b688fb5552db9334f0bc6d3165c54d7e7cd5866063d9d0a564",
+          "size": 578890,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_happiness_2022/slide/top/event_02.png",
+          "sha256": "e659cf35d675c6f589c6d114608aad94453beab1b851221f2728eaa3acb56d4e",
+          "size": 427997,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_happiness_2022/slide/top/event_03.png",
+          "sha256": "bfd81183a694b9d28e24fde2bce74c7100afa28dda51e7ebd580bbd35dea016d",
+          "size": 298814,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_happiness_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d143f78ab5378a3130161061b4bc402d",
+      "catalogFileSize": 21007,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_happiness_2022/team_image/event_happiness_2022_item_2.png",
+          "sha256": "c58b83c0865c3f2ccc2960e647fc0bd07a75f5cc2824ebd6b2a203704d565fc3",
+          "size": 27135,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_happiness_2022/team_image/event_happiness_2022_item_1.png",
+          "sha256": "858f85ad2c5079d639a4ec5e81c42310bf45a01c58036e24dc6990ae12d6a44d",
+          "size": 19830,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_island_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4770cdfec76d8c83455a83721d519681",
+      "catalogFileSize": 1000915,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_island_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d4e438c941a98214b39847f98663b872",
+      "catalogFileSize": 62316,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_island_2022/logo/logo.png",
+          "sha256": "7520f32e9b18a44d86b416593862d2ea8361adbf6929da78d074916e7521e65d",
+          "size": 190847,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_island_2022/logo/logo-2.png",
+          "sha256": "ed09690589c3fd98cf05410bdf5ba892d9d6c7bc6bb64bfe56b96b5298048adf",
+          "size": 190959,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_island_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5147d0585dc6dac85bce6ff6b02c2888",
+      "catalogFileSize": 1412774,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_island_2022/screen/character.png",
+          "sha256": "f21098e3b4c2676f7531b5a53044ccd554819665c4db66c56fd4c720bd09cd70",
+          "size": 958256,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_island_2022/screen/bg.png",
+          "sha256": "178aa4d94276e7c47df227e15ba8c941f87ba40bc366a6e007a71167569f8326",
+          "size": 3119650,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_island_2022/screen/character-2.png",
+          "sha256": "78235048beaaf13b4a2dbb92b8cd26d313838d6670596b7047562da8202d0fc8",
+          "size": 927917,
+          "width": 975,
+          "height": 1036
+        },
+        {
+          "path": "event/event_island_2022/screen/banner.png",
+          "sha256": "23e7e80cd61381ec948eaafc2a8fbb50366abb0d630587b09f26706ddf597c72",
+          "size": 127091,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_island_2022/screen/bg-2.png",
+          "sha256": "178aa4d94276e7c47df227e15ba8c941f87ba40bc366a6e007a71167569f8326",
+          "size": 3119650,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_island_2022/screen/banner-2.png",
+          "sha256": "23e7e80cd61381ec948eaafc2a8fbb50366abb0d630587b09f26706ddf597c72",
+          "size": 127091,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_island_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c20f58dbf2c2f4a6548d690703c3a689",
+      "catalogFileSize": 105255,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_island_2022/slide/deck/event_01.png",
+          "sha256": "987db3dad92353fc9881724d55e842e9071b44b7473cb925ac7e8a320e33e8e7",
+          "size": 342717,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_island_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b0d75f6153769ff3de3eedf4c5bbe6bb",
+      "catalogFileSize": 479437,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_island_2022/slide/top/event_03.png",
+          "sha256": "544537f2192761b63dc0fa9686be7e95637cfd250efedc608abd85a6f546c048",
+          "size": 245704,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_island_2022/slide/top/event_01.png",
+          "sha256": "95dc95ca898846c8e315423cb88d0f58fedc4a6126b9faeaf17061299b6ed90e",
+          "size": 540695,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_island_2022/slide/top/event_02.png",
+          "sha256": "0a5b687ba5194492107215f66327a2bc9e38a97c4a6343315733e5efae9d8866",
+          "size": 491806,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_island_2022/slide/top/event_04.png",
+          "sha256": "987db3dad92353fc9881724d55e842e9071b44b7473cb925ac7e8a320e33e8e7",
+          "size": 342717,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_kyudo_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2cf89580536efe25dd77552a41721664",
+      "catalogFileSize": 2107047,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_kyudo_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8a70bb51d91904ea945cc7fb7bd485dc",
+      "catalogFileSize": 58828,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_kyudo_2022/logo/logo.png",
+          "sha256": "744dbc38ae48acd050974274f8bdb08901cbe01c69d2f1c4f22d7588452d1a60",
+          "size": 167627,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_kyudo_2022/logo/logo-2.png",
+          "sha256": "d6a903955d520edf3fd403e57edc4a72448c66bb8ee758a1f77cfe3a579a524c",
+          "size": 165544,
+          "width": 573,
+          "height": 276
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_kyudo_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2a1687664c2216a97176e062f64d5447",
+      "catalogFileSize": 1675643,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_kyudo_2022/screen/banner.png",
+          "sha256": "446348a7e4affe36c94e9439fc0452aa60875b7b6454f98667ab98b594a05e9f",
+          "size": 124569,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_kyudo_2022/screen/banner-2.png",
+          "sha256": "446348a7e4affe36c94e9439fc0452aa60875b7b6454f98667ab98b594a05e9f",
+          "size": 124569,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_kyudo_2022/screen/bg.png",
+          "sha256": "27ef60a3bd56d4e96e6cce49d3b4fcf51a8a41571bddd9f637cbc1e03d6ea65c",
+          "size": 1923408,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_kyudo_2022/screen/character.png",
+          "sha256": "fa1706cf04de556a8f4dfd6f6bef8659c102e206a7fc7d77c42175e77c55e271",
+          "size": 1439032,
+          "width": 1625,
+          "height": 1081
+        },
+        {
+          "path": "event/event_kyudo_2022/screen/character-2.png",
+          "sha256": "0c9cb289a9067e26b6f2fb46ccf10d7ac9a492a0de4468492e1eac9d6ebd9ab7",
+          "size": 1446155,
+          "width": 1700,
+          "height": 1081
+        },
+        {
+          "path": "event/event_kyudo_2022/screen/bg-2.png",
+          "sha256": "27ef60a3bd56d4e96e6cce49d3b4fcf51a8a41571bddd9f637cbc1e03d6ea65c",
+          "size": 1923408,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_kyudo_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "927613bc9ce563e184888f1f688cb73b",
+      "catalogFileSize": 97214,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_kyudo_2022/slide/deck/event_01.png",
+          "sha256": "b29e05717acfe719cc8c4b977cc5e6036a7a5e3d2e9b10e7ac4259a6d7be2d5f",
+          "size": 296811,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_kyudo_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "53e0708e2ddb23209412d66ae965b257",
+      "catalogFileSize": 468367,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_kyudo_2022/slide/top/event_02.png",
+          "sha256": "db184bfcf31309dc724e7c6df18aba93914ac732ad118982bcbd6ccdebf2cec5",
+          "size": 453340,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_kyudo_2022/slide/top/event_01.png",
+          "sha256": "a0ea22da10c5d3d0798a78fc229892444541a3012b14866dd29a38eb61212d32",
+          "size": 459258,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_kyudo_2022/slide/top/event_04.png",
+          "sha256": "f6eb56d6a40096e77dc7c3200b49c6d7c4f6f7c2265bef00de710c0baf3ac507",
+          "size": 296790,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_kyudo_2022/slide/top/event_03.png",
+          "sha256": "1988f329caafe0b777cac360ec0967d9c67df26aec363f773b32280d063e862b",
+          "size": 247570,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_legend_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7798f8b519eb53263405a30d507e674b",
+      "catalogFileSize": 753835,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_legend_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0ee58e1ac90c0ed88ccc03cc52c1cf59",
+      "catalogFileSize": 35818,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_legend_2022/logo/logo.png",
+          "sha256": "a88bc7093a2190736b19ab73e1be6c767083b549af003de004f88ee4e0f10433",
+          "size": 81545,
+          "width": 529,
+          "height": 272
+        },
+        {
+          "path": "event/event_legend_2022/logo/logo-2.png",
+          "sha256": "9b235e2b0ff5221dbecb6023706de55974188bc52deb9a53cc7d906ef887bf34",
+          "size": 83941,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_legend_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cf379fa8abb74b35cf88815b9994bc65",
+      "catalogFileSize": 1197543,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_legend_2022/screen/bg.png",
+          "sha256": "d519835c61aced39b1c39e1c793601574e806b7c1f08e32d79e339bc8b0154f9",
+          "size": 1589435,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_legend_2022/screen/character.png",
+          "sha256": "1fff9996d93aedf0580545c7be37c7d031b3e0369a80cda165986442b04a14b7",
+          "size": 564470,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_legend_2022/screen/banner.png",
+          "sha256": "c856186058f993540b2435db6ed4599465326699345334be1b4582f19d136797",
+          "size": 106374,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_legend_2022/screen/bg-2.png",
+          "sha256": "d519835c61aced39b1c39e1c793601574e806b7c1f08e32d79e339bc8b0154f9",
+          "size": 1589435,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_legend_2022/screen/banner-2.png",
+          "sha256": "c856186058f993540b2435db6ed4599465326699345334be1b4582f19d136797",
+          "size": 106374,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_legend_2022/screen/character-2.png",
+          "sha256": "acd9f3f57ee7598a11c2a22c19cde50d4478ced904d9b57c8ebe700555bea0ad",
+          "size": 531492,
+          "width": 566,
+          "height": 1035
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_legend_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "98474d7917f7af8179e3940e95b58e4a",
+      "catalogFileSize": 105015,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_legend_2022/slide/deck/event_01.png",
+          "sha256": "d7be1f04a967591f4a61a77472588bcf8fe6df576166234fe9322266849c498a",
+          "size": 335590,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_legend_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8a854970cd3e6affd499a86db5a95581",
+      "catalogFileSize": 481335,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_legend_2022/slide/top/event_03.png",
+          "sha256": "8d8d8b17c6b07168a9506089228db10701861bbbe0d729f1181ca5e2ef693c1e",
+          "size": 248358,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_legend_2022/slide/top/event_04.png",
+          "sha256": "d7be1f04a967591f4a61a77472588bcf8fe6df576166234fe9322266849c498a",
+          "size": 335590,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_legend_2022/slide/top/event_01.png",
+          "sha256": "a51a1253da53f740043339ac9d6e35602a2c6672c48a1d35d449052a9e2240b6",
+          "size": 463739,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_legend_2022/slide/top/event_02.png",
+          "sha256": "6ec2018b2367f8e2e39915da41ebd25ac35ca654c6895df471f90978268f0d14",
+          "size": 468836,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_maigo_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d41b73f5a6a71330e963e56899b0dc15",
+      "catalogFileSize": 749221,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_maigo_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f40a47f706ccece0273ab67f0e1aa2af",
+      "catalogFileSize": 53701,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_maigo_2022/logo/logo.png",
+          "sha256": "695463098a9751861b263e53d960eea0e7c8bd8314e1c6ebfeb8d845ade903da",
+          "size": 169789,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_maigo_2022/logo/logo-2.png",
+          "sha256": "c05f7366534da4268a99154170a856465050424470c9388dfa466e8f345ab915",
+          "size": 168315,
+          "width": 527,
+          "height": 296
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_maigo_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "951da3a7dcdc0423f9323a8d4385140a",
+      "catalogFileSize": 1404973,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_maigo_2022/screen/banner.png",
+          "sha256": "2d576cb8ee523da6764d198a1772b7a0e8e4ce28078c685612f6f9bb0ad1ff5c",
+          "size": 120893,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_maigo_2022/screen/bg.png",
+          "sha256": "90ad06327a9c0d5bbe8020554d560e6046abd2c8c19f1a7845b9e7ce9d68cbe1",
+          "size": 2346591,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_maigo_2022/screen/character.png",
+          "sha256": "20047afdaceb4a09dc2036cea1da598f73e4a809a2bd63b7da935f9d89dc5a5b",
+          "size": 932551,
+          "width": 1700,
+          "height": 1081
+        },
+        {
+          "path": "event/event_maigo_2022/screen/character-2.png",
+          "sha256": "e0495fad4ddc25d05954a4f36bada785a74ff01d1b4d94a1dcf52476c0a7a0f8",
+          "size": 904219,
+          "width": 1130,
+          "height": 1081
+        },
+        {
+          "path": "event/event_maigo_2022/screen/bg-2.png",
+          "sha256": "90ad06327a9c0d5bbe8020554d560e6046abd2c8c19f1a7845b9e7ce9d68cbe1",
+          "size": 2346591,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_maigo_2022/screen/banner-2.png",
+          "sha256": "2d576cb8ee523da6764d198a1772b7a0e8e4ce28078c685612f6f9bb0ad1ff5c",
+          "size": 120893,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_maigo_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9cb2e44f6e51f09fde07a96fc137bba6",
+      "catalogFileSize": 103335,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_maigo_2022/slide/deck/event_01.png",
+          "sha256": "0ea426d81e78db57bb9e71cd02b91638b4766e8310c99028656394adce6c63e8",
+          "size": 325768,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_maigo_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e03615bba4c35fb17b6076ba8839001c",
+      "catalogFileSize": 477877,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_maigo_2022/slide/top/event_02.png",
+          "sha256": "ffd3f59a7d726826c4cca1f9f6cd6a9f720995a3143cc8dd32686b84109e2008",
+          "size": 491823,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_maigo_2022/slide/top/event_04.png",
+          "sha256": "0ea426d81e78db57bb9e71cd02b91638b4766e8310c99028656394adce6c63e8",
+          "size": 325768,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_maigo_2022/slide/top/event_03.png",
+          "sha256": "dbc98d85746e0fee62005cf9f6cdc4d6de4d3f125491e77f1ac1c395554e69f7",
+          "size": 246446,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_maigo_2022/slide/top/event_01.png",
+          "sha256": "b3ad5b9c0dfb214bf871c26a7d3bf3a79431afe7514b14483716f0fc01deea27",
+          "size": 523679,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_memories_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "111b234069d8168d6c988ccbd56788ab",
+      "catalogFileSize": 993859,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_memories_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1d7e78930feead7698357b04355f8e25",
+      "catalogFileSize": 54542,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_memories_2022/logo/logo.png",
+          "sha256": "cb5386d8a9837e46c876c392beaefa3c3bfdc9312e6e83770fbb0257be2941f0",
+          "size": 139230,
+          "width": 587,
+          "height": 294
+        },
+        {
+          "path": "event/event_memories_2022/logo/logo-2.png",
+          "sha256": "6fd0167360e7ce61da7a7a7792e15b297c1b84fcd31c7697cb1bf1d812f4cc39",
+          "size": 138896,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_memories_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "aeec48b6e8369027456b4196de12d2b1",
+      "catalogFileSize": 1393057,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_memories_2022/screen/bg.png",
+          "sha256": "94ea1e24b0f62f1984dfec1be69044b1e72fad8c00bfccc6a2c99f4750b0d7f5",
+          "size": 2337290,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_memories_2022/screen/banner.png",
+          "sha256": "6af5989355470b22767daa8ccfc07523245e53ce030fa0230423c768e55355e0",
+          "size": 126258,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_memories_2022/screen/character.png",
+          "sha256": "4dfaad13a7ef808870843c2942509a53fafe73af876c60c8a0906241b084c2fa",
+          "size": 840303,
+          "width": 999,
+          "height": 1064
+        },
+        {
+          "path": "event/event_memories_2022/screen/banner-2.png",
+          "sha256": "6af5989355470b22767daa8ccfc07523245e53ce030fa0230423c768e55355e0",
+          "size": 126258,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_memories_2022/screen/character-2.png",
+          "sha256": "8d930bf21ceceaeaceb6786b55e9de1ed4cd149bdcd7b4e491feed1d0ef956d4",
+          "size": 864637,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_memories_2022/screen/bg-2.png",
+          "sha256": "94ea1e24b0f62f1984dfec1be69044b1e72fad8c00bfccc6a2c99f4750b0d7f5",
+          "size": 2337290,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_memories_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "48fe8a5d4c954c20a8506a9ce2897b77",
+      "catalogFileSize": 105475,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_memories_2022/slide/deck/event_01.png",
+          "sha256": "2bdb48e4d32c284508711a41c4da5d7ac9b148425571c3ef7fcef482d551c7f8",
+          "size": 337039,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_memories_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "97df7b370f97282084935c3a5c5dc91a",
+      "catalogFileSize": 481649,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_memories_2022/slide/top/event_01.png",
+          "sha256": "8700d3be1d907b896c976f1f63dcf766f411fef94cae66ab54421c2ef0372d7a",
+          "size": 469918,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_memories_2022/slide/top/event_02.png",
+          "sha256": "9231c71bb504b872c5946cfae312a4a12181d4c7e249e8e869aece1f422dacca",
+          "size": 465810,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_memories_2022/slide/top/event_03.png",
+          "sha256": "8d8d8b17c6b07168a9506089228db10701861bbbe0d729f1181ca5e2ef693c1e",
+          "size": 248358,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_memories_2022/slide/top/event_04.png",
+          "sha256": "2bdb48e4d32c284508711a41c4da5d7ac9b148425571c3ef7fcef482d551c7f8",
+          "size": 337039,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nikkori_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cf5341bca4584bf5178f8f74e9ee7ac9",
+      "catalogFileSize": 710200,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_nikkori_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6a4d6f1a85b361719b40cbc1cd8a99bf",
+      "catalogFileSize": 50199,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nikkori_2022/logo/logo.png",
+          "sha256": "4b2ddad0f8c2af6a9ca7c8492d2140a5bb35ea119f6ae76541bf6927cbb0f42f",
+          "size": 130423,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_nikkori_2022/logo/logo-2.png",
+          "sha256": "7dd3a8979e8682dba866c151e53e6aedb13b7a4dbebd9bf795604908aa74f5e9",
+          "size": 130394,
+          "width": 598,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nikkori_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "43b10f0dfbd3e8f5c4d134f2d665949b",
+      "catalogFileSize": 1263010,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nikkori_2022/screen/bg.png",
+          "sha256": "38e97979fd96e92b7100521388589f85dd880baa6d6eff66bc0b63efe6e342ab",
+          "size": 2577163,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_nikkori_2022/screen/banner.png",
+          "sha256": "374079cd4e15a1f10e267325103bac9bb8ae3f8fcbc89358377a921d91e2f11a",
+          "size": 131987,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_nikkori_2022/screen/character.png",
+          "sha256": "9f63d010d9b8dc180de8fb23dbe66c8b50569c36d8c2f4e47d521c35fa079dff",
+          "size": 677398,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_nikkori_2022/screen/character-2.png",
+          "sha256": "9897b0d267684ff5bb718680cdfeb6ed8e5ea4950f680902341039d05ff924c7",
+          "size": 646920,
+          "width": 722,
+          "height": 1009
+        },
+        {
+          "path": "event/event_nikkori_2022/screen/banner-2.png",
+          "sha256": "374079cd4e15a1f10e267325103bac9bb8ae3f8fcbc89358377a921d91e2f11a",
+          "size": 131987,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_nikkori_2022/screen/bg-2.png",
+          "sha256": "38e97979fd96e92b7100521388589f85dd880baa6d6eff66bc0b63efe6e342ab",
+          "size": 2577163,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nikkori_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2bb39a62a1cc05f1381b63226be4aacb",
+      "catalogFileSize": 104182,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nikkori_2022/slide/deck/event_01.png",
+          "sha256": "2c7c97a09d2d918b40afc1c0128ebe7804a18cd7a17a1874f12f3d6a674aee87",
+          "size": 337024,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nikkori_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c96d6d2da61eea7017532914edecab72",
+      "catalogFileSize": 482039,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nikkori_2022/slide/top/event_04.png",
+          "sha256": "2c7c97a09d2d918b40afc1c0128ebe7804a18cd7a17a1874f12f3d6a674aee87",
+          "size": 337024,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_nikkori_2022/slide/top/event_02.png",
+          "sha256": "a40e28a3787900830f5daa19e6c0c52fc31b3fa0092e65f733d8402b1b0a5e12",
+          "size": 474337,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_nikkori_2022/slide/top/event_01.png",
+          "sha256": "a2fd76ed34e1905c535add5063306e4737b2dc1b1be3b1169878b0ac8f64fad3",
+          "size": 526475,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_nikkori_2022/slide/top/event_03.png",
+          "sha256": "d2b0b303580e633da34d6cb36eba64d1257a9789c16ec0df9bea0870ac207aa2",
+          "size": 246701,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_noseek_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0431a0b4e3d09a2efaa3e761e9275b56",
+      "catalogFileSize": 700936,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_noseek_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d48adf4b915236e72f67268773c626f9",
+      "catalogFileSize": 56430,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_noseek_2022/logo/logo.png",
+          "sha256": "ad8d446d717a70fab7c809b64daa811b084ddbaa237dec19f5ace9d768892906",
+          "size": 117715,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_noseek_2022/logo/logo-2.png",
+          "sha256": "ca758e17893ac169d24e00963a640b9491c59c8a01a6b474af194f2f0d26fc6a",
+          "size": 116195,
+          "width": 589,
+          "height": 291
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_noseek_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d34f35dd56d67ca1a38837fa4bc0d52a",
+      "catalogFileSize": 1226174,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_noseek_2022/screen/character.png",
+          "sha256": "3a9464a5eefe9fdf230cdeb6dbd9dce6bf5ef5d6b0858eadd4aefed2fc40f3c5",
+          "size": 591290,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_noseek_2022/screen/banner.png",
+          "sha256": "8e4b68af4bfecfd41d7d1bde004201ce2b1e28ffeba56a067feb3094d8cf371e",
+          "size": 134902,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_noseek_2022/screen/banner-2.png",
+          "sha256": "8e4b68af4bfecfd41d7d1bde004201ce2b1e28ffeba56a067feb3094d8cf371e",
+          "size": 134902,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_noseek_2022/screen/bg.png",
+          "sha256": "02107edc9bc58924ce4adc9951f9b2928a5fa5052e50b537c2f450055ab9296c",
+          "size": 1698647,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_noseek_2022/screen/bg-2.png",
+          "sha256": "02107edc9bc58924ce4adc9951f9b2928a5fa5052e50b537c2f450055ab9296c",
+          "size": 1698647,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_noseek_2022/screen/character-2.png",
+          "sha256": "fa73ddeb434eba286ea0fa0eb02ad55cafe06a62a04e2c250a46c6395122d726",
+          "size": 566029,
+          "width": 1100,
+          "height": 743
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_noseek_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "983c994e1b3325c8632797a9e132a6e3",
+      "catalogFileSize": 104446,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_noseek_2022/slide/deck/event_01.png",
+          "sha256": "5233a266ddc7f8cc45f854e93787719e7e9c683c9354a7498b5fe851593f0ee1",
+          "size": 330379,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_noseek_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "62a83680ba8ec010420ea21ad972fad3",
+      "catalogFileSize": 477556,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_noseek_2022/slide/top/event_01.png",
+          "sha256": "57578ca68af3f59099c3571e28e5f74646e36418e8ae623b309c4261ac841fd2",
+          "size": 468206,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_noseek_2022/slide/top/event_02.png",
+          "sha256": "8fc07201830b2f3d3b51cd413c633c13eac7f7781f4610a012929620e0ccd275",
+          "size": 464675,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_noseek_2022/slide/top/event_03.png",
+          "sha256": "1988f329caafe0b777cac360ec0967d9c67df26aec363f773b32280d063e862b",
+          "size": 247570,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_noseek_2022/slide/top/event_04.png",
+          "sha256": "5233a266ddc7f8cc45f854e93787719e7e9c683c9354a7498b5fe851593f0ee1",
+          "size": 330379,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_painful_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1eb9d97b84249d76c921ea09a13bb0e4",
+      "catalogFileSize": 631839,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_painful_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "07ce8af2af760c17bf608f052c06cfd3",
+      "catalogFileSize": 55462,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_painful_2022/logo/logo.png",
+          "sha256": "0924b5cccc4a62aaeeb9227d9e25f6f1dab604a8a355581b551ec49c96e55e1f",
+          "size": 155846,
+          "width": 595,
+          "height": 293
+        },
+        {
+          "path": "event/event_painful_2022/logo/logo-2.png",
+          "sha256": "d21847e665c3cc516bb1ab9211f53503902a7944b58da217060961bf4202ea2e",
+          "size": 155976,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_painful_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "029ccaba56837429002de157ea75a037",
+      "catalogFileSize": 1263187,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_painful_2022/screen/character.png",
+          "sha256": "44bb009627303f7c00986d412e6c03c5a2bcaae923e57675b2659c788ab112e2",
+          "size": 651858,
+          "width": 818,
+          "height": 1017
+        },
+        {
+          "path": "event/event_painful_2022/screen/bg.png",
+          "sha256": "45516ccb577b8f152782bd7d2f5dbecd62ce4db74416a67340ba69d62fd7314c",
+          "size": 2371250,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_painful_2022/screen/character-2.png",
+          "sha256": "1af00201fbe7434efc0746520b4eede21966d8cd21a719b74928e936d251280d",
+          "size": 687465,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_painful_2022/screen/bg-2.png",
+          "sha256": "45516ccb577b8f152782bd7d2f5dbecd62ce4db74416a67340ba69d62fd7314c",
+          "size": 2371250,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_painful_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f5a7d74c604d310a62ba562603f3b690",
+      "catalogFileSize": 106024,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_painful_2022/slide/deck/event_01.png",
+          "sha256": "f434bd8e26537154c065bd379d491cd0384e1edc5d06dcc917947b19d7b01cd1",
+          "size": 339431,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_painful_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "597f98239cfddcebe5f772992a4ee4c5",
+      "catalogFileSize": 397197,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_painful_2022/slide/top/event_01.png",
+          "sha256": "64e4e68c9affa311feb01cf16dd7bcac70a4feb1930b96437d1818b40739a15d",
+          "size": 554087,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_painful_2022/slide/top/event_02.png",
+          "sha256": "3cd7eacd31c862e6ce1fc71413a5944816f363d881d9900c82e97f465b537fa0",
+          "size": 420411,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_painful_2022/slide/top/event_03.png",
+          "sha256": "f434bd8e26537154c065bd379d491cd0384e1edc5d06dcc917947b19d7b01cd1",
+          "size": 339431,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_painful_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "993164ec4ebc66f86bed9529d7526fb1",
+      "catalogFileSize": 19287,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_painful_2022/team_image/event_painful_2022_item_2.png",
+          "sha256": "d4d6304709a8e00a2e7e6e1ff4ffa1ea0e6a93f0f3b0252985a5909ec7b50f33",
+          "size": 17121,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_painful_2022/team_image/event_painful_2022_item_1.png",
+          "sha256": "20aae8bdf210e61cbe56e7a10078a1e6f211c1dc21d605cf66adafa457b34c53",
+          "size": 26661,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_peaky_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "71e8e338593b016555afc1aca7a9bea5",
+      "catalogFileSize": 525790,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_peaky_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ffa568fe8121a2bf58891833ee3d002b",
+      "catalogFileSize": 48375,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_peaky_2022/logo/logo.png",
+          "sha256": "82246ae26ce3fe1c2f0925f126dfd2a00fefba948b1ff2c1646c135d5ba83f71",
+          "size": 124633,
+          "width": 581,
+          "height": 300
+        },
+        {
+          "path": "event/event_peaky_2022/logo/logo-2.png",
+          "sha256": "a2709555c4a31606252631449c5c7591b13539660005e181d0a37dd7a2986857",
+          "size": 124676,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_peaky_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "612139ccd318afc7284518cafb73254d",
+      "catalogFileSize": 1416269,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_peaky_2022/screen/character.png",
+          "sha256": "fa2bb0b05efd076fedce8dc200cb508fad1cd233fea4965b7a557294bd0db5d7",
+          "size": 954551,
+          "width": 942,
+          "height": 1081
+        },
+        {
+          "path": "event/event_peaky_2022/screen/bg.png",
+          "sha256": "133dae501a1b467e750063e160d3d477eaeceb1a1692f3f76018eed5b0aa85e2",
+          "size": 2521934,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_peaky_2022/screen/banner.png",
+          "sha256": "a81194fb88bebcd8f898cf99c0164f4a06d5612c2782d94881bc95f191193f23",
+          "size": 151905,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_peaky_2022/screen/character-2.png",
+          "sha256": "57b3efc638cc9a21a3a0aa11389b6440249ed44214e40eb5c47fc2ba7c2ca203",
+          "size": 1071961,
+          "width": 1700,
+          "height": 1081
+        },
+        {
+          "path": "event/event_peaky_2022/screen/banner-2.png",
+          "sha256": "a81194fb88bebcd8f898cf99c0164f4a06d5612c2782d94881bc95f191193f23",
+          "size": 151905,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_peaky_2022/screen/bg-2.png",
+          "sha256": "133dae501a1b467e750063e160d3d477eaeceb1a1692f3f76018eed5b0aa85e2",
+          "size": 2521934,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_peaky_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0bb067199034740f0e24cb253a26100e",
+      "catalogFileSize": 103041,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_peaky_2022/slide/deck/event_01.png",
+          "sha256": "bc5674a95edf4d835dce957b5aa5aa3eba37c8749394de7307abcc09825028bc",
+          "size": 328331,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_peaky_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1b7731a254472997c2319873bea3b0a2",
+      "catalogFileSize": 480000,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_peaky_2022/slide/top/event_03.png",
+          "sha256": "471ef0165a65ecb27ddaeef2531873a2d4817e553a4112afdeb9a3ed6fb70ed8",
+          "size": 247887,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_peaky_2022/slide/top/event_04.png",
+          "sha256": "bc5674a95edf4d835dce957b5aa5aa3eba37c8749394de7307abcc09825028bc",
+          "size": 328331,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_peaky_2022/slide/top/event_01.png",
+          "sha256": "658e349f4a9798a53e2fea014662a699836b0c8eb19e2d136803655d9797b8d4",
+          "size": 534595,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_peaky_2022/slide/top/event_02.png",
+          "sha256": "c45b20835e524d23847797732064ca5647ffc17b43a058c58c1f013796f3359c",
+          "size": 479031,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_prayer_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "18fbeeb4890ee319224c0ee6bbb638c1",
+      "catalogFileSize": 1076598,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_prayer_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "89ddce4e0b28d01cbf1c55ae1c227ab8",
+      "catalogFileSize": 45648,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_prayer_2022/logo/logo.png",
+          "sha256": "198b5927477a68df26da9f29bebf89136fe109bd8224277903cc507482a057e8",
+          "size": 124533,
+          "width": 600,
+          "height": 276
+        },
+        {
+          "path": "event/event_prayer_2022/logo/logo-2.png",
+          "sha256": "9ddf1319610b8fb3e8cf809c5aa816e6bcc5e1bfad356fabf14d355d8cb5711d",
+          "size": 124632,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_prayer_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9f2a2ca7cf3c175e6c2039a0a6d358fb",
+      "catalogFileSize": 1252928,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_prayer_2022/screen/character.png",
+          "sha256": "6cffdcfbb89bf8c91347211b628882b10dd53418a84d16583a1e94934d3401d9",
+          "size": 520570,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_prayer_2022/screen/character-2.png",
+          "sha256": "0534ae7018b9cbd1c5c649af3027335aa1e804ca30dc79a62d027bf1274db494",
+          "size": 483020,
+          "width": 511,
+          "height": 1012
+        },
+        {
+          "path": "event/event_prayer_2022/screen/bg.png",
+          "sha256": "6063a140fd9db2f6d79d084eba2c4f33dd2a949fbd26c593343e6aeb057373c6",
+          "size": 2529679,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_prayer_2022/screen/bg-2.png",
+          "sha256": "6063a140fd9db2f6d79d084eba2c4f33dd2a949fbd26c593343e6aeb057373c6",
+          "size": 2529679,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_prayer_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6664e718539ef38b36a77b438d10cb09",
+      "catalogFileSize": 95777,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_prayer_2022/slide/deck/event_01.png",
+          "sha256": "f776c80d47e8a5733f9fff1e3c1414061682b91e6c96d7b987638b861541bd30",
+          "size": 294057,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_prayer_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "690f4ba8ddb1ea6037ca736335f3aeef",
+      "catalogFileSize": 400682,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_prayer_2022/slide/top/event_01.png",
+          "sha256": "38e72cab9db613e54ba22b00a04d3c88d83b2847e46bb237e124e2c22c99c161",
+          "size": 616281,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_prayer_2022/slide/top/event_02.png",
+          "sha256": "ece03401b0033651533083c56baed6849a224ca9f63b922736fd8dd60eb2b2f0",
+          "size": 434761,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_prayer_2022/slide/top/event_03.png",
+          "sha256": "f776c80d47e8a5733f9fff1e3c1414061682b91e6c96d7b987638b861541bd30",
+          "size": 294057,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_prayer_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9dc9435b0b5dd9a87a071579c0373fd2",
+      "catalogFileSize": 25900,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_prayer_2022/team_image/event_prayer_2022_item_1.png",
+          "sha256": "5aab1f03843d17db06b51ce13c4a5bf555ba0b1865d146492e8cc4b76556dc35",
+          "size": 39640,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_prayer_2022/team_image/event_prayer_2022_item_2.png",
+          "sha256": "85e5885cc6ccbb40dac0b0069e87fd47a3b6b9ab48c38f7b91518f074342404b",
+          "size": 32935,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_rainbow_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fcc7867bd0e58c6ed99338d9471de51e",
+      "catalogFileSize": 1109531,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_rainbow_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5872c796bb65803c9742785a1b0febdc",
+      "catalogFileSize": 48514,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_rainbow_2022/logo/logo.png",
+          "sha256": "83b68636f4638e982aac785a6f43289555aad55af349102537ca2d7a219dba8f",
+          "size": 149349,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_rainbow_2022/logo/logo-2.png",
+          "sha256": "6e57cb7450981ddd9375312f723f74605b095e9c49e22f151224d614f5c3d809",
+          "size": 146997,
+          "width": 566,
+          "height": 261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_rainbow_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e1403dbda53c6baf01bbd8e12d5a460d",
+      "catalogFileSize": 1301319,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_rainbow_2022/screen/banner.png",
+          "sha256": "50c22b719da20efc6e2e9e7763d2aa13ad251bf7e7bacad659af741053af6b05",
+          "size": 119166,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_rainbow_2022/screen/bg.png",
+          "sha256": "ecba34fc19154348eab72884c03bab23a033c65070f3f7f2e8c543ded2ed5cf4",
+          "size": 2532421,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_rainbow_2022/screen/character.png",
+          "sha256": "f56508631a3ed6aa541af9a313b3fc8be8de200706892af40479fd5cb74f11c2",
+          "size": 666769,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_rainbow_2022/screen/banner-2.png",
+          "sha256": "50c22b719da20efc6e2e9e7763d2aa13ad251bf7e7bacad659af741053af6b05",
+          "size": 119166,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_rainbow_2022/screen/character-2.png",
+          "sha256": "9bb3d013f48d69aab589f068013e70070d7b4f89a50f043c273e5192b9bc3fd4",
+          "size": 634687,
+          "width": 719,
+          "height": 1013
+        },
+        {
+          "path": "event/event_rainbow_2022/screen/bg-2.png",
+          "sha256": "ecba34fc19154348eab72884c03bab23a033c65070f3f7f2e8c543ded2ed5cf4",
+          "size": 2532421,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_rainbow_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "eb61ae6adb390c81706cd7eed3e26961",
+      "catalogFileSize": 97741,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_rainbow_2022/slide/deck/event_01.png",
+          "sha256": "c9f6315e60efc21763425998b35770ebfd16fc219ac023e65fb3c8c2156e54ba",
+          "size": 299347,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_rainbow_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c2692c780b19ad4f94a650ec47b80216",
+      "catalogFileSize": 469476,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_rainbow_2022/slide/top/event_02.png",
+          "sha256": "c6116df0884d4ebc367ec88f14287bdddefdce8fe1892fc27c00a67940593871",
+          "size": 463079,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_rainbow_2022/slide/top/event_03.png",
+          "sha256": "8d8d8b17c6b07168a9506089228db10701861bbbe0d729f1181ca5e2ef693c1e",
+          "size": 248358,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_rainbow_2022/slide/top/event_04.png",
+          "sha256": "c9f6315e60efc21763425998b35770ebfd16fc219ac023e65fb3c8c2156e54ba",
+          "size": 299347,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_rainbow_2022/slide/top/event_01.png",
+          "sha256": "3381561871c49731e1f1548a4e9c1ccc69d486dc62a5f412db832afdafab5569",
+          "size": 459960,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_ribbon_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "875dac377bfdf7c3a42f93c3d7e55ce3",
+      "catalogFileSize": 797671,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_ribbon_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bcaaf48da8e6bcb07c1d61e44574995d",
+      "catalogFileSize": 62622,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_ribbon_2022/logo/logo.png",
+          "sha256": "0dd86d31b2b36b4b76061b006e669ae0aadd831e48de44a33e96b6fd0c6414fd",
+          "size": 191387,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_ribbon_2022/logo/logo-2.png",
+          "sha256": "431d28a8ed98d1ae91ffe77495edabc0e41532cafa39cd3b773d452201611326",
+          "size": 191592,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_ribbon_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a505b9967bf778e65b8a7e35b7f66c91",
+      "catalogFileSize": 1283717,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_ribbon_2022/screen/character.png",
+          "sha256": "e926349175e3e0d229f903f03f926dd0227102a44f6744a027ee95211199da74",
+          "size": 592674,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_ribbon_2022/screen/banner.png",
+          "sha256": "014ece32147f1662e876ddd409dd6306e3a16aadea37fa0291445d372d8569ca",
+          "size": 113365,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_ribbon_2022/screen/banner-2.png",
+          "sha256": "014ece32147f1662e876ddd409dd6306e3a16aadea37fa0291445d372d8569ca",
+          "size": 113365,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_ribbon_2022/screen/bg.png",
+          "sha256": "cef6b3cb975ea9f913a1e3e8a99eaa4e081ad46b752996a5a6632236327802d7",
+          "size": 2347228,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_ribbon_2022/screen/character-2.png",
+          "sha256": "c1221a8cbdab90c362a5c7597384b4d49987367dea084ade4cff859cea954cbe",
+          "size": 554541,
+          "width": 652,
+          "height": 1018
+        },
+        {
+          "path": "event/event_ribbon_2022/screen/bg-2.png",
+          "sha256": "cef6b3cb975ea9f913a1e3e8a99eaa4e081ad46b752996a5a6632236327802d7",
+          "size": 2347228,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_ribbon_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6a651ea957fd8e2fc4a283ddcfca4734",
+      "catalogFileSize": 103044,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_ribbon_2022/slide/deck/event_01.png",
+          "sha256": "7a91ffce4d8c9897464c0dca607e89e523061cc33beb37ee1e54fc87360159bd",
+          "size": 320889,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_ribbon_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a088aaa0eb008a624000990bd02f9d6d",
+      "catalogFileSize": 476822,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_ribbon_2022/slide/top/event_03.png",
+          "sha256": "4afd56968533eb76c9f00400c8c6e0d016c7bace9f69ad9d62ec45b5a325d73e",
+          "size": 247543,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_ribbon_2022/slide/top/event_04.png",
+          "sha256": "12f73f4b5cab297cfd6cd94c79f460d4ea641ff9b679c668f961a2b8670a52b8",
+          "size": 321031,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_ribbon_2022/slide/top/event_02.png",
+          "sha256": "f3ced111113a458d636fd50503ae3da5d47a2e8c386e6728dd295d3ef8c052e3",
+          "size": 462038,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_ribbon_2022/slide/top/event_01.png",
+          "sha256": "59b90b5feb38dfdb3b38a1619df657c573c647068aaaac904a7306a14995e891",
+          "size": 439678,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sakura_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d07bf403778a6da6fa86682a47ccba94",
+      "catalogFileSize": 1418875,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_sakura_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5ad1fa38ff9dccae6e669242c5f2f3f3",
+      "catalogFileSize": 59378,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sakura_2022/logo/logo.png",
+          "sha256": "3e8ab2f5340933c263b89f26ba2af166262bcf864617bf9e3063798585aa3ded",
+          "size": 169473,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_sakura_2022/logo/logo-2.png",
+          "sha256": "c96ea45cba9b3437eda423b69fd0ed1f0d540eb9f81d1d02cd4e7a3aa6d7be16",
+          "size": 169230,
+          "width": 565,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sakura_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "64354c0afe4cf427c4e88965eea3a139",
+      "catalogFileSize": 1480458,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sakura_2022/screen/bg.png",
+          "sha256": "1bd6bfcabd545c047a464816ab14505b6dfe63e9f41bb13199760a3b90145e97",
+          "size": 1893233,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_sakura_2022/screen/character.png",
+          "sha256": "b90c62a351bcbd4e50c07a3713bf22fdb1fc564c4a4cffe611676ff638ffad87",
+          "size": 1568205,
+          "width": 1451,
+          "height": 1074
+        },
+        {
+          "path": "event/event_sakura_2022/screen/character-2.png",
+          "sha256": "ffedd7775899d241c93b12df380891a758dad76861d62e5047a4e6aad8a1caa0",
+          "size": 1588754,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_sakura_2022/screen/bg-2.png",
+          "sha256": "1bd6bfcabd545c047a464816ab14505b6dfe63e9f41bb13199760a3b90145e97",
+          "size": 1893233,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sakura_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1714ade625736d62c496d0145a112eb",
+      "catalogFileSize": 101819,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sakura_2022/slide/deck/event_01.png",
+          "sha256": "adfd8089df78305592cf34d717186750e651a37a32611d5eb64df9c3326379cc",
+          "size": 321597,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sakura_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7eec58cedeea749391bd0be7a4be1105",
+      "catalogFileSize": 407186,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sakura_2022/slide/top/event_01.png",
+          "sha256": "55c22efe68160dd3c2681d2c48983fde810271ef6b18c3852a12fef3e5125831",
+          "size": 606284,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_sakura_2022/slide/top/event_03.png",
+          "sha256": "adfd8089df78305592cf34d717186750e651a37a32611d5eb64df9c3326379cc",
+          "size": 321597,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_sakura_2022/slide/top/event_02.png",
+          "sha256": "3b9536c5111678c8f151d3576f3b930b8cf976a038afc558b1225f3b48efc255",
+          "size": 422089,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sakura_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8b2302db68fcf11cac659194a72e66dc",
+      "catalogFileSize": 20394,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sakura_2022/team_image/event_sakura_2022_item_1.png",
+          "sha256": "3d2c607016ce4267713b355f8bd4451013b744b01004980df262c3cccd4fce46",
+          "size": 23421,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_sakura_2022/team_image/event_sakura_2022_item_2.png",
+          "sha256": "deafdf5323bf431e627989e2341b86c6811b8bbd0d56db04ff5307817d81ebd0",
+          "size": 24105,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_scream_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c4296953b09e20877efcc61830eadfd8",
+      "catalogFileSize": 1320505,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_scream_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6aa9c145b234343a71a58505291e64b6",
+      "catalogFileSize": 58771,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_scream_2022/logo/logo.png",
+          "sha256": "3138094b16e6ad7d7ef55502d69a9d704ae9311339414eb05f5e53f35d3fa86a",
+          "size": 188924,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_scream_2022/logo/logo-2.png",
+          "sha256": "ee03ac9c7fbb5a7446d718ba21455e1a66d32f9d26ded0e6193a89bb93cdf37b",
+          "size": 184217,
+          "width": 577,
+          "height": 269
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_scream_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a1d7ee16dd3747335f5d20aa237cba6a",
+      "catalogFileSize": 1418927,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_scream_2022/screen/bg.png",
+          "sha256": "967f7039187ba18cd6088af99a376e71e3f160a010bf804eeb996f5250e89d80",
+          "size": 3162156,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_scream_2022/screen/character.png",
+          "sha256": "583bc4cefacab13fa3b9e24023fa7cab8e0fb15f102ef40b32218556613bee22",
+          "size": 1221100,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_scream_2022/screen/character-2.png",
+          "sha256": "521caad6193a8f61972802578a5ed62d0f4a8646021ad92720796bef191c5756",
+          "size": 954195,
+          "width": 885,
+          "height": 1076
+        },
+        {
+          "path": "event/event_scream_2022/screen/bg-2.png",
+          "sha256": "967f7039187ba18cd6088af99a376e71e3f160a010bf804eeb996f5250e89d80",
+          "size": 3162156,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_scream_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4ddc2a1b5c1b3bbc14eaa9f359f552e0",
+      "catalogFileSize": 98101,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_scream_2022/slide/deck/event_01.png",
+          "sha256": "cb4f61e3b4273c801eb6e0eb8dab86bc00dd7a45ea98b185391c38afb531c040",
+          "size": 302896,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_scream_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0776fc92debce47249f31b2bb89ad58c",
+      "catalogFileSize": 390657,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_scream_2022/slide/top/event_01.png",
+          "sha256": "5fc64987f2b75eb6bf12ed4823e880902381aee3e3e2ca008b19c5d98e223da0",
+          "size": 544433,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_scream_2022/slide/top/event_02.png",
+          "sha256": "4ede9c5679918098f7e50d29d43de8771d8b767d80a5fc274982addc3ae41dbf",
+          "size": 410577,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_scream_2022/slide/top/event_03.png",
+          "sha256": "cb4f61e3b4273c801eb6e0eb8dab86bc00dd7a45ea98b185391c38afb531c040",
+          "size": 302896,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_scream_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b761252aea9eb3a7e7aca1398d767736",
+      "catalogFileSize": 22710,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_scream_2022/team_image/event_scream_2022_item_1.png",
+          "sha256": "99cf96c540f85efccf14c3031b7bf08bbe5d60a3cac651d49a456c0e10f7968d",
+          "size": 25916,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_scream_2022/team_image/event_scream_2022_item_2.png",
+          "sha256": "73f76ede2e824fdc5bcfa0d584f36cb76b9866833a06443857b2894176e64686",
+          "size": 26208,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sports_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "01c3ca48e05272e89c3e7eff49539d24",
+      "catalogFileSize": 906218,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_sports_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1bc621ab2cb4c27550d168bf15728f28",
+      "catalogFileSize": 51577,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sports_2022/logo/logo.png",
+          "sha256": "e1dd92391c721e8a3c270171e6244764398d5c73ef1bfb9c34245dd2c5dff1d7",
+          "size": 144365,
+          "width": 563,
+          "height": 298
+        },
+        {
+          "path": "event/event_sports_2022/logo/logo-2.png",
+          "sha256": "50e3b47f50bc6136190bd192c2e625b565b6afe921523d621b47542e01eae8a6",
+          "size": 145474,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sports_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "38fcb89dc336bc3a6aab373d2e0d36b4",
+      "catalogFileSize": 1373147,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sports_2022/screen/character.png",
+          "sha256": "eb6ac11d9742b3ed0a19293bc4a754db06fd68fc7dbca9285e9aae95033cb309",
+          "size": 1039558,
+          "width": 1123,
+          "height": 1058
+        },
+        {
+          "path": "event/event_sports_2022/screen/character-2.png",
+          "sha256": "64339f0262327bbd619cec33d7701e3203f0d451ade05175f975f4f49f173ea1",
+          "size": 1062421,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_sports_2022/screen/bg.png",
+          "sha256": "4359ef720a4ba15bd9f73679bac250f393feb2ab676f2b3c9a253c61b452884c",
+          "size": 2425557,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_sports_2022/screen/bg-2.png",
+          "sha256": "4359ef720a4ba15bd9f73679bac250f393feb2ab676f2b3c9a253c61b452884c",
+          "size": 2425557,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sports_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "90f9d310c40d627193298ba208b7bced",
+      "catalogFileSize": 96715,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sports_2022/slide/deck/event_01.png",
+          "sha256": "dc895f9411f555d0e1e565b6d54c69a931aa52212da86f04a994d3606a6843b4",
+          "size": 296851,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sports_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "359d4f6b9d7167c2bb096bc4b65b2fdf",
+      "catalogFileSize": 392992,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sports_2022/slide/top/event_03.png",
+          "sha256": "dc895f9411f555d0e1e565b6d54c69a931aa52212da86f04a994d3606a6843b4",
+          "size": 296851,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_sports_2022/slide/top/event_02.png",
+          "sha256": "f30cda8c28fe3bdddbec2ae7d2cdcdb022112d42d14ff7b01c6794925b965783",
+          "size": 438306,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_sports_2022/slide/top/event_01.png",
+          "sha256": "dfcbd96b093e8b93186c49f1e4052507f75f790ef8e5a9f5ee1b0373010b7906",
+          "size": 588120,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sports_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "571e249709f813b005bda87c5c85684b",
+      "catalogFileSize": 20834,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sports_2022/team_image/event_sports_2022_item_2.png",
+          "sha256": "3d6cd063f402f4378d7d1c75589e06b91f2263f16c481de92175580e49cc74e2",
+          "size": 20914,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_sports_2022/team_image/event_sports_2022_item_1.png",
+          "sha256": "97df5105c69cfe6efbc637f941164e4938cf3a9a49b622bec531ee1ef1a722e2",
+          "size": 27202,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_star_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dfe65e179e9bfa65e193ae5a6e8dada6",
+      "catalogFileSize": 831179,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_star_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "da0ab6a62cc0069dbae437a14dda3f0c",
+      "catalogFileSize": 68355,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_star_2022/logo/logo.png",
+          "sha256": "e8cb0bbc3327997b579237c7b1236568317e727f84a199cf810bd061ef790bd2",
+          "size": 235170,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_star_2022/logo/logo-2.png",
+          "sha256": "923eae7eaec9affc3f9339e3fa8a2d15427affef7d3cf0ff86a94f992d7b9e11",
+          "size": 235109,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_star_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c80eb276d8cecdfea517e7b651504fa8",
+      "catalogFileSize": 1345353,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_star_2022/screen/banner.png",
+          "sha256": "a98d72abe5ba15dfd87b805a412c6650557d51673ac4384aa8579e52997ef702",
+          "size": 124456,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_star_2022/screen/banner-2.png",
+          "sha256": "a98d72abe5ba15dfd87b805a412c6650557d51673ac4384aa8579e52997ef702",
+          "size": 124456,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_star_2022/screen/character.png",
+          "sha256": "d9a77a1f6c268fb3ea815ca93cdcad643268bdd4a848b40a2b3e848941231ee4",
+          "size": 756737,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_star_2022/screen/bg.png",
+          "sha256": "d17886b5d27b369b80b78b540d1d242fd2719c8f83614f04a637d70eb2f18799",
+          "size": 1910814,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_star_2022/screen/character-2.png",
+          "sha256": "0b7069ce2438d3f0a3efc0298765484e48e3e5903cdef8f9b1dd7e2e636c5cdc",
+          "size": 734290,
+          "width": 1038,
+          "height": 1012
+        },
+        {
+          "path": "event/event_star_2022/screen/bg-2.png",
+          "sha256": "d17886b5d27b369b80b78b540d1d242fd2719c8f83614f04a637d70eb2f18799",
+          "size": 1910814,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_star_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e9862bfa693a2b7ecfdc3cdfc8dee0c",
+      "catalogFileSize": 105229,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_star_2022/slide/deck/event_01.png",
+          "sha256": "6fc03b01281edc98e7b277f79d8cc387b5d9b886ad239774d9c4f4273da1cee3",
+          "size": 338824,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_star_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ee3158f6dcecea51f009eef2e2ec8351",
+      "catalogFileSize": 479962,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_star_2022/slide/top/event_04.png",
+          "sha256": "6fc03b01281edc98e7b277f79d8cc387b5d9b886ad239774d9c4f4273da1cee3",
+          "size": 338824,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_star_2022/slide/top/event_01.png",
+          "sha256": "54fc24c34a0f0fdc4a50bdce77a25556099ebf2e589fca36db3ce60854eb34fb",
+          "size": 516273,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_star_2022/slide/top/event_03.png",
+          "sha256": "1988f329caafe0b777cac360ec0967d9c67df26aec363f773b32280d063e862b",
+          "size": 247570,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_star_2022/slide/top/event_02.png",
+          "sha256": "117b0b8254805ac471c080992aa06cbdd14288a6b23591926ea41b689aa67e52",
+          "size": 477348,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tale_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "edb1755e9f3e73680fa58d4eaf3cbda3",
+      "catalogFileSize": 831592,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_tale_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7654d8d2d74810cc8c04c4e2651b128d",
+      "catalogFileSize": 43132,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tale_2022/logo/logo.png",
+          "sha256": "a09be9895a85c302aaa4393f0d3fc7b598c28f86acc2747a5cb71994694ec478",
+          "size": 111680,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_tale_2022/logo/logo-2.png",
+          "sha256": "f8503ebbc3d22556dc2ca784dcced0d8232d05ff55c74d42335c2a2bab3a871c",
+          "size": 110880,
+          "width": 581,
+          "height": 285
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tale_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0def84e0e7605e74263e6bfaf93464c5",
+      "catalogFileSize": 1365164,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tale_2022/screen/bg.png",
+          "sha256": "b4b86738547db2dafcc0605e4f3e4d6d62998b402f99cab78795174d5c6f58b7",
+          "size": 2495991,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_tale_2022/screen/character.png",
+          "sha256": "ed82ff8528c56c677bafa36545c46fb64982b079fe509856303874936e6bd3d5",
+          "size": 705632,
+          "width": 1700,
+          "height": 1081
+        },
+        {
+          "path": "event/event_tale_2022/screen/character-2.png",
+          "sha256": "9ce560c814b890d41de7f3d1b78822b0e7514a2244620df277dfcf1ac7d51897",
+          "size": 671350,
+          "width": 780,
+          "height": 1081
+        },
+        {
+          "path": "event/event_tale_2022/screen/bg-2.png",
+          "sha256": "b4b86738547db2dafcc0605e4f3e4d6d62998b402f99cab78795174d5c6f58b7",
+          "size": 2495991,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_tale_2022/screen/banner.png",
+          "sha256": "d97c8285e935f770ed535497590de54e1788264190cfe0d5ffa6108db9be6a62",
+          "size": 127509,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_tale_2022/screen/banner-2.png",
+          "sha256": "d97c8285e935f770ed535497590de54e1788264190cfe0d5ffa6108db9be6a62",
+          "size": 127509,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tale_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "aba1d0977e188998f5e4791be047bb31",
+      "catalogFileSize": 106513,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tale_2022/slide/deck/event_01.png",
+          "sha256": "dfef0648f8be77fcf453309d272ed75f97ce57d5d2f1813c21b9057c337adc69",
+          "size": 338857,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tale_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3d875b37e09407111e12f423c430e728",
+      "catalogFileSize": 479770,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tale_2022/slide/top/event_01.png",
+          "sha256": "75be875b256b1a5d0a7262d8a966a5b6aaabfb5965cd630a55c2501a4a2e1b8e",
+          "size": 488031,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_tale_2022/slide/top/event_03.png",
+          "sha256": "8d8d8b17c6b07168a9506089228db10701861bbbe0d729f1181ca5e2ef693c1e",
+          "size": 248358,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_tale_2022/slide/top/event_02.png",
+          "sha256": "2856f87a1d6727f74cfbfe4ca1c89b474464ddbb54367a8c9e6e6b9813930883",
+          "size": 465980,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_tale_2022/slide/top/event_04.png",
+          "sha256": "dfef0648f8be77fcf453309d272ed75f97ce57d5d2f1813c21b9057c337adc69",
+          "size": 338857,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_then_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8d5ff57a4def56029ead56458bb0d353",
+      "catalogFileSize": 756128,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_then_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "52766caee39019370517d3b68472090a",
+      "catalogFileSize": 60229,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_then_2022/logo/logo.png",
+          "sha256": "62bba6ff13d2dc9cad9cc7ce9f30c8cf7aa51c326363427b6f186cd06b92f3fa",
+          "size": 226307,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_then_2022/logo/logo-2.png",
+          "sha256": "66ae3f6540a7607b516f3c776abc4bd85a84c729d67b5a10eeeffafa6edc0690",
+          "size": 226179,
+          "width": 599,
+          "height": 285
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_then_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2f8ae8ecd1c74d34a89b4cad366a0bfb",
+      "catalogFileSize": 1373953,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_then_2022/screen/bg.png",
+          "sha256": "6f9857622cbc71fd7e5a1e240ed17ec13ed2f631e5b60bb8228875ef2a66b63c",
+          "size": 2547899,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_then_2022/screen/banner.png",
+          "sha256": "7d6d6c11b1a418270c893268394b2ab7af4a17f6aa9a29f0c4004b0452e23898",
+          "size": 121954,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_then_2022/screen/character.png",
+          "sha256": "20e14313a1b560852615026b4ad57e4e8783ba95f21a92494d2a60680fc9dd11",
+          "size": 818377,
+          "width": 913,
+          "height": 1026
+        },
+        {
+          "path": "event/event_then_2022/screen/bg-2.png",
+          "sha256": "6f9857622cbc71fd7e5a1e240ed17ec13ed2f631e5b60bb8228875ef2a66b63c",
+          "size": 2547899,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_then_2022/screen/banner-2.png",
+          "sha256": "7d6d6c11b1a418270c893268394b2ab7af4a17f6aa9a29f0c4004b0452e23898",
+          "size": 121954,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_then_2022/screen/character-2.png",
+          "sha256": "11b738fe752e9a73766417d10e9da156221d30c0366be0647f36760129f0086c",
+          "size": 852422,
+          "width": 1700,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_then_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "68ce6c18bf380445520d4ac0fd67edb6",
+      "catalogFileSize": 105852,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_then_2022/slide/deck/event_01.png",
+          "sha256": "81c672a848956dde07cde3189314ab4324a2c50f2a25865e8676c08af0f27434",
+          "size": 340585,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_then_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d00f851ccf97137db5a704711063b877",
+      "catalogFileSize": 476466,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_then_2022/slide/top/event_03.png",
+          "sha256": "473ed3ec5790946d74643bce48bf7a6ef2dcfad265e9cb6962c331ef501db0fe",
+          "size": 247772,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_then_2022/slide/top/event_02.png",
+          "sha256": "fbf7f636e8aa039d876624a0128258b46a28820bad2a2f24670f663725847429",
+          "size": 465080,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_then_2022/slide/top/event_01.png",
+          "sha256": "2154d3e323b243fde29b309ef1eaff5d4f237b701e5574cd0bc7d5e589d0f22a",
+          "size": 473179,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_then_2022/slide/top/event_04.png",
+          "sha256": "81c672a848956dde07cde3189314ab4324a2c50f2a25865e8676c08af0f27434",
+          "size": 340585,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tricolo_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "616928419fc259da5d01a3f9bc84a08f",
+      "catalogFileSize": 898561,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_tricolo_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "07bcf223134760474294a24de78596df",
+      "catalogFileSize": 64690,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tricolo_2022/logo/logo.png",
+          "sha256": "f5f519a30e8419203b9c3b56706127edc2f493b1721e8e97692ce88695707cab",
+          "size": 232737,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_tricolo_2022/logo/logo-2.png",
+          "sha256": "f37b2e2b16ad2139772dfe155b719259f8c5ec5e83e42d53c832aac1e8b15a8c",
+          "size": 231829,
+          "width": 559,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tricolo_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fded85d69f779eb7cb4a5f972a7acf62",
+      "catalogFileSize": 1050850,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tricolo_2022/screen/bg.png",
+          "sha256": "fa52c63db72da6850b7505daf873a68866d9fc5077cb3c42fd7987595d12596a",
+          "size": 1370342,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_tricolo_2022/screen/character.png",
+          "sha256": "92d2b925037a37fb3577c39ba6659d39a33dc5a73488eff5e10c0a9a630c0303",
+          "size": 810837,
+          "width": 921,
+          "height": 1052
+        },
+        {
+          "path": "event/event_tricolo_2022/screen/bg-2.png",
+          "sha256": "fa52c63db72da6850b7505daf873a68866d9fc5077cb3c42fd7987595d12596a",
+          "size": 1370342,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_tricolo_2022/screen/character-2.png",
+          "sha256": "08933ac06888f64739c0557b08f5255581932d18b796ee5560f3105136da01f1",
+          "size": 840827,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_tricolo_2022/screen/banner.png",
+          "sha256": "8495aab25ac049fd8f11f1c17436c488c10461c7d043a8359e0d24cf7af40d68",
+          "size": 122462,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_tricolo_2022/screen/banner-2.png",
+          "sha256": "8495aab25ac049fd8f11f1c17436c488c10461c7d043a8359e0d24cf7af40d68",
+          "size": 122462,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tricolo_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ae734d9b1a64876a0c495c6523a7150f",
+      "catalogFileSize": 100357,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tricolo_2022/slide/deck/event_01.png",
+          "sha256": "f0b62340272de453d40a54a48a198a878003ebe733d1fde00197c47942889c51",
+          "size": 313857,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_tricolo_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "08a7260d4a19a6f455eb6a59d4fff8a9",
+      "catalogFileSize": 474819,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_tricolo_2022/slide/top/event_03.png",
+          "sha256": "4c6c323cf1d90442196da9d52eee881fedff29c72fddb10de0f286feaab4d10c",
+          "size": 248013,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_tricolo_2022/slide/top/event_02.png",
+          "sha256": "d6d2cc80065a09d71982d5b9de8fbed0f0f36e23380ff3aed1043e5f829857a8",
+          "size": 463045,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_tricolo_2022/slide/top/event_01.png",
+          "sha256": "5c0f3516cc53cb0e1118cd168f34e947226294fafc2301e5a1f215ec471ff322",
+          "size": 461825,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_tricolo_2022/slide/top/event_04.png",
+          "sha256": "f0b62340272de453d40a54a48a198a878003ebe733d1fde00197c47942889c51",
+          "size": 313857,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_unity_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4dd001dcb1a3f7236e7fc84e7078380e",
+      "catalogFileSize": 745156,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_unity_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e9cdee687b087d8c7cf1e3acfb710462",
+      "catalogFileSize": 46694,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_unity_2022/logo/logo.png",
+          "sha256": "b2e5349f9b8ade169e80323a73e91323594b71b4055766c533eae418f4111586",
+          "size": 136122,
+          "width": 574,
+          "height": 287
+        },
+        {
+          "path": "event/event_unity_2022/logo/logo-2.png",
+          "sha256": "57a9a9908188fcb1da50c023ca106b3023c338cd74cf52c61869b77c9d4f9f36",
+          "size": 136429,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_unity_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "51b1337eaaea19dac9d6fd7ed3a91d21",
+      "catalogFileSize": 1268595,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_unity_2022/screen/bg.png",
+          "sha256": "b9c73b399fc18b5019c64ebbf0bc3db1fad4b9d61226dcf3cd948fa89c2da73c",
+          "size": 2095119,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_unity_2022/screen/bg-2.png",
+          "sha256": "b9c73b399fc18b5019c64ebbf0bc3db1fad4b9d61226dcf3cd948fa89c2da73c",
+          "size": 2095119,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_unity_2022/screen/banner.png",
+          "sha256": "49b3c1345512773d61913e17f7ca5673a4ffd9e3213cb3d58672923aedd11a08",
+          "size": 131571,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_unity_2022/screen/banner-2.png",
+          "sha256": "49b3c1345512773d61913e17f7ca5673a4ffd9e3213cb3d58672923aedd11a08",
+          "size": 131571,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_unity_2022/screen/character.png",
+          "sha256": "b0c7f6d0f3c360a4cf0981eb9e0ae8b14e4cbd21eb6be9389ed95bd618f21646",
+          "size": 717899,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_unity_2022/screen/character-2.png",
+          "sha256": "5eeb2086846983a752129ba303aa95aa975e9bcae3bb76ab5fc1cc108c11e2de",
+          "size": 681403,
+          "width": 798,
+          "height": 1022
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_unity_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2739158186c12a772024dbc7c6542091",
+      "catalogFileSize": 105528,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_unity_2022/slide/deck/event_01.png",
+          "sha256": "d28033759bf88621d87fc501ef0ad9b3c39c5cb7824c77be3f17583f603d8478",
+          "size": 335604,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_unity_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6e5778fac4769d7ed600a2efff2dc7b8",
+      "catalogFileSize": 474183,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_unity_2022/slide/top/event_01.png",
+          "sha256": "c7522d301ddacdcc9d488c595cb4d9d39cc159161fca5477df57799e17d94029",
+          "size": 508770,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_unity_2022/slide/top/event_04.png",
+          "sha256": "a14b111eb7ceb7d5db843dea27a00e0eb5b7a32c8bf0159818e1142276d8a2e1",
+          "size": 335667,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_unity_2022/slide/top/event_02.png",
+          "sha256": "079ac67ec2daa552c96ec0ad35d4412d6d2de4cd4c3e860e22de98164340b444",
+          "size": 482520,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_unity_2022/slide/top/event_03.png",
+          "sha256": "1988f329caafe0b777cac360ec0967d9c67df26aec363f773b32280d063e862b",
+          "size": 247570,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_valentine_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b494ce22f76bef007da33d9d4ce493f0",
+      "catalogFileSize": 1313621,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_valentine_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "af87717869230069ec577f9463d48fa3",
+      "catalogFileSize": 51928,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_valentine_2022/logo/logo.png",
+          "sha256": "4e1d22d980be4f18888cc226d92decb8240dccb24679ff67598362cf00080eea",
+          "size": 162648,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_valentine_2022/logo/logo-2.png",
+          "sha256": "4034df587941fc7f4919bcc510c20dd49c02496e0b2c397ca019c4875219a5af",
+          "size": 163102,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_valentine_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b6180086929ed755826e591c41fc2dee",
+      "catalogFileSize": 1234512,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_valentine_2022/screen/character.png",
+          "sha256": "edde04702ca3f50ae297e92992653bd80732d8bdbaad17b359644be7c5ea8d34",
+          "size": 676047,
+          "width": 680,
+          "height": 1059
+        },
+        {
+          "path": "event/event_valentine_2022/screen/bg.png",
+          "sha256": "074d08eba6d2d9e9b2405c30cf392cfe03bde2790d090a7aa63da274401875fc",
+          "size": 2510587,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_valentine_2022/screen/bg-2.png",
+          "sha256": "074d08eba6d2d9e9b2405c30cf392cfe03bde2790d090a7aa63da274401875fc",
+          "size": 2510587,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_valentine_2022/screen/character-2.png",
+          "sha256": "0cdd7f460702f24a7d4761fd8163f560db5b3152d0bc61726d2ae68088afcaf5",
+          "size": 732986,
+          "width": 1700,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_valentine_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "83bf34a6a8feeb08d64d0c5c1d358729",
+      "catalogFileSize": 95744,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_valentine_2022/slide/deck/event_01.png",
+          "sha256": "b14ab9fb4e94b7bf68963dc6bfa94a999479150d8566d4ddff9a02e457a0b145",
+          "size": 296521,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_valentine_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "84aff8ed7cf1377ee6717a8200a1281f",
+      "catalogFileSize": 402663,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_valentine_2022/slide/top/event_02.png",
+          "sha256": "f3fd8f730cb87ed3b360dccc5cb771d88bfcd1016c631a6a6e6c48b0514027a8",
+          "size": 432210,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_valentine_2022/slide/top/event_01.png",
+          "sha256": "0c2707f85f78193c8a0ed6cf46f59360bf05a96a75b28b8956ca279845a11f2d",
+          "size": 652090,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_valentine_2022/slide/top/event_03.png",
+          "sha256": "b14ab9fb4e94b7bf68963dc6bfa94a999479150d8566d4ddff9a02e457a0b145",
+          "size": 296521,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_valentine_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c4d58ab2dad08206436c0bdac96182d5",
+      "catalogFileSize": 22632,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_valentine_2022/team_image/event_valentine_2022_item_1.png",
+          "sha256": "df554b1ff9f59428dc6d47d26fbf5a29ec3e9ad1e3b128566a9d4f3af39b4d90",
+          "size": 25396,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_valentine_2022/team_image/event_valentine_2022_item_2.png",
+          "sha256": "cc11609563d1e5abb0cdfc64a5fe711b3efbb8923b565e309c2ab70dcb5000d9",
+          "size": 27755,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_walk_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "75c75f58c96b75c60a05f54249bd82ce",
+      "catalogFileSize": 799937,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_walk_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3bef8079373f8326bd34909378df4c8a",
+      "catalogFileSize": 56564,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_walk_2022/logo/logo.png",
+          "sha256": "30314e3e35283940da80bd6575fd47335f0434f62095fadf0e1cefe80a781d21",
+          "size": 159441,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_walk_2022/logo/logo-2.png",
+          "sha256": "73a3782ba71cbdfbf36329f4b77b21f222f3147af1fd439a6bf828ca2df403bd",
+          "size": 149920,
+          "width": 570,
+          "height": 238
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_walk_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ba1411aa849801b1e4f9ad0eb0e970a9",
+      "catalogFileSize": 1362988,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_walk_2022/screen/banner.png",
+          "sha256": "1a7126461095e2b87bcc3162ee1b0bba9cf6f0e3087f34ecfad1cb429d0b97dd",
+          "size": 104447,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_walk_2022/screen/bg.png",
+          "sha256": "6d0dfecdbee9f6df5c2d76472c562af059321ba49a3a08c178f8c7e202a66c71",
+          "size": 2270632,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_walk_2022/screen/character.png",
+          "sha256": "090726d39928334970ea2628c0cdd2a50bc52599856619daf8da955fa7805af5",
+          "size": 830690,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_walk_2022/screen/character-2.png",
+          "sha256": "bb586a545d2b9c97771a17794b58ad73c5ec7d5ef32db4b80abe3036e7f8c19e",
+          "size": 806471,
+          "width": 1053,
+          "height": 1026
+        },
+        {
+          "path": "event/event_walk_2022/screen/banner-2.png",
+          "sha256": "1a7126461095e2b87bcc3162ee1b0bba9cf6f0e3087f34ecfad1cb429d0b97dd",
+          "size": 104447,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_walk_2022/screen/bg-2.png",
+          "sha256": "6d0dfecdbee9f6df5c2d76472c562af059321ba49a3a08c178f8c7e202a66c71",
+          "size": 2270632,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_walk_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4836b387c3a44e3119ed2eb20b8b0237",
+      "catalogFileSize": 105716,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_walk_2022/slide/deck/event_01.png",
+          "sha256": "c3e6740b1aea00197a39dd291f7e920abddfc16f2100e7d3579ad8c7a9cfeca5",
+          "size": 334259,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_walk_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "16b57cdc5738281288cb0744b1ca90de",
+      "catalogFileSize": 478036,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_walk_2022/slide/top/event_01.png",
+          "sha256": "3af35c612d81db23f11245bb134894643859a24cef9f6555686feb17d0a93e5e",
+          "size": 517141,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_walk_2022/slide/top/event_04.png",
+          "sha256": "c3e6740b1aea00197a39dd291f7e920abddfc16f2100e7d3579ad8c7a9cfeca5",
+          "size": 334259,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_walk_2022/slide/top/event_02.png",
+          "sha256": "3209eded2f799531372bff607cbd36984d04e205e3f352cbb92097521fc154f3",
+          "size": 477714,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_walk_2022/slide/top/event_03.png",
+          "sha256": "26d9eb11727705048df080670ee157339af56a2f73de5bec173aa49fedb7805e",
+          "size": 246890,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_way_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e3cdfbfd12a65abec6cf0409eb22cf2c",
+      "catalogFileSize": 618704,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_way_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1394f6d6b0986445ead0e9b2ae70cdee",
+      "catalogFileSize": 74948,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_way_2022/logo/logo.png",
+          "sha256": "bb7ca7973c85c9e771eb1234866d3502abc1977d6719fbdd84a8cf4bae28e8c4",
+          "size": 236637,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_way_2022/logo/logo-2.png",
+          "sha256": "356987613ffee4755032b26bc44458fc90828ed090452eb752b803d97e0dc53d",
+          "size": 235287,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_way_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "519b9f45e3b2dd68702d70d50f2f31b9",
+      "catalogFileSize": 1334117,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_way_2022/screen/banner.png",
+          "sha256": "075df805cb01347f0b9c63ff985be84e3b3f2218460a79fb70500eee844e1cfa",
+          "size": 117481,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_way_2022/screen/character.png",
+          "sha256": "ca7bc4b4220c050aa2dd31c127dbe87221dd6efaeea8ab053c89b77a11144293",
+          "size": 760794,
+          "width": 1700,
+          "height": 1081
+        },
+        {
+          "path": "event/event_way_2022/screen/banner-2.png",
+          "sha256": "075df805cb01347f0b9c63ff985be84e3b3f2218460a79fb70500eee844e1cfa",
+          "size": 117481,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_way_2022/screen/bg.png",
+          "sha256": "1f5ab5f5ec0ae3848a870c323faf01db8ba9231ff3db075f8bb65f834f3e2069",
+          "size": 1959383,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_way_2022/screen/bg-2.png",
+          "sha256": "1f5ab5f5ec0ae3848a870c323faf01db8ba9231ff3db075f8bb65f834f3e2069",
+          "size": 1959383,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_way_2022/screen/character-2.png",
+          "sha256": "3b2d6e1ed9a7fcef3400f7c5b0c937d17cd58b88060d8cc9ef73db97a3cc5c72",
+          "size": 737110,
+          "width": 946,
+          "height": 1081
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_way_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6dcfc02374d50e626d004e16ae5f5ee1",
+      "catalogFileSize": 105510,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_way_2022/slide/deck/event_01.png",
+          "sha256": "0bcab6af1362933c398fa8e7fef609069d06fbb80682eda11997dcacfcfed5c3",
+          "size": 336256,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_way_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "89e734cfcfa0510cb25a2d38ea10c624",
+      "catalogFileSize": 481644,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_way_2022/slide/top/event_04.png",
+          "sha256": "0bcab6af1362933c398fa8e7fef609069d06fbb80682eda11997dcacfcfed5c3",
+          "size": 336256,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_way_2022/slide/top/event_03.png",
+          "sha256": "544537f2192761b63dc0fa9686be7e95637cfd250efedc608abd85a6f546c048",
+          "size": 245704,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_way_2022/slide/top/event_01.png",
+          "sha256": "593731a41a3b2e1d6b4b1b53349a450919ccbf0983834229e5d7bceb26bc50fe",
+          "size": 516147,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_way_2022/slide/top/event_02.png",
+          "sha256": "dd0cddbb9d32c1cbea0068fe0c55e1db06d6bc8a9af28ad530799a4ffa6658ee",
+          "size": 485858,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_whiteday_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4cc4c5ba1708a888fb11312038271779",
+      "catalogFileSize": 1268843,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_whiteday_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7b488037f8e57abe668f25558231d293",
+      "catalogFileSize": 47995,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_whiteday_2022/logo/logo.png",
+          "sha256": "65f59567b70b47299f7be52ff68d2b9075d4e9a8c84e6f64c37d5a6aec76b3b1",
+          "size": 131335,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_whiteday_2022/logo/logo-2.png",
+          "sha256": "1219bf224026abd0629b858ec7308905e94b0129fcf272f2adfa25700302c6d9",
+          "size": 131289,
+          "width": 594,
+          "height": 285
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_whiteday_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8882d72fae7584e963449ac95647e92e",
+      "catalogFileSize": 1276897,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_whiteday_2022/screen/bg.png",
+          "sha256": "bcdc1c203541bf5825347af8d57ffe59ee2159ffdce2bd720ada04583a865380",
+          "size": 2415385,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_whiteday_2022/screen/character.png",
+          "sha256": "49aa460059b902808a111e7009b0157e940b06f3ba30f0aec7625d05ad68edfc",
+          "size": 796109,
+          "width": 935,
+          "height": 1080
+        },
+        {
+          "path": "event/event_whiteday_2022/screen/character-2.png",
+          "sha256": "68deda334017b7f5c6832abd212b9897fe3bd318a34e17aa94b0106e8b85cfe1",
+          "size": 823371,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_whiteday_2022/screen/bg-2.png",
+          "sha256": "bcdc1c203541bf5825347af8d57ffe59ee2159ffdce2bd720ada04583a865380",
+          "size": 2415385,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_whiteday_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b57067a2c31f5dcf0a5378f816991e5c",
+      "catalogFileSize": 96291,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_whiteday_2022/slide/deck/event_01.png",
+          "sha256": "9fc6bdd2f7f7a12f56ba7101d751ea74274227196713d284c786fdef8ee29021",
+          "size": 295622,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_whiteday_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f5ce881a3b01deca5b4d1ddb753910b9",
+      "catalogFileSize": 403755,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_whiteday_2022/slide/top/event_03.png",
+          "sha256": "9fc6bdd2f7f7a12f56ba7101d751ea74274227196713d284c786fdef8ee29021",
+          "size": 295622,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_whiteday_2022/slide/top/event_01.png",
+          "sha256": "8914fbd5205da0e1278a97328deb39970c547769660a0349532bb292c732e1b6",
+          "size": 632659,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_whiteday_2022/slide/top/event_02.png",
+          "sha256": "e602b9bf62660cefd62f624c6c4eed672d1aa2dba45b5efaf2fe4b292c965ea3",
+          "size": 425681,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_whiteday_2022/team_image",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "428f06dc2bf75d598340651eaaca99e9",
+      "catalogFileSize": 28479,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_whiteday_2022/team_image/event_whiteday_2022_item_2.png",
+          "sha256": "5c4b411e899b2915e3f6ee8e7cd84a297175e9fdf57e545c2a6f4aa55d74cbbe",
+          "size": 44401,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "event/event_whiteday_2022/team_image/event_whiteday_2022_item_1.png",
+          "sha256": "9b5f673b1236a8547dc1f765e3297aae0e4fc0e1034a59cffbe152c41f324785",
+          "size": 44796,
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_wish_2022/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "df2ed7e536240c7b991e2d1ce52ea1ef",
+      "catalogFileSize": 784637,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_wish_2022/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8fb5a7152535ae288f6361dc13854853",
+      "catalogFileSize": 54343,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_wish_2022/logo/logo.png",
+          "sha256": "02c626290a77be407fe373bd2e42f1b2675f95bdc272257d689bdcdc6a4b49c7",
+          "size": 158933,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_wish_2022/logo/logo-2.png",
+          "sha256": "fd36f782dd4072ea272182fef710b94ef23ef5b5b95c1b9279edc48a68209902",
+          "size": 158486,
+          "width": 582,
+          "height": 293
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_wish_2022/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "677d5fab72969b010f870a6345db40fd",
+      "catalogFileSize": 1352038,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_wish_2022/screen/banner.png",
+          "sha256": "377a9267f3023e6b58ce4df457633f5f36ebe8724cdfbede273985e2c822126e",
+          "size": 122934,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_wish_2022/screen/bg.png",
+          "sha256": "5c5229f42162e18a5491e664bb4f9e8b5a276f61a837677f54b4c6e9e7e74054",
+          "size": 2145016,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_wish_2022/screen/bg-2.png",
+          "sha256": "5c5229f42162e18a5491e664bb4f9e8b5a276f61a837677f54b4c6e9e7e74054",
+          "size": 2145016,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_wish_2022/screen/character.png",
+          "sha256": "922366e213227c90f92d592767e4db9ebe826cc015820e9d21c3c17ae1a6b188",
+          "size": 887999,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_wish_2022/screen/banner-2.png",
+          "sha256": "377a9267f3023e6b58ce4df457633f5f36ebe8724cdfbede273985e2c822126e",
+          "size": 122934,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_wish_2022/screen/character-2.png",
+          "sha256": "f6c4cb5fbe6dbbec3bbd418af229753e0b55140004dd3bbfef3c9a9fb9c8104a",
+          "size": 853585,
+          "width": 1052,
+          "height": 1008
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_wish_2022/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e69a3621413bd817b0b87b2585a6e980",
+      "catalogFileSize": 104075,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_wish_2022/slide/deck/event_01.png",
+          "sha256": "074394afe4d70d14a15160f97e4c8b9ac0e379748527ac83c5554950e0a47211",
+          "size": 328117,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_wish_2022/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "94e2b68c1632841903c6465e4477dc56",
+      "catalogFileSize": 477551,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_wish_2022/slide/top/event_02.png",
+          "sha256": "5e33fadcd49761a1e5d0f51d3219d724d46b8878c149169e46cb16fb000f20b4",
+          "size": 473991,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_wish_2022/slide/top/event_03.png",
+          "sha256": "8d8d8b17c6b07168a9506089228db10701861bbbe0d729f1181ca5e2ef693c1e",
+          "size": 248358,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_wish_2022/slide/top/event_01.png",
+          "sha256": "e322c103b162853e4bf2747466f4004cb45a8c04379051b3f51be1894bd6eb7b",
+          "size": 456029,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_wish_2022/slide/top/event_04.png",
+          "sha256": "074394afe4d70d14a15160f97e4c8b9ac0e379748527ac83c5554950e0a47211",
+          "size": 328117,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    }
+  ]
+}
