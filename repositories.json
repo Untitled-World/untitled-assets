@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogAssetVersion": "7.1.0.80",
+  "catalogAssetVersion": "7.1.0.95",
   "parents": [
     {
       "name": "untitled-master",
@@ -81,7 +81,7 @@
   "categories": [
     {
       "prefix": "live_pv",
-      "bundles": 32616,
+      "bundles": 32648,
       "status": "catalog-only",
       "parent": null
     },
@@ -94,7 +94,7 @@
     },
     {
       "prefix": "sound",
-      "bundles": 9263,
+      "bundles": 9264,
       "status": "planned",
       "parent": "untitled-bgm",
       "coverage": "partial"
@@ -107,7 +107,7 @@
     },
     {
       "prefix": "live",
-      "bundles": 5716,
+      "bundles": 5717,
       "status": "catalog-only",
       "parent": null
     },
@@ -120,7 +120,7 @@
     },
     {
       "prefix": "music",
-      "bundles": 5217,
+      "bundles": 5223,
       "status": "planned",
       "parent": "untitled-music",
       "coverage": "partial",
@@ -144,34 +144,34 @@
     },
     {
       "prefix": "stamp",
-      "bundles": 2812,
+      "bundles": 2895,
       "status": "planned",
       "parent": "untitled-stamp",
       "coverage": "full"
     },
     {
       "prefix": "streaming_live",
-      "bundles": 2397,
+      "bundles": 2529,
       "status": "catalog-only",
       "parent": null
     },
     {
       "prefix": "scenario",
-      "bundles": 1978,
+      "bundles": 1979,
       "status": "planned",
       "parent": "untitled-background",
       "coverage": "partial"
     },
     {
       "prefix": "gacha",
-      "bundles": 1574,
+      "bundles": 1576,
       "status": "planned",
       "parent": "untitled-gacha",
       "coverage": "full"
     },
     {
       "prefix": "home",
-      "bundles": 1333,
+      "bundles": 1334,
       "status": "planned",
       "parent": "untitled-banner",
       "coverage": "full"
@@ -197,7 +197,7 @@
     },
     {
       "prefix": "movie",
-      "bundles": 583,
+      "bundles": 584,
       "status": "catalog-only",
       "parent": null
     },
