@@ -410,6 +410,22 @@
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_005"},
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_010"}
           ]
+        },
+        {
+          "name": "untitled-mysekai-talk-series-011-020",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-mysekai-talk-series-011-020/",
+          "covers": [
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_011"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_012"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_013"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_014"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_016"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_017"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_018"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_019"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_020"}
+          ]
         }
       ]
     },
@@ -1429,7 +1445,7 @@
       "bundles": 1215,
       "status": "ready",
       "parent": "untitled-event",
-      "coverage": "partial",
+      "coverage": "full",
       "children": [
         {
           "name": "untitled-event-2020",
