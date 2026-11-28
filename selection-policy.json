@@ -1198,6 +1198,13 @@
       }
     },
     {
+      "id": "mysekai-talk-tutorial",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/talk/tutorial"
+      }
+    },
+    {
       "id": "character-character-select",
       "match": {
         "type": "prefix",
