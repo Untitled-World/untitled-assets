@@ -1084,6 +1084,209 @@
         "type": "prefix",
         "value": "character/member_gacha"
       }
+    },
+    {
+      "id": "loginbonus",
+      "match": {
+        "type": "prefix",
+        "value": "loginbonus/"
+      }
+    },
+    {
+      "id": "area",
+      "match": {
+        "type": "prefix",
+        "value": "area/"
+      }
+    },
+    {
+      "id": "custom-profile",
+      "match": {
+        "type": "prefix",
+        "value": "custom_profile/"
+      }
+    },
+    {
+      "id": "mysekai-acrylic-stand-texture",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/acrylic_stand_texture"
+      }
+    },
+    {
+      "id": "mysekai-character",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/character"
+      }
+    },
+    {
+      "id": "mysekai-icon",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/icon"
+      }
+    },
+    {
+      "id": "mysekai-item-preview",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/item_preview"
+      }
+    },
+    {
+      "id": "mysekai-music-record-soundtrack",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/music_record_soundtrack"
+      }
+    },
+    {
+      "id": "mysekai-photo-effect",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/photo_effect"
+      }
+    },
+    {
+      "id": "mysekai-photo-frame",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/photo_frame"
+      }
+    },
+    {
+      "id": "mysekai-player-tool-model",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/player_tool_model"
+      }
+    },
+    {
+      "id": "mysekai-rule-slide",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/rule_slide"
+      }
+    },
+    {
+      "id": "mysekai-tool",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/tool"
+      }
+    },
+    {
+      "id": "mysekai-ui",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/ui"
+      }
+    },
+    {
+      "id": "mysekai-ui-anim",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/ui_anim"
+      }
+    },
+    {
+      "id": "mysekai-visit",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/visit"
+      }
+    },
+    {
+      "id": "character-character-select",
+      "match": {
+        "type": "prefix",
+        "value": "character/character_select"
+      }
+    },
+    {
+      "id": "character-character-select-small",
+      "match": {
+        "type": "prefix",
+        "value": "character/character_select_small"
+      }
+    },
+    {
+      "id": "character-content-select",
+      "match": {
+        "type": "prefix",
+        "value": "character/content_select"
+      }
+    },
+    {
+      "id": "character-full-name-line",
+      "match": {
+        "type": "prefix",
+        "value": "character/full_name_line"
+      }
+    },
+    {
+      "id": "character-label",
+      "match": {
+        "type": "prefix",
+        "value": "character/label"
+      }
+    },
+    {
+      "id": "character-label-horizontal",
+      "match": {
+        "type": "prefix",
+        "value": "character/label_horizontal"
+      }
+    },
+    {
+      "id": "character-label-vertical",
+      "match": {
+        "type": "prefix",
+        "value": "character/label_vertical"
+      }
+    },
+    {
+      "id": "character-member-small",
+      "match": {
+        "type": "prefix",
+        "value": "character/member_small"
+      }
+    },
+    {
+      "id": "character-motion",
+      "match": {
+        "type": "prefix",
+        "value": "character/motion"
+      }
+    },
+    {
+      "id": "character-name-alphabet",
+      "match": {
+        "type": "prefix",
+        "value": "character/name_alphabet"
+      }
+    },
+    {
+      "id": "character-scenario-data",
+      "match": {
+        "type": "prefix",
+        "value": "character/scenario_data"
+      }
+    },
+    {
+      "id": "character-small-name",
+      "match": {
+        "type": "prefix",
+        "value": "character/small_name"
+      }
+    },
+    {
+      "id": "character-trim",
+      "match": {
+        "type": "prefix",
+        "value": "character/trim"
+      }
     }
   ]
 }
