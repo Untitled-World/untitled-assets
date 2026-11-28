@@ -13,19 +13,19 @@
       "url": null
     },
     {
-      "name": "untitled-chara-thumbnail",
+      "name": "untitled-thumbnail",
       "status": "ready",
-      "url": "https://untitled-world.github.io/untitled-chara-thumbnail/"
+      "url": "https://untitled-world.github.io/untitled-thumbnail/"
     },
     {
-      "name": "untitled-chara",
+      "name": "untitled-character",
       "status": "planned",
       "url": null
     },
     {
-      "name": "untitled-banner",
+      "name": "untitled-home",
       "status": "ready",
-      "url": "https://untitled-world.github.io/untitled-banner/"
+      "url": "https://untitled-world.github.io/untitled-home/"
     },
     {
       "name": "untitled-event",
@@ -271,6 +271,11 @@
       "name": "untitled-sound",
       "status": "planned",
       "url": null
+    },
+    {
+      "name": "untitled-scenario",
+      "status": "planned",
+      "url": null
     }
   ],
   "categories": [
@@ -318,7 +323,7 @@
       "prefix": "character",
       "bundles": 5558,
       "status": "planned",
-      "parent": "untitled-chara",
+      "parent": "untitled-character",
       "coverage": "full"
     },
     {
@@ -367,7 +372,7 @@
       "prefix": "scenario",
       "bundles": 1979,
       "status": "planned",
-      "parent": "untitled-background",
+      "parent": "untitled-scenario",
       "coverage": "partial"
     },
     {
@@ -381,7 +386,7 @@
       "prefix": "home",
       "bundles": 1334,
       "status": "ready",
-      "parent": "untitled-banner",
+      "parent": "untitled-home",
       "coverage": "full"
     },
     {
@@ -467,7 +472,7 @@
       "prefix": "thumbnail",
       "bundles": 72,
       "status": "ready",
-      "parent": "untitled-chara-thumbnail",
+      "parent": "untitled-thumbnail",
       "coverage": "full"
     },
     {

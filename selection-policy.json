@@ -8,17 +8,17 @@
       }
     },
     {
-      "id": "thumbnail-chara",
+      "id": "thumbnail",
       "match": {
-        "type": "exact",
-        "value": "thumbnail/chara"
+        "type": "prefix",
+        "value": "thumbnail/"
       }
     },
     {
-      "id": "home-banner",
+      "id": "home",
       "match": {
         "type": "prefix",
-        "value": "home/banner"
+        "value": "home/"
       }
     },
     {
@@ -341,6 +341,13 @@
       "match": {
         "type": "prefix",
         "value": "tutorial/"
+      }
+    },
+    {
+      "id": "scenario-background",
+      "match": {
+        "type": "prefix",
+        "value": "scenario/background"
       }
     }
   ]
