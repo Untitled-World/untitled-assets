@@ -73,11 +73,6 @@
       "url": null
     },
     {
-      "name": "untitled-bgm",
-      "status": "planned",
-      "url": null
-    },
-    {
       "name": "untitled-music",
       "status": "planned",
       "url": null
@@ -271,6 +266,11 @@
       "name": "untitled-tutorial",
       "status": "planned",
       "url": null
+    },
+    {
+      "name": "untitled-sound",
+      "status": "planned",
+      "url": null
     }
   ],
   "categories": [
@@ -291,8 +291,16 @@
       "prefix": "sound",
       "bundles": 9264,
       "status": "planned",
-      "parent": "untitled-bgm",
-      "coverage": "partial"
+      "parent": "untitled-sound",
+      "coverage": "partial",
+      "children": [
+        {
+          "name": "untitled-bgm",
+          "status": "planned",
+          "url": null,
+          "covers": "sound配下でBGMと名の付くバンドル"
+        }
+      ]
     },
     {
       "prefix": "virtual_live",
