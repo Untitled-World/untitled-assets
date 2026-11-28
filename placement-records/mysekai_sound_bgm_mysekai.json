@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-mysekai-sound-bgm-mysekai",
+  "kind": "mysekai_sound_bgm",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T06:30:14.957233+09:00",
+  "repository": "Untitled-World/untitled-mysekai-sound-bgm-mysekai",
+  "publicationCommit": "06093e73a17b634d8ccd61be35828cc7a7313b55",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_beach",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d521977b6a081ba1290bc33839ab4e35",
+      "catalogFileSize": 2626464,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_beach/SoundBundleBuildData.json",
+          "sha256": "bb42c93680e1954f1c208a875df0ac7f6611aa7fc48f70bbdb860a7a86939ec2",
+          "size": 396
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_beach/bgm_mysekai_beach_1.wav",
+          "sha256": "c0cca242a6b19f77863c48463e20ca962416b6a1cee9bb9335cbd75931591783",
+          "size": 12945452
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_beach/bgm_mysekai_beach_2.wav",
+          "sha256": "ddbc4012e11d3dbd04324d5ed0a89918c07edbeacadad7bae2fb8febbb9786e9",
+          "size": 9408044
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_beach/bgm_mysekai_beach_3.wav",
+          "sha256": "89ff06a368f45f5dd45453de6e187d220c0ab0e189ac17d9d5bba601a1ca934a",
+          "size": 9236992
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_beach_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8645d73436ba4b4c5c7c0363267c04e9",
+      "catalogFileSize": 1080104,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_beach_1/bgm_mysekai_beach_1.wav",
+          "sha256": "c0cca242a6b19f77863c48463e20ca962416b6a1cee9bb9335cbd75931591783",
+          "size": 12945452
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_beach_1/SoundBundleBuildData.json",
+          "sha256": "34a1418388baa4bc932ddffff834fe964880c3e9a1062968198ffa3d9610598a",
+          "size": 400
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_birthday",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c470f2f18b6ffde2bad002d66002a920",
+      "catalogFileSize": 2600035,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday/SoundBundleBuildData.json",
+          "sha256": "6135af08763571c65cd03394d685cf05c9124a92c9801e8322c4f5a3a4185c26",
+          "size": 402
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday/bgm_mysekai_birthday.wav",
+          "sha256": "c79f6ad31d8f84f94eaec8ef066386673c279198eae6a6d24f6d86c6afc456c2",
+          "size": 31163808
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_birthday_lon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f6915cb931f305d69805014a8e4d8150",
+      "catalogFileSize": 1112795,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_lon/bgm_mysekai_birthday_lon.wav",
+          "sha256": "1e0bdbac6803b96421651fbd8aaaff983cf0657c47cc825eedd30504c2e96620",
+          "size": 13301052
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_lon/SoundBundleBuildData.json",
+          "sha256": "91e4446db629968a09daa93ff1a48c124596032fddcba39ec10b0333bc0efdbb",
+          "size": 410
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_birthday_mmj",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "39402a992da9496df83c711448f79c2d",
+      "catalogFileSize": 1164671,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_mmj/bgm_mysekai_birthday_mmj.wav",
+          "sha256": "a74eda2ac46e779f032b8f5694aa0fec73600280109f8e3c98a5802bb5241380",
+          "size": 13959900
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_mmj/SoundBundleBuildData.json",
+          "sha256": "26ac185edec374719a8d77ff4642e394f7f3ebe1712cf053457aafe45a17220e",
+          "size": 410
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_birthday_nig",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "da19a16604e0135e2e1a7c87802c9dd9",
+      "catalogFileSize": 1361131,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_nig/bgm_mysekai_birthday_nig.wav",
+          "sha256": "19c6a6bd2fe1249457e8ab06fe89c5f573e990ff575ce374bae538a619883986",
+          "size": 16284504
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_nig/SoundBundleBuildData.json",
+          "sha256": "404cf45d0b4ea7001991d287d525db40738d1caa853e13bb55b6a308b8d734bb",
+          "size": 410
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_birthday_vbs",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "20e6c23cac7c88a37b4a5b35edcb526b",
+      "catalogFileSize": 1040599,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_vbs/bgm_mysekai_birthday_vbs.wav",
+          "sha256": "a785eded3055554f003909fe2ab2cf83954f689e8b4956a67362d38cb2b0fc8d",
+          "size": 12447768
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_vbs/SoundBundleBuildData.json",
+          "sha256": "a5afbebd452f54179d400bde20eb9054c4109e6dafdf007325ae1ee12f690019",
+          "size": 410
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_birthday_vs",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "90150661f0c60e57d34722366535d3eb",
+      "catalogFileSize": 1156427,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_vs/bgm_mysekai_birthday_vs.wav",
+          "sha256": "619e444fe8310867caeb2cd8ccb011d254428dbd532fba4ae97bd838564c7352",
+          "size": 13828864
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_vs/SoundBundleBuildData.json",
+          "sha256": "fb6ee670f2971bb085860942aeb2d0aa45e08a09991b70b0f345dfedd4c5feb7",
+          "size": 408
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_birthday_wns",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6ce747c1d6acdcbbc9902901bdadefa6",
+      "catalogFileSize": 676834,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_wns/SoundBundleBuildData.json",
+          "sha256": "a2bda979716bc725616670add9b3b51a4d7cda06e03725129dae8126846f4f02",
+          "size": 410
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_birthday_wns/bgm_mysekai_birthday_wns.wav",
+          "sha256": "b8d6c857cbfbbf1a16c40829ab83b5b32d739a3b4a041e5bb76ee780a67c8d0c",
+          "size": 8079940
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_cloud",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a49fa40a32ec88e9cb1f811868f14e4e",
+      "catalogFileSize": 2120455,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_cloud/bgm_mysekai_cloud.wav",
+          "sha256": "df3ad76e6d0d994db3e22ffaabba71348498522e714dbbd203635cf0adf583d1",
+          "size": 25401452
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_cloud/SoundBundleBuildData.json",
+          "sha256": "9b8b8f60f07338a5880f1c7ebefffeedfd18cfed1cad3374fc229330a0cb3f58",
+          "size": 396
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_field",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0507e1e649535ac8dac842fc3dd11e96",
+      "catalogFileSize": 1572118,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_field/bgm_mysekai_field.wav",
+          "sha256": "bab6e963011130cf75e56e9a7884668cade785bd3751a18790a4e03b6e29bc64",
+          "size": 18819424
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_field/SoundBundleBuildData.json",
+          "sha256": "999c3b286d494d8b7896ddde70214103a251860c03b5de0b33189a241e70b787",
+          "size": 396
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_flower",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "42746830d3087c6c0fc6a41deb6d1b62",
+      "catalogFileSize": 5729092,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_flower/SoundBundleBuildData.json",
+          "sha256": "8fe14ec9cb96f735a8d37e4ac2c58e9fdc4d4dc19e360231e0ebad812fc9a516",
+          "size": 398
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_flower/bgm_mysekai_flower_1.wav",
+          "sha256": "934d3b1989d8a2604ef5111bcb28ec5709f1a2c6342eec923a73df39bddd6e0a",
+          "size": 23092248
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_flower/bgm_mysekai_flower_2.wav",
+          "sha256": "fd74647d5bb6566ade314e5134a0fa7f800cab695b854d5025b89069d5786d13",
+          "size": 22579192
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_flower/bgm_mysekai_flower_3.wav",
+          "sha256": "cccbff7b520c4dd5520509112cfa92a217ac8e4e29dad7b68971156bca11203c",
+          "size": 23092208
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_flower_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fe2b30bee315acfc0ae59d684ebb38d0",
+      "catalogFileSize": 1927744,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_flower_1/bgm_mysekai_flower_1.wav",
+          "sha256": "934d3b1989d8a2604ef5111bcb28ec5709f1a2c6342eec923a73df39bddd6e0a",
+          "size": 23092248
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_flower_1/SoundBundleBuildData.json",
+          "sha256": "1a83939169a6c259e1718896f320d7c6d75283435ae9ab52f830f8faa6bccc9b",
+          "size": 402
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_grass",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "82ecb57ef868441e65a8fd577d9dfd0a",
+      "catalogFileSize": 4664722,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_grass/SoundBundleBuildData.json",
+          "sha256": "337713bde7ea74ba7db7f3239a1b042188f449f1caa012feba64b1b8fafbd811",
+          "size": 396
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_grass/bgm_mysekai_grass_1.wav",
+          "sha256": "35026d8243f00ab097bae65bbc10dce01283dba7821f075a62a1b480deb8f745",
+          "size": 16650796
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_grass/bgm_mysekai_grass_2.wav",
+          "sha256": "f01dfc6d6b0ff472d89feccf0d98fbb16d561451a26ab122baa08ae07c95ba64",
+          "size": 19210796
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_grass/bgm_mysekai_grass_3.wav",
+          "sha256": "664da02b9b957c80d8d86336f456ae735cc739942ee0c07fdc503aae209bc500",
+          "size": 20108900
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_grass_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "796764b4eddb2b28ffef307feffa55e1",
+      "catalogFileSize": 1748876,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_grass_3/bgm_mysekai_grass_3.wav",
+          "sha256": "e7588e98a0e29b09468e9594da547375770d4245bc89befa6085ebdf175e9c60",
+          "size": 20941868
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_grass_3/SoundBundleBuildData.json",
+          "sha256": "3097d0eefdee540060ecc2aa5e0bf4c7ce48582175173f5463e856bf41efc9ef",
+          "size": 400
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_home",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bd3661e03e869c870d858a87fefd5a6c",
+      "catalogFileSize": 4686368,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_home/SoundBundleBuildData.json",
+          "sha256": "826f749fcaf5dff11a8f3fc5e5bb93e3f9095e1354e8772c40dabdcda727f5bd",
+          "size": 394
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_home/bgm_mysekai_home_2.wav",
+          "sha256": "516e77c3a11a9ce5529984605b6490aa45e38686b45185ac9b94ffd2f63ce78e",
+          "size": 14446124
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_home/bgm_mysekai_home_1.wav",
+          "sha256": "9fcc3f6fe822d7c12712d588b7dacf3650318a7f3c6770270b5f4a5cb806903a",
+          "size": 13948148
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_home/bgm_mysekai_home_3.wav",
+          "sha256": "25b7cf30d5222681abd5a5f564faee1dab7131d1b49887bf985b12f646e89213",
+          "size": 27896252
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_memory",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "10151c34d3fa837634f3141e9deb224e",
+      "catalogFileSize": 6541774,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_memory/bgm_mysekai_memory_1.wav",
+          "sha256": "7e65a5b5d52c3968396e37a981c7ae8f7bda9c043ab564e462a478e194d1d197",
+          "size": 21171756
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_memory/bgm_mysekai_memory_2.wav",
+          "sha256": "fc48536bf8594a4828becb4388f54dbf1b7993c203df54235555a485ff3096f1",
+          "size": 19362860
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_memory/bgm_mysekai_memory_3.wav",
+          "sha256": "dae7fd5e42eb005fb608740c2bd70f5f6c3655fd00d95159adcf312ef20e9cba",
+          "size": 37970476
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_memory/SoundBundleBuildData.json",
+          "sha256": "0760a97eb120722cdeb07207e0dea7fbffaab646315969f8e908e2cc9d07b856",
+          "size": 398
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_meteor",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "96b7662bc800eb631f6f1c011878084a",
+      "catalogFileSize": 1407455,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_meteor/SoundBundleBuildData.json",
+          "sha256": "662beae6a75d727d061715cb7ed7de256835ac583b47dc2e1c5f132ec98e3137",
+          "size": 398
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_meteor/bgm_mysekai_meteor.wav",
+          "sha256": "c591d26b7a3e87202e9caac3f12c03fabefad2d181439f381226dcce50f0e417",
+          "size": 16844844
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_rainbow",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "82608ad359ebe91c5a816542a1efbb39",
+      "catalogFileSize": 1772505,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_rainbow/SoundBundleBuildData.json",
+          "sha256": "109b1e6ca8630c0a86743db1d3be4cd4300d8468b8cff98a87c7d28e622052a4",
+          "size": 400
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_rainbow/bgm_mysekai_rainbow.wav",
+          "sha256": "5bff13cc3f03cf1a3ebe07035d30d5642cb46aaf9a3561ca07a44ba324a07cf8",
+          "size": 21245484
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_room",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e2f6a8b87c8c4b5b9cd3393761f916c4",
+      "catalogFileSize": 1067978,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_room/bgm_mysekai_room_1.wav",
+          "sha256": "e56ae9e0046afdaa7142729d71f4e40c8f137c7a627f14884638f654c5157386",
+          "size": 12758832
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_room/SoundBundleBuildData.json",
+          "sha256": "86b84935a93baccf0f9ccb65c45900035254fb59b77e897cff331c602c17407d",
+          "size": 394
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_room_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f36de2d4ac9becf1f9fec3a50821fccd",
+      "catalogFileSize": 1067915,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_room_1/SoundBundleBuildData.json",
+          "sha256": "feb8183a1fa2496706569faa96c45728339061b31a3cd051a7549baca16f48c8",
+          "size": 398
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_room_1/bgm_mysekai_room_1.wav",
+          "sha256": "e56ae9e0046afdaa7142729d71f4e40c8f137c7a627f14884638f654c5157386",
+          "size": 12758832
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_sekai",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d15e790c5ae6cd5d487d7f422a163d09",
+      "catalogFileSize": 3032027,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_sekai/bgm_mysekai_sekai.wav",
+          "sha256": "9594abb550a851d9f93601e44bc74436e245a54f69edfe5fe985f191d19f2945",
+          "size": 36353100
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_sekai/SoundBundleBuildData.json",
+          "sha256": "840eaee3fa3437c18f316512d20e7595e63b6ab3038ed1f77b828e59f14681dc",
+          "size": 396
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_snow",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "211ef62b6ccdef527999d9346ca80a31",
+      "catalogFileSize": 1499327,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_snow/bgm_mysekai_snow.wav",
+          "sha256": "c2bff50b7d08f44cb2d091685cca4fca4722a93b8e3c898aa33ea7c037738d80",
+          "size": 17992844
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_snow/SoundBundleBuildData.json",
+          "sha256": "d1886f40754a8c9764187902711ba50471713d0c9728b8117688bb04b28ef0bc",
+          "size": 394
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_soap",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dfa741fc8989ee2cd76fb357a1107504",
+      "catalogFileSize": 1414554,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_soap/bgm_mysekai_soap.wav",
+          "sha256": "ee46226a5c24f4b02a0fa709f32e0bb9d437653b447da7ac66da240eb3511c6e",
+          "size": 16965020
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_soap/SoundBundleBuildData.json",
+          "sha256": "1dab737afa5f56b47293703a05afa7b5d3fdd0735a7e62f83c0d33c7589f7a93",
+          "size": 394
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_tutorial_lon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c273e2cee6262c25178ec1a690219c03",
+      "catalogFileSize": 683453,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_lon/SoundBundleBuildData.json",
+          "sha256": "4c4079ec2e155ae15c02d8dad259f37f2ea55448b3e1848a9e79d90ca50ef975",
+          "size": 410
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_lon/bgm_mysekai_tutorial_lon.wav",
+          "sha256": "2c9b033df3922f8f268a8e4b1900e1c6a28cfddd809e4beaff32cc2ff01ae5f0",
+          "size": 8161200
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_tutorial_mmj",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "03a586dabeb506932eb21762c71d8dcf",
+      "catalogFileSize": 710179,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_mmj/SoundBundleBuildData.json",
+          "sha256": "ac7cb12c01a5d0dee2a1398a325799f9559788b110b4414c587a12be46501c41",
+          "size": 410
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_mmj/bgm_mysekai_tutorial_mmj.wav",
+          "sha256": "c9967cf98db6e7fd83639a56ded4dd7a34c6426d18322d389a9b43195639cc43",
+          "size": 8472620
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_tutorial_nig",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9957d05d01171f926f2c68455c8a3e4c",
+      "catalogFileSize": 625028,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_nig/bgm_mysekai_tutorial_nig.wav",
+          "sha256": "7adfc4d5a8e51a66f573ebed7af06248d808f0fb8e3382c0b535ea15a254a9b8",
+          "size": 7532076
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_nig/SoundBundleBuildData.json",
+          "sha256": "e605d07b74c842431620438b3d5c07b380f54fa4e6b9e898ea75edb1fa22304c",
+          "size": 410
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_tutorial_vbs",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "59b772357d40c464724590a51a2c03fa",
+      "catalogFileSize": 671491,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_vbs/bgm_mysekai_tutorial_vbs.wav",
+          "sha256": "4c3a8738f547d380846d05cdcc85f4da5c37de504a2c63555e90f394b20892d3",
+          "size": 8030252
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_vbs/SoundBundleBuildData.json",
+          "sha256": "f6c98f2a92a546e4c3b0f1c41ff993316d5166105c99497c6b7ce5b686086beb",
+          "size": 410
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_tutorial_wns",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c81024730b667e83a2f5ff0d4a95b47b",
+      "catalogFileSize": 459886,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_wns/SoundBundleBuildData.json",
+          "sha256": "e02089e9407e415ddd8debe3b8c1fae32541f93ddce2ca38a34e7799daf7c7b5",
+          "size": 410
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_tutorial_wns/bgm_mysekai_tutorial_wns.wav",
+          "sha256": "9dd6f1b4f101daf8a34853af2bff52f72c9eff66a785c821801b7ed251ed86b4",
+          "size": 5462752
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_underwater",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7e711ed7007efbe1928286e69484d344",
+      "catalogFileSize": 2770149,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_underwater/SoundBundleBuildData.json",
+          "sha256": "ee63aa136475c53db1fc501d0b0bae3f55674bc9f999fd29a06d9b3bd5b72dee",
+          "size": 406
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_underwater/bgm_mysekai_underwater.wav",
+          "sha256": "6dd306b20bf41e58aa351e1e5540652a39cd68b6fadcb29825a9ed7fb6c43369",
+          "size": 33206908
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/bgm/bgm_mysekai_universe",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cfd83d15830753e1babd994703b5f48f",
+      "catalogFileSize": 3025420,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_universe/SoundBundleBuildData.json",
+          "sha256": "0f8ec1fdcd7435a8e4b8c1cc9f30e8886b6b76ba9ef05c7baa9222fbd4763d97",
+          "size": 402
+        },
+        {
+          "path": "mysekai/sound/bgm/bgm_mysekai_universe/bgm_mysekai_universe.wav",
+          "sha256": "312c5e35ffb9571601458649f17ae8fa00e18cf0090cd9a2e27661555dbed794",
+          "size": 36799800
+        }
+      ]
+    }
+  ]
+}
