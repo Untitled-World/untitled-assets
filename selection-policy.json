@@ -90,6 +90,258 @@
         "type": "prefix",
         "value": "character/member"
       }
+    },
+    {
+      "id": "honor-medal",
+      "match": {
+        "type": "prefix",
+        "value": "honor_medal/"
+      }
+    },
+    {
+      "id": "rank-match",
+      "match": {
+        "type": "prefix",
+        "value": "rank_match/"
+      }
+    },
+    {
+      "id": "common-icon",
+      "match": {
+        "type": "prefix",
+        "value": "common_icon"
+      }
+    },
+    {
+      "id": "virtual-live-booth-shop",
+      "match": {
+        "type": "prefix",
+        "value": "virtual_live_booth_shop/"
+      }
+    },
+    {
+      "id": "multi-room",
+      "match": {
+        "type": "prefix",
+        "value": "multi_room/"
+      }
+    },
+    {
+      "id": "mission",
+      "match": {
+        "type": "prefix",
+        "value": "mission/"
+      }
+    },
+    {
+      "id": "stamp-balloon",
+      "match": {
+        "type": "prefix",
+        "value": "stamp_balloon"
+      }
+    },
+    {
+      "id": "livetalk",
+      "match": {
+        "type": "prefix",
+        "value": "livetalk/"
+      }
+    },
+    {
+      "id": "ui",
+      "match": {
+        "type": "prefix",
+        "value": "ui/"
+      }
+    },
+    {
+      "id": "actionset",
+      "match": {
+        "type": "prefix",
+        "value": "actionset/"
+      }
+    },
+    {
+      "id": "character-sd-l",
+      "match": {
+        "type": "prefix",
+        "value": "character_sd_l"
+      }
+    },
+    {
+      "id": "music-collabo",
+      "match": {
+        "type": "prefix",
+        "value": "music_collabo/"
+      }
+    },
+    {
+      "id": "exchange",
+      "match": {
+        "type": "prefix",
+        "value": "exchange/"
+      }
+    },
+    {
+      "id": "stamp-mission-campaign-home-button-icons",
+      "match": {
+        "type": "prefix",
+        "value": "stamp_mission_campaign_home_button_icons"
+      }
+    },
+    {
+      "id": "serial-code",
+      "match": {
+        "type": "prefix",
+        "value": "serial_code/"
+      }
+    },
+    {
+      "id": "shader",
+      "match": {
+        "type": "prefix",
+        "value": "shader/"
+      }
+    },
+    {
+      "id": "character-icon",
+      "match": {
+        "type": "prefix",
+        "value": "character_icon/"
+      }
+    },
+    {
+      "id": "areaitem",
+      "match": {
+        "type": "prefix",
+        "value": "areaitem/"
+      }
+    },
+    {
+      "id": "character-archive",
+      "match": {
+        "type": "prefix",
+        "value": "character_archive/"
+      }
+    },
+    {
+      "id": "rank-live",
+      "match": {
+        "type": "prefix",
+        "value": "rank_live/"
+      }
+    },
+    {
+      "id": "area-image",
+      "match": {
+        "type": "prefix",
+        "value": "area_image/"
+      }
+    },
+    {
+      "id": "score-maker",
+      "match": {
+        "type": "prefix",
+        "value": "score_maker/"
+      }
+    },
+    {
+      "id": "font",
+      "match": {
+        "type": "prefix",
+        "value": "font/"
+      }
+    },
+    {
+      "id": "comic",
+      "match": {
+        "type": "prefix",
+        "value": "comic/"
+      }
+    },
+    {
+      "id": "model3d",
+      "match": {
+        "type": "prefix",
+        "value": "model3d/"
+      }
+    },
+    {
+      "id": "lottery-game",
+      "match": {
+        "type": "prefix",
+        "value": "lottery_game/"
+      }
+    },
+    {
+      "id": "unit",
+      "match": {
+        "type": "prefix",
+        "value": "unit/"
+      }
+    },
+    {
+      "id": "worldmap",
+      "match": {
+        "type": "prefix",
+        "value": "worldmap/"
+      }
+    },
+    {
+      "id": "unit-story",
+      "match": {
+        "type": "prefix",
+        "value": "unit_story/"
+      }
+    },
+    {
+      "id": "crystal-shop",
+      "match": {
+        "type": "prefix",
+        "value": "crystal_shop/"
+      }
+    },
+    {
+      "id": "story",
+      "match": {
+        "type": "prefix",
+        "value": "story/"
+      }
+    },
+    {
+      "id": "effect-asset",
+      "match": {
+        "type": "prefix",
+        "value": "effect_asset/"
+      }
+    },
+    {
+      "id": "paid-virtual-live",
+      "match": {
+        "type": "prefix",
+        "value": "paid_virtual_live/"
+      }
+    },
+    {
+      "id": "campaign",
+      "match": {
+        "type": "prefix",
+        "value": "campaign/"
+      }
+    },
+    {
+      "id": "area-sd",
+      "match": {
+        "type": "prefix",
+        "value": "area_sd/"
+      }
+    },
+    {
+      "id": "tutorial",
+      "match": {
+        "type": "prefix",
+        "value": "tutorial/"
+      }
     }
   ]
 }

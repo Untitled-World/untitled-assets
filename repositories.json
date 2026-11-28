@@ -91,6 +91,191 @@
       "name": "untitled-apk-assets",
       "status": "ready",
       "url": "https://untitled-world.github.io/untitled-apk-assets/"
+    },
+    {
+      "name": "untitled-honor-medal",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-rank-match",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-common-icon",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-virtual-live-booth-shop",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-multi-room",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-mission",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-stamp-balloon",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-livetalk",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-ui",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-actionset",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-character-sd-l",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-music-collabo",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-exchange",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-stamp-mission-campaign-home-button-icons",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-serial-code",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-shader",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-character-icon",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-areaitem",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-character-archive",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-rank-live",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-area-image",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-score-maker",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-font",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-comic",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-model3d",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-player-frame",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-lottery-game",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-unit",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-worldmap",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-unit-story",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-crystal-shop",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-story",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-effect-asset",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-paid-virtual-live",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-campaign",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-area-sd",
+      "status": "planned",
+      "url": null
+    },
+    {
+      "name": "untitled-tutorial",
+      "status": "planned",
+      "url": null
     }
   ],
   "categories": [
@@ -219,20 +404,20 @@
     {
       "prefix": "area_sd",
       "bundles": 355,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-area-sd"
     },
     {
       "prefix": "player_frame",
       "bundles": 312,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-player-frame"
     },
     {
       "prefix": "paid_virtual_live",
       "bundles": 278,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-paid-virtual-live"
     },
     {
       "prefix": "honor_word",
@@ -249,14 +434,14 @@
     {
       "prefix": "score_maker",
       "bundles": 126,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-score-maker"
     },
     {
       "prefix": "rank_live",
       "bundles": 118,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-rank-live"
     },
     {
       "prefix": "honor_frame",
@@ -267,8 +452,8 @@
     {
       "prefix": "model3d",
       "bundles": 81,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-model3d"
     },
     {
       "prefix": "thumbnail",
@@ -280,14 +465,14 @@
     {
       "prefix": "tutorial",
       "bundles": 61,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-tutorial"
     },
     {
       "prefix": "areaitem",
       "bundles": 57,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-areaitem"
     },
     {
       "prefix": "stamp_mission",
@@ -310,8 +495,8 @@
     {
       "prefix": "story",
       "bundles": 39,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-story"
     },
     {
       "prefix": "custom_profile",
@@ -322,14 +507,14 @@
     {
       "prefix": "crystal_shop",
       "bundles": 33,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-crystal-shop"
     },
     {
       "prefix": "actionset",
       "bundles": 31,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-actionset"
     },
     {
       "prefix": "title_screen",
@@ -340,152 +525,152 @@
     {
       "prefix": "unit_story",
       "bundles": 20,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-unit-story"
     },
     {
       "prefix": "lottery_game",
       "bundles": 15,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-lottery-game"
     },
     {
       "prefix": "area_image",
       "bundles": 12,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-area-image"
     },
     {
       "prefix": "campaign",
       "bundles": 11,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-campaign"
     },
     {
       "prefix": "effect_asset",
       "bundles": 11,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-effect-asset"
     },
     {
       "prefix": "worldmap",
       "bundles": 11,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-worldmap"
     },
     {
       "prefix": "shader",
       "bundles": 7,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-shader"
     },
     {
       "prefix": "character_icon",
       "bundles": 5,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-character-icon"
     },
     {
       "prefix": "ui",
       "bundles": 5,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-ui"
     },
     {
       "prefix": "multi_room",
       "bundles": 4,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-multi-room"
     },
     {
       "prefix": "rank_match",
       "bundles": 3,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-rank-match"
     },
     {
       "prefix": "character_archive",
       "bundles": 2,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-character-archive"
     },
     {
       "prefix": "exchange",
       "bundles": 2,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-exchange"
     },
     {
       "prefix": "mission",
       "bundles": 2,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-mission"
     },
     {
       "prefix": "music_collabo",
       "bundles": 2,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-music-collabo"
     },
     {
       "prefix": "character_sd_l",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-character-sd-l"
     },
     {
       "prefix": "comic",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-comic"
     },
     {
       "prefix": "common_icon",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-common-icon"
     },
     {
       "prefix": "font",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-font"
     },
     {
       "prefix": "honor_medal",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-honor-medal"
     },
     {
       "prefix": "livetalk",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-livetalk"
     },
     {
       "prefix": "serial_code",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-serial-code"
     },
     {
       "prefix": "stamp_balloon",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-stamp-balloon"
     },
     {
       "prefix": "stamp_mission_campaign_home_button_icons",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-stamp-mission-campaign-home-button-icons"
     },
     {
       "prefix": "unit",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-unit"
     },
     {
       "prefix": "unit_background",
@@ -497,8 +682,8 @@
     {
       "prefix": "virtual_live_booth_shop",
       "bundles": 1,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-virtual-live-booth-shop"
     }
   ]
 }
