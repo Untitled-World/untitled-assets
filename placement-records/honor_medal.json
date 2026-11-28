@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-honor-medal",
+  "kind": "honor_medal",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T08:29:11.837628+00:00",
+  "repository": "Untitled-World/untitled-honor-medal",
+  "publicationCommit": "e358f2593c6dd25429162ce428611e65f3375ab2",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "honor_medal/medal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0678b9702947c23553ab98d6d3c076eb",
+      "catalogFileSize": 6407,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "medal/icon_degree_medal1.png",
+          "url": "https://untitled-world.github.io/untitled-honor-medal/medal/icon_degree_medal1.png",
+          "sha256": "8b4b283cc4ad96c48e506b35d3ad106822ae75351403ad390ff4b8baa5547a64",
+          "size": 3904,
+          "width": 64,
+          "height": 72
+        }
+      ]
+    }
+  ]
+}

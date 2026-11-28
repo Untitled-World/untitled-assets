@@ -1,0 +1,1691 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-story",
+  "kind": "story",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T08:29:11.837628+00:00",
+  "repository": "Untitled-World/untitled-story",
+  "publicationCommit": "376667133e64bae286dda01cfbf9c9c8d71991f3",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "story/background/epilogue-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3325ce5de6a15cc4cb9bd9b02391c2f7",
+      "catalogFileSize": 213589,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/epilogue-story/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/epilogue-story/background.png",
+          "sha256": "bd028228619da541061c856f37f57b42caff3d519ffcf5fcfac6c1dc11b6b384",
+          "size": 313307,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_idol",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9918e1083f7637aebe85363b676b72bd",
+      "catalogFileSize": 817206,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_idol/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_idol/background.png",
+          "sha256": "9515c2387d278a3e4ebe14a632b68526cab56a417588e0e9dcc5994252318bf4",
+          "size": 2579721,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_idol_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a359de82c0c089a46af4120b97a7ca97",
+      "catalogFileSize": 817183,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_idol_piapro/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_idol_piapro/background.png",
+          "sha256": "9515c2387d278a3e4ebe14a632b68526cab56a417588e0e9dcc5994252318bf4",
+          "size": 2579721,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_lightsound",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dd030f1d2621f7c62bc3f22b47762b4e",
+      "catalogFileSize": 816275,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_lightsound/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_lightsound/background.png",
+          "sha256": "541c7a74eab79b852468cfc365aee0c309966739ec29a59fcf4c36d18bd0dabd",
+          "size": 2750339,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_lightsound_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fc198a008b13abead3ea896254313c75",
+      "catalogFileSize": 816277,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_lightsound_piapro/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_lightsound_piapro/background.png",
+          "sha256": "541c7a74eab79b852468cfc365aee0c309966739ec29a59fcf4c36d18bd0dabd",
+          "size": 2750339,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_schoolrefusal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e31cb0656af0f9054ef2febde6b8245a",
+      "catalogFileSize": 731279,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_schoolrefusal/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_schoolrefusal/background.png",
+          "sha256": "d848e2ce49578347ba33a0faac3ffaf612aa86066ef6df0f0f2f3f2b40af414d",
+          "size": 2211671,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_schoolrefusal_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0ae3b6ef91ec79f6ea9cd11491539473",
+      "catalogFileSize": 731287,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_schoolrefusal_piapro/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_schoolrefusal_piapro/background.png",
+          "sha256": "d848e2ce49578347ba33a0faac3ffaf612aa86066ef6df0f0f2f3f2b40af414d",
+          "size": 2211671,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_street",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a7ddf33c8cb9f1fa0cd9bf5b7723f3ff",
+      "catalogFileSize": 853830,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_street/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_street/background.png",
+          "sha256": "e99ba895869cdf5653d498b89865f6e1b4c98367484d616c7b9b375f22fd43ff",
+          "size": 3086129,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_street_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "febd57608d1b60093d0521f6ebd4285d",
+      "catalogFileSize": 853810,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_street_piapro/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_street_piapro/background.png",
+          "sha256": "e99ba895869cdf5653d498b89865f6e1b4c98367484d616c7b9b375f22fd43ff",
+          "size": 3086129,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_themepark",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f0bfdce4dc3d38004f1659befa25d44c",
+      "catalogFileSize": 840997,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_themepark/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_themepark/background.png",
+          "sha256": "67d8a3f480a1ec6f0f924ad341a64bb207fdd87b8eb2e88f74451254f967135d",
+          "size": 2792504,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/main_themepark_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d682b9ef577a6f67bf20d4579191e416",
+      "catalogFileSize": 841010,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/main_themepark_piapro/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/main_themepark_piapro/background.png",
+          "sha256": "78acee751c5e3f4882f4c733b31e8dcd9fc42a1a390289056c98c9db7e367e4a",
+          "size": 2788173,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/piapro-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a68534297367e71965e6c35c56874419",
+      "catalogFileSize": 428302,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/piapro-story-chapter/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/piapro-story-chapter/background.png",
+          "sha256": "49d9e633f7b3a824d3e84af7c4f385455da3b8e07f0d1d2dbea63933392dccf6",
+          "size": 863053,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/special-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d431e0dc722c946beddc2462b4b8517f",
+      "catalogFileSize": 213588,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/special-story/background.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/special-story/background.png",
+          "sha256": "bd028228619da541061c856f37f57b42caff3d519ffcf5fcfac6c1dc11b6b384",
+          "size": 313307,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "story/background/story-top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3f796b0c73a2e5c18335c0f239013976",
+      "catalogFileSize": 927447,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/story-top/bg_sekai_unit.png",
+          "url": "https://untitled-world.github.io/untitled-story/background/story-top/bg_sekai_unit.png",
+          "sha256": "af9147513fecbad71a5f08ba82c49d322c2e6b10456e1e12699b2961fbc9b612",
+          "size": 2133031,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "story/category_select",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bfd1a7c8868e07d0b3eaed06e7d1527b",
+      "catalogFileSize": 255837,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "category_select/btn_story_main_event.png",
+          "url": "https://untitled-world.github.io/untitled-story/category_select/btn_story_main_event.png",
+          "sha256": "c74893bef59a89d0344d546ac9edf5499e1a27db8e9bcbc6b9b449132bea1295",
+          "size": 322525,
+          "width": 1296,
+          "height": 440
+        },
+        {
+          "path": "category_select/btn_story_side.png",
+          "url": "https://untitled-world.github.io/untitled-story/category_select/btn_story_side.png",
+          "sha256": "f43f827f570664825f2714f8a66380803fea10d59b8da6eefe842c8ea0320c67",
+          "size": 243282,
+          "width": 1296,
+          "height": 296
+        },
+        {
+          "path": "category_select/btn_story_side-2.png",
+          "url": "https://untitled-world.github.io/untitled-story/category_select/btn_story_side-2.png",
+          "sha256": "6be8fa0024dbfc7cf77c2941f6b607c6f0073f37bb81c884c774fde4d2e23395",
+          "size": 243278,
+          "width": 1296,
+          "height": 296
+        },
+        {
+          "path": "category_select/btn_story_main_event-2.png",
+          "url": "https://untitled-world.github.io/untitled-story/category_select/btn_story_main_event-2.png",
+          "sha256": "f56cad6822a605a012326a35f2f0dd932e951440c308194d6ba5388392481f70",
+          "size": 322530,
+          "width": 1296,
+          "height": 440
+        }
+      ]
+    },
+    {
+      "bundleName": "story/chapter_image/chapter1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e010d815a5eebf9780b006b94d98e82c",
+      "catalogFileSize": 227197,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "chapter_image/chapter1/theme-park-story-chapter.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/chapter1/theme-park-story-chapter.png",
+          "sha256": "47f118ffc3bdc835d7c8b6a04531149ee00219c3f4d9369e360ad43000fe977b",
+          "size": 173161,
+          "width": 350,
+          "height": 250
+        },
+        {
+          "path": "chapter_image/chapter1/light-sound-story-chapter.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/chapter1/light-sound-story-chapter.png",
+          "sha256": "9a51916f82c25559cdc6da87dbb67f25f8af90666c2d5925ae11ef90ecf31288",
+          "size": 168957,
+          "width": 350,
+          "height": 250
+        },
+        {
+          "path": "chapter_image/chapter1/idol-story-chapter.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/chapter1/idol-story-chapter.png",
+          "sha256": "26ada3f87b819c2a3f96a90623feabdd895486d17174237b0b30facbdef7fc78",
+          "size": 176516,
+          "width": 350,
+          "height": 250
+        },
+        {
+          "path": "chapter_image/chapter1/school-refusal-story-chapter.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/chapter1/school-refusal-story-chapter.png",
+          "sha256": "792f66339550f3df3c0bdd1197a2cb74e1c5520841b1e18b74a2ad3a3f436bc6",
+          "size": 153349,
+          "width": 350,
+          "height": 250
+        },
+        {
+          "path": "chapter_image/chapter1/street-story-chapter.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/chapter1/street-story-chapter.png",
+          "sha256": "93f9ca15fc53f6c02c71f89d84503dbfe687cf6b2953f557cc687aee429f5377",
+          "size": 167928,
+          "width": 350,
+          "height": 250
+        },
+        {
+          "path": "chapter_image/chapter1/piapro-story-chapter.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/chapter1/piapro-story-chapter.png",
+          "sha256": "290ad383e83bb60ab772376961e6afb5c095d741b8cf5fad0d310087dabcdeda",
+          "size": 161590,
+          "width": 350,
+          "height": 250
+        }
+      ]
+    },
+    {
+      "bundleName": "story/chapter_image/epilogue-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fbb4b8f177069470dc641a4426f837e8",
+      "catalogFileSize": 129162,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "chapter_image/epilogue-story/epilogue-story.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/epilogue-story/epilogue-story.png",
+          "sha256": "35a9d455f30590b3b99137d2fcb343a945f50f4f33b27cfd1428fa5210b71e76",
+          "size": 364491,
+          "width": 530,
+          "height": 852
+        }
+      ]
+    },
+    {
+      "bundleName": "story/chapter_image/special-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "83043a89c92ff7a74d1d620706efee54",
+      "catalogFileSize": 111727,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "chapter_image/special-story/special-story.png",
+          "url": "https://untitled-world.github.io/untitled-story/chapter_image/special-story/special-story.png",
+          "sha256": "9ceee7683853685e92caacba34ae32f8c4aa69f72690076d873b75fa8c7a57a9",
+          "size": 350105,
+          "width": 530,
+          "height": 850
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/epilogue-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "27c29c52c0c9ecab2b4c60d80ce7bc8f",
+      "catalogFileSize": 19176,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/epilogue-story/story_sp_ts_01_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/epilogue-story/story_sp_ts_01_01.png",
+          "sha256": "5ef8921fd2878fa6d275fd3b601fa7b82bcaca92338093310b81b64950aaac2f",
+          "size": 65299,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/idol-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "65749069b938759a6f52bfb978116e5b",
+      "catalogFileSize": 372567,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_02.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_02.png",
+          "sha256": "32f376eece4b26739c01cb2ac385bc22deebd2e4e1850115a9a5142c16359e3c",
+          "size": 69252,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_19.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_19.png",
+          "sha256": "c8326cf497e7b319b635657e59a67c7c79c8ffbaf2765272a6c6c2120fa3a91b",
+          "size": 75676,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_03.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_03.png",
+          "sha256": "f5a32b7ca6d95081ec00d3102e90f9c653fa0f6283769cafc2165abe566b6672",
+          "size": 64752,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_20.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_20.png",
+          "sha256": "ed023a88b3e5cce2920555b175d2f8f85ddae2f3e6a2f0b4e849c682b06a6352",
+          "size": 64780,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_08.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_08.png",
+          "sha256": "a19b88b780a8b09e2e65d359fd02e2f4b949ca3ef4a43ef1710d927512e783fe",
+          "size": 68119,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_07.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_07.png",
+          "sha256": "4da7e774176a92de52e9221564c74d8d86c1c6e43b41c58b85f4eb6f4b22362e",
+          "size": 87930,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_00.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_00.png",
+          "sha256": "8a7299a2681bf2f890606ab4f6517191c64a5139cfb19774aba5ad2cd7361f47",
+          "size": 78261,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_04.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_04.png",
+          "sha256": "1dde951b3b3b9131031018658d2bc294e73d54aa9b8bc932c1a521fcd66c7a28",
+          "size": 65840,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_05.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_05.png",
+          "sha256": "5744291c77201f7d042d26a4db8d93a5637d8d518936c7cb515a454d12bb87e7",
+          "size": 67774,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_16.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_16.png",
+          "sha256": "fc43e725e45a6282c80b64c124cb6229c446aa8127d4c554837b1ec474ddcdef",
+          "size": 80260,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_09.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_09.png",
+          "sha256": "a2077371b23d0d170978e5b4b401a40a03f18319b74975d339ffc35119a67ef1",
+          "size": 82760,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_12.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_12.png",
+          "sha256": "0149fdd38b2596d93e2a3332b6db0184f9ea8483d42471892cd628bd236b580d",
+          "size": 76625,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_11.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_11.png",
+          "sha256": "b519a3aa0690549e2551429dd58d02cf5f680bf2ac29f7301dbda64dc5bb7144",
+          "size": 70546,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_17.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_17.png",
+          "sha256": "3d588f50acbc338bb38f32a616e551f19bb83cc0aa7b4033154c41d324033344",
+          "size": 62301,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_06.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_06.png",
+          "sha256": "5fffab09a2c51abe66b1992f58c7522841edea29111dff674a85a9ba25f5f2cd",
+          "size": 78310,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_10.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_10.png",
+          "sha256": "9303d7a26245fe2e60a50c982114e47455d7378bc86730af4299e1dda364345d",
+          "size": 88179,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_13.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_13.png",
+          "sha256": "9e8bbb056e30e21d0a4f9929a67af6947e36575013f7ab7a3b5b094f0110f74e",
+          "size": 56292,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_15.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_15.png",
+          "sha256": "7b6966f027f9de3837079c20851f177e193509d48b29fb16686cd96474931961",
+          "size": 71418,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_01.png",
+          "sha256": "8b6609b4cbbb30274642d7124ade228aa27d45a08240c3ce29f85ea23b2236f2",
+          "size": 55839,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_14.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_14.png",
+          "sha256": "616793e56c0ad70d310057612889c28b085e27b2efaa1ce2510adb5fe20004a2",
+          "size": 67874,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/idol-story-chapter/story_ts_01_18.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/idol-story-chapter/story_ts_01_18.png",
+          "sha256": "8da35856aa8bacc2352031fd5ce55e332ee61755cb47421477d978cb985cc803",
+          "size": 75127,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/light-sound-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2c1969cf50fa28e528461a66941cc312",
+      "catalogFileSize": 360710,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_16.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_16.png",
+          "sha256": "db75e2ea54baa76aa171f10f2ede4f1536871eb745c7cf35a9459866e712a038",
+          "size": 85104,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_07.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_07.png",
+          "sha256": "67e40046db76b48bdd4223cee2920c16d92c6c590d55160237aa92bbaa0a43f3",
+          "size": 70148,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_10.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_10.png",
+          "sha256": "2a32d128ee2755d68b69aada62ba3d10d44d5579ce989f14ff98316e740d024d",
+          "size": 74782,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_14.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_14.png",
+          "sha256": "93c1dbb1f06846bd8cfbe1465e2810e1e1611c5d5a4f66434af3bf46bf46010a",
+          "size": 75697,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_05.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_05.png",
+          "sha256": "728d96c36c94f531cebe47b4481b39d4d41eaa85efe4ee71119d969884e30862",
+          "size": 74961,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_18.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_18.png",
+          "sha256": "0086ae782ec8902a14030ed673892e7eab2d3aa52bc115b1cfcb5d48fd8bc1bc",
+          "size": 70529,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_06.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_06.png",
+          "sha256": "fa7325d95a8b1c7bd09318456fa9e12021fd42926c5bb9ec4ef80880def2a2a6",
+          "size": 71545,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_20.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_20.png",
+          "sha256": "e206932ac76d067d3caeeb24caa3ff3d1d84d0075ef7dd7f9a696d6ac521f50e",
+          "size": 75474,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_13.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_13.png",
+          "sha256": "0422cfce671fd10b32258f031b977d48f5a698c23ef487bd0acb303b0f247bc7",
+          "size": 90083,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_09.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_09.png",
+          "sha256": "c11a4d25afb9db1a4ad2e61b39662b43434991754e55cce838311c62c2620709",
+          "size": 74215,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_15.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_15.png",
+          "sha256": "9af0dff265e79ab4e9ce2de1f591b5f364eb8a2e46c2318665069082d95446b5",
+          "size": 69340,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_01.png",
+          "sha256": "5a17f81824f57483e8d5a0ceb96ea7266906d0f3a15efae2338204030c58525f",
+          "size": 70795,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_02.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_02.png",
+          "sha256": "d61ce0beefae030cdc661f7273ea5c2718c20aa4ece465105f815355ca1bd247",
+          "size": 70972,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_04.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_04.png",
+          "sha256": "cf36d6bbd1dc743acff73d658cd6db92e838fb9ec047ac70694c265a637ecf1a",
+          "size": 74965,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_17.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_17.png",
+          "sha256": "f7f0da161f7d809a500704da79e32fe32a759748e25e0c33f5c946414fba4b8e",
+          "size": 73154,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_03.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_03.png",
+          "sha256": "6529533027dfba384a749c9617b44ebd4245d671a8ff1ec6305db43398b1359a",
+          "size": 74794,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_08.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_08.png",
+          "sha256": "0c65409ee443766a679b7513c50317907ad579c92e5bd7f73827253fe8bc46bf",
+          "size": 68478,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_11.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_11.png",
+          "sha256": "085407a94d607cde6fa235fb566ec4b450e11e98bf9f00b916e3305c5fd8de20",
+          "size": 68657,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_00.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_00.png",
+          "sha256": "d61f8ee78a5c1159dcec9b7f56bece5c58f8139df9452e7cc8b4e34d486db5db",
+          "size": 73393,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_19.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_19.png",
+          "sha256": "0ff4168ef1f9328bae6e3a04f9f87016ec84e71fcb34b8c92bf49856334a7d6c",
+          "size": 72602,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/light-sound-story-chapter/story_ts_02_12.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/light-sound-story-chapter/story_ts_02_12.png",
+          "sha256": "3adcf4cf61708aff87ae5bf3726564f376a970e8c88e451a7179300eb5100da8",
+          "size": 69261,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/piapro-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "79dbd5d8e5092e8c086bf774add52d3e",
+      "catalogFileSize": 357037,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_17.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_17.png",
+          "sha256": "d9688093c3caee26bd6ff0a2e880b6767e9ebdf6a377be6609bdd31fc80bb529",
+          "size": 68133,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_11.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_11.png",
+          "sha256": "54f8d6b0e8db25944dd49ed31d946d5d13ad73d37908bec3e6b71754f329c6c4",
+          "size": 66815,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_04.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_04.png",
+          "sha256": "d7f9f678c83c7f903548b902364ce2b02eacd602f1151cdabc0437258da2eba6",
+          "size": 75313,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_08.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_08.png",
+          "sha256": "fa60a880a370affab34bd1916e0a8b9d918ad036ad83398e8b1cf5335fe776d6",
+          "size": 81498,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_18.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_18.png",
+          "sha256": "72bf85ec3907e22050652be75d9be41a67db880116ab027659bf867c6d076905",
+          "size": 69043,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_10.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_10.png",
+          "sha256": "0815a0b81a04781c298bcdbc54fb19018b446691ed1a76c1775ea3bc445e2530",
+          "size": 76283,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_19.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_19.png",
+          "sha256": "4532bf4be407037f418b92b94ef77e827c80cbd74e16f71be1371aed6cd83472",
+          "size": 67703,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_14.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_14.png",
+          "sha256": "01bab17e8f6c6f33158dcd271a2038a964fff02d3aaf246249277431ca5a933d",
+          "size": 75838,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_07.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_07.png",
+          "sha256": "d9a22862722e692f54ba50f362207186579fe62fd89d78f6bb5ffbd38970bebc",
+          "size": 81641,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_16.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_16.png",
+          "sha256": "cd5bca0d83067c8c0c47cd7a4872bd0a31cd4486c8ec60bb8c390d143aa7ec2d",
+          "size": 80437,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_09.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_09.png",
+          "sha256": "45e66abd406dff1ea5184ecc0a79e7489013218ef75b5905059e14f7fdb5d968",
+          "size": 75301,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_13.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_13.png",
+          "sha256": "ad7ca780f3ad220e51c1c0fb0663a34f8448cf2401c693048ae100d1f9c4cdd5",
+          "size": 82108,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_02.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_02.png",
+          "sha256": "00a9bd670de126f4adf19551131d866d9161a4d699c4dd2dfdffd571d08657f2",
+          "size": 73834,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_01.png",
+          "sha256": "214ac68488d1ce55199dfd80eb72a0608d44f46a7ed1b5246c54524a7739ab5a",
+          "size": 74278,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_06.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_06.png",
+          "sha256": "266f1949b364f8ec156d40f361db1f27cf9c3672f96876323b53dc36b028f535",
+          "size": 83614,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_03.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_03.png",
+          "sha256": "fc507d346fcff66008e8d3e81d29cfeacb16b8d3c38a984f62e90b71eab13c15",
+          "size": 79608,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_20.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_20.png",
+          "sha256": "df348e754c2baa0de8b03e0bf310a89a3135a7666e3413da86d38a5bbabf348f",
+          "size": 68259,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_05.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_05.png",
+          "sha256": "3608192bfbca189b36fa33bf012bfb17bf2ddacab27848e7d9a60342c94f5c37",
+          "size": 82615,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_12.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_12.png",
+          "sha256": "b29bef9edb8fa20319b0f3ab5f48aa22291136ded2d28095fca6f633d4a7cdeb",
+          "size": 76057,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/piapro-story-chapter/story_ts_06_15.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/piapro-story-chapter/story_ts_06_15.png",
+          "sha256": "95397663581b9483cf8a35f66fc996743d9d3a9115de844c7341c152acc8cf4c",
+          "size": 80983,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/school-refusal-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a3207a33dd230d58e9d83a84bfe83a59",
+      "catalogFileSize": 368553,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_20.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_20.png",
+          "sha256": "2da6cf2bb86081b8b60785a92d7dc719fc08c9627989af7aa5ff3e7f2e2cecfa",
+          "size": 66578,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_04.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_04.png",
+          "sha256": "8480212c17277f1322183fb237f2dd14b96b4d5b26a6fbf5e4c3a6b7b35c0346",
+          "size": 68736,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_01.png",
+          "sha256": "73c5a1a2b647f7da013152ec21747d1a6a3b4893fcd4c4af91aac1cd06a1f853",
+          "size": 62711,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_12.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_12.png",
+          "sha256": "a233fd4e02c027fc709d5da4161a7e2495ded9cbc700d1752238818a867dcbdd",
+          "size": 66046,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_15.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_15.png",
+          "sha256": "fbd6538d6e90a28ea5dbea1292bf7f4cccd4fb860ab30a612f2b53fd1ebf73d0",
+          "size": 66275,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_07.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_07.png",
+          "sha256": "2834f465a63aa146598cf31c77c30ecfbc6ed593cbf0df8359b51a42e9b5c0e9",
+          "size": 61022,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_19.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_19.png",
+          "sha256": "85f99ec8620452324d1ddcb7244dd34bb7cf2ba1dc0e3cc4b0f73b20879149d2",
+          "size": 59182,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_08.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_08.png",
+          "sha256": "b7b1d2ddcc06ef231dfcbb62093b67d15a308465e5ff760b674b95d02495eab3",
+          "size": 66093,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_05.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_05.png",
+          "sha256": "7ccf7d981ebb02ebf5ee11194baa04b2019d3e33c27dbe5d1cfe2344421b3a10",
+          "size": 55124,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_16.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_16.png",
+          "sha256": "dc5ad82de6c9051f99e9e032393637ab2bc020c65bacf039fbe0b5f862bbcde2",
+          "size": 65936,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_06.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_06.png",
+          "sha256": "ec01261614312f96b215e390f4a2c7c15b975750aea007820886cb2cec0f6db2",
+          "size": 65397,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_17.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_17.png",
+          "sha256": "0d9f1c06b807bcb684e6dddb8d3d8261264c26136a06a019984f21d7da7c6327",
+          "size": 60021,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_18.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_18.png",
+          "sha256": "d34f2b7701061114b8ab80b2b48873092cad5634d838715d04a2064c73c82832",
+          "size": 59503,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_03.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_03.png",
+          "sha256": "ec0293e7b63cfeab79ded0704470e37c1990c92e4dd50dc123e51af608b16e3e",
+          "size": 64943,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_11.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_11.png",
+          "sha256": "35c863ed995275c38dd81d115f9b525880d8cf21ec32525621e9ba3eec606a26",
+          "size": 60372,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_00.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_00.png",
+          "sha256": "ed1bddd90ab515ea42807df64c3aca6d62531bf14ebb2dbf082ab5aa0a847984",
+          "size": 64996,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_02.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_02.png",
+          "sha256": "04d869caec029e3dcad0ec5b76ae243b4e214483c71684222ed9a13f2d9a2e7c",
+          "size": 64419,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_14.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_14.png",
+          "sha256": "42dbd7291c851d468066b1ac4e00d81c406b337550082092c5bd9e7b6ba7a9af",
+          "size": 64712,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_09.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_09.png",
+          "sha256": "7c64bc523a406c0cafa13ff1de24bdbeb3b67cf7507e7b4933fb225a79c22acd",
+          "size": 58917,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_10.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_10.png",
+          "sha256": "159aa0f8a50e61cd5c7c1733302fb20120a6990f307c23527745e7d190e1966d",
+          "size": 65373,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/school-refusal-story-chapter/story_ts_05_13.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/school-refusal-story-chapter/story_ts_05_13.png",
+          "sha256": "eccd3454d9c01a6378f718ea82aec5fe62cf588e05c5d198238db1c34dcf1ad0",
+          "size": 49996,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/special-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "528fcf3b9995a7a9679b39fa94ecb23c",
+      "catalogFileSize": 19178,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/special-story/story_sp_ts_01_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/special-story/story_sp_ts_01_01.png",
+          "sha256": "e6cf26b638693b6a3fe1bfaa498c6342d68e6e1664be94f29ee3aeac3d96ae92",
+          "size": 65309,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/street-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a812e225db636e8b490a11ad7acb4ec0",
+      "catalogFileSize": 374944,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_19.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_19.png",
+          "sha256": "56b1076ae54408732ed8789e8e9dfa78bbc7fd28f8ddf71bd3bbdf6b295c93f0",
+          "size": 75054,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_03.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_03.png",
+          "sha256": "b7d77bca0bd74c792fa7016eb3bbd165aa6b885b0f86d7ec0c6403627b6accc0",
+          "size": 77939,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_08.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_08.png",
+          "sha256": "9bfb34829cd621199edc16a5154fc7700a2fc00424091c9678bf54e5a6af504b",
+          "size": 70575,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_11.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_11.png",
+          "sha256": "f45adb05f58aea4cba153b74ad03868806417c1328d299b705f84b111e44f81b",
+          "size": 77730,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_10.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_10.png",
+          "sha256": "ba201038c86e37e91dc5dd4bda0a40337b9092e3e6e4cf8d0b51f353b5761cc6",
+          "size": 73332,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_00.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_00.png",
+          "sha256": "57ef5703192edf082702db00ff7d6b6dc4a40a5517e5253d4283aebb810b68c6",
+          "size": 75177,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_14.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_14.png",
+          "sha256": "ee3ad5c82093d6f5d868c4ef6257fece9ceb2ea4c1b47b4cd40a03dfed1c0e7a",
+          "size": 75438,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_06.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_06.png",
+          "sha256": "c0fbc871cd4cc59f783b6c80329a98675381ace470385d38474d7faa6963021e",
+          "size": 78480,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_02.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_02.png",
+          "sha256": "048e404a4896655b4737a465643a8ab96e09e2b7b2a34de7169540433ae8fd64",
+          "size": 79195,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_12.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_12.png",
+          "sha256": "87456b63e368045c1ce650d7a6078994a57ba2a16b6bf9b309c3ea9a09e35e4e",
+          "size": 74299,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_13.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_13.png",
+          "sha256": "e8227d008fb324b0d1dd78e53eb0e5f77311602513cf0b9032a4e2b0f2a88c4e",
+          "size": 56317,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_01.png",
+          "sha256": "5f993668661bc552270ee181dc596df5616cd3eeeb0cd459714295ab6a99ecb2",
+          "size": 72356,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_16.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_16.png",
+          "sha256": "e5e6915a20ea5a10d9c3c4a0c20173525bfd60c048f0f1c2c12bfcda0c7158ba",
+          "size": 75172,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_20.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_20.png",
+          "sha256": "ccbb4fd37aab01a0193bd808cfe513997dca4d36acc31edd19abc2391394b823",
+          "size": 73139,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_17.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_17.png",
+          "sha256": "c4ecd9aa221732af1c4841b59baee9f2e311060cbaa90cc71ef0c30556be471a",
+          "size": 69695,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_09.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_09.png",
+          "sha256": "a2f253cbae72a1ab2c3f869017c91e72366b3c6bb8df1b6e6fa2c6a330432a2d",
+          "size": 78053,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_04.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_04.png",
+          "sha256": "c898be98cf3cd4b6af0d86aff07ec705a48b0441d72773d6b5b4f2c2329cb0c2",
+          "size": 75121,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_15.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_15.png",
+          "sha256": "160851d897c39c6ae009db25687d8296c2c338a88cbedbeeb2fdea7b310faa13",
+          "size": 63599,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_05.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_05.png",
+          "sha256": "fcc2b806091c049a8b5da07aca7c648c698a457e8a573eeead70861a1b3dc844",
+          "size": 72396,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_07.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_07.png",
+          "sha256": "d44f7d92c6d7b2a7f89083a1bb3b498e57f68f422ff28b7fbabe6c14996d32c5",
+          "size": 77929,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/street-story-chapter/story_ts_03_18.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/street-story-chapter/story_ts_03_18.png",
+          "sha256": "14000f37032e993add38bcb8cec4af8c3dacb488234e87a33e4cfca5188e749c",
+          "size": 69358,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/episode_image/theme-park-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "20ee4d2c18521346b9ab84e52610d577",
+      "catalogFileSize": 372899,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_06.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_06.png",
+          "sha256": "7cc04ab0a7d1777d9a2f5b5625129aa9133ae9fb27738c9cbf59c576ed1720c7",
+          "size": 61644,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_14.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_14.png",
+          "sha256": "6b0af22c159f0231607dab2fdd3f7b24e834f795239fbc2079e290c4ec2e1524",
+          "size": 83895,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_17.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_17.png",
+          "sha256": "22a3137748e48afc4c74a1c2092ecbdd9d064b6924d5e961b813c85a92b88ad8",
+          "size": 74344,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_04.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_04.png",
+          "sha256": "03876617fa30290caaafa22312f7ad9f55d9bfbdce8f0b19e50237fb979609db",
+          "size": 80702,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_16.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_16.png",
+          "sha256": "947c8614f0fffd07db41638512dd44805dbc8963da7352517229c446bf9aec1b",
+          "size": 84817,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_20.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_20.png",
+          "sha256": "79fd6fe9ea79e2a57575f8965b42971aa690d7d51447faa7a997006e935437ae",
+          "size": 75784,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_11.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_11.png",
+          "sha256": "d06e939a02b8d45183af9c4a4f892ee31a78d98a28e8b907820948d07e4e2122",
+          "size": 71372,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_18.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_18.png",
+          "sha256": "8b167e2892660da3227ff4fd10e6591f43a4fb2e4816e4c9b445f18cccc86182",
+          "size": 80245,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_01.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_01.png",
+          "sha256": "fec7c988265172b03dc37bf6f3ac17bf8366760bf617402fcf5dba5be2875ef0",
+          "size": 75867,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_07.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_07.png",
+          "sha256": "6b27ae5d12711cf4076d3871480f29aceb3d3426a6fb691f03cf59ad4fdf51c2",
+          "size": 74699,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_12.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_12.png",
+          "sha256": "5b072e8a55773451e3c297786720b5387523ef6ec4e0f737000f536aa5c56fd6",
+          "size": 67615,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_09.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_09.png",
+          "sha256": "da2c239c2dd028c1105791412b2034068f25f90dfaaf05f39033c79dec3aa435",
+          "size": 78993,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_08.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_08.png",
+          "sha256": "f6b8d598ec28a5ffdd00b0590d12d51305cc23fb4bb6ae7629b61528b8ac267b",
+          "size": 78488,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_15.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_15.png",
+          "sha256": "be1b56aa2ee37aff454c969c9f8169abeb1c2fd1b9bc08efbf75db6fc17ad80f",
+          "size": 63601,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_05.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_05.png",
+          "sha256": "6f46a47fc3b377c5cdc6282d86260b7c7a97136c3572134e50d0fd97d230f030",
+          "size": 81785,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_02.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_02.png",
+          "sha256": "55165f81caeb0a12b57a76686782189f5bbf193e31a88e0bd9085b28a56defa1",
+          "size": 75136,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_10.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_10.png",
+          "sha256": "a459fa18d59889812dd9f44861f6fc748470daa01b4290359a07f73d0c75adac",
+          "size": 82745,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_00.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_00.png",
+          "sha256": "18540b1d71628dcc1f270476e4473f3f9163dc07179e445d6514492228682cad",
+          "size": 81896,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_19.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_19.png",
+          "sha256": "e1995b39c75b6c78ac6fc3b6fa1c1e92978f29340b40139416305290f9a4dc03",
+          "size": 82008,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_03.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_03.png",
+          "sha256": "d5df7227ad58037bee3a9f591a81c46403a0cadd9fe5a756164f43ae164aa481",
+          "size": 81075,
+          "width": 280,
+          "height": 144
+        },
+        {
+          "path": "episode_image/theme-park-story-chapter/story_ts_04_13.png",
+          "url": "https://untitled-world.github.io/untitled-story/episode_image/theme-park-story-chapter/story_ts_04_13.png",
+          "sha256": "f091dae5d0ff5e350f2ea768b46bee459faa7ed0bb1502176c9104cc4965e526",
+          "size": 80421,
+          "width": 280,
+          "height": 144
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/epilogue-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ca5feebbf5f7c9f72133cff1c93b3234",
+      "catalogFileSize": 381840,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/epilogue-story/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/epilogue-story/story_title_image.png",
+          "sha256": "ad07494861e60e05a9bf1bad137e78e6ba28877486e0b206560559aedeeb768e",
+          "size": 1340137,
+          "width": 1062,
+          "height": 1226
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_idol",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "727afe5ef60cfcd097be4f97d0618746",
+      "catalogFileSize": 239329,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_idol/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_idol/story_title_image.png",
+          "sha256": "68c6ae9a383360b00199fe2adab58c51985424e91fefc16d5f89772ede464f5b",
+          "size": 986298,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_idol_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6b4fc131fecda381cb8eeac701dae227",
+      "catalogFileSize": 148372,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_idol_piapro/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_idol_piapro/story_title_image.png",
+          "sha256": "18f94b56e74e17e6f24625eb04b41bf282ef9c3f96c6d5a462b46168ae9033bb",
+          "size": 556079,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_lightsound",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "15ef75fe487f1064b8e00fb5718a7021",
+      "catalogFileSize": 253618,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_lightsound/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_lightsound/story_title_image.png",
+          "sha256": "89a4067da03c59497bcedb53f7c575378d9984776db7870dddc4d558ebc80ef3",
+          "size": 967347,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_lightsound_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a881f3c527d16d8447e1d1060af1132d",
+      "catalogFileSize": 143648,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_lightsound_piapro/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_lightsound_piapro/story_title_image.png",
+          "sha256": "376661581a7d0d7a50414e6486e7ab3dc1e94d28afd68425f34d3b73146f8e92",
+          "size": 522527,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_schoolrefusal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e739b2900f29fb0cf24fbc5091f26702",
+      "catalogFileSize": 259534,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_schoolrefusal/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_schoolrefusal/story_title_image.png",
+          "sha256": "eed612c7ddb913dbee5874ba7f96a6d0e8c50a367e9e54afd338e8dfb813f9c5",
+          "size": 934164,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_schoolrefusal_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5a6c2fb97ef1ace043515be68947c21c",
+      "catalogFileSize": 102308,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_schoolrefusal_piapro/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_schoolrefusal_piapro/story_title_image.png",
+          "sha256": "ba80570f60746df63759920f399eec836ef200f8d97b612e1590105bc72fe086",
+          "size": 377835,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_street",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8983cdda07c2eb2f7b6b25f00db4ab68",
+      "catalogFileSize": 244241,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_street/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_street/story_title_image.png",
+          "sha256": "585de8493b5a08ac315b424e9bf848652996c0f83e23a537028dec381bfa2260",
+          "size": 948209,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_street_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a52179a4f9f4120d95c91332715bc3fb",
+      "catalogFileSize": 168993,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_street_piapro/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_street_piapro/story_title_image.png",
+          "sha256": "b621ef4383605c7f305245a7cb8f86d56a6c9fe1fd4f0b4988622b2c14a93fa0",
+          "size": 605103,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_themepark",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "61ff149c954ab114ccc56c611f4658b9",
+      "catalogFileSize": 293631,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_themepark/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_themepark/story_title_image.png",
+          "sha256": "eef21643fa5ddb9268902fe370e82d4cdd2b50f95b5056b2fc4f8bab5f257f00",
+          "size": 1146499,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/main_themepark_piapro",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "98eef6914cb6c4a3c54b18ffef892c8b",
+      "catalogFileSize": 160138,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/main_themepark_piapro/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/main_themepark_piapro/story_title_image.png",
+          "sha256": "59232d5a0c98c437e0c40468c90cae0c2df129180c0171a84e732c63fd9edb48",
+          "size": 575818,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/piapro-story-chapter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9c1961968aa0b09b767af8fd364d6e9e",
+      "catalogFileSize": 269705,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/piapro-story-chapter/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/piapro-story-chapter/story_title_image.png",
+          "sha256": "9560bfd3e5eb33ecd1c5e237e9aaba6e27401245e00a2132dd0d7d6f00aa9db2",
+          "size": 1029033,
+          "width": 2048,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "bundleName": "story/title_image/special-story",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "30f8cef30da31ed832abb9fe88e6e9a6",
+      "catalogFileSize": 381844,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_image/special-story/story_title_image.png",
+          "url": "https://untitled-world.github.io/untitled-story/title_image/special-story/story_title_image.png",
+          "sha256": "ad07494861e60e05a9bf1bad137e78e6ba28877486e0b206560559aedeeb768e",
+          "size": 1340137,
+          "width": 1062,
+          "height": 1226
+        }
+      ]
+    }
+  ]
+}

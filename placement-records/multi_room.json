@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-multi-room",
+  "kind": "multi_room",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T08:29:11.837628+00:00",
+  "repository": "Untitled-World/untitled-multi-room",
+  "publicationCommit": "41e8a9c9f11add174568c9c392f9f17ec1130b9e",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "multi_room/room1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "597b294409fe7ebac19e838a0c8681e2",
+      "catalogFileSize": 19984,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "room1/panel.png",
+          "url": "https://untitled-world.github.io/untitled-multi-room/room1/panel.png",
+          "sha256": "cda4ca36d9dab5b1401e4adb25d6bb261d49e469ac02f083becf097e703793a3",
+          "size": 37258,
+          "width": 776,
+          "height": 296
+        }
+      ]
+    },
+    {
+      "bundleName": "multi_room/room2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7594a0dc78e5c0bf4a00fb4efee36b98",
+      "catalogFileSize": 19340,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "room2/panel.png",
+          "url": "https://untitled-world.github.io/untitled-multi-room/room2/panel.png",
+          "sha256": "f664d8d0ed1d5596676a1d4515c17a083512b1a9b6238dc8b17f3ca7ac9fe891",
+          "size": 39728,
+          "width": 776,
+          "height": 296
+        }
+      ]
+    },
+    {
+      "bundleName": "multi_room/room3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ff957a78a864f5883f3ea675ff924968",
+      "catalogFileSize": 19984,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "room3/panel.png",
+          "url": "https://untitled-world.github.io/untitled-multi-room/room3/panel.png",
+          "sha256": "cda4ca36d9dab5b1401e4adb25d6bb261d49e469ac02f083becf097e703793a3",
+          "size": 37258,
+          "width": 776,
+          "height": 296
+        }
+      ]
+    },
+    {
+      "bundleName": "multi_room/room4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ee24df62e3c1e84dab249d320698f66b",
+      "catalogFileSize": 19339,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "room4/panel.png",
+          "url": "https://untitled-world.github.io/untitled-multi-room/room4/panel.png",
+          "sha256": "f664d8d0ed1d5596676a1d4515c17a083512b1a9b6238dc8b17f3ca7ac9fe891",
+          "size": 39728,
+          "width": 776,
+          "height": 296
+        }
+      ]
+    }
+  ]
+}

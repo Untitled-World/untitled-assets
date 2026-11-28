@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-mission",
+  "kind": "mission",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T08:29:11.837628+00:00",
+  "repository": "Untitled-World/untitled-mission",
+  "publicationCommit": "bb93030720251286499affd611ed90bd1a8d33b3",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "mission/beginner_mission/complete_icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c6cee19695c793a81cd54d17726288b8",
+      "catalogFileSize": 101236,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "beginner_mission/complete_icon/icon_complete_startDash_done.png",
+          "url": "https://untitled-world.github.io/untitled-mission/beginner_mission/complete_icon/icon_complete_startDash_done.png",
+          "sha256": "3bc39ee8ee93b39a4f46c0c84ab8915a172c0abc8ccb57a0700ebe0c18582dc5",
+          "size": 25058,
+          "width": 424,
+          "height": 200
+        },
+        {
+          "path": "beginner_mission/complete_icon/icon_complete_startDash_default.png",
+          "url": "https://untitled-world.github.io/untitled-mission/beginner_mission/complete_icon/icon_complete_startDash_default.png",
+          "sha256": "3bc39ee8ee93b39a4f46c0c84ab8915a172c0abc8ccb57a0700ebe0c18582dc5",
+          "size": 25058,
+          "width": 424,
+          "height": 200
+        }
+      ]
+    },
+    {
+      "bundleName": "mission/event_mission/complete_icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3abea0e93662680842b99323eaebee09",
+      "catalogFileSize": 50320,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event_mission/complete_icon/icon_complete_item_done.png",
+          "url": "https://untitled-world.github.io/untitled-mission/event_mission/complete_icon/icon_complete_item_done.png",
+          "sha256": "84d80ba6d8884c741756aef9e78e1b5f4f0e77a4a6cecbde5e73d940c2b56d43",
+          "size": 23523,
+          "width": 368,
+          "height": 180
+        },
+        {
+          "path": "event_mission/complete_icon/icon_complete_item_default_300.png",
+          "url": "https://untitled-world.github.io/untitled-mission/event_mission/complete_icon/icon_complete_item_default_300.png",
+          "sha256": "da37f6a26088ae2e212921949e8cf98d56e84c9b714950c7e8c27c0a8e9cfe8a",
+          "size": 32283,
+          "width": 368,
+          "height": 152
+        },
+        {
+          "path": "event_mission/complete_icon/icon_complete_item_done_300.png",
+          "url": "https://untitled-world.github.io/untitled-mission/event_mission/complete_icon/icon_complete_item_done_300.png",
+          "sha256": "5a202381ee8e202cc8c6c888672045c616e52897c9f49a6997de901126bf37e4",
+          "size": 32162,
+          "width": 368,
+          "height": 152
+        },
+        {
+          "path": "event_mission/complete_icon/icon_complete_item_default.png",
+          "url": "https://untitled-world.github.io/untitled-mission/event_mission/complete_icon/icon_complete_item_default.png",
+          "sha256": "c2a90440a988900c07f408d2b02739ed53d5ad60126dfb5621c5f618c46399de",
+          "size": 24118,
+          "width": 368,
+          "height": 180
+        },
+        {
+          "path": "event_mission/complete_icon/icon_complete_item_done_150.png",
+          "url": "https://untitled-world.github.io/untitled-mission/event_mission/complete_icon/icon_complete_item_done_150.png",
+          "sha256": "7cd69860c573bfbc3ca35c0fc9ec7d80b222bce7f05b39d954c35bee7950389b",
+          "size": 31559,
+          "width": 368,
+          "height": 152
+        },
+        {
+          "path": "event_mission/complete_icon/icon_complete_item_default_150.png",
+          "url": "https://untitled-world.github.io/untitled-mission/event_mission/complete_icon/icon_complete_item_default_150.png",
+          "sha256": "5d8b777741286f21505a9f9bf43940ba6c3c4e88c8863f2cfb3a20331b8e4b9a",
+          "size": 31593,
+          "width": 368,
+          "height": 152
+        }
+      ]
+    }
+  ]
+}

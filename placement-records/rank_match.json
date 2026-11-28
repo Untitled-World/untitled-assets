@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-rank-match",
+  "kind": "rank_match",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T08:29:11.837628+00:00",
+  "repository": "Untitled-World/untitled-rank-match",
+  "publicationCommit": "197bffbdc4f65bfc1c4f591d3aca789d8c91e432",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "rank_match/tier/assetbundlename",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2e3afbff0f09827d29ac84e2439e1d83",
+      "catalogFileSize": 2821,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tier/assetbundlename/assetbundleName.png",
+          "url": "https://untitled-world.github.io/untitled-rank-match/tier/assetbundlename/assetbundleName.png",
+          "sha256": "0e00cd9173fa48ebe45b426b48d160b4e820d179f885553e01e2f20220e2417e",
+          "size": 1168,
+          "width": 32,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "bundleName": "rank_match/tier/gradeassetbundlename",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9fe706550266f2c7314029f0ea74ddc5",
+      "catalogFileSize": 17889,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tier/gradeassetbundlename/gradeAssetbundleName.png",
+          "url": "https://untitled-world.github.io/untitled-rank-match/tier/gradeassetbundlename/gradeAssetbundleName.png",
+          "sha256": "0538f8b630cace3449b955bf67c2a5700578706e9dc134457068571007a3aa80",
+          "size": 28213,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "bundleName": "rank_match/tier/tierassetbundlename",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "20131b3e2e07768f32e46611417d48a6",
+      "catalogFileSize": 7491,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tier/tierassetbundlename/tierAssetbundleName.png",
+          "url": "https://untitled-world.github.io/untitled-rank-match/tier/tierassetbundlename/tierAssetbundleName.png",
+          "sha256": "23c92c9c6d9c62c08e62368fe82af3b69c0d4bbb3bb4512fdcf6c32ecdb1e8d4",
+          "size": 8483,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    }
+  ]
+}

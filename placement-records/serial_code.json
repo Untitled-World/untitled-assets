@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-serial-code",
+  "kind": "serial_code",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T08:29:11.837628+00:00",
+  "repository": "Untitled-World/untitled-serial-code",
+  "publicationCommit": "3b8e48ec345ceb4c9921e5294e643cb266bcf864",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "serial_code/stamp_rally/001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c30e14efee8f1c513164ec92cc246938",
+      "catalogFileSize": 1152453,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "stamp_rally/001/bg_stamp_rally.png",
+          "url": "https://untitled-world.github.io/untitled-serial-code/stamp_rally/001/bg_stamp_rally.png",
+          "sha256": "ce078cf690944bc399a99bc490b16750b7c5f7129f1c74af93d9871a759342d0",
+          "size": 4062970,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "stamp_rally/001/card_stamp_rally.png",
+          "url": "https://untitled-world.github.io/untitled-serial-code/stamp_rally/001/card_stamp_rally.png",
+          "sha256": "84d4f1779e2ebfb4dc71a52a0364be2c436b8f13ca3c7b3c7ca9bf9f5080d9be",
+          "size": 312547,
+          "width": 1680,
+          "height": 810
+        }
+      ]
+    }
+  ]
+}

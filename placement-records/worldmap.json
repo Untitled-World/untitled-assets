@@ -1,0 +1,1359 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-worldmap",
+  "kind": "worldmap",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T08:29:11.837628+00:00",
+  "repository": "Untitled-World/untitled-worldmap",
+  "publicationCommit": "b9b83de0970eb5b39101136b84cdfab7498b40cf",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "worldmap/background/april_fool_2022",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4799a373e8af9bafbbd2063242289942",
+      "catalogFileSize": 3268746,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/april_fool_2022/worldmap.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/worldmap.png",
+          "sha256": "efd4aad3c960ab42ebacff30a4f455ea284c9826dc72d31aa5720d423b9ac1c3",
+          "size": 2475824,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/april_fool_2022/worldMap_guide.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/worldMap_guide.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/april_fool_2022/bg_sekai.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/bg_sekai.png",
+          "sha256": "3de8d6016b45a6341f93f3a355eff8c2b254439160347729e1a0734ad060aff2",
+          "size": 581223,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "background/april_fool_2022/worldmap-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/worldmap-2.png",
+          "sha256": "efd4aad3c960ab42ebacff30a4f455ea284c9826dc72d31aa5720d423b9ac1c3",
+          "size": 2475824,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/april_fool_2022/bg_sekai-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/bg_sekai-2.png",
+          "sha256": "3de8d6016b45a6341f93f3a355eff8c2b254439160347729e1a0734ad060aff2",
+          "size": 581223,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "background/april_fool_2022/worldmap-3.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/worldmap-3.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/april_fool_2022/worldMap_guide-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/worldMap_guide-2.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/april_fool_2022/worldmap-4.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/april_fool_2022/worldmap-4.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/background/normal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b1aacbe5e4432e107ce07aa69b3ccbc1",
+      "catalogFileSize": 2310018,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "background/normal/worldmap.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/normal/worldmap.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/normal/worldMap_guide.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/normal/worldMap_guide.png",
+          "sha256": "b5cf183d1e2d350e4b55b79e79600e966381c147bd0bb9ed62d0b213763ddb0b",
+          "size": 2328227,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/normal/worldmap-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/normal/worldmap-2.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/normal/bg_sekai.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/normal/bg_sekai.png",
+          "sha256": "3de8d6016b45a6341f93f3a355eff8c2b254439160347729e1a0734ad060aff2",
+          "size": 581223,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "background/normal/worldMap_guide-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/normal/worldMap_guide-2.png",
+          "sha256": "b5cf183d1e2d350e4b55b79e79600e966381c147bd0bb9ed62d0b213763ddb0b",
+          "size": 2328227,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "background/normal/bg_sekai-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/background/normal/bg_sekai-2.png",
+          "sha256": "3de8d6016b45a6341f93f3a355eff8c2b254439160347729e1a0734ad060aff2",
+          "size": 581223,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/april_fool_2022",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1b0771b7c608adb229bdc268567fef9e",
+      "catalogFileSize": 2294422,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/april_fool_2022/worldMap_area06_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area06_dsb.png",
+          "sha256": "f44287ecd77ae64d76c1a7bdb7a9f9a09b7e0f37ac109862dee60fb1f20a94d0",
+          "size": 173001,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS05_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS05_eff.png",
+          "sha256": "6fd1445a1f6bb4017389b93e990b7e474e413db8c39d4729fd37ff4a3dc97ccf",
+          "size": 88351,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area02_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area02_dsb.png",
+          "sha256": "3b029217839a0a5a9e1ffe380037fe698cc9396008bc286bfb692f317bcdfe2e",
+          "size": 74900,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area01.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area01.png",
+          "sha256": "d6e1a2e8c48e98fa43bfeffeb8cf5677581d11e218ba76870da10a8c9b7429cb",
+          "size": 85326,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/april_fool_2022/icon_lock_wh.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/icon_lock_wh.png",
+          "sha256": "d82d743778d2b130cd01a2d1b5cab8a91ca1f15714802bc581f718d6d52b8c90",
+          "size": 1496,
+          "width": 80,
+          "height": 92
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS07_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS07_eff.png",
+          "sha256": "3fa96f4768aec3324570d1575740b3a9cf77aa6b336a7eadb97cb827ea7cb36e",
+          "size": 101847,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area04_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area04_dsb.png",
+          "sha256": "1ecca129087776c361645cf314951234335f4d1b775124dc2ff4b7633df90ea7",
+          "size": 37982,
+          "width": 241,
+          "height": 272
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area04.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area04.png",
+          "sha256": "a2dd3f51e89d0730294187c3689f4583626fbe223c052ef049a53f5c83b49b1b",
+          "size": 42139,
+          "width": 248,
+          "height": 272
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_chatRoom.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_chatRoom.png",
+          "sha256": "6506d3466e4ca5b06fb5aa15090e56ec70da0e229c2bfa5b594b7a13851f1097",
+          "size": 27008,
+          "width": 191,
+          "height": 176
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS10_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS10_eff.png",
+          "sha256": "d035701412cb1de846c92184520ae735c8c829ffa61ccafd29d1f91c56d352df",
+          "size": 90949,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area03_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area03_dsb.png",
+          "sha256": "5ef0619ca50650446d1c492fdaf96ec7e3a8476ab027d0761d732c0df4d5b62c",
+          "size": 147394,
+          "width": 512,
+          "height": 382
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area07.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area07.png",
+          "sha256": "9d2b819a6e65a08005c2d54656887947a0e9b7f7c7cc54ecc6466c444310fedd",
+          "size": 401307,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area02_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area02_dsb-2.png",
+          "sha256": "7f40f7cc69120fff310a933c45faf39387ec6c424a51b6d186a3d9f0db07e1e6",
+          "size": 69723,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area02.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area02.png",
+          "sha256": "8dd34fc117fa38dc513d9d5049ee0c9c44df09ccd7402d08d7f7d067b29aaed4",
+          "size": 80420,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/april_fool_2022/text_playlist.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/text_playlist.png",
+          "sha256": "cba8a9fd2a53e1d426da0579a463b4a3a2b931cd8a83a5d613b870ba369ec663",
+          "size": 2202,
+          "width": 220,
+          "height": 34
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_aprilfool.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_aprilfool.png",
+          "sha256": "6043f52b6921351c7f25f7d16084759ad13453bde5508bb454c4e3e51531e72e",
+          "size": 204497,
+          "width": 672,
+          "height": 381
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area05.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area05.png",
+          "sha256": "e97cd428aef7fa6fcad51ec5f52392245f013cce8f2721321af6d1c9e630fd5d",
+          "size": 26249,
+          "width": 134,
+          "height": 236
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS05_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS05_dsb.png",
+          "sha256": "f798d5bf072fee4ba839e15ef817eeac336dc487aa9a74ea8c246ebf3fb443da",
+          "size": 101654,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area07_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area07_dsb.png",
+          "sha256": "e5860a4f174067fec6f545efba450e918a97dffbf93b6c42d1d7133587ef9280",
+          "size": 354547,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area06.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area06.png",
+          "sha256": "ae8b88f802df9714d08a66bef33c302398b3a6032b670854bf2420eec929c978",
+          "size": 195411,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS09_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS09_eff.png",
+          "sha256": "2e38646bd691abb2df90822015c972c77b9a94579512947ab5e60722b8ed2fc2",
+          "size": 98958,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/april_fool_2022/icon_lock_wh-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/icon_lock_wh-2.png",
+          "sha256": "db107ba963b636477d53c8247254c0a4c240f91a1e5e3ba436d12e231684a483",
+          "size": 1570,
+          "width": 80,
+          "height": 92
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area03.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area03.png",
+          "sha256": "f7edd75935af8a9bedf07b69490724ca8fcf0c41f471a17cff4d499bbf120570",
+          "size": 159861,
+          "width": 512,
+          "height": 382
+        },
+        {
+          "path": "contents/april_fool_2022/worldmap.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldmap.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS07.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS07.png",
+          "sha256": "7e8e3b3d41b787f69c3a69b4b773f042c40994a68d47eb606f899d3695fa1248",
+          "size": 166227,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS09_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS09_dsb.png",
+          "sha256": "082a4d123dd987b94c50d7f2b113ac6df55f64acc91691be1a78ed51d5a2df47",
+          "size": 158658,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/april_fool_2022/text_playlist-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/text_playlist-2.png",
+          "sha256": "0e24233503e274c2896f00f34476c701bb7c0811629cfbdc9ac857f893ce8da0",
+          "size": 1996,
+          "width": 220,
+          "height": 34
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area01-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area01-2.png",
+          "sha256": "36957761307a5801ffbf83fe6bcd19b403b3e2b57bbd7f3738ae478029f35449",
+          "size": 88639,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area04_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area04_dsb-2.png",
+          "sha256": "7c272490f6a667bb42b40c3e81610a8cbab6d54d5993e26dc1f30dcf5e8a39ac",
+          "size": 38498,
+          "width": 248,
+          "height": 272
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_chatRoom-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_chatRoom-2.png",
+          "sha256": "946c6991b6185e77e9a428c1e9e100d6e5bb450ecf44cfa369813ad48a68e3c1",
+          "size": 26918,
+          "width": 191,
+          "height": 176
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area02-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area02-2.png",
+          "sha256": "0b83a879f602599b0d24b333cf9ca0eb1a76d3dc970bfdae985a1c2d16fb3f21",
+          "size": 74645,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area05_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area05_dsb.png",
+          "sha256": "c95613f98745e0b80a4cf2e3ca92af1ce5e297be92ffb61d5d75b2636a2216b9",
+          "size": 24802,
+          "width": 134,
+          "height": 233
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area06_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area06_dsb-2.png",
+          "sha256": "6637d23e05070ec5ffa085c9a189dba104af2244425b448cd39fe0c99640517d",
+          "size": 180046,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS08_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS08_dsb.png",
+          "sha256": "4be174abfef5eaf2a2e3a105cf970368c1757f02354a4849a36f3225a4771a86",
+          "size": 136928,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area04-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area04-2.png",
+          "sha256": "5b7631c3bff0f5f0b6abfab3141c948873bdcfcab8870bcdba7cbd12c5636e15",
+          "size": 41719,
+          "width": 241,
+          "height": 272
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS08.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS08.png",
+          "sha256": "eac6128ca8b2df1ad22442acbda268fd47232130be5eb12531157da9c240afc0",
+          "size": 154746,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area03_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area03_dsb-2.png",
+          "sha256": "93c1770e05872c804d8de8a85531e58e80800a57febd0d44af56505796d2251c",
+          "size": 143210,
+          "width": 512,
+          "height": 382
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area03-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area03-2.png",
+          "sha256": "46d085c4c6fa777594565fe45f139af03c3c9b1336b14559431fd7eb8131eb68",
+          "size": 163522,
+          "width": 512,
+          "height": 382
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area01_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area01_dsb.png",
+          "sha256": "3ce6a1e3070432828ac7e0929e4430968e8832d8e56bac43d7053786cf35a5db",
+          "size": 76907,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area06-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area06-2.png",
+          "sha256": "f7c17f1770ccdb6cb7cf9c9a0ae855f4325e392213967731480c99ac402f24fa",
+          "size": 202379,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area05_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area05_dsb-2.png",
+          "sha256": "0124a393993c13a688ed458f29180b962e2f43f5ca2e204949b8ea0e23e8e78b",
+          "size": 24784,
+          "width": 134,
+          "height": 236
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS09.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS09.png",
+          "sha256": "9aea2c426670232594105d1a10fcbbc3a0413726f0b3543ff787fc5e86d0e6ef",
+          "size": 174897,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area07_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area07_dsb-2.png",
+          "sha256": "ced0da83b000bf23570ea26b7d7df9ab7222e1ecc3bb8c993ae7292f2f8fe205",
+          "size": 343675,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_aprilfool-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_aprilfool-2.png",
+          "sha256": "24d72c4dd7048984af9faf1855ead242ad1d09f83b64937f04419c4317add89a",
+          "size": 206061,
+          "width": 672,
+          "height": 381
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area01_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area01_dsb-2.png",
+          "sha256": "3896063b4780e9275aab1cd9283a883f06f7f0c5365922f03936231e7562cf88",
+          "size": 74106,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area05-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area05-2.png",
+          "sha256": "2987088cefae984918ac2d98a7d898b19e15a08e4d1996efd13fa30fb3eb4b4e",
+          "size": 26163,
+          "width": 134,
+          "height": 233
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS07_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS07_dsb.png",
+          "sha256": "05f89c9c58a5de4a475b81df6df937d627ad8c3ecda0ab55cb795c8f20746166",
+          "size": 132896,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS10_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS10_dsb.png",
+          "sha256": "d4db2f86cada59aa15619c8bff150904cccc257209465788d615d4451f4a59b8",
+          "size": 86901,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS08_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS08_eff.png",
+          "sha256": "ed1bee1a92eb6b382793404f7f82f656b30dc43097fdb7ba0324aac24a2dd415",
+          "size": 98527,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS10.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS10.png",
+          "sha256": "d492c93c8ebcca1d7bc9079c6acf68f2eb5c43e231f263f6d5b02efb62a2669b",
+          "size": 117567,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/april_fool_2022/worldMap_area07-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/worldMap_area07-2.png",
+          "sha256": "8a9dada2dcc9962fc0824c84fd070b6dea319c1f1dff7c884c134e10d958d60c",
+          "size": 390440,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/april_fool_2022/img_worldMap_areaS05.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/april_fool_2022/img_worldMap_areaS05.png",
+          "sha256": "c91cb87daa8a3ae7bd6242776b0f9ccf16d492bd3e19f4386ede233cf9410d78",
+          "size": 137973,
+          "width": 522,
+          "height": 420
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/collaboration/area14",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "03a34bfd440801fe8d84713070dd9dce",
+      "catalogFileSize": 141265,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/collaboration/area14/tex_light_anim.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area14/tex_light_anim.png",
+          "sha256": "d97d6fb600617b1919a9ffe7f4dcd617d3759b30edb91c6700a0f7bffa7596d7",
+          "size": 16924,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area14/img_worldMap_areaS14_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area14/img_worldMap_areaS14_eff.png",
+          "sha256": "512bc4ae866e9c2fd8e716c45b9829f1567995ff55692143395477ada124be85",
+          "size": 78,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "path": "contents/collaboration/area14/tex_mask.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area14/tex_mask.png",
+          "sha256": "273a9dac7fb09feb490fbc91bd247501e3b516717a9b0322bbf31900796c6aa6",
+          "size": 6618,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/collaboration/area14/tex_mask-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area14/tex_mask-2.png",
+          "sha256": "9d846d7f539d4990a80d0effdd2dfacf7e271f952b522e08af8ce28321809eb8",
+          "size": 5979,
+          "width": 441,
+          "height": 249
+        },
+        {
+          "path": "contents/collaboration/area14/tex_light.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area14/tex_light.png",
+          "sha256": "ad361652587a0bdabbfdebefeb01e0c23794f1ba78179932152cb52bfae94060",
+          "size": 38066,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area14/img_worldMap_areaS14.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area14/img_worldMap_areaS14.png",
+          "sha256": "85f38ffd4fa0ef6b94050842ff90de3058ec27c917d3f3e6ce976a16290d41c1",
+          "size": 174747,
+          "width": 522,
+          "height": 420
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/collaboration/area22",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c70f9f46e9bfe5e67909111fd0295148",
+      "catalogFileSize": 430949,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/collaboration/area22/tex_light.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area22/tex_light.png",
+          "sha256": "ad361652587a0bdabbfdebefeb01e0c23794f1ba78179932152cb52bfae94060",
+          "size": 38066,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area22/img_worldMap_areaS22_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area22/img_worldMap_areaS22_eff.png",
+          "sha256": "512bc4ae866e9c2fd8e716c45b9829f1567995ff55692143395477ada124be85",
+          "size": 78,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "path": "contents/collaboration/area22/tex_light_anim.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area22/tex_light_anim.png",
+          "sha256": "d97d6fb600617b1919a9ffe7f4dcd617d3759b30edb91c6700a0f7bffa7596d7",
+          "size": 16924,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area22/tex_mask.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area22/tex_mask.png",
+          "sha256": "7c2cf171da27d773fe76d3dbf334ba1c3fe7d07dec2e8c8f26f80668a68ec431",
+          "size": 5568,
+          "width": 441,
+          "height": 249
+        },
+        {
+          "path": "contents/collaboration/area22/img_worldMap_areaS22.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area22/img_worldMap_areaS22.png",
+          "sha256": "7da912cf2d085f473b0e6c1a8dd4a022b0577e56e011a01b60d67f1fc2b6ba7e",
+          "size": 160233,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/collaboration/area22/tex_mask-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area22/tex_mask-2.png",
+          "sha256": "4986570ce50c1b307f5883e9ee4a98f3328b98fb12ced60971fe03d0b2a4192a",
+          "size": 6813,
+          "width": 522,
+          "height": 420
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/collaboration/area23",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2cf96ba6104db337157fa46b5741bc37",
+      "catalogFileSize": 372231,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/collaboration/area23/tex_mask.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area23/tex_mask.png",
+          "sha256": "21bcef3d9e9730c429ebf9b6932d6aaca1b497f64efffcb655ce21966161cf05",
+          "size": 5964,
+          "width": 442,
+          "height": 249
+        },
+        {
+          "path": "contents/collaboration/area23/tex_light_anim.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area23/tex_light_anim.png",
+          "sha256": "d97d6fb600617b1919a9ffe7f4dcd617d3759b30edb91c6700a0f7bffa7596d7",
+          "size": 16924,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area23/tex_light.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area23/tex_light.png",
+          "sha256": "ad361652587a0bdabbfdebefeb01e0c23794f1ba78179932152cb52bfae94060",
+          "size": 38066,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area23/img_worldMap_areaS23_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area23/img_worldMap_areaS23_eff.png",
+          "sha256": "512bc4ae866e9c2fd8e716c45b9829f1567995ff55692143395477ada124be85",
+          "size": 78,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "path": "contents/collaboration/area23/tex_mask-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area23/tex_mask-2.png",
+          "sha256": "971c2102fd7fd5c3ed2ae5221ccee3dcbbe5d1581bded886c43406d2958cd817",
+          "size": 6124,
+          "width": 480,
+          "height": 355
+        },
+        {
+          "path": "contents/collaboration/area23/img_worldMap_areaS23.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area23/img_worldMap_areaS23.png",
+          "sha256": "42340b3ec31abba569103388a72facfc5eb8c05b8cbc11a6b6c1015802957255",
+          "size": 127288,
+          "width": 480,
+          "height": 355
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/collaboration/area25",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "345e7026defac8c409018d034e74e504",
+      "catalogFileSize": 85221,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/collaboration/area25/img_worldMap_areaS25_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area25/img_worldMap_areaS25_eff.png",
+          "sha256": "512bc4ae866e9c2fd8e716c45b9829f1567995ff55692143395477ada124be85",
+          "size": 78,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "path": "contents/collaboration/area25/tex_area25_common_01.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area25/tex_area25_common_01.png",
+          "sha256": "7e2282e8a3f76eb5017da6c64f91d69e56cec8286f4eea014ae7eadd0b42747f",
+          "size": 57192,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area25/tex_common_01.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area25/tex_common_01.png",
+          "sha256": "464bd86586acd986485f7347715d15caa4f6b0f540bc7b52221f51b0ecd95413",
+          "size": 36082,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area25/img_worldMap_areaS25.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area25/img_worldMap_areaS25.png",
+          "sha256": "3fd279b68b7c92bc96abf86868fb78a40b1ecd8a26574c90659e160330b14d7e",
+          "size": 2162,
+          "width": 180,
+          "height": 180
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/collaboration/area26",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "83d71a3dcfe22d4d6136cabdb98b32dc",
+      "catalogFileSize": 70660,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/collaboration/area26/img_worldMap_areaS26_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area26/img_worldMap_areaS26_eff.png",
+          "sha256": "512bc4ae866e9c2fd8e716c45b9829f1567995ff55692143395477ada124be85",
+          "size": 78,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "path": "contents/collaboration/area26/img_worldMap_areaS26.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area26/img_worldMap_areaS26.png",
+          "sha256": "4d30aa844bb005406e086ee054a779e890432a86549daa0fc8cd132414ac7a39",
+          "size": 35194,
+          "width": 256,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/collaboration/area28",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "31a6513426063b3be994376feba9ebaf",
+      "catalogFileSize": 133391,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/collaboration/area28/tex_mask.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area28/tex_mask.png",
+          "sha256": "273a9dac7fb09feb490fbc91bd247501e3b516717a9b0322bbf31900796c6aa6",
+          "size": 6618,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/collaboration/area28/tex_light_anim.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area28/tex_light_anim.png",
+          "sha256": "d97d6fb600617b1919a9ffe7f4dcd617d3759b30edb91c6700a0f7bffa7596d7",
+          "size": 16924,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area28/tex_mask-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area28/tex_mask-2.png",
+          "sha256": "9d846d7f539d4990a80d0effdd2dfacf7e271f952b522e08af8ce28321809eb8",
+          "size": 5979,
+          "width": 441,
+          "height": 249
+        },
+        {
+          "path": "contents/collaboration/area28/img_worldMap_areaS28.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area28/img_worldMap_areaS28.png",
+          "sha256": "dc1346a404f68d5bcbe4243328e16ecc52414d235f6ceda093f66caf315f8880",
+          "size": 136278,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/collaboration/area28/tex_light.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area28/tex_light.png",
+          "sha256": "ad361652587a0bdabbfdebefeb01e0c23794f1ba78179932152cb52bfae94060",
+          "size": 38066,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/collaboration/area28/img_worldMap_areaS28_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/collaboration/area28/img_worldMap_areaS28_eff.png",
+          "sha256": "512bc4ae866e9c2fd8e716c45b9829f1567995ff55692143395477ada124be85",
+          "size": 78,
+          "width": 2,
+          "height": 2
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/contents/normal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c4e2f4ab7ef4444bf0ae013dc02c041d",
+      "catalogFileSize": 2558545,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "contents/normal/img_worldMap_areaS05_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS05_eff.png",
+          "sha256": "6fd1445a1f6bb4017389b93e990b7e474e413db8c39d4729fd37ff4a3dc97ccf",
+          "size": 88351,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS05.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS05.png",
+          "sha256": "c91cb87daa8a3ae7bd6242776b0f9ccf16d492bd3e19f4386ede233cf9410d78",
+          "size": 137973,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/normal/worldMap_chatRoom.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_chatRoom.png",
+          "sha256": "b54103818aa79ef3591253984d621204788cf7fedfcfd5299dec7d3183e6e799",
+          "size": 26993,
+          "width": 191,
+          "height": 176
+        },
+        {
+          "path": "contents/normal/worldMap_area01_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area01_dsb.png",
+          "sha256": "3896063b4780e9275aab1cd9283a883f06f7f0c5365922f03936231e7562cf88",
+          "size": 74106,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS27_evolved.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS27_evolved.png",
+          "sha256": "05d67bb4a90111d0328fff1b8df430e322ad7eae960e6335af6edb5f7ce4eac8",
+          "size": 162544,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS05_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS05_dsb.png",
+          "sha256": "b8a4fa9dc59122a60bd4dd94cd263ed7abdc2a0fae82beeb5986f6c66486e4e8",
+          "size": 101346,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS07_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS07_eff.png",
+          "sha256": "3fa96f4768aec3324570d1575740b3a9cf77aa6b336a7eadb97cb827ea7cb36e",
+          "size": 101847,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/normal/text_playlist.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/text_playlist.png",
+          "sha256": "cba8a9fd2a53e1d426da0579a463b4a3a2b931cd8a83a5d613b870ba369ec663",
+          "size": 2202,
+          "width": 220,
+          "height": 34
+        },
+        {
+          "path": "contents/normal/worldMap_area06_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area06_dsb.png",
+          "sha256": "6637d23e05070ec5ffa085c9a189dba104af2244425b448cd39fe0c99640517d",
+          "size": 180046,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/normal/worldMap_chatRoom-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_chatRoom-2.png",
+          "sha256": "b0aeda765a085ee7ed9b2c107d6af447b49e83d6644542960a1cb26523032553",
+          "size": 26908,
+          "width": 191,
+          "height": 176
+        },
+        {
+          "path": "contents/normal/worldMap_area06_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area06_dsb-2.png",
+          "sha256": "f44287ecd77ae64d76c1a7bdb7a9f9a09b7e0f37ac109862dee60fb1f20a94d0",
+          "size": 173001,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/normal/worldMap_area02_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area02_dsb.png",
+          "sha256": "7f40f7cc69120fff310a933c45faf39387ec6c424a51b6d186a3d9f0db07e1e6",
+          "size": 69723,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS10.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS10.png",
+          "sha256": "d492c93c8ebcca1d7bc9079c6acf68f2eb5c43e231f263f6d5b02efb62a2669b",
+          "size": 117567,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/normal/worldMap_area04_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area04_dsb.png",
+          "sha256": "18e2be2966d159852c380410742229669947726a611e5953af829360564acee3",
+          "size": 37976,
+          "width": 241,
+          "height": 272
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS27_evolved_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS27_evolved_eff.png",
+          "sha256": "f19c0bb3a380747a78a3b656088dba985b209a177e743ed0ced1cb2fb9b144fd",
+          "size": 94436,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/normal/worldMap_area05.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area05.png",
+          "sha256": "2987088cefae984918ac2d98a7d898b19e15a08e4d1996efd13fa30fb3eb4b4e",
+          "size": 26163,
+          "width": 134,
+          "height": 233
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS07.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS07.png",
+          "sha256": "7e8e3b3d41b787f69c3a69b4b773f042c40994a68d47eb606f899d3695fa1248",
+          "size": 166227,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS27_evolved_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS27_evolved_dsb.png",
+          "sha256": "5581079838d648ba964fbc82829e552b0422a627e78146a840a3728c3d80b245",
+          "size": 129141,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/normal/icon_lock_wh.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/icon_lock_wh.png",
+          "sha256": "db107ba963b636477d53c8247254c0a4c240f91a1e5e3ba436d12e231684a483",
+          "size": 1570,
+          "width": 80,
+          "height": 92
+        },
+        {
+          "path": "contents/normal/worldMap_area04.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area04.png",
+          "sha256": "a2dd3f51e89d0730294187c3689f4583626fbe223c052ef049a53f5c83b49b1b",
+          "size": 42139,
+          "width": 248,
+          "height": 272
+        },
+        {
+          "path": "contents/normal/worldMap_area07.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area07.png",
+          "sha256": "28762726d1ea4a3f9277d67839d1c874e27ad72a4f95d0e74be6b005c5a9907b",
+          "size": 401408,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/normal/worldMap_area01.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area01.png",
+          "sha256": "1e0ff093a2bac9b3805c45654c129212cd425430875a6703f2c7e011246050f4",
+          "size": 85319,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/normal/worldMap_area04_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area04_dsb-2.png",
+          "sha256": "1158010a0f0e06bb6e98ddccc8b405126e007d42f69a89d363cafc3ef7a9a1d6",
+          "size": 38493,
+          "width": 248,
+          "height": 272
+        },
+        {
+          "path": "contents/normal/worldmap.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldmap.png",
+          "sha256": "2debb9de90f07a40b686f149929200ada23e5942f1db8075fce093696335bbf7",
+          "size": 2333585,
+          "width": 2048,
+          "height": 1323
+        },
+        {
+          "path": "contents/normal/worldMap_area05_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area05_dsb.png",
+          "sha256": "c95613f98745e0b80a4cf2e3ca92af1ce5e297be92ffb61d5d75b2636a2216b9",
+          "size": 24802,
+          "width": 134,
+          "height": 233
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS10_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS10_dsb.png",
+          "sha256": "d4db2f86cada59aa15619c8bff150904cccc257209465788d615d4451f4a59b8",
+          "size": 86901,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/normal/worldMap_area02.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area02.png",
+          "sha256": "ea867155cce9a5a0420e225c122000413184dbc210f93370b92080816f1c15cb",
+          "size": 80374,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS09_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS09_eff.png",
+          "sha256": "2e38646bd691abb2df90822015c972c77b9a94579512947ab5e60722b8ed2fc2",
+          "size": 98958,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/normal/worldMap_area03_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area03_dsb.png",
+          "sha256": "9cf41f3e9694eefd6981c4d8d4667011c8e090f5eeb87547f24ce2495433c0e2",
+          "size": 143078,
+          "width": 512,
+          "height": 382
+        },
+        {
+          "path": "contents/normal/worldMap_area07_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area07_dsb.png",
+          "sha256": "ced0da83b000bf23570ea26b7d7df9ab7222e1ecc3bb8c993ae7292f2f8fe205",
+          "size": 343675,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/normal/worldMap_area07-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area07-2.png",
+          "sha256": "64c8714237673203ec18dac931db343a32dff8cccc7666d8e31719d71becd2a0",
+          "size": 390675,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/normal/worldMap_area01_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area01_dsb-2.png",
+          "sha256": "3ce6a1e3070432828ac7e0929e4430968e8832d8e56bac43d7053786cf35a5db",
+          "size": 76907,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/normal/worldMap_area05-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area05-2.png",
+          "sha256": "e97cd428aef7fa6fcad51ec5f52392245f013cce8f2721321af6d1c9e630fd5d",
+          "size": 26249,
+          "width": 134,
+          "height": 236
+        },
+        {
+          "path": "contents/normal/worldMap_area05_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area05_dsb-2.png",
+          "sha256": "0124a393993c13a688ed458f29180b962e2f43f5ca2e204949b8ea0e23e8e78b",
+          "size": 24784,
+          "width": 134,
+          "height": 236
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS08_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS08_eff.png",
+          "sha256": "ed1bee1a92eb6b382793404f7f82f656b30dc43097fdb7ba0324aac24a2dd415",
+          "size": 98527,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS07_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS07_dsb.png",
+          "sha256": "05f89c9c58a5de4a475b81df6df937d627ad8c3ecda0ab55cb795c8f20746166",
+          "size": 132896,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS27_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS27_dsb.png",
+          "sha256": "62036b9b7e96dc0326daa2ec20fa501fc38e20782d1d40600e354e2ac964f22a",
+          "size": 127451,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/normal/icon_lock_wh-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/icon_lock_wh-2.png",
+          "sha256": "d82d743778d2b130cd01a2d1b5cab8a91ca1f15714802bc581f718d6d52b8c90",
+          "size": 1496,
+          "width": 80,
+          "height": 92
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS09.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS09.png",
+          "sha256": "9aea2c426670232594105d1a10fcbbc3a0413726f0b3543ff787fc5e86d0e6ef",
+          "size": 174897,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS10_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS10_eff.png",
+          "sha256": "d035701412cb1de846c92184520ae735c8c829ffa61ccafd29d1f91c56d352df",
+          "size": 90949,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/normal/worldMap_area02-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area02-2.png",
+          "sha256": "732a022610796d51cffbf7d1470b76393d42835c0310f9d98b4e27109af043ed",
+          "size": 74658,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/normal/worldMap_area03.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area03.png",
+          "sha256": "46d085c4c6fa777594565fe45f139af03c3c9b1336b14559431fd7eb8131eb68",
+          "size": 163522,
+          "width": 512,
+          "height": 382
+        },
+        {
+          "path": "contents/normal/text_playlist-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/text_playlist-2.png",
+          "sha256": "0e24233503e274c2896f00f34476c701bb7c0811629cfbdc9ac857f893ce8da0",
+          "size": 1996,
+          "width": 220,
+          "height": 34
+        },
+        {
+          "path": "contents/normal/worldMap_area07_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area07_dsb-2.png",
+          "sha256": "e5860a4f174067fec6f545efba450e918a97dffbf93b6c42d1d7133587ef9280",
+          "size": 354547,
+          "width": 768,
+          "height": 412
+        },
+        {
+          "path": "contents/normal/worldMap_area01-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area01-2.png",
+          "sha256": "0d95c025aa49f6eab24ee0cad392223498a25d54601d18662a0ccc3e6eded531",
+          "size": 88617,
+          "width": 402,
+          "height": 236
+        },
+        {
+          "path": "contents/normal/worldMap_area03_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area03_dsb-2.png",
+          "sha256": "0628687fb878f3bfdd41e815bee6788c7f7d4e89b256afa8985707b658eb98e0",
+          "size": 147304,
+          "width": 512,
+          "height": 382
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS27.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS27.png",
+          "sha256": "0e0cba6c0c50c0db30fba67d6224e97001ddc5ffdec0e0d41346b70c94919f4b",
+          "size": 159205,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/normal/worldMap_area06.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area06.png",
+          "sha256": "ae8b88f802df9714d08a66bef33c302398b3a6032b670854bf2420eec929c978",
+          "size": 195411,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS09_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS09_dsb.png",
+          "sha256": "082a4d123dd987b94c50d7f2b113ac6df55f64acc91691be1a78ed51d5a2df47",
+          "size": 158658,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/normal/worldMap_area02_dsb-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area02_dsb-2.png",
+          "sha256": "3b029217839a0a5a9e1ffe380037fe698cc9396008bc286bfb692f317bcdfe2e",
+          "size": 74900,
+          "width": 472,
+          "height": 238
+        },
+        {
+          "path": "contents/normal/worldMap_area04-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area04-2.png",
+          "sha256": "5b7631c3bff0f5f0b6abfab3141c948873bdcfcab8870bcdba7cbd12c5636e15",
+          "size": 41719,
+          "width": 241,
+          "height": 272
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS08.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS08.png",
+          "sha256": "16a5083ab2a9938981d7858668ba51949dcd15e36d5f912798b76a95ec852c7b",
+          "size": 154948,
+          "width": 522,
+          "height": 420
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS27_eff.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS27_eff.png",
+          "sha256": "f19c0bb3a380747a78a3b656088dba985b209a177e743ed0ced1cb2fb9b144fd",
+          "size": 94436,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "contents/normal/worldMap_area06-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area06-2.png",
+          "sha256": "f7c17f1770ccdb6cb7cf9c9a0ae855f4325e392213967731480c99ac402f24fa",
+          "size": 202379,
+          "width": 652,
+          "height": 332
+        },
+        {
+          "path": "contents/normal/img_worldMap_areaS08_dsb.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/img_worldMap_areaS08_dsb.png",
+          "sha256": "4be174abfef5eaf2a2e3a105cf970368c1757f02354a4849a36f3225a4771a86",
+          "size": 136928,
+          "width": 440,
+          "height": 346
+        },
+        {
+          "path": "contents/normal/worldMap_area03-2.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/contents/normal/worldMap_area03-2.png",
+          "sha256": "f7edd75935af8a9bedf07b69490724ca8fcf0c41f471a17cff4d499bbf120570",
+          "size": 159861,
+          "width": 512,
+          "height": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "worldmap/real_overlay_object/april_fool_2022",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7fc02e0a9280657beb6b26c565e04c47",
+      "catalogFileSize": 255300,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "real_overlay_object/april_fool_2022/tex_af_2022_03_.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/real_overlay_object/april_fool_2022/tex_af_2022_03_.png",
+          "sha256": "ab16cb16d84a757173a7bb56c950f0bb65fc9b02e19787a51e89bab66ddb2d1c",
+          "size": 17764,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "real_overlay_object/april_fool_2022/tex_af_2022_01.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/real_overlay_object/april_fool_2022/tex_af_2022_01.png",
+          "sha256": "4757f5f002cb98866e3c2793b80658ab6e9b5551aa787e321dce2009b41532fa",
+          "size": 166215,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "real_overlay_object/april_fool_2022/tex_af_2022_02_.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/real_overlay_object/april_fool_2022/tex_af_2022_02_.png",
+          "sha256": "6a25a69e128c36d290deab26ff31d39aae41f6b58f2c924db61963040c0a3733",
+          "size": 22189,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "real_overlay_object/april_fool_2022/tex_af_2024_01.png",
+          "url": "https://untitled-world.github.io/untitled-worldmap/real_overlay_object/april_fool_2022/tex_af_2024_01.png",
+          "sha256": "53be4f03071d32269afc1bac5a163e88ec1d8a77997366aa0b9372ebd00caa0c",
+          "size": 162529,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    }
+  ]
+}
