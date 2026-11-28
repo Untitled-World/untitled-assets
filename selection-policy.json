@@ -2563,6 +2563,552 @@
       }
     },
     {
+      "id": "mysekai-sound-se-basketball",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/basketball"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-black-phone",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/black_phone"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-bonfire",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/bonfire"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-bubblebath",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/bubblebath"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-burner-off-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/burner_off_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-burner-on-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/burner_on_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-buzzer",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/buzzer"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-cafe-door",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/cafe_door"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-clock",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/clock"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-cluttered-desk",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/cluttered_desk"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-coffee-maker",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/coffee_maker"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-cranegame",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/cranegame"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-cutting-board",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/cutting_board"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-cybercity-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/cybercity_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-djbooth",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/djbooth"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-djbooth-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/djbooth_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-drumset",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/drumset"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-drumset-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/drumset_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-dryer",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/dryer"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-eg01",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/eg01"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-eg02",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/eg02"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-eg03",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/eg03"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-eg04",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/eg04"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-electric-bass",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/electric_bass"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-electric-bass-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/electric_bass_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-electric-guitar",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/electric_guitar"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-electric-guitar-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/electric_guitar_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0031-concert",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0031_concert"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0031-concert-harp",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0031_concert_harp"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0031-concert-marimba",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0031_concert_marimba"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0031-concert-timpani",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0031_concert_timpani"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0031-concert-trumpet",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0031_concert_trumpet"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0032-coffinbed",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0032_coffinbed"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0033-locker1-close",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0033_locker1_close"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0033-locker1-open",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0033_locker1_open"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-ext0033-speaker1",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/ext0033_speaker1"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-fitness-bike",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/fitness_bike"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-flower-bed",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/flower_bed"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-football",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/football"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-freezer-door",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/freezer_door"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-game-01",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/game_01"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-game-02",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/game_02"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-game-03",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/game_03"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-game-machine",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/game_machine"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-garage",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/garage"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-handy-cleaner",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/handy_cleaner"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-hellokitty-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/hellokitty_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-jacuzzi",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/jacuzzi"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-jacuzzi-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/jacuzzi_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-japanese-drum",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/japanese_drum"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-jellychair",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/jellychair"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-juice-bottle",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/juice_bottle"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-magicalbeast",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/magicalbeast"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-mini-train",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/mini_train"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-nenerobobeam",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/nenerobobeam"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-onsen-bucket",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/onsen_bucket"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-onsen-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/onsen_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-perfume",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/perfume"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-pool-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/pool_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-print-seal",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/print_seal"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-pumpkin2-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/pumpkin2_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-puyogame",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/puyogame"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-running-machine",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/running_machine"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-shuttle",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/shuttle"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-sink-off-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/sink_off_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-sink-on-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/sink_on_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-snowman",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/snowman"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-stand-mic",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/stand_mic"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-surprise-box",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/surprise_box"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-swing",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/swing"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-switch-knob",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/switch_knob"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-synthesizer",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/synthesizer"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-synthesizer-player",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/synthesizer_player"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-tabletennis",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/tabletennis"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-tea-set",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/tea_set"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-toaster",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/toaster"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-water-bottle",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/fixture/water_bottle"
+      }
+    },
+    {
+      "id": "mysekai-sound-se-se-mysekai",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/sound/se/se_mysekai"
+      }
+    },
+    {
       "id": "character-character-select",
       "match": {
         "type": "prefix",

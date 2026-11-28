@@ -1,0 +1,3569 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-mysekai-sound-se",
+  "kind": "mysekai_sound_se",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T06:25:24.243957+09:00",
+  "repository": "Untitled-World/untitled-mysekai-sound-se",
+  "publicationCommit": "37083dcf7462c40d965449c849b2eb6c13e0dd17",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "mysekai/sound/se/fixture/basketball",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8484ba9afdfc72b922684c5efc097be6",
+      "catalogFileSize": 99016,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/basketball/SoundBundleBuildData.json",
+          "sha256": "071e788d1aff66588ef989e16877048215c7966121beefb9594c8a80261d7020",
+          "size": 382
+        },
+        {
+          "path": "mysekai/sound/se/fixture/basketball/basketball_catch.wav",
+          "sha256": "df094f38d0e6eb874eae63bbe6c609ccc05e3956f4165a9c3c281c82a615ad34",
+          "size": 90920
+        },
+        {
+          "path": "mysekai/sound/se/fixture/basketball/basketball_common.wav",
+          "sha256": "b24560f843b8db5e9dcfdd88bbccd24a62ba6581ad5b30d14818701b5aa43834",
+          "size": 1601292
+        },
+        {
+          "path": "mysekai/sound/se/fixture/basketball/basketball_dribble.wav",
+          "sha256": "a6fe1057f0541ea67cde73f61e4473d6aa5cd51a8269fea12a9006652634232a",
+          "size": 109584
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/black_phone",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fa271982c42e55d8734e8eb45a811e7b",
+      "catalogFileSize": 21703,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/black_phone/black_phone.wav",
+          "sha256": "be04b4e3c3174bec7e4ab20b0c509c2e9222d46916a6112920bf1a59d04caae1",
+          "size": 169648
+        },
+        {
+          "path": "mysekai/sound/se/fixture/black_phone/SoundBundleBuildData.json",
+          "sha256": "780118eeb30b3ed963458180edba0ceae7fca31d019d5a91f4351cc44a7a981d",
+          "size": 384
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/bonfire",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c99cec7969c9c11b13b9fc07d3cb9ded",
+      "catalogFileSize": 43697,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/bonfire/SoundBundleBuildData.json",
+          "sha256": "2e16eb74fd3e476a75dc11327c38107d6b3bb971be2b7792663323d4fa5ffea2",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bonfire/bonfire_common.wav",
+          "sha256": "6942adbbba976a04402437b714bd366ccff941039360bbeb2c1d9d406e2ea72c",
+          "size": 394188
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/bubblebath",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0ee637e2d28eca959e07d3052146860e",
+      "catalogFileSize": 920414,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/SoundBundleBuildData.json",
+          "sha256": "8798abe78a17e7826bd3592b780fb94c384e0d0f93bbe4ba3013e36b3be3a9a5",
+          "size": 382
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_bubble_green_pre.wav",
+          "sha256": "12784a1a4a4618f81135a8a6b47c289bab93d48b7ff6a0af9a9bb139523033f1",
+          "size": 740924
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_bubble_intro.wav",
+          "sha256": "865dea71c2221fd0302f90215158845cc676eec648907c6229cecd539301ee18",
+          "size": 583636
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_bubble_mid.wav",
+          "sha256": "26a553fd288766a4df74ec7a545912504a56477f56e8a160a35f9ee9a59282f3",
+          "size": 1243664
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_bubble_mid-2.wav",
+          "sha256": "15e3a4b71b0c5d8eefdbf3b9f534e572bea93a3c7320ce03883760836bdbef87",
+          "size": 1202244
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_bubble_mid-3.wav",
+          "sha256": "724d587edc424ccefe56011f0f4effaa1f3657115931ca09e1a74b6d34796952",
+          "size": 1173180
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_bubble_mid-4.wav",
+          "sha256": "178c251ae59a545152ea20bbca3b9553fa7be51745dbebef195a48fdd5e1541c",
+          "size": 1231204
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_bubble_mid-5.wav",
+          "sha256": "2ab4a45272cd795bddd4a04c4725818f22a5b4011ad5481533e335ca2f0ce839",
+          "size": 1122788
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_faucet_water.wav",
+          "sha256": "4e5f64fc27d9bf6be5644ec06577f0ba5169cb7ca20bd2d21e2953b2e0073306",
+          "size": 927180
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_green_pop.wav",
+          "sha256": "17d2f9fcd184e5f07a038e223de81eaa9bdc16bce4fc70c3d4d070a76083ff4c",
+          "size": 493964
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_white_pop.wav",
+          "sha256": "803ecda600321d1dddddf3fbe17aaee56d73ee0abae6b9b47c18802df70b588d",
+          "size": 343112
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_white_pop-2.wav",
+          "sha256": "21d8489c8a035c7d309fcaef23b31f7a7090d9f880e0e752481ae2e61a238d0c",
+          "size": 287264
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_white_pop-3.wav",
+          "sha256": "73b34ad164339f5146acf1615f9d19e7805cbb9184714c8e5b00b61154991973",
+          "size": 317564
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_white_pop_ichika_last.wav",
+          "sha256": "35bf981bf3e07728e378ff41eb4fe7f36a8e7490b79d43639130b486d9caef63",
+          "size": 305804
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_yellow_pop_1.wav",
+          "sha256": "e3c08108fcd6e10be4b6bb6028209c3456df0e0796bec32b3c2343fd969d9424",
+          "size": 419988
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_yellow_pop_2.wav",
+          "sha256": "93ca34c85ad92c74f4129d6abfdc070959eaaec0cee194c0b55ae9ba1300e78c",
+          "size": 382760
+        },
+        {
+          "path": "mysekai/sound/se/fixture/bubblebath/bubblebath_yellow_pop_3.wav",
+          "sha256": "afc253d16450ae930a2b43ecb90cbd06d8d4ef86e0db3d98d369a8e388ae02a6",
+          "size": 406192
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/burner_off_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "39576b0edc67773b6e9c9fbdef9ac120",
+      "catalogFileSize": 6846,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/burner_off_player/SoundBundleBuildData.json",
+          "sha256": "bb0969a0a2c5a5862f7b09340003dcfca66f06f52df15c94a0f500055d15df48",
+          "size": 396
+        },
+        {
+          "path": "mysekai/sound/se/fixture/burner_off_player/burner_off_player.wav",
+          "sha256": "5275a15f05bd799bfbd45887f239b8499e04cec92db36633e5bb718c35169f86",
+          "size": 30112
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/burner_on_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "89a238950847451a8d9755912b6d4208",
+      "catalogFileSize": 29291,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/burner_on_player/burner_on_player.wav",
+          "sha256": "543517f76e5e2230a43c9a61440fec3fcdc27734eec97011ee8b7c32e41f1db2",
+          "size": 304768
+        },
+        {
+          "path": "mysekai/sound/se/fixture/burner_on_player/SoundBundleBuildData.json",
+          "sha256": "c8e76e3f9e5ae2b1a6044e03fb95fd1219d7319f9be982fa9bb2e986217b2270",
+          "size": 394
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/buzzer",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fa26efba5cc53899b87c1e789d2a5ccf",
+      "catalogFileSize": 31155,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/buzzer/SoundBundleBuildData.json",
+          "sha256": "4f487a42dc104a24d78a080358882ded648dfc8c247e4d319527d860edc24661",
+          "size": 374
+        },
+        {
+          "path": "mysekai/sound/se/fixture/buzzer/buzzer.wav",
+          "sha256": "3137b937565305ff7085ef5adcd387004e114c3c1eaf9073dc3998feaf6ad5c2",
+          "size": 266012
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/cafe_door",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bc4a34c10b1cad1ac278e0afcf69183e",
+      "catalogFileSize": 36748,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/cafe_door/cafe_door_bell.wav",
+          "sha256": "22f6ab57eff06cd13a7f9834ba864b736d18d4f976aeaaad096d7ec02ba59330",
+          "size": 385128
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cafe_door/SoundBundleBuildData.json",
+          "sha256": "1c2b736a87868270ba94633b3627c049111d5bb6c3e03064c6286ceafca017d3",
+          "size": 380
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/clock",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "277d9eacf427b91ceeed531aad4978d2",
+      "catalogFileSize": 64589,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/clock/SoundBundleBuildData.json",
+          "sha256": "41116f8e88724ea8c1c935667923a7a92e00b5c57cacdff0eba54641cfa7d1cb",
+          "size": 372
+        },
+        {
+          "path": "mysekai/sound/se/fixture/clock/clock.wav",
+          "sha256": "e1a1e4c5606f8e9f74934b3ec723fd0ac06ed008d003e97bbd47e399a43195b4",
+          "size": 949664
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/cluttered_desk",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c087bdd806e860701051ee91ee9fa703",
+      "catalogFileSize": 1695833,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_14.wav",
+          "sha256": "8663af40d813c352d945aa828d6ef12cba284d45db09cbc83decf0a6561a5f38",
+          "size": 2200168
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_14_end.wav",
+          "sha256": "0a9ca6659cb162e0f4402acdd5b2e7002f0f234609a43d26398db8d9846e6883",
+          "size": 1337832
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_14_loop.wav",
+          "sha256": "5489ca89a2dca869b0cdb84c5b95e8f8b29e3f4bd314ff68974d842d7051d90d",
+          "size": 561072
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_14_start.wav",
+          "sha256": "a4f6b2ef68ce8f7a92a8905e677a35d543e4cc790a7303c90edf95091197491a",
+          "size": 439232
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_19.wav",
+          "sha256": "59fde52a553a2980261157407fab0f8089daaedf98a2a6d064891addc49b9ddc",
+          "size": 3620068
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_19_end.wav",
+          "sha256": "3af35161d688fee92663f3144e5fdf9717c8c03fb3359a6b09564f363b971bf1",
+          "size": 2059260
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_19_loop.wav",
+          "sha256": "3d0df616d26da49569fc51399f38cbe87f9ff7b80a612c94902479d79881eafe",
+          "size": 1175420
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_19_start.wav",
+          "sha256": "c0a1aa8d2e8224b6ac5ac7331f34efe0a6b93dc8de255fa11ea53431baac6979",
+          "size": 684512
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_3.wav",
+          "sha256": "f3a30a014a0817bb95d039befad50d109f6e6c5144720ed9e05c6c2e83444d8d",
+          "size": 4272632
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_3_end.wav",
+          "sha256": "a4717d82402585d08b9472dcd6010abee1cb67ed23d8c305633213882c5251f8",
+          "size": 2373972
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_3_loop.wav",
+          "sha256": "2c1b284fbd3bfe93f001cfe8ded7028d2a0c4fd9fc61b134821b62355be48fac",
+          "size": 871924
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/cluttered_desk_3_start.wav",
+          "sha256": "59d9afeba4f86e5d4b843aecae1bc2a9cbe6ae804fd1eed4753a077b5268e341",
+          "size": 1181944
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cluttered_desk/SoundBundleBuildData.json",
+          "sha256": "ef3efdbdc701e07a7ae9b9bbd7f26a2a1af3fc7cc8ebfa8943b0aa2b2f47dddb",
+          "size": 390
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/coffee_maker",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "603c38be5b4079932c4dcfda7a7559a3",
+      "catalogFileSize": 259481,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/coffee_maker/coffee_maker_11_12.wav",
+          "sha256": "f0675428a72b1d5a171452064c584ed41eda8c1e67ffede20ecb572c405a2617",
+          "size": 2537440
+        },
+        {
+          "path": "mysekai/sound/se/fixture/coffee_maker/coffee_maker_23.wav",
+          "sha256": "27571492eaa838368a883617697c67d5b0e08eb316450a41a44520cc18e8188b",
+          "size": 1139120
+        },
+        {
+          "path": "mysekai/sound/se/fixture/coffee_maker/coffee_maker_common_f.wav",
+          "sha256": "1f2c1fba30f30d8abe0c6b60565ad9686d39c9cadd8b899119573a8036799b96",
+          "size": 760036
+        },
+        {
+          "path": "mysekai/sound/se/fixture/coffee_maker/coffee_maker_common_m.wav",
+          "sha256": "09d50ab6b67d5dea38e7b696d00940d92c37c7650f446de642b8f413f10a577e",
+          "size": 1134980
+        },
+        {
+          "path": "mysekai/sound/se/fixture/coffee_maker/SoundBundleBuildData.json",
+          "sha256": "dc6e4ac0a62466af42ad8e87cf6ebc09b879551d5ba3bc245de1614fba2d6fec",
+          "size": 386
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/cranegame",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "be1b2684a7df65dd208715f9db9f14fb",
+      "catalogFileSize": 24679,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/cranegame/SoundBundleBuildData.json",
+          "sha256": "0cc67bc271a06d472d49cef51c61a70aa7571261cf0422a94d5a546323905389",
+          "size": 380
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cranegame/cranegame.wav",
+          "sha256": "39815948e5e7f43914ab69b509aa7b3ca0040b42048c74906994fc95c3462b70",
+          "size": 132328
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cranegame/cranegame_finish.wav",
+          "sha256": "e9fe3908acef8dcf59496033bac4f38907ca409d07ba53564a9d6b8958b7a566",
+          "size": 70346
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/cutting_board",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e08c9f4e1bfb5e6c0aff3c91f04f68db",
+      "catalogFileSize": 7255,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/cutting_board/SoundBundleBuildData.json",
+          "sha256": "562aef5a97a5431937d8b97460393d55aced291f4771acb27518c86f357c54e3",
+          "size": 388
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cutting_board/cutting_board.wav",
+          "sha256": "7c31d5a9dfa7d91276e206d4e4759fc8cdf6896a2ec07371e6f54d2a3a62aaeb",
+          "size": 24756
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/cybercity_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0ff9d9f0c58a0d7a9aac98e87be9bc48",
+      "catalogFileSize": 269386,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/cybercity_player/SoundBundleBuildData.json",
+          "sha256": "ec1194601232e62a57ca3ae2a9c052be62c77d7afdd94c84b553338407aea4a2",
+          "size": 380
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cybercity_player/cybercity_car_loop_player.wav",
+          "sha256": "a990c40428bdeb9e08aa14ca79fc376b911bb44ebd2292a115ab61e97aad5f9b",
+          "size": 733960
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cybercity_player/cybercity_car_loop_player-2.wav",
+          "sha256": "072a1754855d44b01d0daaa2eb31d9b024ee7e1e9ded966ea47ff04c650cf416",
+          "size": 730576
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cybercity_player/cybercity_car_start_player.wav",
+          "sha256": "532aa3563699625bd376bc804ef5ad04d7183b3bd63848ebab31b02bbef8f33a",
+          "size": 1024276
+        },
+        {
+          "path": "mysekai/sound/se/fixture/cybercity_player/cybercity_car_stop_player.wav",
+          "sha256": "3f3e173cd85f851dc4fecc915ebfd1c142350d29506a3d21e66b37070849fd6a",
+          "size": 971024
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/djbooth",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5fc73b41aaf844e7c76d0792e5bbca0f",
+      "catalogFileSize": 192791,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/djbooth/djbooth_play.wav",
+          "sha256": "ba0f04a2c6a2f5f6d1da72bb96b3f723054c23a79d3c184a152863c872bb7883",
+          "size": 2142064
+        },
+        {
+          "path": "mysekai/sound/se/fixture/djbooth/djbooth_scratch.wav",
+          "sha256": "9ac82d9e95c03b43f9cefa0abf47cd2e94d1068cc805b5dfb782436b794a79b9",
+          "size": 126548
+        },
+        {
+          "path": "mysekai/sound/se/fixture/djbooth/SoundBundleBuildData.json",
+          "sha256": "9ceef650c1d822018666448a722643b5d734ee230faa65c2e8c12e2380288cc0",
+          "size": 376
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/djbooth_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "54346c76c8ddc5200e2e48a7b2fe0823",
+      "catalogFileSize": 14601,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/djbooth_player/djbooth_scratch.wav",
+          "sha256": "9ac82d9e95c03b43f9cefa0abf47cd2e94d1068cc805b5dfb782436b794a79b9",
+          "size": 126548
+        },
+        {
+          "path": "mysekai/sound/se/fixture/djbooth_player/SoundBundleBuildData.json",
+          "sha256": "9ceef650c1d822018666448a722643b5d734ee230faa65c2e8c12e2380288cc0",
+          "size": 376
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/drumset",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "100065633d09b213cac3c510112c92cd",
+      "catalogFileSize": 126428,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/drumset/SoundBundleBuildData.json",
+          "sha256": "1364c308e44fb3955bcf283a7c5d1fbd42c6967b90bdd9883000a69f0b927319",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/drumset/drumset_3.wav",
+          "sha256": "c8d408776ff5b56081caf63b4435c37b2b4d498d5957f758d2669db801e7da79",
+          "size": 994312
+        },
+        {
+          "path": "mysekai/sound/se/fixture/drumset/drumset_common.wav",
+          "sha256": "e31e9ff2bad1244d4f100838e9e8763bdbfb71c8d025cc69964619c8fee1c9fe",
+          "size": 235208
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/drumset_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f192f0f277a99ffc107e1ba14643a437",
+      "catalogFileSize": 39364,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/drumset_player/drumset_player.wav",
+          "sha256": "9e0eb792eac06a9f15a55beeeb08621b9feca43ad9d4895c616154f76cc32658",
+          "size": 72910
+        },
+        {
+          "path": "mysekai/sound/se/fixture/drumset_player/drumset_player-2.wav",
+          "sha256": "686db052f76070c2f7e221fea02df66c226b809975238f2aa7062cda8a4be757",
+          "size": 56310
+        },
+        {
+          "path": "mysekai/sound/se/fixture/drumset_player/drumset_player-3.wav",
+          "sha256": "f7a33a60d023d3d18803a125c77bdbb1521c1e8666934b3b3b4649067b4e690e",
+          "size": 88244
+        },
+        {
+          "path": "mysekai/sound/se/fixture/drumset_player/drumset_player-4.wav",
+          "sha256": "07edbf6ef2160d7f0974f11b71a19ffa0b0823ba5a05921b15c9e342999deca2",
+          "size": 124870
+        },
+        {
+          "path": "mysekai/sound/se/fixture/drumset_player/SoundBundleBuildData.json",
+          "sha256": "37b08731a792052ab7193eb72d7943698190571e91068c763a70ceba72e90726",
+          "size": 390
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/dryer",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6185ac32062ebb6022354ca4bacb8d6c",
+      "catalogFileSize": 30320,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/dryer/dryer_22.wav",
+          "sha256": "adfd39461efeae1093d441720ff4e57b8831cec185ec5d300a89c06251233650",
+          "size": 257894
+        },
+        {
+          "path": "mysekai/sound/se/fixture/dryer/SoundBundleBuildData.json",
+          "sha256": "d5d35b72ea2a1e7268d3c0ece05515cba6696a152b1c54cc9a30c48674eba203",
+          "size": 372
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/eg01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "97e34d0b86fd46ed6cf65cb48a54646e",
+      "catalogFileSize": 61507,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/eg01/SoundBundleBuildData.json",
+          "sha256": "8098ae300ef3c5666981cf466c8193b7005c36993cff13c179e1a9cdd8775eb6",
+          "size": 370
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg01/eg01_testtube_explosion; mametti_testtube_explosion.wav",
+          "sha256": "3fea295c6a3ee2211e3a24f075b07a589bf1eb5cde0e57013af191dc616e13b8",
+          "size": 425620
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg01/eg01_testtube_sway; mametti_testtube_sway.wav",
+          "sha256": "7ec1314a006769553ed745c5fa26c056048fdf330c230b1aa52940fdee709b4e",
+          "size": 324400
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/eg02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bf8eda3fd5a8f76e2d67f4809a764f1b",
+      "catalogFileSize": 20085,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_eat; kutipatti_hamburger_eat.wav",
+          "sha256": "04ebfd3c7fdfd71975f04e02c22d45248df5b8ce8143764394c850366411e52d",
+          "size": 43040
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_swallow; kutipatti_hamburger_swallow.wav",
+          "sha256": "0e4e32062cc9d3a7c802b9ebf0c65245ec5af9934a7fcf8599c4271e2454f1d9",
+          "size": 70104
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_throwup; kutipatti_hamburger_throwup.wav",
+          "sha256": "2b448de39516586e7a8c8333d25c2bacc58bf6025b15e66c2b64baff6b4bc311",
+          "size": 120548
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg02/SoundBundleBuildData.json",
+          "sha256": "ad4caddf3e043f726da668300153ffe265773ee6c8b89aa236a1ba4692d395cf",
+          "size": 370
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/eg03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c2988b1eb4f1b980dda976d8bb66851d",
+      "catalogFileSize": 25255,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/eg03/SoundBundleBuildData.json",
+          "sha256": "9968d35d6b2ac0fc54da764aba7ee53212d9b9d938163c7f6b3b3e310ecdf95a",
+          "size": 370
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg03/eg03_book_close; mimitti_book_close.wav",
+          "sha256": "aa2505e8bff6dc1086e8f7c45c3503f1eada23d6fae3cb0af571443354cf3c10",
+          "size": 69180
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg03/eg03_book_open; mimitti_book_open.wav",
+          "sha256": "033f6bbf9a69a8e2854946b1e00e44478220cb77373ce81e2231a86374f13c84",
+          "size": 118312
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg03/eg03_remove_glasses; mimitti_remove_glasses.wav",
+          "sha256": "816470af04f3fd6bd87108a96ca0e231342c64edde2625aef3b3f01c025fa882",
+          "size": 70088
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg03/eg03_wear_glasses; mimitti_wear_glasses.wav",
+          "sha256": "627ef6efd7bb5a08974bcf5473f7dc96bc4208df43e1c36422acc721c0ece0ff",
+          "size": 30968
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/eg04",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "04efbdff804d7f250c35b4da5f9217cd",
+      "catalogFileSize": 13895,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/eg04/eg04_bowtie_pinch; memetti_bowtie_pinch.wav",
+          "sha256": "371fc2890eb075ed0de51cba8cae2a637255fccdfe991c654eacb6baaeb1d9a6",
+          "size": 135372
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg04/eg04_mirror_takeout; memetti_mirror_takeout.wav",
+          "sha256": "2d436a0e980bc9aa7b82ce2502dd2b922f4c3532f2308b763b3fb0ad791b6f90",
+          "size": 54032
+        },
+        {
+          "path": "mysekai/sound/se/fixture/eg04/SoundBundleBuildData.json",
+          "sha256": "ef04b310561b083659e6949e23f77fc71a59e51631305be36dcf5b4e6118dac9",
+          "size": 370
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/electric_bass",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "541566901f444a1dcc4d046d81a55728",
+      "catalogFileSize": 69558,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass/electric_bass_4.wav",
+          "sha256": "28c879f3a21e1d87bd78e913d734acaf46bcbedbe56770c9399656b18e7cdf93",
+          "size": 523510
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass/electric_bass_common.wav",
+          "sha256": "56fbf6585e5cf433b86b04dcd967aa18f95954cf2295ac6ce91b3e33e85a3011",
+          "size": 142384
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass/SoundBundleBuildData.json",
+          "sha256": "9d3c74b9e287d56695528447e96f9619d2a28d50fa95e90f06f188574a9084c0",
+          "size": 388
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/electric_bass_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d70f232bd6b1b7fc6b280ec5bfc9dacd",
+      "catalogFileSize": 50307,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass_player/SoundBundleBuildData.json",
+          "sha256": "f036deb060f27dca19786c45c2a647b3809d84c37ad1aea2be87560edebf7818",
+          "size": 402
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass_player/electric_bass_player.wav",
+          "sha256": "1232ce7e53461b2f0ead0b9bacb5d2794ae82dd5f47333cffeda47491e396cab",
+          "size": 115662
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass_player/electric_bass_player-2.wav",
+          "sha256": "0e0d460fbe1ac9e4614737cb5659e0e2ea78fef12bb2f5aa0118b8444a03e100",
+          "size": 115764
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass_player/electric_bass_player-3.wav",
+          "sha256": "0732e8bb34b3977a8077b6cfba0f88719326092dcc23600fa3da35452d8b43d1",
+          "size": 118626
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_bass_player/electric_bass_player-4.wav",
+          "sha256": "33751fe11270ed26240497d7ea3953c407af1478ed95fd4262139449c3f04a68",
+          "size": 118498
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/electric_guitar",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "26fbad06acad7ce48e9c9738f9eb7976",
+      "catalogFileSize": 217769,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar/SoundBundleBuildData.json",
+          "sha256": "706680590add72e09410114c3b1dc4dc8bd593746ab0e8874292b71a656e2b83",
+          "size": 392
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar/electric_guitar_1.wav",
+          "sha256": "180d3b4db32b005a043447e1a1bb720ec617c77416c7bd04a49125ce27abfcce",
+          "size": 1523164
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar/electric_guitar_27.wav",
+          "sha256": "71864d6cd7e3144a6643c3ad09d6ad9e59d3d4a4f2ef791d83a7efbc9504990c",
+          "size": 415592
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar/electric_guitar_common.wav",
+          "sha256": "a94d1459e5a86d92716c3b58ef0f33a02757a3ae47f34ca65d60bb254b33077e",
+          "size": 210034
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/electric_guitar_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "93e47e2eca748ae62ca7b2600d509f1e",
+      "catalogFileSize": 66315,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar_player/electric_guitar_player.wav",
+          "sha256": "41e6b1ca33daa75a16ab90f68c8b1425b299b37da2dfbaa0e3a578aadd665010",
+          "size": 97508
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar_player/electric_guitar_player-2.wav",
+          "sha256": "ac575885e870639d8bb4ccb7ea1bddf687966f767c2a851cb87054ab0826faf1",
+          "size": 103792
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar_player/electric_guitar_player-3.wav",
+          "sha256": "2842ba6b4142d38e460d10913d7018a9206af412939f46dc9561d5d6fefd7b36",
+          "size": 105618
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar_player/electric_guitar_player-4.wav",
+          "sha256": "174e050d6e14316737c1a2c7352d1fe167b422cdf5034be16804289ea49fc41f",
+          "size": 103410
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar_player/electric_guitar_player-5.wav",
+          "sha256": "3f37f744c13b226bd7551bda5c9fed8062e192205eb22cc7b6fe7f72e863788e",
+          "size": 98712
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar_player/electric_guitar_player-6.wav",
+          "sha256": "47d0ff9dd6f32429ed795c56b714203c172325c3260a02596193bcf0c4315e4d",
+          "size": 101128
+        },
+        {
+          "path": "mysekai/sound/se/fixture/electric_guitar_player/SoundBundleBuildData.json",
+          "sha256": "eaf35064803a81ba810d211a7f13b68d099e88034ee4e1c0756e22241baa56b9",
+          "size": 406
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0031_concert",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6981252c663d01e33dab6a1082bcaf36",
+      "catalogFileSize": 595957,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert/concert_marimba.wav",
+          "sha256": "c5b4af58d87c21150264509117fc6d92d98940a1526491514648f34d46121a4b",
+          "size": 1054064
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert/concert_piano.wav",
+          "sha256": "cd7ac498b71e9e888e9690777feb4171249b43fb36d3c9a24988fc68447e6343",
+          "size": 2005348
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert/concert_piano_tsukasa.wav",
+          "sha256": "0a29fdea9ef508020ff1b2f7e96ee2a859a52b2a1dbe7d65649d9845db16ac10",
+          "size": 2901712
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert/concert_timpani.wav",
+          "sha256": "89844e1bba697a7d81861681c37ca4baf81061fd335b01048e132b11cc080ce2",
+          "size": 917324
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert/ext0031_concert_timpani_honami.wav",
+          "sha256": "5b17dfab049eff5aa68d27fa7b4954166af7db4b6faa6d64eb67ec5563169613",
+          "size": 1101560
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert/SoundBundleBuildData.json",
+          "sha256": "84c51a02c515437d0b135dc79507f7b632fe0687563fe353d0899f18b677d0fc",
+          "size": 392
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0031_concert_harp",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d0930a98c0198add411e94efc495ec7f",
+      "catalogFileSize": 27809,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_harp/SoundBundleBuildData.json",
+          "sha256": "c7bf983192d826917b11ee312689bcbbad693f2eb4f0665d89ea5571d0c52252",
+          "size": 402
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_harp/ext0031_concert_harp.wav",
+          "sha256": "7a5038babc98b37389302b32d2cbb182dc27782e0ee6fb1d2ec4393fa2f4108e",
+          "size": 288168
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0031_concert_marimba",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8acc178276e3b11fa9f1529c88decbfb",
+      "catalogFileSize": 17759,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_marimba/ext0031_concert_marimba.wav",
+          "sha256": "5898a100843578fa500743c5ccb02296eb52b418fb952b7d955c852b05f061b5",
+          "size": 167624
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_marimba/SoundBundleBuildData.json",
+          "sha256": "10d7c791a817d5437824fba80e1ebd7cdc5e1d3640b1ca1eba321261bbc21827",
+          "size": 408
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0031_concert_timpani",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9980d0a8bd9d80a309750e778e9d9f2a",
+      "catalogFileSize": 19501,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_timpani/SoundBundleBuildData.json",
+          "sha256": "1cf2592ff8038b9b26b6e968ec69957d7204365e645b90c4bc91ef80471b827d",
+          "size": 408
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_timpani/ext0031_concert_timpani.wav",
+          "sha256": "58de29af8ad265bfa72e8f13e6cef9d5074b29e4704bdfbf6c9a23dfa34b3f97",
+          "size": 185952
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0031_concert_trumpet",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "804dbb43446c65062bbcf9e573ae8931",
+      "catalogFileSize": 23355,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_trumpet/ext0031_concert_trumpet.wav",
+          "sha256": "9a53ba5245adf79f553be8308522e9718403f2efb14d7d649226a2f74eb82f52",
+          "size": 228168
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0031_concert_trumpet/SoundBundleBuildData.json",
+          "sha256": "cf119d91068fd9d3a959e0b443d88f2345a0bc78b01f9642980b7d1c3c282e2a",
+          "size": 408
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0032_coffinbed",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3be5949550a7d38708aba70bc6956732",
+      "catalogFileSize": 106199,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0032_coffinbed/coffinbed_end.wav",
+          "sha256": "bc04d4f6ff261233ef81892164b2c3628abba0649d0939796e6f7bbee34acd5a",
+          "size": 656804
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0032_coffinbed/coffinbed_start.wav",
+          "sha256": "b49c8eb41b4d54df2ad6c882803a662271e103d9b9156459c686279ec06b6f32",
+          "size": 716656
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0032_coffinbed/SoundBundleBuildData.json",
+          "sha256": "1678585626eaef89ae9e2a2c6ac623ce5cfe0dcbd13aa135d6fc8053c9a0424d",
+          "size": 396
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0033_locker1_close",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ac7ef680872e1eaae4582d3e586e9b74",
+      "catalogFileSize": 21287,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0033_locker1_close/ext0033_locker1_close.wav",
+          "sha256": "05167c7924811c224ab29f89d450dfb27000d480384a795d0efba504d4c52345",
+          "size": 205132
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0033_locker1_close/SoundBundleBuildData.json",
+          "sha256": "085b328933868a4b0effa9ffbcbd1c8cee631fa9f8c82ed0e41a994c037a37a9",
+          "size": 404
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0033_locker1_open",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "76f5e35ace649ed78df688b329b1bc6c",
+      "catalogFileSize": 14440,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0033_locker1_open/ext0033_locker1_open.wav",
+          "sha256": "f9ec62eff3c5a81c1df40b7159051ea5947274e3e4f83173e17b955a9eb23e52",
+          "size": 118616
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0033_locker1_open/SoundBundleBuildData.json",
+          "sha256": "9c675e80d32d48d2bb87755b068d18acb2ecae58f8f70f7f8649cdab50c064d8",
+          "size": 402
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/ext0033_speaker1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "860805e572d3f09b7a3445c396d39892",
+      "catalogFileSize": 195099,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/ext0033_speaker1/SoundBundleBuildData.json",
+          "sha256": "7fffa5d8a0907dd3e759049fc34dd25fb0a0ae8f330a45e62a969ae95aa99d0f",
+          "size": 394
+        },
+        {
+          "path": "mysekai/sound/se/fixture/ext0033_speaker1/ext0033_speaker1.wav",
+          "sha256": "185e81618ee30e085b92eada9468e49c10fa360c5763c0718179c005212ba0bb",
+          "size": 2399888
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/fitness_bike",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "64bf098e523e7d257511383ff1e0e303",
+      "catalogFileSize": 71101,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/fitness_bike/fitness_bike_13_14.wav",
+          "sha256": "0e11841993459fe1b9f0d98c6cf557b3599e167cabf561024b63157ffdabdc21",
+          "size": 664594
+        },
+        {
+          "path": "mysekai/sound/se/fixture/fitness_bike/SoundBundleBuildData.json",
+          "sha256": "c6ff903a388cfc393694dac7965374578eb07e3d11a18222e1ccb9c6b43681c8",
+          "size": 386
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/flower_bed",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fd8f7f03d24bd2db21082cfa68da6627",
+      "catalogFileSize": 143317,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/flower_bed/SoundBundleBuildData.json",
+          "sha256": "9d2f41ec097db25f7964fb07d8c050b6d17321a740bec7aa7eb5ffa825be8545",
+          "size": 382
+        },
+        {
+          "path": "mysekai/sound/se/fixture/flower_bed/flower_bed_14_16.wav",
+          "sha256": "f43550554fbf7dcf8cba36199dcdef10e426086c771f8f7726d1577cd82858c9",
+          "size": 797300
+        },
+        {
+          "path": "mysekai/sound/se/fixture/flower_bed/flower_bed_common.wav",
+          "sha256": "9a95d9c041f00543667848250c45a6fbfde441f84a3a53d0f373c23ac26b9342",
+          "size": 893804
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/football",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8187c662fe6627602380f5cab34121d1",
+      "catalogFileSize": 114550,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/football/football_catch.wav",
+          "sha256": "3d36205f987d5bd7f57e12a1748a04bfd4911470eab1e319c6edf3b4c7d9c4de",
+          "size": 102644
+        },
+        {
+          "path": "mysekai/sound/se/fixture/football/football_common.wav",
+          "sha256": "27ce74d70b05383b116e01162a53b958c11e8ce3891f48387c4609082f71076a",
+          "size": 1563164
+        },
+        {
+          "path": "mysekai/sound/se/fixture/football/football_kick.wav",
+          "sha256": "960fc8e6c249cd0d95e238066bf26f6eb6527f16f1b7e5534563ea77a8443e27",
+          "size": 51324
+        },
+        {
+          "path": "mysekai/sound/se/fixture/football/SoundBundleBuildData.json",
+          "sha256": "d6cf1ce26bde13f539d30873ebe1f66841af21d9c827dd1d2420b20126271676",
+          "size": 378
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/freezer_door",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "87bb9e50bd4fa26792024df642ffa406",
+      "catalogFileSize": 8375,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/freezer_door/freezer_door.wav",
+          "sha256": "32b4513cc29c34f91881170e3b8b723272d02910e449cc0b3385a579d8befbb9",
+          "size": 37732
+        },
+        {
+          "path": "mysekai/sound/se/fixture/freezer_door/SoundBundleBuildData.json",
+          "sha256": "a4e78f056498e525b3dccea17ce7b9dc407d00e518b16ad64ff3641c133a0229",
+          "size": 386
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/game_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "67dd9e0859ab72ae1dda36dcd004e78d",
+      "catalogFileSize": 29959,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/game_01/SoundBundleBuildData.json",
+          "sha256": "5f265b6b3b02044c8c8b0413b3363c45130373f4c69193942dd8e14c6e3b0f38",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_01/game_01_se_001.wav",
+          "sha256": "338dfab974d2957d5f937b98d05990049de1c17418526ebd0a8497990dc7d3ad",
+          "size": 31854
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_01/game_01_se_002.wav",
+          "sha256": "efa2bd4c87c41e720f06c2f7b8da94b0c5a025f525786e7af37f05ca952083bd",
+          "size": 22272
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_01/game_01_se_002-2.wav",
+          "sha256": "fa933cb20fba13b4eec4a1f7f813d244f9f5e3ea3041667f3c9278c008079cf6",
+          "size": 75624
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_01/game_01_se_002-3.wav",
+          "sha256": "58dd16287310b028e35876d553e010b71e337e17d049f563506146644d8bdffd",
+          "size": 72532
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_01/game_01_se_003.wav",
+          "sha256": "0cf54b6ab65014218f5a2bf9fd03a86a8accc1eaacaab864f7f9da2c4862d609",
+          "size": 146330
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/game_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "607711d20d26e2df5f998942774f2ab1",
+      "catalogFileSize": 65563,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/game_02/SoundBundleBuildData.json",
+          "sha256": "046ea5e4cb00aee7b4b3fb975f5779c814bdc7b0a12f847daec8d054359371ba",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_02/game_02_se_001.wav",
+          "sha256": "fb1d6bd75d6beeb95094bdf1468203de0753a95785b9c4ee9e8cc22191f41925",
+          "size": 79400
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_02/game_02_se_002.wav",
+          "sha256": "6cbf2ae855ba290bd71f245a435b1dc883e8bd89fd8f4bf3793e41ce90a79bd1",
+          "size": 72432
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_02/game_02_se_002-2.wav",
+          "sha256": "fa933cb20fba13b4eec4a1f7f813d244f9f5e3ea3041667f3c9278c008079cf6",
+          "size": 75624
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_02/game_02_se_002-3.wav",
+          "sha256": "58dd16287310b028e35876d553e010b71e337e17d049f563506146644d8bdffd",
+          "size": 72532
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_02/game_02_se_003.wav",
+          "sha256": "86b415d1954fccdeb0755b12b1dc4739927a726213ecd3b31a055de9336961fd",
+          "size": 398636
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/game_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bcccd1f28a2b9089ebd873b329b6a941",
+      "catalogFileSize": 102917,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/game_03/game_03_se_001.wav",
+          "sha256": "2e4bf23d5abf41daab789d8773e96e20a289a82a9decd0bec8d2dde58cdef5d5",
+          "size": 511780
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_03/game_03_se_002.wav",
+          "sha256": "2b985a76d9e225260132391f56dd392698a4682dc3aca8eb5115f80fef06f838",
+          "size": 468680
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_03/SoundBundleBuildData.json",
+          "sha256": "fe9521b11ea39bd967f172ff63bfdb988b073ac4746606d4bdfaa3e9283a6904",
+          "size": 376
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/game_machine",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6079f5eebd2a9732610f774f09f05e08",
+      "catalogFileSize": 53003,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/game_machine/game_machine_common.wav",
+          "sha256": "9d3e529c964aabe83338d1f999b2fa3fff3f4c583664f1d86edfe6f4db692c63",
+          "size": 1126462
+        },
+        {
+          "path": "mysekai/sound/se/fixture/game_machine/SoundBundleBuildData.json",
+          "sha256": "39234d3830027e968f3afbe787829ab45ca16d06cac298aba92a1736559311e3",
+          "size": 386
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/garage",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "eff0ed6e871c837b320c14435437d568",
+      "catalogFileSize": 76218,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/garage/SoundBundleBuildData.json",
+          "sha256": "7a823726368b77bab56ec9752edf7b7d505e378bc2afb3f0ddb8ae0a97ad6178",
+          "size": 374
+        },
+        {
+          "path": "mysekai/sound/se/fixture/garage/garage_car_jumpout.wav",
+          "sha256": "c899bef4f865e37b55e612a49daaba8f2dff110de65d24325c3b1a8bee8f13cc",
+          "size": 163848
+        },
+        {
+          "path": "mysekai/sound/se/fixture/garage/garage_car_runup.wav",
+          "sha256": "ba37d1534dcd00e4993c10f1fbdf6054aa0a473b06f0943172995a048ddaabcd",
+          "size": 65476
+        },
+        {
+          "path": "mysekai/sound/se/fixture/garage/garage_car_sit.wav",
+          "sha256": "0671af6eeaa9237d46e5c7eeba81234907d2a73f11f8beca5f926a88b8006995",
+          "size": 79880
+        },
+        {
+          "path": "mysekai/sound/se/fixture/garage/garage_car_sit_common_f.wav",
+          "sha256": "0ee644dd48288b9f986a86eb3ad9454d30c4e2ac01d4cbea31c7f7315438fbf4",
+          "size": 112060
+        },
+        {
+          "path": "mysekai/sound/se/fixture/garage/garage_car_turn_common_f.wav",
+          "sha256": "10d09e861264b84e7bcacf1509eb0b340e7f8b57386fd100b52dfa1cb98606af",
+          "size": 160404
+        },
+        {
+          "path": "mysekai/sound/se/fixture/garage/garage_motorcycle_common.wav",
+          "sha256": "b93ea690157962006985c7761890aa54fee99b2479dbbbc2088563d797f45f87",
+          "size": 314072
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/handy_cleaner",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f85d54c0837c2e298fa32595ae5c31cf",
+      "catalogFileSize": 100003,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/handy_cleaner/SoundBundleBuildData.json",
+          "sha256": "5ec2f14f849c6199c58979898b1ca8bdf3ef15e0e82d1964eab8c148a55a9f3a",
+          "size": 388
+        },
+        {
+          "path": "mysekai/sound/se/fixture/handy_cleaner/handy_cleaner_03.wav",
+          "sha256": "91ff6da57b240cc3fb0c44cf102e1a9c589d0b3012aa6c55a91e25abd9a941a3",
+          "size": 964240
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/hellokitty_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "048bf5ba29d2c81a3c90358d004af54c",
+      "catalogFileSize": 410408,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/hellokitty_player/sanrio_piano_glissando.wav",
+          "sha256": "71c0d5c89d47cfe0b3fc0d77b56138d8c75b428b1d9680c037b7b5d1ce440f70",
+          "size": 457840
+        },
+        {
+          "path": "mysekai/sound/se/fixture/hellokitty_player/sanrio_piano_loop.wav",
+          "sha256": "1fdb21c30f90e095b7b364010b1d2ab3cfe9affbfdabb02897630c56ec6a299f",
+          "size": 4413576
+        },
+        {
+          "path": "mysekai/sound/se/fixture/hellokitty_player/SoundBundleBuildData.json",
+          "sha256": "46623d9ae91b0c8c31ee0aa93d4030c8c6158532f1a01c35eeaf2af0cc73d26b",
+          "size": 386
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/jacuzzi",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3e4e4312e8bd507576991b520801c29e",
+      "catalogFileSize": 311003,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi/SoundBundleBuildData.json",
+          "sha256": "75e4cf49b3329b759a2cd2e862e06b33922825d0709d7f5dc1bb3f0f83202fee",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi/jacuzzi_bubble_8.wav",
+          "sha256": "cb51b21f7f2efd058fcf4e5d1771314f96ad2de8a846ec475382446c1a19a93a",
+          "size": 2806684
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi/jacuzzi_bubble_common_end.wav",
+          "sha256": "f512b815de1e439b4703862c11b69c42ce405bdea71402a98e847e5415e7165c",
+          "size": 640180
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi/jacuzzi_bubble_common_loop.wav",
+          "sha256": "4d9b33d2af1f57ae5ca35e1a835b723a9fd0d7403c8fa3f8def3ae299bf10028",
+          "size": 897956
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi/jacuzzi_bubble_common_start.wav",
+          "sha256": "e2165e44e71a8da1e6317bc8a013cfa5b0ff4d74ca10617b4af7031a0bd69813",
+          "size": 293852
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/jacuzzi_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f4e51d35d069480d6e2258f4c7965931",
+      "catalogFileSize": 60021,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi_player/jacuzzi_bathing_player.wav",
+          "sha256": "3ce85c7d66b9662e1a4ef9598c989a18de7bcfecb4ce75e00bd0a07a121de06f",
+          "size": 148468
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi_player/jacuzzi_on_player.wav",
+          "sha256": "af40a0d1d68cc478f3df2a5f787ec526fb57cefb7734d87c63d7a4d2b63a8ed9",
+          "size": 418806
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi_player/jacuzzi_switch_player.wav",
+          "sha256": "5cc32c96e773804108e63e70e6a9df1fe8c55a842c45e735d2d0305292f5ae32",
+          "size": 47420
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jacuzzi_player/SoundBundleBuildData.json",
+          "sha256": "14835b6cb9f430233fbd0d91d8848fd4c4d5ca631d1fed0eed3564d38cc359f8",
+          "size": 390
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/japanese_drum",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cd7dd52ae048968615c191961ef45824",
+      "catalogFileSize": 209067,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/japanese_drum/japanese_drum_common_f.wav",
+          "sha256": "1ac9b47e5bc2a103ab8141d25d092683f87670deeda2aba3615124fc1efa4faa",
+          "size": 1067276
+        },
+        {
+          "path": "mysekai/sound/se/fixture/japanese_drum/japanese_drum_common_m.wav",
+          "sha256": "760e0e5b06d58336598cbfd78cbba8e75ec54f16f41acb8c1d5c965a95ead4da",
+          "size": 1002452
+        },
+        {
+          "path": "mysekai/sound/se/fixture/japanese_drum/SoundBundleBuildData.json",
+          "sha256": "a8bd6dc54ec3df2a32615bc599d6336bedc64a3ab99e9283425154d127d8fde9",
+          "size": 388
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/jellychair",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e16d686b581e9dbf316c25f11c18b3d",
+      "catalogFileSize": 25317,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/jellychair/jellychair_sit.wav",
+          "sha256": "fac88a05324af5eea9595d31215cfe68e39ecde6e6be64a7a1ffbdf1e0b99988",
+          "size": 134468
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jellychair/jellychair_stand.wav",
+          "sha256": "e77c4905a16c8597f0eb716a0f34bbc0be79bc32ce28b970ab1464e04ad4380c",
+          "size": 122992
+        },
+        {
+          "path": "mysekai/sound/se/fixture/jellychair/SoundBundleBuildData.json",
+          "sha256": "81ec057dc4a4e7784cd9b99150bba507fbba4693cf3dae6f5c9fc7e83622d738",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/juice_bottle",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1293511e43d91f4ab956b8e72c8f16e",
+      "catalogFileSize": 21775,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/juice_bottle/SoundBundleBuildData.json",
+          "sha256": "d9526a86d3b37656ab95cb073d708eb027e42ccbb6957013e52811bd670e8e70",
+          "size": 386
+        },
+        {
+          "path": "mysekai/sound/se/fixture/juice_bottle/juice_bottle_common.wav",
+          "sha256": "23c933b2744397c9b900579fe7fcba7de76a0b7dac0c1e4978fcc87092b88a98",
+          "size": 187890
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/magicalbeast",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "becc39e3a39f47474110e5c268970659",
+      "catalogFileSize": 117307,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/magicalbeast/magicalbeast_pothat_explosion.wav",
+          "sha256": "7f371738fe1f45f6aa602d48116132601afceffdaa83883934f009752ec7404e",
+          "size": 1134320
+        },
+        {
+          "path": "mysekai/sound/se/fixture/magicalbeast/magicalbeast_pothat_start.wav",
+          "sha256": "768a82ad600e2e7e44b584a4f21c7eb75463de1fc6faeba74d42b89b651b8ff6",
+          "size": 491988
+        },
+        {
+          "path": "mysekai/sound/se/fixture/magicalbeast/SoundBundleBuildData.json",
+          "sha256": "34e9c666be2caa59b5e4e77cb0ece3a453024ee273f11b97bf472ec1a7f51372",
+          "size": 386
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/mini_train",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1a6e9edb9e405f902e1c78940771578e",
+      "catalogFileSize": 24893,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/mini_train/SoundBundleBuildData.json",
+          "sha256": "7685f5066715b8024e3003cf67f337c8de62e687b30487b1b21ec597827606cb",
+          "size": 382
+        },
+        {
+          "path": "mysekai/sound/se/fixture/mini_train/mini_train.wav",
+          "sha256": "81b1bc117dc2e94990d7b2976b56f5f5223a2201104071a32343973f937ff8fe",
+          "size": 201662
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/nenerobobeam",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f0a72ca106d89bb43efe839e99977196",
+      "catalogFileSize": 24929,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/nenerobobeam/nenerobobeam.wav",
+          "sha256": "90d33a6b3af5ad62f885d0c9e02dd139bfcfc2b39f9a0abb35be4913640138a0",
+          "size": 201762
+        },
+        {
+          "path": "mysekai/sound/se/fixture/nenerobobeam/SoundBundleBuildData.json",
+          "sha256": "1df1a7fb8d7cd308e9d781fc329ab42968e643b881d710f618c32730ac7f7f3d",
+          "size": 386
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/onsen_bucket",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "416d5feaddee796dddb4e94952285f05",
+      "catalogFileSize": 36659,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/onsen_bucket/SoundBundleBuildData.json",
+          "sha256": "e6bccd9c141effdb0764721ab9bf6cf311e59947e351137f9f71b71c33f57182",
+          "size": 386
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_bucket/onsen_bucket.wav",
+          "sha256": "ab2a8b6be482a70fd47444f8f540294774ccc33a48ee042d62daa161477ffe8f",
+          "size": 385156
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/onsen_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3fa31ef8ea51caf5dd9cfe208c75c2de",
+      "catalogFileSize": 334149,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/SoundBundleBuildData.json",
+          "sha256": "7af59ec1494cf1cbf132ad0fc84f48fbd8ebfec166354455d7a3b6a12e3afd30",
+          "size": 372
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/onsen_barrel_enter.wav",
+          "sha256": "66973077a32144e9f4c3c7c6914364ba33559a271f51719789f9fa06d226a3c8",
+          "size": 588632
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/onsen_barrel_exit.wav",
+          "sha256": "fc2f3219807a7caad0e99e1f41f7f944e58ae49e563aee473543ceee45985c40",
+          "size": 301072
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/onsen_bucket.wav",
+          "sha256": "ab2a8b6be482a70fd47444f8f540294774ccc33a48ee042d62daa161477ffe8f",
+          "size": 385156
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/onsen_foot_enter.wav",
+          "sha256": "a344248af3f29a7f00a63dda63853aed13c390a8b6efbc1748d66b494076f920",
+          "size": 351376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/onsen_foot_exit.wav",
+          "sha256": "2ef4602dd599dceea1108d2af554e1e92f136c60fb8e5db9606de3e8f4ce62ee",
+          "size": 238220
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/onsen_openair_enter.wav",
+          "sha256": "4699797cc3e0afcfe245d4db17b98d806626ccb2cb6fcd5bcf7622b5b425c20f",
+          "size": 1194880
+        },
+        {
+          "path": "mysekai/sound/se/fixture/onsen_player/onsen_openair_exit.wav",
+          "sha256": "edc38c1bb05c19a879cc2d15b3c2fa7ab44aad9275481a587398996a0abbf0e7",
+          "size": 1003928
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/perfume",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "65a53509fcc43bb19445741725239635",
+      "catalogFileSize": 50998,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/perfume/perfume_common.wav",
+          "sha256": "318e3d4220b527ebf46e5c7ade334618d905a694699b8c5ff90f112aea84bf31",
+          "size": 467402
+        },
+        {
+          "path": "mysekai/sound/se/fixture/perfume/SoundBundleBuildData.json",
+          "sha256": "f6e68f4d921aaf5e158844c3ef003f889bff45cbf3ef5116af850aeb5b96daff",
+          "size": 376
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/pool_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a3c87cb85948dfe14be3f490dfd252f7",
+      "catalogFileSize": 18983,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/pool_player/pool_jumping_player.wav",
+          "sha256": "f08e7472daed022e61aa8a42c13f529f285cf0a9bf1726ccbb74a4ce112dc47a",
+          "size": 145084
+        },
+        {
+          "path": "mysekai/sound/se/fixture/pool_player/SoundBundleBuildData.json",
+          "sha256": "edfcc0c8e2a20c8bc545c3c1272919b1cb66e7e70c99ab50a36e2e8301082589",
+          "size": 384
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/print_seal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b424e9b56367e55c8bde5609de78ba76",
+      "catalogFileSize": 105935,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/print_seal/SoundBundleBuildData.json",
+          "sha256": "d8ed1c6123fe822a1e457f2618e30eec8ce2aa61d053bee7e7c3a7f451b6a2c3",
+          "size": 382
+        },
+        {
+          "path": "mysekai/sound/se/fixture/print_seal/print_seal_common.wav",
+          "sha256": "615cba676b7d20fbc15a49a4c51a7e6f54e6c9dc22f5e6e185ce6aee096ce112",
+          "size": 1017906
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/pumpkin2_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b6e5d09bc114465a859336077a6f7edc",
+      "catalogFileSize": 34824,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/pumpkin2_player/pumpkin_equip.wav",
+          "sha256": "46ee4089dcb8669c107f5bb45b2cc3440c43e7f2285c962d84598f8979e39a91",
+          "size": 203720
+        },
+        {
+          "path": "mysekai/sound/se/fixture/pumpkin2_player/pumpkin_remove.wav",
+          "sha256": "2c2f829632944c648122bba7d352e394ab172d0f1f97628b5a0653a5570e2ccd",
+          "size": 164788
+        },
+        {
+          "path": "mysekai/sound/se/fixture/pumpkin2_player/SoundBundleBuildData.json",
+          "sha256": "54c9a5a85db6d63bfc5c59a7ebba029013eac35485969379ab156793aba48f80",
+          "size": 376
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/puyogame",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5e4c5191a42dae88e4430ff5e786d0c7",
+      "catalogFileSize": 17733,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/puyogame/SoundBundleBuildData.json",
+          "sha256": "a0f922323312ab33868c7483c68a81267bd8887985c13564a3e70504bb963f19",
+          "size": 378
+        },
+        {
+          "path": "mysekai/sound/se/fixture/puyogame/puyogame.wav",
+          "sha256": "a876b5f9728a33bca91d8ae8d4b4e7565644ffca78e707b12f461234ff7f9f03",
+          "size": 130856
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/running_machine",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f36db2327e03c602323f5b0e9eb3498f",
+      "catalogFileSize": 608769,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/running_machine/SoundBundleBuildData.json",
+          "sha256": "eaedc9bab77b265fd019727fa3e6da0fbb4076b5805046495a5e1b6b13b31a73",
+          "size": 392
+        },
+        {
+          "path": "mysekai/sound/se/fixture/running_machine/running_machine_06_07.wav",
+          "sha256": "b9af931508f9795ccc91ea047c0320fcdfbc5dee9653ded89a6cdbed7e97e9bb",
+          "size": 4571132
+        },
+        {
+          "path": "mysekai/sound/se/fixture/running_machine/running_machine_11.wav",
+          "sha256": "3150d6ab540cd2acabe2d0ed72397bee9e6f3e2ac89d7dec6a90b5d171bfabdf",
+          "size": 1237364
+        },
+        {
+          "path": "mysekai/sound/se/fixture/running_machine/running_machine_17.wav",
+          "sha256": "7758d21560484e492a8e0e9026926754d971c902cefb25399cab934c333b50b1",
+          "size": 1805816
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/shuttle",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "36c26d672706d751c2162ba0cf1e5732",
+      "catalogFileSize": 557118,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/SoundBundleBuildData.json",
+          "sha256": "b3adf90414be99ba314ffe269aa43d75262e80ee22e66488dfab41b9bcd51209",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_armrest_move_1.wav",
+          "sha256": "2306a1d4b00de349ced09b327eb286bdc2dcd48dfab6fe9195e6264921e8fab9",
+          "size": 141164
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_armrest_move_2.wav",
+          "sha256": "59574d2b382eb25a8568708f2f614052e58b298bd69f9a402bccad067c7cb48f",
+          "size": 129404
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_chair_1.wav",
+          "sha256": "ff3c455f2610348f5dd8405ca2664efaaf7a12cc1a7a646bb1aeabd9bb9ff6be",
+          "size": 259532
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_chair_2.wav",
+          "sha256": "1cd61ced508a1a94f6a3694eb07b33de40863cb9be8813cc21f05eea35f0ac38",
+          "size": 286136
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_keyboard_move_1.wav",
+          "sha256": "50c6f8a77601423eb5b74e82083c5bfaa9c088872598cc6682ede939d8208ed2",
+          "size": 258764
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_keyboard_move_2.wav",
+          "sha256": "e2edc1b4fbfbe3110020f94d5fdf39ff9b462a4b697d19a042a731ccdd1c38be",
+          "size": 270524
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_boot_1.wav",
+          "sha256": "656a9f14323d8cf459bea4594ed765e86348f24d529b07484c3a09c3684ed5c1",
+          "size": 189932
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_boot_2.wav",
+          "sha256": "05279eb58f9a78c83cba91fcd38d5a418f6335d793a9a2acceb592a3698fb930",
+          "size": 245288
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_boot_3.wav",
+          "sha256": "0010c4065780f61ad01256e704511c935419f80c0ccd0aa7cd39ca4cb59ea0d2",
+          "size": 124352
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_boot_4.wav",
+          "sha256": "7cedcb2bd28d1354e8f7d2acbc13ec7418f313f5a15c03050afc2f2850c045cb",
+          "size": 168028
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_happy.wav",
+          "sha256": "8ed2118cd3c5dd06fae964dc7f3566cfec1a9a3218c3d0162b26295834b26d03",
+          "size": 268792
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_malfunction.wav",
+          "sha256": "182d1c479627fb362ce1617bfda651486618870bbc0be9dad2486603e80d106b",
+          "size": 288164
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_repair.wav",
+          "sha256": "9fb36a54ff83c0da1f0356297f61a5293943d3a9c4e50f2f236d3a4159fb004d",
+          "size": 1054044
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_revive.wav",
+          "sha256": "304835af8ea26af210045457a4f25e8b3ead4b7d95abe2ebb7de9984a328ad6d",
+          "size": 232484
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_robot_shuffle.wav",
+          "sha256": "d38481ba3f8b1ee0a35dc19583135f4651030edc7a76e3d04a33a6da03402cc9",
+          "size": 864404
+        },
+        {
+          "path": "mysekai/sound/se/fixture/shuttle/shuttle_typing.wav",
+          "sha256": "591c56be89456b32d892826576bc41c407c44f0fea5da6864d5282b98646ff2b",
+          "size": 2052164
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/sink_off_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a2258e36641429bc18f31d7df565fa52",
+      "catalogFileSize": 7483,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/sink_off_player/SoundBundleBuildData.json",
+          "sha256": "3687744759230fbe7525f51740ab00430794de8bd9525c1a39902baae45e9ad4",
+          "size": 392
+        },
+        {
+          "path": "mysekai/sound/se/fixture/sink_off_player/sink_off_player.wav",
+          "sha256": "b95e5b0934fe8dc4af12d3a5bd02e69506cd247813738348d57e0e100e7f1a1b",
+          "size": 34792
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/sink_on_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1141dca7cd53f89aafe5f7aa89531f78",
+      "catalogFileSize": 51205,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/sink_on_player/SoundBundleBuildData.json",
+          "sha256": "24e92743e1806685aaf4a1cfc219eaea14f40bbe65a7e689a2bf56062ee77efd",
+          "size": 390
+        },
+        {
+          "path": "mysekai/sound/se/fixture/sink_on_player/sink_on_player.wav",
+          "sha256": "a3d437e693eb2b4044db2cddccc6661101fddf12dd6f0bc6e5ed899ef402faa6",
+          "size": 576204
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/snowman",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "15d73a43589ebae9e2967357687c274c",
+      "catalogFileSize": 99938,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/snowman/snowman_14.wav",
+          "sha256": "3a7b1e60e3bf9929963f0eaa0e5b1a287f828f76186eecde27aba7f9df4aa412",
+          "size": 980744
+        },
+        {
+          "path": "mysekai/sound/se/fixture/snowman/SoundBundleBuildData.json",
+          "sha256": "8ec2837dc03ff5c584517f497efc34005a3ff028dcd04cd0385aacca056bdf30",
+          "size": 376
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/stand_mic",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "485d91c4d268af0ad85cb537d9073de6",
+      "catalogFileSize": 888618,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/SoundBundleBuildData.json",
+          "sha256": "21b3c89c911b997d29f6798c4322c9b2267d9c5de7153b6e84efdc1e57471667",
+          "size": 380
+        },
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/stand_mic_09.wav",
+          "sha256": "03a098fcffb97ed55dcc1258f543a534cb236edddf4378ee79f7ca1471926c43",
+          "size": 1806992
+        },
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/stand_mic_10.wav",
+          "sha256": "1aed78f0af9c6af8fe30bf78f84eb07fdbaa9fe8bea7d30f0f1f3c32390e0acd",
+          "size": 1511668
+        },
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/stand_mic_11.wav",
+          "sha256": "a02c8f656c192c3cb309bbe49174b763e73002e83a9c8d16da9623ea6cb51cc8",
+          "size": 1660080
+        },
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/stand_mic_12.wav",
+          "sha256": "d0ffdc5f2ceb316c81b241e082f8a3bed1436cc949b13ddfd5644ecdec2fee30",
+          "size": 1616588
+        },
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/stand_mic_common.wav",
+          "sha256": "3d6d522e43e05ca081ac2e33d200b70341929fe3538e0bf4b6d547e7ccd5f02c",
+          "size": 734004
+        },
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/stand_mic_common_f.wav",
+          "sha256": "7841ef5cb385bff5f20e69d9ee447b24892313bd95edf1670648b982b3712684",
+          "size": 1785024
+        },
+        {
+          "path": "mysekai/sound/se/fixture/stand_mic/stand_mic_common_m.wav",
+          "sha256": "ea2e1c92d9333a107f28a1a51aa154fe9432eafc9151d4739e6f7eb1c2dd1f62",
+          "size": 1684600
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/surprise_box",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "57c625c1aac152d2dc6f51285d7cf94b",
+      "catalogFileSize": 15011,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/surprise_box/SoundBundleBuildData.json",
+          "sha256": "d359bc25b5dd6cbb14c6abdfe2935fed33bba5740ce8de34806f31a2196044d1",
+          "size": 386
+        },
+        {
+          "path": "mysekai/sound/se/fixture/surprise_box/surprise_box.wav",
+          "sha256": "2d44c8b8099c69e8abe3026b780692c560ecdfc8856465a09f9e515c85e40d67",
+          "size": 102478
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/swing",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e1cc4417c800612918700b110dd0d81f",
+      "catalogFileSize": 351635,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/swing/SoundBundleBuildData.json",
+          "sha256": "108f75120be6592965bdcc2194eacea89209ef2ecc2c2c18945ff78297dd2985",
+          "size": 372
+        },
+        {
+          "path": "mysekai/sound/se/fixture/swing/swing_14_15.wav",
+          "sha256": "7eddf7a0ad19d2b3356af5f63806dec12acdb62cbec0b91517d35d7a81740611",
+          "size": 3265580
+        },
+        {
+          "path": "mysekai/sound/se/fixture/swing/swing_common.wav",
+          "sha256": "0eb18e4e609458cdb7f98785862c527d8a2c9a919456e7a7b0ed277b7df72063",
+          "size": 1869680
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/switch_knob",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "93987dbc73279046ec39212eca051399",
+      "catalogFileSize": 7741,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/switch_knob/SoundBundleBuildData.json",
+          "sha256": "71041644541a317e8a72a9c5492b6f8442f58f06967828915c7e725abf54708a",
+          "size": 384
+        },
+        {
+          "path": "mysekai/sound/se/fixture/switch_knob/switch_knob.wav",
+          "sha256": "4644b29feafdcb4f5c081e6cb778f8f577b3c58c37c73efa3b28af627a82b6b8",
+          "size": 37286
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/synthesizer",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b5a781e9a1f16418599c212fa95d39e9",
+      "catalogFileSize": 317108,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer/SoundBundleBuildData.json",
+          "sha256": "584321c86924f176e4779a3e887074218cd902348eeeb6b29f8336b9adc171fa",
+          "size": 384
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer/synth_common.wav",
+          "sha256": "0e383c1593c8d4bae565c86a245f0ed986fa2a8b243d21e0fed475546cd48d48",
+          "size": 241322
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer/synthesizer_18.wav",
+          "sha256": "d08ea1a8f9d1ba3cbbf374bd662a57991017e22e6f4e8679ce7b622fb5e87ee5",
+          "size": 608046
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer/synthesizer_2.wav",
+          "sha256": "1a4d554ddf248aa6e8918c3ff61510cb113f8ba18254efc4164532d57c638769",
+          "size": 1407864
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer/synthesizer_27.wav",
+          "sha256": "dbc25cbc7296aa0d8189461346dbb0895e3ef4fb81a003befb5c5a4274ba344e",
+          "size": 612792
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer/synthesizer_42.wav",
+          "sha256": "c19e4e9812d62a54c59807ee05398d43e78cee64577c9f2fb581fda469386d90",
+          "size": 270544
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/synthesizer_player",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "adde9c3fb46ba56024a0195f06d385e3",
+      "catalogFileSize": 75684,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer_player/SoundBundleBuildData.json",
+          "sha256": "d727f2f31711685ea3d41e29c5d8f6b02f5f1d1f40874de358d10a50b13b21f8",
+          "size": 398
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer_player/synthesizer_player.wav",
+          "sha256": "9db9fbe3cad4a67eafc4969779b4024be64d459b8cc024968e612c2bcd2705d3",
+          "size": 176444
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer_player/synthesizer_player-2.wav",
+          "sha256": "799093c43700d0811934b7cf7899a568a1c2373696a759f0fd29ebebb575409b",
+          "size": 176444
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer_player/synthesizer_player-3.wav",
+          "sha256": "881eceace3a6d8a28db9455665aa5eccdb31b567843024a6d5701bbff2a1db46",
+          "size": 176444
+        },
+        {
+          "path": "mysekai/sound/se/fixture/synthesizer_player/synthesizer_player-4.wav",
+          "sha256": "b85b2dae8e5048d3efbcae5774e199086b51d5e8d84f6bd1879c3ccf7a408c06",
+          "size": 176444
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/tabletennis",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9e25097e60c307d7683045e694adf12f",
+      "catalogFileSize": 136165,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_bound.wav",
+          "sha256": "9601320138b8c02b28e4d8a669d99a4e0f3f01c5dc2fe6e5fb8214ff0646f5b9",
+          "size": 62624
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_common_f_end.wav",
+          "sha256": "9f773bf03ea339189c8f8d5e1f6ccdb2f55af7048eae31a30ae1f6bfd3452417",
+          "size": 535612
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_common_f_loop.wav",
+          "sha256": "71cab2eaa7b5a661ccb43556390532d1177084330ed835d1e10cf922f4d0a43d",
+          "size": 644220
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_common_f_start.wav",
+          "sha256": "34f8c40d86f0129f9c8fe2b9999122e17d2ac9ddedff679f811059dff63c0c00",
+          "size": 764916
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_common_m_end.wav",
+          "sha256": "83ffbac13f77ab69e78e0378892c7e7a40b8198e73cee3b90a966616691173d9",
+          "size": 535612
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_common_m_loop.wav",
+          "sha256": "0041cbcbb54d292c8edba9d1c8a2228d34fd726f42285ce67b351143aa6ebca7",
+          "size": 642540
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_common_m_start.wav",
+          "sha256": "95420b1b48d3605b8d0619a5da8c5c076a13f1914a020ec0b3ff2ea0db3d97e6",
+          "size": 858396
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_hit.wav",
+          "sha256": "cba1dd3bae6df6d45ab1d6e0437fdd0defdd0758a031542deb8435c29d952a95",
+          "size": 34240
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/tabletennis_smash.wav",
+          "sha256": "3a17acbe2db4618476db873aea22f691c23d241f854d3ccee0e5cabcf324ea33",
+          "size": 46364
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tabletennis/SoundBundleBuildData.json",
+          "sha256": "f1e77d5588ee9d06e36d57cd9e35275bbf5e8f3b0b70bd1b396c572506adbc49",
+          "size": 384
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/tea_set",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3e5817f98481a624cd97ad28b181e976",
+      "catalogFileSize": 26334,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/tea_set/SoundBundleBuildData.json",
+          "sha256": "90e5529fa2b1411f8afa2da8d7359ac601e1a55e9c3efd53450f71d375d9358f",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/tea_set/tea_set_9_10.wav",
+          "sha256": "85c526961d5dc5fae6206218e2dfe6060adbf4e093c391ed3eed954fa16306bc",
+          "size": 226092
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/toaster",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "55ddfe20120644e9d8c3d21dd9d9f45a",
+      "catalogFileSize": 46824,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/toaster/SoundBundleBuildData.json",
+          "sha256": "c1c28f41cb96ec6ece84791dd4a2e3305ff667a486b0fd1e6c59a0f83f78ad19",
+          "size": 520
+        },
+        {
+          "path": "mysekai/sound/se/fixture/toaster/SoundBundleBuildData-2.json",
+          "sha256": "90e5529fa2b1411f8afa2da8d7359ac601e1a55e9c3efd53450f71d375d9358f",
+          "size": 376
+        },
+        {
+          "path": "mysekai/sound/se/fixture/toaster/tea_set_9_10.wav",
+          "sha256": "a1e6afe37cd685e16e46822698236cb72c21d3812ebd99d7cd7ebe7805c2b030",
+          "size": 452140
+        },
+        {
+          "path": "mysekai/sound/se/fixture/toaster/toaster.wav",
+          "sha256": "db1d7db08db0a209eeb800dcce2a176561f414e58e645524168f00d94ef5d57e",
+          "size": 103258
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/fixture/water_bottle",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "800d90d7b6b8540131a7d1adae0eadbe",
+      "catalogFileSize": 21411,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/fixture/water_bottle/SoundBundleBuildData.json",
+          "sha256": "d29d93c7fae1c78ad9384b5c7789e8c9221bdbc62186de07e8034b81887ca6ff",
+          "size": 386
+        },
+        {
+          "path": "mysekai/sound/se/fixture/water_bottle/water_bottle_common.wav",
+          "sha256": "cbe8a07aa6a455c11dfaaa8c6b9a4d4942f9f80c8c6b9863360377a6eca01b93",
+          "size": 221498
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/sound/se/se_mysekai",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "004b4b729034141497d484677cc92fd9",
+      "catalogFileSize": 6723129,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_angry.wav",
+          "sha256": "1c868fe8ea1b06f5766363d6e4c1ec626b5f518d1a8d4e9e795a762116114351",
+          "size": 52106
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_attention.wav",
+          "sha256": "59c51fef1a8d24414a92cb75e7aa9a0f51e6f66a6f63ec98ca2f0f66a15bc662",
+          "size": 650200
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_before_sleep.wav",
+          "sha256": "d9631000d7a3192250fd27a4f461f774dfc13af682dea503504dff71562718be",
+          "size": 226248
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_blue_blind.wav",
+          "sha256": "039d63d2403933aa6e38bfed2fc66344c53fc692a2b2dabdfd10879707e62168",
+          "size": 178242
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_exclamation.wav",
+          "sha256": "9c1f4121ef88ea7b27b42c3293e44a658cbe49bdeb8ba3638833ebb2c61bcaee",
+          "size": 32652
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_fear.wav",
+          "sha256": "0b88eee8de08fadce9ed052d793c0ed7ca4c6b5ffba3e4544c7055678f86aeae",
+          "size": 325384
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_flame.wav",
+          "sha256": "99a54dbb0da109af2701b4b2555dc170a5b204f8b7a01556f49e007f12c156af",
+          "size": 153544
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_halo.wav",
+          "sha256": "73ecc7b92c1815c424765158b6d5a39c63f443a46da7235238881f5a3c0534ba",
+          "size": 1864546
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_happy; se_emo_star.wav",
+          "sha256": "e41285c0146f98caa7f369ab3a9be805c0da8a6f2fb8df90f36d79d84009b796",
+          "size": 137972
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_happy_long.wav",
+          "sha256": "63e9a55ca9d871b290b8bc820bb98a906533dce8884b3253d9b77e6ac2660bf6",
+          "size": 136634
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_happy_long-2.wav",
+          "sha256": "8d4bc227350d3c4dfd5f76d3cc2c7a14695c4ec198331a588a2cd24c52e0ab2b",
+          "size": 65362
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_heart.wav",
+          "sha256": "bb5abb3dfcd4baaf8805021947bcc521dac96d131a8c98ecb0c024079cfce216",
+          "size": 127720
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_hungry.wav",
+          "sha256": "22cbd8b320afffcf1d6b3e00d96b06f75401ab698234c4deb44407fe0ec2ced6",
+          "size": 177612
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_inspiration.wav",
+          "sha256": "e7b19eaea3339f0f2985593e8e5cfd83e058a20be78826feea502215bca0bcdd",
+          "size": 57978
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_kirakira.wav",
+          "sha256": "312f1043e7ac61ff7e87cde321f7857d7b6dab989bacee4a8b4c1eb9858890b3",
+          "size": 94748
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_lively_first.wav",
+          "sha256": "99f64ee9c8f8b8d10bb7bd94a92d08685935dfbd71d5ef1d86aa71e17c980f49",
+          "size": 47316
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_lively_first-2.wav",
+          "sha256": "b71222034b0932001c2e498d45d623128ec595406060630df0bbc2b528767943",
+          "size": 47366
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_lively_first-3.wav",
+          "sha256": "3ace0db0533d375bda930d302211743fe2a6a6f7fb19a83e0720d7246328d037",
+          "size": 45748
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_lively_first-4.wav",
+          "sha256": "0d80362f07a9b314b5c9e5095a0407419883d48e2122c010ad9371e84dac80d6",
+          "size": 47234
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_lively_first-5.wav",
+          "sha256": "1ad198cfe15698ac1e103f6b2856f74ffe8ed4ef0970f67b7b3347ea270bb030",
+          "size": 47450
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_loss_words.wav",
+          "sha256": "eaa248a5f1a88acbeccc015179ebf2636fbdc915c49705a084c0350093e1ecc0",
+          "size": 179582
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_moyamoya.wav",
+          "sha256": "f6c2bcb6c496b7106a4e1116cf0b1d86b5ad8bd7b0b336e59f7e1bb9e7373e98",
+          "size": 124858
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_note.wav",
+          "sha256": "cc943b38fc9cf6fce173048ad886251df1a10c2e752da4b010f43708941096e2",
+          "size": 106560
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_notice.wav",
+          "sha256": "647697525fdd4f3713c2272bb8596a50b2d79ddd2a27ff76e2cdae987c5f9e58",
+          "size": 29682
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_panic.wav",
+          "sha256": "263904ce156711821db812ae2953ec5450dc1c51ac91dfb33870d18cc49e4882",
+          "size": 34176
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_panic-2.wav",
+          "sha256": "d6390302b1240a35fd63add063e835be1219cd401ed704a90487ead647af543c",
+          "size": 52342
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_panic-3.wav",
+          "sha256": "35aef5a345686678399973465f2c485260d68bbd916aa7d3a91dd35996f684ca",
+          "size": 49022
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_panic-4.wav",
+          "sha256": "8c2bb33a6a18b9af6ab8e770ab0a07772d23472d3181cc68720ee99a7384f008",
+          "size": 51608
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_panic-5.wav",
+          "sha256": "7bc14e0490e78779a5381946f2a6e55cbb77f720c12efe9a1d0c7f8320e9d59d",
+          "size": 51956
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_piyopiyo.wav",
+          "sha256": "edc258d48650baa083220a9c8f3b7a5164ab94d89ad8cb622dbc1a107b1501e6",
+          "size": 100604
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_punska.wav",
+          "sha256": "ad49b4ec3b0a686c7a3e3532522a3a23cbf20d4286fa22e8036d6b779c2f5698",
+          "size": 59478
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_punska-2.wav",
+          "sha256": "a9dddebadfd2c4ac08015935e4dbc7c577f475aa061aa918d68896829ad830e8",
+          "size": 57124
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_punska-3.wav",
+          "sha256": "133b6d2dd3db5598d9904bbe0fdaf4fbd1c199661c7875446560aa31f83d350d",
+          "size": 55822
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_punska-4.wav",
+          "sha256": "2aaa7b8597c1bbd85f96f498bbaceba5361b1fcb5f0c96862588bc6e53042d79",
+          "size": 57982
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_punska-5.wav",
+          "sha256": "f7ae1d312c0bc63689a23c89abafd31a6ebd43ec437c7cdb7099ddc119a396cd",
+          "size": 55790
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_question.wav",
+          "sha256": "9b9b11fcbe7a7f08456a29e0e716d187c2ff9b35c0f7ba068356bd13c6985b2e",
+          "size": 90994
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_shyness.wav",
+          "sha256": "57be7f4ee66bb3631a01cd015dd4e04db6fccab50e4d7a2cdca0a2ed5ec061dc",
+          "size": 150936
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_sigh.wav",
+          "sha256": "1fab14d37c378f5dfc24257e450e6fc5f394d02b5044afc179f3bfe50f841527",
+          "size": 53814
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_sleep.wav",
+          "sha256": "85d7ae6ad40752a01557751ec636539f5be1d19edbde6975be2f2338e158005b",
+          "size": 254672
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_surprise.wav",
+          "sha256": "83cbeaa62bb52242afa87ff779d49d1b7f496a3343144250f3b3275bdcc0a298",
+          "size": 37126
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_emo_tear.wav",
+          "sha256": "c0aab66c7ad39636465c0a4b2bfda43c54a68eac8247e5ab35c60ea27376c925",
+          "size": 388324
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_env_beach.wav",
+          "sha256": "94c5d8c87d3333e00cdb68a2e32ca63764cb4048f99e1ae224ac0d8b3f8b6ba8",
+          "size": 4579860
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_env_flower_wind.wav",
+          "sha256": "4d9d009ee7f013183285284a1463500a2435cff35462559069c3cbf9760eb098",
+          "size": 2923344
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_env_rain.wav",
+          "sha256": "e5acc2abb60b0f5a8a8a4cec0b821f0013fe9fe65bd8d4684731a5c597b73a92",
+          "size": 3159976
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_env_river.wav",
+          "sha256": "16b79bb2230aac032b8d6938b8d71961a4672da1e2ed76c2601d1372c5fe465d",
+          "size": 4678644
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_env_waterfall.wav",
+          "sha256": "d46c17367d31d3d234cb5a9ac3078874a152a84308fd5317bb8be87c689e7137",
+          "size": 3464540
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_env_wind.wav",
+          "sha256": "68ffaeec17a0649f4d97e7df9dbde6f461d7e7b40bc48c5c3c825e642d4a6d0c",
+          "size": 4453020
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_shooring_star.wav",
+          "sha256": "e83afc40f67abf9656ec526018251634601e1f487b0d6fff0d63cbed304e81bc",
+          "size": 568344
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_shooring_star-2.wav",
+          "sha256": "f7b01fabf1e2b1805034931c1241b37f2498ae38ad416a7cafc554489c2d0a71",
+          "size": 661604
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_shooring_star-3.wav",
+          "sha256": "b04db195ac08024ba221f76b056d8ffe9adf31c27153cfe1f7b279a9eeee189f",
+          "size": 611588
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_shooring_star-4.wav",
+          "sha256": "77e8732b38b754039ed53635903ae27472d5389ff7e91f531cf6c82beec6c288",
+          "size": 797484
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_shooring_star-5.wav",
+          "sha256": "49df5a98d318aa775e3dedfc903f1b64e6c3e717bf5c5df9891b8634e8c75665",
+          "size": 1031604
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_shooring_star-6.wav",
+          "sha256": "9ea45ca5691f90ca6dd881c966dc0e4acb6101d1ba9f63164e8f27a225c2bb4c",
+          "size": 790152
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_axe1.wav",
+          "sha256": "9dd0a1295653b176453107dcf9dc45c09201d87ee4c091972bc9eae8cc28ec4f",
+          "size": 154536
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pickaxe1.wav",
+          "sha256": "06af0888a2124bfb4e6d275db7aae82a39a85ed91b17b353ad53b9a5f0e63240",
+          "size": 137424
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_soil.wav",
+          "sha256": "106bdfc91de3f749226f4549083d518fe9909b1ff6fd5b979474251cbc118fad",
+          "size": 12024
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_soil-2.wav",
+          "sha256": "d27f7aec99c4a16c369a4e799b254a6ec60f78e0b457cdf05a30854e58eaa3dc",
+          "size": 13610
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_soil-3.wav",
+          "sha256": "62e797297da6e872d941b150232359952e50a131f29e5a8c55d9e350631d58c7",
+          "size": 12800
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_soil-4.wav",
+          "sha256": "f8b776437d47c7225fa988fab56391d5ed1916fdd11a1c2e3c83e0dde0051be6",
+          "size": 12936
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_soil-5.wav",
+          "sha256": "dc9053f34e5ddd96267cabfdbfbd54ae8a955e2565f849cb1a7f15bcf71ae97c",
+          "size": 12408
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_water.wav",
+          "sha256": "3b9437772712fc061009a92b2627fc97d455bdf793da657609c763ceed78a640",
+          "size": 13398
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_water-2.wav",
+          "sha256": "aacc28d8d13a857c61cc7fa769bb5eb3ee0f3738a2a08b2a74e5ac24c85ebf78",
+          "size": 13880
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_water-3.wav",
+          "sha256": "619ffb23811316925e253e3f812bf08e1d71cdbec8f99ce0cdbf8d7b89c07d8e",
+          "size": 15486
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_water-4.wav",
+          "sha256": "679af1cbe52e485ec95650d4d537a25963c684f8fc89b85418167117be457a30",
+          "size": 15432
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_water-5.wav",
+          "sha256": "55e3ae5cd51024a51068995af8ab1a544d0564020ddab3d6474b09d64b9bd667",
+          "size": 15198
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_grass.wav",
+          "sha256": "29542ff83b67f712c59fadc8086dd67443821f80ac3a5bc570093381c93e655b",
+          "size": 18544
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_grass-2.wav",
+          "sha256": "39b97713befb882eadff5812c6d0245b92f91c72450cf352bc46137b5a0b4e3f",
+          "size": 17370
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_grass-3.wav",
+          "sha256": "e6ebcf2f83ea55fed78cc320903aaf2a55bc085faec87e71999cc30699b3916c",
+          "size": 16470
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_grass-4.wav",
+          "sha256": "76809dfb1fd5f596366d1117dc23be26bdad2c4ebef84861a3d330eb8ef20cc0",
+          "size": 19636
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_grass-5.wav",
+          "sha256": "018c368d85f206f3f9747eeb6b3910fca78cd3ac8dce25f0241f5f564a08e698",
+          "size": 18208
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_default.wav",
+          "sha256": "6ed39c526d238b418fc50f42ea67d9d4032168487d88fc3cb6c431e402cbd45f",
+          "size": 5278
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_default-2.wav",
+          "sha256": "5384e4e6630ec3a45aa1ab58cc18d2deef22ffae9b97ab6d226c5a4515e52137",
+          "size": 5678
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_default-3.wav",
+          "sha256": "e1ef14df6a5bf065d8e05024740111234ebf54e8d31cfb68f9950b1fba818fc4",
+          "size": 6162
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_default-4.wav",
+          "sha256": "9b31cfbeef7bdf650bd720906a68b51a5dadf9a9d55a46b7501b33b8324678c2",
+          "size": 5982
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_default-5.wav",
+          "sha256": "068e74640295c8eb4833afd11bb8ef008e627ca59c8dbe85a03a4ae4a0ee42d8",
+          "size": 5786
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_stone.wav",
+          "sha256": "3f89efd15d40fe7374f21a3be39d374c7bc15ba8e6ee3c9490627eebd869645c",
+          "size": 4286
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_stone-2.wav",
+          "sha256": "caf3c5a5e0a6373dc310a83cb60a1e5c6fe804631d162a5f926a764b383cdc9c",
+          "size": 4448
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_stone-3.wav",
+          "sha256": "59c91839a27a5700f07d29a2d35d69f48cf44f47c32d84e44a2e11de1636feb7",
+          "size": 4382
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_stone-4.wav",
+          "sha256": "3d6e1b4176a75e667c5853291afc563419fee8a9e31e29068f4e424c7fd3a035",
+          "size": 5596
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_stone-5.wav",
+          "sha256": "5e3a37eb0cf1ec953b69f1a6b5791229567f360e97e0d617b1478d0ac1413df1",
+          "size": 5506
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_wood.wav",
+          "sha256": "846cd3ae61aa73d9f0e1318b2543525df310f82b5e93a1fd738bafad2eab4de2",
+          "size": 14326
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_wood-2.wav",
+          "sha256": "d21716b28c73e6de6aac2e2b2e28e4075e468b66ce774dba41e0e4d64e7a4a22",
+          "size": 14488
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_wood-3.wav",
+          "sha256": "0293a986ec473f7769bb22ff7d18d423efe341e0cc903b74020451c1fe5c71d4",
+          "size": 13928
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_wood-4.wav",
+          "sha256": "062b27d09b28cb59b453a3445246308e2c891e920b4aaf6dd714a3f6f95f3995",
+          "size": 14946
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_axe1-2.wav",
+          "sha256": "586d1a1fafaf163ad996e3264c102f7be0593ba89572dac5410b801cbbee6f52",
+          "size": 65332
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_axe1-3.wav",
+          "sha256": "5fb17d41cb618db1c160b115e96645e50abee95ec9349846f77724013e3a4b61",
+          "size": 26830
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_boot_gate.wav",
+          "sha256": "34b7e3ac0a99da4e00fe6271210645932f5feff861d32f0a8a5631669f63e885",
+          "size": 200680
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_break_rock.wav",
+          "sha256": "d784a4066a805710ed12871eef4ee71b0075b8d900d6bd409a557168b710f2fd",
+          "size": 293124
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_broken_barrel.wav",
+          "sha256": "74bf2cf604094bafb569fb4fcfa1a9705ffb327caf8f1e81fbe1bd960ba1abe5",
+          "size": 239188
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bulk_charge_cancel.wav",
+          "sha256": "90b87e83a53d81702ab9b7f54ca58fe1918e7cb8c957f9ff1c7b2a53536b0429",
+          "size": 125140
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bulk_charge_full.wav",
+          "sha256": "c0bd4836df1531bd3a57c7579e42198e2635ec392253fea3106d313d4d373ebf",
+          "size": 167624
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bulk_charge_start.wav",
+          "sha256": "4f8befb353dda4b8cb84a628b25da5a00ed53f0a1a9c5db7e85b38368791f044",
+          "size": 402828
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bulk_collect_impact.wav",
+          "sha256": "224dbb5b2c520c69417a5fd425de3c186dc636cc4e89926128dc8a61d78e1d9f",
+          "size": 525244
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bulk_full_loop.wav",
+          "sha256": "14ad251b430733cb50fc1779f127f3120988888e57b93cdf19937a5e1169ab98",
+          "size": 264644
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bulk_obtain.wav",
+          "sha256": "1e1e6657119967a450ec46e92a13fedecc0d259be260416827f79e387c5aaa0b",
+          "size": 511604
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bulk_ui_loop.wav",
+          "sha256": "6156eb9da30593165a1bfef33d504aade5b9e8a8a563f83609cb7528b73d1261",
+          "size": 264644
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_cracker.wav",
+          "sha256": "77158368268eb186b694437dbb8f707aeec2c24b90b37108c1375ae2dae42c55",
+          "size": 155052
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_door_close.wav",
+          "sha256": "2f7f39b29fe0a39af08f61d8da863cfc831c2efcab997e14b4785bc7bcd29266",
+          "size": 85932
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_door_open.wav",
+          "sha256": "f2e00ff5b68d1cbd1849251e6629cf7b0fdfdf09240c80fac6deb3026a02945f",
+          "size": 81124
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_door_slid1_close.wav",
+          "sha256": "8de7bcf7aa45dd76e8cd8c8def799082d2ebb97854602c091ac0c3686d08fb83",
+          "size": 179368
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_door_slid1_open.wav",
+          "sha256": "08b848fe4e0c03680956b04eec175f5e1a47467d0977d59b436109af8d2cdd56",
+          "size": 194056
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_enter_chest.wav",
+          "sha256": "21ac448b820561f7a8c9a827f0a8b990b64ec5123ff22aa8bde1d871b5dfc2b4",
+          "size": 49686
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_enter_chest_close.wav",
+          "sha256": "75132cac8fbfe7be2eebed9fce2888e6e2bdc30ca37a4889e98c27fb2587c82e",
+          "size": 64906
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_enter_crafttool.wav",
+          "sha256": "332f9dc4a323d2cc8d2f759b0f68bf6eb380078685e49a4ca24b477e506a6314",
+          "size": 72702
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_gate_close.wav",
+          "sha256": "1a29910d570f78bee3e2a782fc4efda107b3baa591a0fe55f1d79776d13e4bc8",
+          "size": 184076
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_gate_open.wav",
+          "sha256": "1679a18195f1d923ecefca40c241ff9a570bf86b93e34365e91ea8a0f235754a",
+          "size": 135560
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_knock_door.wav",
+          "sha256": "70161ec500a88bc7d7b4933e7ee1db9560048910af52df69004990056aae6891",
+          "size": 67940
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pick_birthday_plant.wav",
+          "sha256": "0a5e6cfd6bbd2b8b4e3791f2c7f200887a7766b06f98adf7a591c4181b860d92",
+          "size": 358900
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pick_item.wav",
+          "sha256": "cf3de41a5b434e8f37c52062de55f28b67ef9adc247ab69ac7609d301541ac70",
+          "size": 175052
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pick_plant_rare.wav",
+          "sha256": "0d71efdc16e301acb2268eba673a5854ffbf50484f5305ca7be588d0a396a856",
+          "size": 53144
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pick_plant.wav",
+          "sha256": "99d7b8ba5f153fe4c2feb4c50977c718494484663b1cf3be88a86d07ce3a3af1",
+          "size": 41492
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pickaxe1-2.wav",
+          "sha256": "321967a1dee5fa7806e626f688be492fc56957f39d098f346a11fe0dafb0bd3d",
+          "size": 124868
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_put_birthday_drops.wav",
+          "sha256": "578831f7183ab178e59e76cc3c8c940d03760aaf96c0496f5d141d63f2e79c3b",
+          "size": 213072
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_remove_fixture.wav",
+          "sha256": "bb5482a615478bd747f1d49c9a0d74694ec142799e4a4e1aac74023f68941ad1",
+          "size": 41582
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_roll_into_bed.wav",
+          "sha256": "fd3f432457763a0035b054a783200a25714939487eb1adb0ece71d0a4c6e75d4",
+          "size": 73050
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_rustle.wav",
+          "sha256": "f567972ea541918094456a13e565ab0f29d5d3a365ef56c6503ce468f48290e1",
+          "size": 260236
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_spawn_tresure_open.wav",
+          "sha256": "e85ff730e83172fcc9ab883cd72ca08aabe4162a90a9108c1efb2293852cade9",
+          "size": 289804
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tresure_open.wav",
+          "sha256": "cf4f58ed06c6f254630684e7d6434ef1ba98eed8ce54ce9feb41a4a3d70768bd",
+          "size": 34432
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_mat.wav",
+          "sha256": "aa0c251cd5ff6ac95bfccc7c90e597710f26a6b30320692d148ec6a2a2091d7a",
+          "size": 15918
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_mat.wav",
+          "sha256": "db5f071f2aebc6e66b3f0ff5be5133126e2fd41e8fc769af4f1434bfdc7461b7",
+          "size": 15918
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_mat-2.wav",
+          "sha256": "0756ac9e760879f1d26fc2e584bf73186f0fbe00168345f46738a7a32669f6fb",
+          "size": 18794
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_mat-2.wav",
+          "sha256": "8f2327c2e6186620bd8fe2a8a822a46a19dd9a7e86dd26a7759cdba6cc84b3c5",
+          "size": 18794
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_mat-3.wav",
+          "sha256": "b64fbb1fc7eb931d6cacbba7063de5b88a3731b0ad0ebf86b3a31dcf7ed9cd07",
+          "size": 14934
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_mat-3.wav",
+          "sha256": "533a363ea3efada1c17701f777ba5f2d013d5cba34b8a2cf0f9376835a998e1e",
+          "size": 14934
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_mat-4.wav",
+          "sha256": "ba8657c10634800a0d8f47936274886f78b5d190da776c61318b38d150a5b4e6",
+          "size": 11078
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_mat-4.wav",
+          "sha256": "6fd9fc93e37d9e57877880df8cb3715f005d9d09cd6b53d147905423007aa41d",
+          "size": 11078
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_mat-5.wav",
+          "sha256": "33b4dcd5e24965b6f2ef732d7fee6747edcbd2851e120df1f8cd717f1ccaa64c",
+          "size": 12870
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_mat-5.wav",
+          "sha256": "4ce125bfb17ebb9b86c222fa2c9298926e37962e608d0005c964b40fa42dbb3e",
+          "size": 12870
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_soil.wav",
+          "sha256": "83a6a91e455da9a2b7b64d5061157677b80df12b6e3ed3c726ab79b6c6186ab5",
+          "size": 32840
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_soil-2.wav",
+          "sha256": "0854cd68af017a2f437c4a0eb35b96f60fdd507436fa91970c1af48fbbd9f243",
+          "size": 28892
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_soil-3.wav",
+          "sha256": "a9ce371f328dd9575bc7ce8445e815d8a66a3d9b6786f88c58b4b04f85bcf31b",
+          "size": 31588
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_soil-4.wav",
+          "sha256": "6583bed2a7091fdb2f42dbf799d87e6a95070b9d1aca3d608ff13ae02217e406",
+          "size": 25854
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_soil-5.wav",
+          "sha256": "cb19f659febb9bf6beca5d0795646da1039e152aadd2b38df0bda4120b6f7f41",
+          "size": 38244
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_default.wav",
+          "sha256": "c3d955298ad8f698717d698f24f98ce795976b0be46a0a15938de88212473ad2",
+          "size": 48500
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_default-2.wav",
+          "sha256": "8028585efb636d32469070bd507955828bc7f8bf288e5a0f38340a5077df7e21",
+          "size": 51488
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_default-3.wav",
+          "sha256": "9a872935fa3710efb39cd92ea886bda5826bd4ec72c756ca671f045a9ae4e0aa",
+          "size": 50036
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_default-4.wav",
+          "sha256": "8d9390e54d6fc2f8712864059a32205bd7d3c4cf2a53c110bc83390848c0e802",
+          "size": 58198
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_default-5.wav",
+          "sha256": "b8f29b3b9557eb101ffc094c1b06d2133776125505530c38a2a404e07f95f8c0",
+          "size": 44880
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_default-6.wav",
+          "sha256": "39beb34d04649a39044af686ff3084b77d954cb9ab998a6882da790c42aee326",
+          "size": 47250
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_water.wav",
+          "sha256": "52b15546eca54b02233cbe11ed2e4f72cd33bd7e8e508c4afdfdeebe59c0a86d",
+          "size": 24910
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_water-2.wav",
+          "sha256": "4a835181858209fa962ef482fc5ed1635ea60a0db42f0802d4b1f0230c06a2a3",
+          "size": 25008
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_water-3.wav",
+          "sha256": "53bb576ec2f35f272cea43a26fd6999deb1f67e4ee5e772b7f862e1965ca0bd7",
+          "size": 24988
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_water-4.wav",
+          "sha256": "6c252fd0d06600fbae70bdd90cba2699547c626cac1c2b79d1a485ea10e11894",
+          "size": 26118
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_water-5.wav",
+          "sha256": "b1b32937ddc345b1dd7cf75c3eb6a47f0da3ddf890a52681a0a0dba77261b888",
+          "size": 26086
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_grass.wav",
+          "sha256": "a3e946810d42dbc2995ef5522b5553e95af18836cfdf4ad1df02a26bb95c0785",
+          "size": 71466
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_grass-2.wav",
+          "sha256": "321ea9fd8c2b0f1ebf9cb9152ccf1931519958317ed995b440c284cccfd2a424",
+          "size": 79582
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_grass-3.wav",
+          "sha256": "a50d8888e0a85bfc6e40e9e105f3e55e7caee3e0e680b13a5e2684528a1e4b33",
+          "size": 81430
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_grass-4.wav",
+          "sha256": "acc442d4cf7da011f8d199761f9c690aa00d24a30e5115dfa5762588100624f4",
+          "size": 71628
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_grass-5.wav",
+          "sha256": "fe11aa3f6e0bfe20c2936f33e9147fc6dac9f65b3498bb0ebc62b5a1730bd83d",
+          "size": 72316
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_grass-6.wav",
+          "sha256": "727ca6c9872a46c9d17afe360d218661cbd33d801f122192638730f8aabd4378",
+          "size": 84716
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_cookie.wav",
+          "sha256": "b3fe0408e26bfefc5f44895afc653b4fe0a437c65ca58b2dcd4da62910d975ec",
+          "size": 47084
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_cookie-2.wav",
+          "sha256": "73906bed8337c52f5ef2b8d2128b5d80ddf6aa53545ce4ad0bd58064a4407959",
+          "size": 47742
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_cookie-3.wav",
+          "sha256": "5a52bb0399c7d8400b07bcadd9e63bcd354cf20c73fd0a158ba5c8bed1319519",
+          "size": 48058
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_run_cookie-4.wav",
+          "sha256": "9a1ceea0ad865557d8339b08b07267fb1b7a80c9456fcd39ad9c06ed67223706",
+          "size": 47316
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_cookie.wav",
+          "sha256": "e98a6f1649e245faf8c33648d6a97e44feed8d303896f58926306045dcceec46",
+          "size": 40004
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_cookie-2.wav",
+          "sha256": "298c47e184d3599713a880a883aeddaa0a69482ef7d9aa875c95224c4e7c12de",
+          "size": 41204
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_cookie-3.wav",
+          "sha256": "bcbb218f1782a58e231aae50e06459c4ef9243cb132f7805a55310d6b4b7eb1a",
+          "size": 43568
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_cookie-4.wav",
+          "sha256": "c57d020c4bcb3134a247a631e9be75f95b73c14988e368688d2f2f95502bddfe",
+          "size": 39756
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_stone.wav",
+          "sha256": "6850dad3a7d0c5fb4c6b4567ca6bed2ed805e7d2137104916d09f8c6b0f97d2a",
+          "size": 11396
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_stone-2.wav",
+          "sha256": "c9f494539863530b50070ba9b506e0deafe0a6d3d5d2d909f12168f18457958f",
+          "size": 11876
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_stone-3.wav",
+          "sha256": "2f0a6cc9058006f6c094e289bacfc74326a7d7cfc53a1c9f5694cf08ce47c8ff",
+          "size": 13964
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_stone-4.wav",
+          "sha256": "eabc362e81be8b390b8fa1f938576d84ceaa7a49f2af26ba41c1b76717fa3033",
+          "size": 14112
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_stone-5.wav",
+          "sha256": "e51c9ab19eadc8d703f557b2b1074ec391ac5142226bd0a45d700850929f993c",
+          "size": 8444
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_wood.wav",
+          "sha256": "a9eb5ec54adf84c93261e8c8a1a9a1436eba657fcc23778396e6bdfae02b1e12",
+          "size": 11102
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_wood-2.wav",
+          "sha256": "588f66f18341be4926f04f7125b45151e2a5a29ac9034f79c932f5e7f3ca956a",
+          "size": 19858
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_wood-3.wav",
+          "sha256": "e9047c350a119b65400925dd553307bc8f53598490110b21395d5cb332f8e3c5",
+          "size": 19042
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_walk_wood-4.wav",
+          "sha256": "4ca0dec34ebeede8f30cbacbbdf8cf9db90f5a1c2c76c860790df323b99064ae",
+          "size": 20824
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_cloth_1.wav",
+          "sha256": "828a2eac040e722406e7f1c6d7490036a327f82d0a1ed2f666dcbd47dcfadae5",
+          "size": 37114
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_cloth_2.wav",
+          "sha256": "d6955198de973e61bc6b5286e1e6e9dd3a6d4828be5991e08b613b089e7d7bf3",
+          "size": 75826
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_fallen_tree.wav",
+          "sha256": "5ade33e7b922d9e6d28c352cc9c03a08a9e9e8ee33873786e37a5ef388b91412",
+          "size": 906692
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_glass_1.wav",
+          "sha256": "294342cd98821a7060f6741fa1712dd2be643a05546939482dbecdc04ae4176e",
+          "size": 39500
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_glass_2.wav",
+          "sha256": "4b0f9fd5b58face3b6ec3614068e6ebe8f176061f31054b0cf7911606f362e62",
+          "size": 45158
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_metal_1.wav",
+          "sha256": "31964ba28a1bb8e36ff04213c95307d998b741b268684d1a08e7db7e2ef56b20",
+          "size": 47910
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_metal_2.wav",
+          "sha256": "53d5212d940c530cf634d145ce2c0ab2d1745291d829006affcd57cee3c61fbf",
+          "size": 39506
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_plastic_1.wav",
+          "sha256": "64a1daaae0b840aa901330cba9855f420e311e4552f904c86744ca8247d1a5cb",
+          "size": 31690
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_plastic_2.wav",
+          "sha256": "d4df024ccddc86a86b5debc45831abdfbb736da492fa7e2c5c4b19cdac204d30",
+          "size": 54122
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_rubber_1.wav",
+          "sha256": "87417ebbfaddb4d4130b229a4d8a320c2f897432d35d8330d6251dd72fe36158",
+          "size": 28498
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_rubber_2.wav",
+          "sha256": "c55cb2f05beeeeb296fb1c17981ebc2fe6811741ab1cfb851fb56cf1462579c9",
+          "size": 41446
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_special.wav",
+          "sha256": "e6190c9e906b032b011a894fe2cbb39a1b7db3e2fabec2b22930f8292709479d",
+          "size": 112774
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_stone_1.wav",
+          "sha256": "cd1fccc9a734a4718e20da3bd10d84c47b7dabd4e1ec4c8289faf33d8c05a02f",
+          "size": 43794
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_stone_2.wav",
+          "sha256": "56c7bcc3fa439ea8744933cf5e55a5f44f17a6f33a0ef3cfe208a5328ee76d38",
+          "size": 43500
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_surface.wav",
+          "sha256": "1066af2ba1863b2464b1e01858d226ed3f552054402d41c9ae88e7c9da787e9c",
+          "size": 83550
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_turn_on.wav",
+          "sha256": "f52687a6f6a260148012307f413dfc43f16cda56a10ee742ee86d9bbf384724c",
+          "size": 8106
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_wall_item.wav",
+          "sha256": "e34590d589efa5156b0abe82dcac562afc075457b019853ba1e79f3fe34de761",
+          "size": 38496
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_wood_1.wav",
+          "sha256": "0d5174f28384f3296f79819b4d83bbf8380386f4fe6017fad34ab0cc52b1d239",
+          "size": 30904
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_wood_2.wav",
+          "sha256": "24970279a96f23d6654bab0c1c8d721e4b05733b45fdbba520e137e6e3464bf2",
+          "size": 58398
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/eg02_growling_stomach.wav",
+          "sha256": "22cbd8b320afffcf1d6b3e00d96b06f75401ab698234c4deb44407fe0ec2ced6",
+          "size": 177612
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_sce_gate.wav",
+          "sha256": "b52df85fcfb0e8ccc74b983c6649aa37aac7a272ac848d05b05ed0fd1359da35",
+          "size": 391448
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_sce_transition.wav",
+          "sha256": "3083363c9ac6783ef7ca0aa3f3052dfe39d703cea877c0a608d88a78318ae8b5",
+          "size": 1328924
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_appear.wav",
+          "sha256": "861cca43386117088bbbd9748b8c9562ff9fb1c6eac33d3ba9096911c4256bc2",
+          "size": 566572
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_bird; se_tone_nothing.wav",
+          "sha256": "5520024dc9b1f98b067254ac5d0147aae28b3b16064e142afe8e15c186c70606",
+          "size": 1673424
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_glow.wav",
+          "sha256": "efa473ebe5c81261245f53f4bef659d60450d0a7524f22e1c7f02b230a3e4050",
+          "size": 1623548
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_gust.wav",
+          "sha256": "46bb5f0a4d544c67d7e7f5b940080f88d355e1f0a2d50869298d89842da564c2",
+          "size": 1808592
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_junk.wav",
+          "sha256": "20b2e03d45251bd40cc389c3e6e1ec06b7eaeb16b772b8a6d95f4d2ba6f3a6dc",
+          "size": 1623548
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_stream.wav",
+          "sha256": "99a9aef2611752aa6945c55388dded4d20f76fa875b172e5c789349c363923a1",
+          "size": 1808588
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_sun.wav",
+          "sha256": "25bf11c48b27f405ba4cd0dae6bdc0db4ddde8a2dc8507ad1ee48d8204812a14",
+          "size": 1813072
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_tone_wave.wav",
+          "sha256": "053d21ebdb94664a0d00ffb81c62180b7c9431be5d3317bb1cad70c7f70f81c2",
+          "size": 1824344
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_arrival.wav",
+          "sha256": "b7d0cfec0bc73c333058c50a6868e15f5a6329238681b2b1eaf27ddc0b28826e",
+          "size": 329640
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_arrival_other.wav",
+          "sha256": "10034277875d09a871be389bd9b3cfcd4f1e789650814bb9e09757dc0339c59b",
+          "size": 168930
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_birth_cutscene_balloon.wav",
+          "sha256": "72ef716b93208c7432e6c62bc7a5b40ccad47de86c65d60e6bc437f488578873",
+          "size": 393652
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_birth_cutscene_shine.wav",
+          "sha256": "bfa30563533f481d4839309c1bd2509c03641e9f962a46c8ed466d8003bc1cd5",
+          "size": 619492
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_bloom_birthday_flower.wav",
+          "sha256": "93a329d73d23896c19d785c0402574126564da64f56956e0d216b5dc487358df",
+          "size": 349552
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_boot_machine.wav",
+          "sha256": "f07f1e6a86ac7890193fe4ce5d1620aa93943d122816f700ce1ec7dfc876d904",
+          "size": 17288
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_broken_tool.wav",
+          "sha256": "86af0ecf5ba2393cbe04246289369a0943e124e89a48e9aa29a4447f505c9a94",
+          "size": 78684
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_camera.wav",
+          "sha256": "a99fadc01787ee7919a0bd9c275bb00395e81e43ae05a5a65b6084b8539477c2",
+          "size": 886428
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_canvas.wav",
+          "sha256": "ef5638128d429a4c9334ae42bb1e66e7661f9d9c73ee939a7b737e96e21faaf1",
+          "size": 301054
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_change_layout.wav",
+          "sha256": "3039c63f1fc701e39af1e6643703954294fbba8be200358cfc6523c41f4d6bd4",
+          "size": 43740
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_craft.wav",
+          "sha256": "b19271f2f0146f25616fd1ec79f29cc2e7f999ab06fcbc4fe48bcd4feda5f2da",
+          "size": 248246
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_craft_result.wav",
+          "sha256": "2ec5f5ee1bac80787a1bb36d464db20c08e4dd02ac7c690c421371ebbf03429f",
+          "size": 509892
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_drop_birthday_material.wav",
+          "sha256": "5ea5377975763de1cceef13b2c9e7438507947509db3b9a47c1390a64361d794",
+          "size": 317108
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_drop_rare_material.wav",
+          "sha256": "6d6a0de69fc2b9756df48d0cd07028cf20339c219503054224af4945948ec89f",
+          "size": 99350
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_drop_birthday_material-2.wav",
+          "sha256": "f3f2cf10759005bddbafcb344c0a74ac51defbe9c6d46ac28343cde01b2af874",
+          "size": 27606
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_enter_closet.wav",
+          "sha256": "e8728470af2780139a3235166bc1135040f89a59c0029772b04b3050961b32db",
+          "size": 250012
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_enter_converter.wav",
+          "sha256": "60984c83dd7d44e1df7c12a78788b103a1e2de2046ff8e641c35ba4173e4d4c1",
+          "size": 106528
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_enter_jukebox.wav",
+          "sha256": "65a8c38893d85641100a3b37a15ad7aac8670eb61c6d31a877d3d26dc9d1c9b2",
+          "size": 55314
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_expansion.wav",
+          "sha256": "6278575cbfec2d0bcc20a31daa508455d0234345f78f4dd690b84600a66dd3a0",
+          "size": 1326284
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_furniture_move_beside.wav",
+          "sha256": "4f8d6ed2e027c8ef715f6d86043ccd62a981da8ab8aea009ac7c73404daf5951",
+          "size": 11828
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_furniture_move_vertical.wav",
+          "sha256": "1ff15692c2bcfb8351800f9852db33b08b504483dc0be27d47f21ef04cbf90f4",
+          "size": 11884
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_fx_set_furniture.wav",
+          "sha256": "171d9a293f8198195e0a882f6a8dbbb9237bf06db6e98320ef64933fcbc054de",
+          "size": 182692
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_gate_change.wav",
+          "sha256": "1e85178cb3193362b6e21f59f66e4e8dc833fb3ae28dc837d32484056b5e460a",
+          "size": 140822
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_gate_chime.wav",
+          "sha256": "e1e4040c5510d2e2948aed9a6ba80487d83e8d1c08d08d90f26a0dc913b38c6a",
+          "size": 882068
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_gate_level_up.wav",
+          "sha256": "c53e474a8cebdfa71412a552cb26637654f24a9bc91f3beb508e3427de43a422",
+          "size": 265144
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_get_birthday_title.wav",
+          "sha256": "d545940d3adc81519db89ef5069895988ff66da7afca43e6abd37f25753c8821",
+          "size": 1054340
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_get_blueprint.wav",
+          "sha256": "2ddaa7fb5281a60eb8b6c108322edb666c55e4e60e039fd0665fc5b098f16a28",
+          "size": 431432
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_get_boost_exp.wav",
+          "sha256": "65c58b40ef5bb4e23451d4a0f14ec9ac463b447ef225d92fd4ebd80ca1e7cfc0",
+          "size": 215224
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_get_exp.wav",
+          "sha256": "cd588d1471617b63c36a5a3f127f9620703afbc0b6d6d66343f6b4b44546e672",
+          "size": 222452
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_get_material.wav",
+          "sha256": "d6ca138bb99ea1834416b5f8f5c469e980ad1a43b97c2c59c70e50bce2d95034",
+          "size": 71420
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_break_rare.wav",
+          "sha256": "7f764467cb6cce86cb244e9e74d7a141558fb9c3febb63095cbc792f115c9591",
+          "size": 746428
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_get_rare_material.wav",
+          "sha256": "c952fd5ef8f7be0c776c51bf2072b9b1b28d47facfe678642f8abd9d94dd48cc",
+          "size": 45214
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_get_rare_material-2.wav",
+          "sha256": "79740ab91ccc24d410c00b25b98e8ba3a22cb9c1ef8c3382c6871eea8eeb90e4",
+          "size": 63752
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_housing_finish.wav",
+          "sha256": "e6285a0a9bbec152a432ed418a73ea96574b7ec59ebdcbfb60ce04b002e03180",
+          "size": 85240
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_invitation_posting.wav",
+          "sha256": "b882510c76c1af1c41138669e8e6370568480543f8b2d38bb5c53d349754fa74",
+          "size": 226908
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_invitation_prepare.wav",
+          "sha256": "c8395377716b36c2121102799cce89866c895ef738243493a2a9ff62f14e4a37",
+          "size": 111796
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_litening_birthday_loop.wav",
+          "sha256": "ca849b24a3caa7566b469d24207d393bcb13eb531e55f9bc9cb36b43857e24e3",
+          "size": 352844
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_litening_birthday_loop-2.wav",
+          "sha256": "f06bb3a59df3ef7981f10d63519b09f2cb8c757f4cdcaf3fd49ce9a2590c8974",
+          "size": 352844
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_minus.wav",
+          "sha256": "a0c30ede3604276b1b317b1dbafab2627fa9eba0a3e1d888ab1734cae7e1fafa",
+          "size": 2492
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_mission_clear.wav",
+          "sha256": "6989aa2f274fd0031da84099dac6986fea0a9eb8befd50f6fe585b2a00ae9620",
+          "size": 603308
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_mission_start.wav",
+          "sha256": "681a3f58f01d83e41167bf5724f815462b57dc93b1c2c7aa901bca12f8f2622c",
+          "size": 661892
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_move_site_failed.wav",
+          "sha256": "00fcf6be3a7629023ce3c2b300854cbd34779731d30290e50e439fd771ea92b3",
+          "size": 194116
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_move_site_firing.wav",
+          "sha256": "266ac422d0273e1fd25e941bc3d28ecdbe5f2dfcfc81695f1868a5710da01925",
+          "size": 348968
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_move_site_landing.wav",
+          "sha256": "78fb0856d3a186903e47d7419f86437f0824ae7068d708b8a1bc14563f94a033",
+          "size": 147044
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_move_site_set.wav",
+          "sha256": "47390680de58c33e10e2ec8748e82c45bbe56b7ad6946cde2605d3144c0bb9bd",
+          "size": 229372
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_mysekai_ui_cancel.wav",
+          "sha256": "10d9dacdaf5b883c93995a837938571531e710645c831b7a008cad4ce0a7c35c",
+          "size": 47800
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_mysekai_ui_decision.wav",
+          "sha256": "9fff42f0f35186153248223507f85b848c4c4b2c99dd6cffa749fcbadc641c7e",
+          "size": 46456
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_mysekai_ui_select.wav",
+          "sha256": "c414bf47b071dc98d3fb61ac7230fde522eee4d773b3eeeeef000ca57292e2be",
+          "size": 62388
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_notice_mission_clear.wav",
+          "sha256": "50de263b6caa440a2d7a8bc74f7d7c97a4c9aecc7424074ff5d3e3e01607d36f",
+          "size": 105184
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_notice_mission_complete.wav",
+          "sha256": "2264fbbdb8a34aea18e0372603fd64179c45c52c9aa679a81eb9269d49446509",
+          "size": 256016
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_notice_mission_progress.wav",
+          "sha256": "06fd7eeb3c8e0f8892e1a214b3f02948d0bfa3992aed2c0d00d0060616b3911d",
+          "size": 83028
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_open_map.wav",
+          "sha256": "7f40b428a64fe69e78b3b5bd21036f93fc38b4e95bcdecb9f78cbd7306e49415",
+          "size": 131566
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_open_treasurebox.wav",
+          "sha256": "5c1b4f3ac3a8b10ebe455e57f2df19cbb928b6d93bfe1a4b13396ecba0df778e",
+          "size": 67894
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_page_advance.wav",
+          "sha256": "a8683151cde6cccc0364cfa407125abc2cd6333ae7d3db809da9cee666cc9147",
+          "size": 82160
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_page_return.wav",
+          "sha256": "3dcf67ea7f9166b34d501430147d91dc4f297bc44ec87979a3909442640872b3",
+          "size": 95650
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pick_furniture.wav",
+          "sha256": "6d2049671d753d9bf5a986a5105c397e0a0f06b50639bf112f361e5331675843",
+          "size": 38056
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pick_furniture_gauge.wav",
+          "sha256": "61450a95bf204c8cb5e567f176134c7bbefaf54ee9d17009c3b09eda2135fba9",
+          "size": 21210
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_pick_plant_rare-2.wav",
+          "sha256": "66631499469c30bf94fbf4881e06e0d9a4c70f38d8eec267444135ac23cb4d9f",
+          "size": 64736
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_plus.wav",
+          "sha256": "55eaeaf9eaf993154eeb92b4af9fd701d1cad76d48530a3fb1c7c1839dd2cfe2",
+          "size": 2988
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_put_fence; se_take_fence.wav",
+          "sha256": "9fee442a5242e55f4121d7165cb2d711fe175678b664e5eaddddbbf524a49f63",
+          "size": 6472
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_record_play.wav",
+          "sha256": "19ffff6eb59f91e6a2973adc17a04e74da5d2bfac417259854d24deee5e36de4",
+          "size": 32904
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_recycling.wav",
+          "sha256": "62af4e6d00f8a27aaa38a124874e87dfb7c9a4ed19ef523a6084a950c236db06",
+          "size": 155860
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_review.wav",
+          "sha256": "cab21fa207c767ca0a8e9b885a01c329ec25c483b4c053c91159ac2f8896069a",
+          "size": 240012
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_rotate_fixture; se_wall_camera_move.wav",
+          "sha256": "0816c766ac83b0e6c5bb3dd5759f484b75d337298b20943f8f71803278ecef9d",
+          "size": 34502
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_secret_shop_enter.wav",
+          "sha256": "6ffa41a7355a6683a4c2df9042a590c921bc83e1898fdfc2e149581183eb1fa3",
+          "size": 493964
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_secret_shop_exit.wav",
+          "sha256": "c4f6edf90620b61793b47e705e1b61c307f9d94c6a87efdc6530041bb0b25899",
+          "size": 169844
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_secret_shop_login.wav",
+          "sha256": "40aa3789d804a2a86e777560b10b1fb6b99dc8604c206239b220992740a37ad2",
+          "size": 470672
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_secret_shop_purchase.wav",
+          "sha256": "bbdf5b5e86d19fb85060cd3a6bb8c899be49719ba46f8530e705864f9566d997",
+          "size": 1275272
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_sekairank_up.wav",
+          "sha256": "1c599be4ec30f623986533d561c4cf8d1bf341a07f85bb5e46968b55c4554bcb",
+          "size": 442244
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_sit_chair.wav",
+          "sha256": "66028a6e99c5cfee5b6d3bead0a9d8407d5d24ab7cc6939a831a6bb1eba39aac",
+          "size": 15888
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_sketch.wav",
+          "sha256": "97c219d9eda5facdb415abf03b9f46088e212333a810e152a7ec40dd799d557b",
+          "size": 406040
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_spawn_tresure.wav",
+          "sha256": "623c95f38f88d2a9adb578b1b7cde9b831792a9098f88d2937c85b7148bca9ef",
+          "size": 257814
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_spawn_tresure_transform.wav",
+          "sha256": "2faf463ea52a949c7e6fb22bd4e343bc77c97549b0f5b08053cdbabd8de70cb8",
+          "size": 138282
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_stamina_refresh.wav",
+          "sha256": "4772ea2b1918924acaee52d5fc166cdb3c42085137f9054f5ef4e56704c11ff0",
+          "size": 134726
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_trade_complete.wav",
+          "sha256": "242259b69dbc8634bea7d56d622a5ccff3f217d607f2183561a5d5a80e78a809",
+          "size": 515196
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_trading.wav",
+          "sha256": "4e4cb8a5e9d41fef35eb562739b89a8439c48092fae9b177c9fdce02e1b6eed0",
+          "size": 989592
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_transition_start.wav",
+          "sha256": "4136baec9180be23c63726b7450d2aceb3381e6193cf792b6d99af6b7527a53a",
+          "size": 204564
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_transition_end.wav",
+          "sha256": "c14a9f0b30a22636ca07d56cf61ffc2072142699142d5f6312e8a1c4c2999a73",
+          "size": 262920
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_ui_notice_chara.wav",
+          "sha256": "13252a1feba480ee52ed3c5c5f2a18e1eaad13afae2610978cde30f391ff4020",
+          "size": 330292
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_ui_notice_player.wav",
+          "sha256": "14c708a057ba8801db0ac2cdebc60f6ffcfcef2ced9311526b60863547e48c9c",
+          "size": 109256
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_ui_notice_treasurebox.wav",
+          "sha256": "8b6a0f1282d7bd5cf196f5e16f6a080356610aced3cad0c6499507eafa080268",
+          "size": 222688
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/se_unlock_site.wav",
+          "sha256": "2b9b1a8879ff6b29779fd205003df8a3e8b2e9e71bccb269748dbc2d80a78bbe",
+          "size": 527920
+        },
+        {
+          "path": "mysekai/sound/se/se_mysekai/SoundBundleBuildData.json",
+          "sha256": "f460874cb8e591636d7bc20a6184069df3f414f43ec7a4665c1345e2027a4162",
+          "size": 382
+        }
+      ]
+    }
+  ]
+}
