@@ -385,6 +385,18 @@
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_019"},
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_020"}
           ]
+        },
+        {
+          "name": "untitled-mysekai-talk-release-096-100",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-mysekai-talk-release-096-100/",
+          "covers": [
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_096"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_097"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_098"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_099"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_100"}
+          ]
         }
       ]
     },
@@ -746,8 +758,8 @@
         },
         {
           "name": "untitled-character-member-cutout-res015",
-          "status": "planned",
-          "url": null,
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-character-member-cutout-res015/",
           "covers": [
             {"match": "prefix", "value": "character/member_cutout/res015"}
           ]
