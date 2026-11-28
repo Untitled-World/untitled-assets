@@ -39,8 +39,8 @@
     },
     {
       "name": "untitled-title-screen",
-      "status": "planned",
-      "url": null
+      "status": "ready",
+      "url": "https://untitled-world.github.io/untitled-title-screen/"
     },
     {
       "name": "untitled-honor",
@@ -1542,9 +1542,9 @@
     {
       "prefix": "title_screen",
       "bundles": 29,
-      "status": "partial",
+      "status": "ready",
       "parent": "untitled-title-screen",
-      "coverage": "partial",
+      "coverage": "full",
       "children": [
         {
           "name": "untitled-title-screen-anniversary-3rd-bg",

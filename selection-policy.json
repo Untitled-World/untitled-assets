@@ -1931,6 +1931,34 @@
         "type": "prefix",
         "value": "title_screen/anniversary_6th_bg"
       }
+    },
+    {
+      "id": "title-screen-default",
+      "match": {
+        "type": "prefix",
+        "value": "title_screen/default"
+      }
+    },
+    {
+      "id": "title-screen-bgm-title",
+      "match": {
+        "type": "prefix",
+        "value": "title_screen/bgm_title"
+      }
+    },
+    {
+      "id": "title-screen-anniversary-2nd-logo",
+      "match": {
+        "type": "prefix",
+        "value": "title_screen/anniversary_2nd_logo"
+      }
+    },
+    {
+      "id": "title-screen-anniversary-3rd-logo",
+      "match": {
+        "type": "prefix",
+        "value": "title_screen/anniversary_3rd_logo"
+      }
     }
   ]
 }

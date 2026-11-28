@@ -1,0 +1,1779 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-title-screen",
+  "kind": "title_screen",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T04:08:59.291581+09:00",
+  "repository": "Untitled-World/untitled-title-screen",
+  "publicationCommit": "0a145c1fffe71b26b03822771c244e77cbbac66b",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "title_screen/anniversary_2nd_logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2623c75336796a8280df80f17e7def50",
+      "catalogFileSize": 641478,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_logo_projectSEKAI_back.png",
+          "sha256": "ba61823a733e32024c1fa9c6d42c2047daf27440acd69552ce665ade053fe226",
+          "size": 14380,
+          "width": 212,
+          "height": 140
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/o_04_star.png",
+          "sha256": "ac7dde5de0c162703d4a658e081b7e8156e0fbda0d9e58f9c57089290be137af",
+          "size": 3668,
+          "width": 93,
+          "height": 93
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_common_glow_02.png",
+          "sha256": "39bee4b1648df020d797c28ea20e6308b06ea936832da8aad7a233cd91c5b7b5",
+          "size": 116910,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_anniversary_2nd_subtitle_01.png",
+          "sha256": "d01f5e12bbad7158893dfb208b401437fd84b1188fe34d3aa67cbf136794241f",
+          "size": 24917,
+          "width": 458,
+          "height": 99
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/01_C.png",
+          "sha256": "db3b1177e85fa209b9bc9f3cb3f27f9b9825d9566e9326571b16b11aa8048453",
+          "size": 6108,
+          "width": 128,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/06_F.png",
+          "sha256": "57a278e812609aca402c0f3612a099c1a61a0b837b85bddae458b0adabb2a5ed",
+          "size": 2274,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/09_S.png",
+          "sha256": "1db78441127141a82ca8ab42b98c03f0f519b862dee18cf84bff346daeebb7a6",
+          "size": 8783,
+          "width": 155,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_05.png",
+          "sha256": "fc3cd63d1c4b68cbeccbf0779afa57ba062ca4c2b1015333bcd72f2910ff6f22",
+          "size": 6051,
+          "width": 125,
+          "height": 56
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/o_05_star.png",
+          "sha256": "196cd35ece778503d92572d1876b1a19d8de5783ba9f97f56ad115f16829086d",
+          "size": 11785,
+          "width": 179,
+          "height": 179
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_sweep_01.png",
+          "sha256": "61ab6081b7d5c97065f13bc1f8127c7fab7c6373cca3c542799379c4257aabdd",
+          "size": 12402,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_3.png",
+          "sha256": "6bc675dccbb5925dafaa97e704b8018e9b7d1c85578721a86c4424d34e9f1bc0",
+          "size": 712,
+          "width": 27,
+          "height": 27
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_anniversary_2nd_subtitle_01-2.png",
+          "sha256": "aacfa33a057b4a11a466c948631472fd74621905bad883a4fa6cbb3f7c9a386b",
+          "size": 22556,
+          "width": 466,
+          "height": 61
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_anniversary_2nd_subtitle.png",
+          "sha256": "42199c3aeab575cce84d3de6555315934d24aecaeb59fa10a5257a7fc21d80e3",
+          "size": 79506,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_02_miku.png",
+          "sha256": "89d40c959a3fd73e5de56444835f4cf18d633767e6fe50a362fc4c4907db3d6c",
+          "size": 9901,
+          "width": 187,
+          "height": 83
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_02.png",
+          "sha256": "cd9b7d05a84efed354a38ae27235c9d67a75b37d55188aa3f92383542cf368c4",
+          "size": 4652,
+          "width": 193,
+          "height": 21
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_common_glow_02-2.png",
+          "sha256": "880b4e3d90b470bbbe7aaf6b2fa05ae6304e6041a38b41a8ad580a15c39d97fb",
+          "size": 112067,
+          "width": 488,
+          "height": 473
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_02_all.png",
+          "sha256": "a42817f763da43ec1bc447f02008ad8c9f58a618079b8d443ce0abbd8985a805",
+          "size": 83010,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/04_O.png",
+          "sha256": "1f084d7b2bf5571672cf1c3e0331408a0b39e3d891644ae803eaabf5e56406d4",
+          "size": 11122,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/o_01_star.png",
+          "sha256": "48104bba4b4722267115d24a2fd55ea1d8b0f3376b0fd1a0ff31e17825016233",
+          "size": 3712,
+          "width": 99,
+          "height": 98
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/o_06_star.png",
+          "sha256": "775b8f77feb400bd4a38c124ee1ff73b100a41ae1c3cdaaf2eef8fbd455d2855",
+          "size": 3966,
+          "width": 101,
+          "height": 101
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_soft 1.png",
+          "sha256": "dedab844f52e5910b259eb03331ec3e73ac907b9bc69e740246feaeb8ef4e9e4",
+          "size": 10176,
+          "width": 268,
+          "height": 80
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_common_glow_01.png",
+          "sha256": "2c71163409b0ad997fb1190d11ab066740bfc88d8334277418493cc52ebdba3d",
+          "size": 25390,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_4.png",
+          "sha256": "5367bdf597ac43f90d66c895e7166e95b2d626d26c3c7f641204cd7617dba057",
+          "size": 829,
+          "width": 31,
+          "height": 30
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/13_E.png",
+          "sha256": "f8545742f29b89a16dda4086e055324d40ed697bb3be069141eb0d5af0b473c5",
+          "size": 2294,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_soft 1-2.png",
+          "sha256": "d512e0353854eac26fbd4119eaadf788d07f7a686c93bdadd1be56a390615287",
+          "size": 9673,
+          "width": 268,
+          "height": 80
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_sweep_01-2.png",
+          "sha256": "c04c8a7b6d6cddd4dd83009766793c92a85fd07c01fd6319ee2538f168261b1f",
+          "size": 12432,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_mult_01.png",
+          "sha256": "2fbf58840c8e7a2b478fb96b87df24646c372fde347e7be754817edc0305685b",
+          "size": 136712,
+          "width": 1968,
+          "height": 416
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_01.png",
+          "sha256": "acf3abd3964a4bb7552b3dea459f4b3e13d83ffff37491fa86b7d8527708472a",
+          "size": 120653,
+          "width": 786,
+          "height": 307
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_04.png",
+          "sha256": "fca665aaecbcdd9656f37d0821f63a2fbfe898e453d721141f1be5e87d7431e5",
+          "size": 1326,
+          "width": 54,
+          "height": 14
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_5.png",
+          "sha256": "6b46973198be3a0742b609c332aa216e19c38925320525e6fc9065c0f3943488",
+          "size": 595,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_common_square_01.png",
+          "sha256": "d788bde41e36bffc76e2400ae4184e4bf51fe2fe79b152c7a62719243dbd69f3",
+          "size": 111,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/07_U.png",
+          "sha256": "e281e7a01969212b387bd8a43e6d37fedbf54d6a686b25f9ea649ed585ca6a21",
+          "size": 6942,
+          "width": 139,
+          "height": 175
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_01-2.png",
+          "sha256": "e96df0a3cc5d5ad1baa115f3451eb88004c11978c3397e72b643665391915ab1",
+          "size": 119884,
+          "width": 786,
+          "height": 307
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_02.png",
+          "sha256": "b7a86edaccb5ebc5379cab482f03afe9859f72732334d5fa25cc50fb2d2a4097",
+          "size": 81544,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_03.png",
+          "sha256": "59be02f0cd887139193b035bbdd07aee5deb837b9e6aca7f6c9cb045f288d93b",
+          "size": 15242,
+          "width": 248,
+          "height": 128
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_02.png",
+          "sha256": "ea341aa49eb155362c887506553d38c350345fbba25e9b2318a5784191d7285b",
+          "size": 22568,
+          "width": 236,
+          "height": 128
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/05_R.png",
+          "sha256": "5efc18a9fb5898eaa6b77614bd31642c85a314e78ee75ec1a251897f29dc77e9",
+          "size": 6960,
+          "width": 143,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/o_02_star.png",
+          "sha256": "a519e2f8cb1eaec090a0add6c8cb7bd6899671d3fce7357f9af9198108f74ecf",
+          "size": 4131,
+          "width": 113,
+          "height": 113
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_anniversary_2nd_subtitle_01-3.png",
+          "sha256": "ba1cc6d5ca3774e47bcd11573be1f614db0d43d998316695c7b3ddb21cb3d0b6",
+          "size": 132572,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_02_kana.png",
+          "sha256": "4f6a058312abda1f2865ecdc9c6017690f956b24f4bed6f062f99a02b945cd98",
+          "size": 5814,
+          "width": 250,
+          "height": 17
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/o_03_star.png",
+          "sha256": "16dc6d1d02cb8b7af83d761c70008f4a94440e21be409e36944176b93afca418",
+          "size": 3332,
+          "width": 87,
+          "height": 86
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_logo_projectSEKAI_back-2.png",
+          "sha256": "ef9e4fa12198b1471ab7b4e19a251e971e59007ce636235f2dffcd84d87833ae",
+          "size": 14552,
+          "width": 212,
+          "height": 140
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_6.png",
+          "sha256": "c3f7c369be8ca51bb1bbc46373f783dc19435ec684280fdd707738925a35ccfa",
+          "size": 671,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_03.png",
+          "sha256": "d7fc8972e10e98846af129cb5221a6e3e42bb8283f203cf1eb329680c9de3864",
+          "size": 3817,
+          "width": 167,
+          "height": 12
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_01.png",
+          "sha256": "8c4c1804ee0abe603d9b0aaf33adbafd0c317c8e79da891017876a2401dcbca8",
+          "size": 8783,
+          "width": 256,
+          "height": 51
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_triangle_glow_01.png",
+          "sha256": "ae4894a09b31ca3c890f89764e5938d994e3072d1a1a1db4d81ae5f6a289a368",
+          "size": 5924,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/10_T.png",
+          "sha256": "e98c1f70193156581b6bd01dea7c6e1120934ada5bfedcf25a5e0fe5d81a60b3",
+          "size": 3450,
+          "width": 110,
+          "height": 164
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/08_L.png",
+          "sha256": "50f2a3b30b3f1b706cdfc61135a7503a9318bfb31054b245be2b329f12c1cba6",
+          "size": 2750,
+          "width": 95,
+          "height": 169
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/14_!.png",
+          "sha256": "0aa00b885ba69a9c151c01d99a3f424d239c5b7941fa48028f07bd2f0ec3befb",
+          "size": 1288,
+          "width": 40,
+          "height": 166
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front.png",
+          "sha256": "07aca0a94d49453d82edbc32914498345bfba985410e66c467bfbcab17ed0857",
+          "size": 42793,
+          "width": 476,
+          "height": 164
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/12_G.png",
+          "sha256": "9d1ba835a52b6a88c1d0a50f32b440d25a6ba9a47a22a42d2be3f6351dc213e9",
+          "size": 6380,
+          "width": 152,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/02_O.png",
+          "sha256": "220fff487ae2c14ef4d335501f5a524dbb33f40a6ad246742bd86e8e3f285833",
+          "size": 11388,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/11_A.png",
+          "sha256": "111056e724b39d2eb026a9c80345c698ff543d1357cdd26e3a4db55a2d918b02",
+          "size": 8730,
+          "width": 171,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_projectSEKAI_front_01.png",
+          "sha256": "4cdd534729d5dbf0bd8ec1dc3757c67c65f9ddb9a1d6a301539cbf5aea6c6b2b",
+          "size": 17820,
+          "width": 476,
+          "height": 43
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_anniversary_2nd_subtitle_02.png",
+          "sha256": "915fe84877b2a293408ef63a531738c3ef822db5ecf863650f3c7bc57662ae84",
+          "size": 42663,
+          "width": 507,
+          "height": 151
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_02_feat.png",
+          "sha256": "87b28240fd4b32eb51773961b8efaa499822b2c51fea5773f6c83161d4dca343",
+          "size": 1951,
+          "width": 81,
+          "height": 20
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_common_glow_01-2.png",
+          "sha256": "22fb28a3ba5fce4aa5aa29fcc5785ad146ed1a632813d956ddd920c17904d82b",
+          "size": 25040,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_anniversary_2nd_subtitle_02-2.png",
+          "sha256": "cf2b607f998ea7bc35fdcd1b33991726ceaf40c4e89f507c670cb744682663a7",
+          "size": 39701,
+          "width": 512,
+          "height": 111
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/03_L.png",
+          "sha256": "1c7c987b425c69c4c73a344e4f60c895fd56b3b575748703b7900dedfdd6bc24",
+          "size": 2608,
+          "width": 91,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_2nd_logo/tex_title_logo_all_02_SEKAI.png",
+          "sha256": "91c3d2c59fdee9cd95ad7da7ec991df6ea0112abab8eef54ddf6d5ebd7b75466",
+          "size": 6528,
+          "width": 289,
+          "height": 31
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/anniversary_3rd_logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3b8a4063deb10c6b7c9c34657baa54a7",
+      "catalogFileSize": 677667,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/anniversary_3rd_logo/03_L.png",
+          "sha256": "1c7c987b425c69c4c73a344e4f60c895fd56b3b575748703b7900dedfdd6bc24",
+          "size": 2608,
+          "width": 91,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_SEKAI.png",
+          "sha256": "91c3d2c59fdee9cd95ad7da7ec991df6ea0112abab8eef54ddf6d5ebd7b75466",
+          "size": 6528,
+          "width": 289,
+          "height": 31
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/05_R.png",
+          "sha256": "5efc18a9fb5898eaa6b77614bd31642c85a314e78ee75ec1a251897f29dc77e9",
+          "size": 6960,
+          "width": 143,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/03_L-2.png",
+          "sha256": "1c7c987b425c69c4c73a344e4f60c895fd56b3b575748703b7900dedfdd6bc24",
+          "size": 2608,
+          "width": 91,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_4.png",
+          "sha256": "fb7a41062c89eccb0d432c01325af1b0bedfad9eefc073142c520226bd744c5a",
+          "size": 915,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/07_U.png",
+          "sha256": "e281e7a01969212b387bd8a43e6d37fedbf54d6a686b25f9ea649ed585ca6a21",
+          "size": 6942,
+          "width": 139,
+          "height": 175
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_0.png",
+          "sha256": "cfd7eef72674326c3dad54e8a18b77afedac6a726d38edbd2c0d5dbfdb440744",
+          "size": 4831,
+          "width": 224,
+          "height": 38
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_common_aura_v2_01.png",
+          "sha256": "bf7709913973908d5196e790ff54642909ed855d20b5313f385e8394c2e9ecd6",
+          "size": 23312,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_1.png",
+          "sha256": "f4f4385cabf2c1835a0b55025f786254fa72d949973556b0e16d5186fbb87fe9",
+          "size": 738,
+          "width": 253,
+          "height": 40
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_02.png",
+          "sha256": "cd9b7d05a84efed354a38ae27235c9d67a75b37d55188aa3f92383542cf368c4",
+          "size": 4652,
+          "width": 193,
+          "height": 21
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_kana.png",
+          "sha256": "4f6a058312abda1f2865ecdc9c6017690f956b24f4bed6f062f99a02b945cd98",
+          "size": 5814,
+          "width": 250,
+          "height": 17
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_01.png",
+          "sha256": "8e326b4079b6c4160b2393831e208900bf61c51519890244c61755dba8079013",
+          "size": 17815,
+          "width": 476,
+          "height": 43
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02.png",
+          "sha256": "b7a86edaccb5ebc5379cab482f03afe9859f72732334d5fa25cc50fb2d2a4097",
+          "size": 81544,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_01_star.png",
+          "sha256": "48104bba4b4722267115d24a2fd55ea1d8b0f3376b0fd1a0ff31e17825016233",
+          "size": 3712,
+          "width": 99,
+          "height": 98
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_mult_01.png",
+          "sha256": "2fbf58840c8e7a2b478fb96b87df24646c372fde347e7be754817edc0305685b",
+          "size": 136712,
+          "width": 1968,
+          "height": 416
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_miku.png",
+          "sha256": "89d40c959a3fd73e5de56444835f4cf18d633767e6fe50a362fc4c4907db3d6c",
+          "size": 9901,
+          "width": 187,
+          "height": 83
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_feat.png",
+          "sha256": "87b28240fd4b32eb51773961b8efaa499822b2c51fea5773f6c83161d4dca343",
+          "size": 1951,
+          "width": 81,
+          "height": 20
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_all.png",
+          "sha256": "a42817f763da43ec1bc447f02008ad8c9f58a618079b8d443ce0abbd8985a805",
+          "size": 83010,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_02_star.png",
+          "sha256": "a519e2f8cb1eaec090a0add6c8cb7bd6899671d3fce7357f9af9198108f74ecf",
+          "size": 4131,
+          "width": 113,
+          "height": 113
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_3.png",
+          "sha256": "d1636417254c33f812104757f36605a60fec09b3dfa97dbcb1e6d73275ee4683",
+          "size": 661,
+          "width": 44,
+          "height": 34
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_logo_white.png",
+          "sha256": "810a047eb6f4dc18a8089e2f409fdef46657a4938f0d8634f4ad5f174566f14f",
+          "size": 48867,
+          "width": 482,
+          "height": 184
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/02_O.png",
+          "sha256": "220fff487ae2c14ef4d335501f5a524dbb33f40a6ad246742bd86e8e3f285833",
+          "size": 11388,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/14_!.png",
+          "sha256": "0aa00b885ba69a9c151c01d99a3f424d239c5b7941fa48028f07bd2f0ec3befb",
+          "size": 1288,
+          "width": 40,
+          "height": 166
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_0-2.png",
+          "sha256": "cfd7eef72674326c3dad54e8a18b77afedac6a726d38edbd2c0d5dbfdb440744",
+          "size": 4831,
+          "width": 224,
+          "height": 38
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/08_L.png",
+          "sha256": "50f2a3b30b3f1b706cdfc61135a7503a9318bfb31054b245be2b329f12c1cba6",
+          "size": 2750,
+          "width": 95,
+          "height": 169
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_03_star.png",
+          "sha256": "16dc6d1d02cb8b7af83d761c70008f4a94440e21be409e36944176b93afca418",
+          "size": 3332,
+          "width": 87,
+          "height": 86
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_logo_projectSEKAI_back.png",
+          "sha256": "ef9e4fa12198b1471ab7b4e19a251e971e59007ce636235f2dffcd84d87833ae",
+          "size": 14552,
+          "width": 212,
+          "height": 140
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_01_star-2.png",
+          "sha256": "48104bba4b4722267115d24a2fd55ea1d8b0f3376b0fd1a0ff31e17825016233",
+          "size": 3712,
+          "width": 99,
+          "height": 98
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_02_star-2.png",
+          "sha256": "a519e2f8cb1eaec090a0add6c8cb7bd6899671d3fce7357f9af9198108f74ecf",
+          "size": 4131,
+          "width": 113,
+          "height": 113
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/13_E.png",
+          "sha256": "f8545742f29b89a16dda4086e055324d40ed697bb3be069141eb0d5af0b473c5",
+          "size": 2294,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/13_E-2.png",
+          "sha256": "f8545742f29b89a16dda4086e055324d40ed697bb3be069141eb0d5af0b473c5",
+          "size": 2294,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_2.png",
+          "sha256": "550a92528337767efabc5b1590f616513cf87deb7ba1dd395868ee8190428827",
+          "size": 1448,
+          "width": 44,
+          "height": 34
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_02.png",
+          "sha256": "ccace42270e9077cc1064db884c85efea964c390dc7c1a4e591b937ccee9e6af",
+          "size": 4223,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_2-2.png",
+          "sha256": "550a92528337767efabc5b1590f616513cf87deb7ba1dd395868ee8190428827",
+          "size": 1448,
+          "width": 44,
+          "height": 34
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_logo_white-2.png",
+          "sha256": "0cb483e5f488741f012d0b90e60607da04ad071688e1c136b2d5f4742b621de7",
+          "size": 49095,
+          "width": 482,
+          "height": 184
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_03_star-2.png",
+          "sha256": "16dc6d1d02cb8b7af83d761c70008f4a94440e21be409e36944176b93afca418",
+          "size": 3332,
+          "width": 87,
+          "height": 86
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_04_star.png",
+          "sha256": "ac7dde5de0c162703d4a658e081b7e8156e0fbda0d9e58f9c57089290be137af",
+          "size": 3668,
+          "width": 93,
+          "height": 93
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/09_S.png",
+          "sha256": "1db78441127141a82ca8ab42b98c03f0f519b862dee18cf84bff346daeebb7a6",
+          "size": 8783,
+          "width": 155,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_mult_01-2.png",
+          "sha256": "2fbf58840c8e7a2b478fb96b87df24646c372fde347e7be754817edc0305685b",
+          "size": 136712,
+          "width": 1968,
+          "height": 416
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_triangle_glow_01.png",
+          "sha256": "ae4894a09b31ca3c890f89764e5938d994e3072d1a1a1db4d81ae5f6a289a368",
+          "size": 5924,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_05_star.png",
+          "sha256": "196cd35ece778503d92572d1876b1a19d8de5783ba9f97f56ad115f16829086d",
+          "size": 11785,
+          "width": 179,
+          "height": 179
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/04_O.png",
+          "sha256": "1f084d7b2bf5571672cf1c3e0331408a0b39e3d891644ae803eaabf5e56406d4",
+          "size": 11122,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts.png",
+          "sha256": "a05d8eb2498d30fb8e0444bb6a6937f044580e68359a77bb6d66d2ed71f94b99",
+          "size": 9458,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02-2.png",
+          "sha256": "b7a86edaccb5ebc5379cab482f03afe9859f72732334d5fa25cc50fb2d2a4097",
+          "size": 81544,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_06_star.png",
+          "sha256": "775b8f77feb400bd4a38c124ee1ff73b100a41ae1c3cdaaf2eef8fbd455d2855",
+          "size": 3966,
+          "width": 101,
+          "height": 101
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_02-2.png",
+          "sha256": "f6287f91479d683bbbd4ab0fb7f88bd94c829e4d8b408c6fd21690e21c7944db",
+          "size": 4321,
+          "width": 126,
+          "height": 110
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_3-2.png",
+          "sha256": "d1636417254c33f812104757f36605a60fec09b3dfa97dbcb1e6d73275ee4683",
+          "size": 661,
+          "width": 44,
+          "height": 34
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_common_v2_01.png",
+          "sha256": "cba668136ce11cdb08d9ece38f3fe0aebb511b8a0ce9c108cdd62829f3057c24",
+          "size": 64599,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_04_star-2.png",
+          "sha256": "ac7dde5de0c162703d4a658e081b7e8156e0fbda0d9e58f9c57089290be137af",
+          "size": 3668,
+          "width": 93,
+          "height": 93
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_common_aura_v2_01-2.png",
+          "sha256": "bf7709913973908d5196e790ff54642909ed855d20b5313f385e8394c2e9ecd6",
+          "size": 23312,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_01-2.png",
+          "sha256": "8e326b4079b6c4160b2393831e208900bf61c51519890244c61755dba8079013",
+          "size": 17815,
+          "width": 476,
+          "height": 43
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front.png",
+          "sha256": "2882c4560ed5296d8781f524541ee5d8a5efb43640d29b2795b252bf08f14b38",
+          "size": 42803,
+          "width": 476,
+          "height": 164
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_4-2.png",
+          "sha256": "fb7a41062c89eccb0d432c01325af1b0bedfad9eefc073142c520226bd744c5a",
+          "size": 915,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_SEKAI-2.png",
+          "sha256": "91c3d2c59fdee9cd95ad7da7ec991df6ea0112abab8eef54ddf6d5ebd7b75466",
+          "size": 6528,
+          "width": 289,
+          "height": 31
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/11_A.png",
+          "sha256": "111056e724b39d2eb026a9c80345c698ff543d1357cdd26e3a4db55a2d918b02",
+          "size": 8730,
+          "width": 171,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_common_aura_v2_01-3.png",
+          "sha256": "bf7709913973908d5196e790ff54642909ed855d20b5313f385e8394c2e9ecd6",
+          "size": 23312,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_1-2.png",
+          "sha256": "f4f4385cabf2c1835a0b55025f786254fa72d949973556b0e16d5186fbb87fe9",
+          "size": 738,
+          "width": 253,
+          "height": 40
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/06_F.png",
+          "sha256": "57a278e812609aca402c0f3612a099c1a61a0b837b85bddae458b0adabb2a5ed",
+          "size": 2274,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_common_v2_01-2.png",
+          "sha256": "cba668136ce11cdb08d9ece38f3fe0aebb511b8a0ce9c108cdd62829f3057c24",
+          "size": 64599,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_soft 1.png",
+          "sha256": "dedab844f52e5910b259eb03331ec3e73ac907b9bc69e740246feaeb8ef4e9e4",
+          "size": 10176,
+          "width": 268,
+          "height": 80
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_common_v2_01-3.png",
+          "sha256": "cba668136ce11cdb08d9ece38f3fe0aebb511b8a0ce9c108cdd62829f3057c24",
+          "size": 64599,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_05_star-2.png",
+          "sha256": "196cd35ece778503d92572d1876b1a19d8de5783ba9f97f56ad115f16829086d",
+          "size": 11785,
+          "width": 179,
+          "height": 179
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_5.png",
+          "sha256": "eb908d2d434f528d6029066d1cedcba9e612c83f9b6504d0ca1369ed40b347e5",
+          "size": 446,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_logo_white-3.png",
+          "sha256": "810a047eb6f4dc18a8089e2f409fdef46657a4938f0d8634f4ad5f174566f14f",
+          "size": 48867,
+          "width": 482,
+          "height": 184
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/10_T.png",
+          "sha256": "e98c1f70193156581b6bd01dea7c6e1120934ada5bfedcf25a5e0fe5d81a60b3",
+          "size": 3450,
+          "width": 110,
+          "height": 164
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_4.png",
+          "sha256": "5367bdf597ac43f90d66c895e7166e95b2d626d26c3c7f641204cd7617dba057",
+          "size": 829,
+          "width": 31,
+          "height": 30
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_miku-2.png",
+          "sha256": "89d40c959a3fd73e5de56444835f4cf18d633767e6fe50a362fc4c4907db3d6c",
+          "size": 9901,
+          "width": 187,
+          "height": 83
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_soft 1-2.png",
+          "sha256": "d512e0353854eac26fbd4119eaadf788d07f7a686c93bdadd1be56a390615287",
+          "size": 9673,
+          "width": 268,
+          "height": 80
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/10_T-2.png",
+          "sha256": "e98c1f70193156581b6bd01dea7c6e1120934ada5bfedcf25a5e0fe5d81a60b3",
+          "size": 3450,
+          "width": 110,
+          "height": 164
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_common_square_01.png",
+          "sha256": "d788bde41e36bffc76e2400ae4184e4bf51fe2fe79b152c7a62719243dbd69f3",
+          "size": 111,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/05_R-2.png",
+          "sha256": "5efc18a9fb5898eaa6b77614bd31642c85a314e78ee75ec1a251897f29dc77e9",
+          "size": 6960,
+          "width": 143,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_sekai_02-3.png",
+          "sha256": "ccace42270e9077cc1064db884c85efea964c390dc7c1a4e591b937ccee9e6af",
+          "size": 4223,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/01_C.png",
+          "sha256": "db3b1177e85fa209b9bc9f3cb3f27f9b9825d9566e9326571b16b11aa8048453",
+          "size": 6108,
+          "width": 128,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/12_G.png",
+          "sha256": "9d1ba835a52b6a88c1d0a50f32b440d25a6ba9a47a22a42d2be3f6351dc213e9",
+          "size": 6380,
+          "width": 152,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_5.png",
+          "sha256": "6b46973198be3a0742b609c332aa216e19c38925320525e6fc9065c0f3943488",
+          "size": 595,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/04_O-2.png",
+          "sha256": "1f084d7b2bf5571672cf1c3e0331408a0b39e3d891644ae803eaabf5e56406d4",
+          "size": 11122,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/01_C-2.png",
+          "sha256": "db3b1177e85fa209b9bc9f3cb3f27f9b9825d9566e9326571b16b11aa8048453",
+          "size": 6108,
+          "width": 128,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_3.png",
+          "sha256": "86e19b95281c675f7a742a7419bf7ea3b96f32ee9dc98164d87a1764070c931c",
+          "size": 728,
+          "width": 27,
+          "height": 27
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_6.png",
+          "sha256": "c3f7c369be8ca51bb1bbc46373f783dc19435ec684280fdd707738925a35ccfa",
+          "size": 671,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/09_S-2.png",
+          "sha256": "1db78441127141a82ca8ab42b98c03f0f519b862dee18cf84bff346daeebb7a6",
+          "size": 8783,
+          "width": 155,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts_5-2.png",
+          "sha256": "eb908d2d434f528d6029066d1cedcba9e612c83f9b6504d0ca1369ed40b347e5",
+          "size": 446,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/11_A-2.png",
+          "sha256": "111056e724b39d2eb026a9c80345c698ff543d1357cdd26e3a4db55a2d918b02",
+          "size": 8730,
+          "width": 171,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_common_square_01-2.png",
+          "sha256": "d788bde41e36bffc76e2400ae4184e4bf51fe2fe79b152c7a62719243dbd69f3",
+          "size": 111,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_05.png",
+          "sha256": "fc3cd63d1c4b68cbeccbf0779afa57ba062ca4c2b1015333bcd72f2910ff6f22",
+          "size": 6051,
+          "width": 125,
+          "height": 56
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/08_L-2.png",
+          "sha256": "50f2a3b30b3f1b706cdfc61135a7503a9318bfb31054b245be2b329f12c1cba6",
+          "size": 2750,
+          "width": 95,
+          "height": 169
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_04.png",
+          "sha256": "fca665aaecbcdd9656f37d0821f63a2fbfe898e453d721141f1be5e87d7431e5",
+          "size": 1326,
+          "width": 54,
+          "height": 14
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_logo_projectSEKAI_back-2.png",
+          "sha256": "ba61823a733e32024c1fa9c6d42c2047daf27440acd69552ce665ade053fe226",
+          "size": 14380,
+          "width": 212,
+          "height": 140
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_feat-2.png",
+          "sha256": "87b28240fd4b32eb51773961b8efaa499822b2c51fea5773f6c83161d4dca343",
+          "size": 1951,
+          "width": 81,
+          "height": 20
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/14_!-2.png",
+          "sha256": "0aa00b885ba69a9c151c01d99a3f424d239c5b7941fa48028f07bd2f0ec3befb",
+          "size": 1288,
+          "width": 40,
+          "height": 166
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/06_F-2.png",
+          "sha256": "57a278e812609aca402c0f3612a099c1a61a0b837b85bddae458b0adabb2a5ed",
+          "size": 2274,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front-2.png",
+          "sha256": "2882c4560ed5296d8781f524541ee5d8a5efb43640d29b2795b252bf08f14b38",
+          "size": 42803,
+          "width": 476,
+          "height": 164
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/02_O-2.png",
+          "sha256": "220fff487ae2c14ef4d335501f5a524dbb33f40a6ad246742bd86e8e3f285833",
+          "size": 11388,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_logo_white-4.png",
+          "sha256": "0cb483e5f488741f012d0b90e60607da04ad071688e1c136b2d5f4742b621de7",
+          "size": 49095,
+          "width": 482,
+          "height": 184
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_projectSEKAI_front_03.png",
+          "sha256": "d7fc8972e10e98846af129cb5221a6e3e42bb8283f203cf1eb329680c9de3864",
+          "size": 3817,
+          "width": 167,
+          "height": 12
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_all-2.png",
+          "sha256": "a42817f763da43ec1bc447f02008ad8c9f58a618079b8d443ce0abbd8985a805",
+          "size": 83010,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/o_06_star-2.png",
+          "sha256": "775b8f77feb400bd4a38c124ee1ff73b100a41ae1c3cdaaf2eef8fbd455d2855",
+          "size": 3966,
+          "width": 101,
+          "height": 101
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_anniversary_3rd_logo_3rd_subtitle_parts-2.png",
+          "sha256": "a05d8eb2498d30fb8e0444bb6a6937f044580e68359a77bb6d66d2ed71f94b99",
+          "size": 9458,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/07_U-2.png",
+          "sha256": "e281e7a01969212b387bd8a43e6d37fedbf54d6a686b25f9ea649ed585ca6a21",
+          "size": 6942,
+          "width": 139,
+          "height": 175
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/tex_title_logo_all_02_kana-2.png",
+          "sha256": "4f6a058312abda1f2865ecdc9c6017690f956b24f4bed6f062f99a02b945cd98",
+          "size": 5814,
+          "width": 250,
+          "height": 17
+        },
+        {
+          "path": "title_screen/anniversary_3rd_logo/12_G-2.png",
+          "sha256": "9d1ba835a52b6a88c1d0a50f32b440d25a6ba9a47a22a42d2be3f6351dc213e9",
+          "size": 6380,
+          "width": 152,
+          "height": 165
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d7be9fd96ab8676b55a348973c3ecc9b",
+      "catalogFileSize": 1200375,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title/BGM_TITLE.wav",
+          "sha256": "a3dca891e01421f40f8523b1e1935cb1c5dcd61454a349667c5f9b414dffe772",
+          "size": 14369824
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2022",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4c9b53189993ce66e0bf6ec70aef17ee",
+      "catalogFileSize": 1567046,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2022/BGM_TITLE_2022.wav",
+          "sha256": "4f1c8f7f5adc04b0deac5b74c385300263744e6595698ae902f707d23178d42f",
+          "size": 18753968
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f297cc8e0050648f6dd7aa0418b09a6d",
+      "catalogFileSize": 1970051,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023/bgm_area_aprilfool_2022.wav",
+          "sha256": "773851116d305b97a43d5dcf71408ee5d5c7349c142df6823d9e12dcd9289a43",
+          "size": 23604780
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fb07c408937e0e925c88584d102defe9",
+      "catalogFileSize": 1547772,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023_1/BGM_TITLE_2023_1.wav",
+          "sha256": "e027c4744ba244087054a7e710afc085601b0ccdf9f240784756cf9804298020",
+          "size": 18522060
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "35368578159da239da79b2be3b18a61b",
+      "catalogFileSize": 1435431,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023_2/BGM_TITLE_2023_2.wav",
+          "sha256": "fea4d7582c556d695da5f64b935758ef34b40bd450dea64b3bfde7a94ea3b6a7",
+          "size": 17171400
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ea1ebf611f15d0d716eb37a793e0505b",
+      "catalogFileSize": 1494690,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023_3/BGM_TITLE_2023_3.wav",
+          "sha256": "9a0ad573b90cc3e8f1a885c17ad4971ab13ec4e938a4dc3d002adc86bd62ca7e",
+          "size": 17885240
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023_4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5e82e8c1e90c280c4313aa66c0197d6d",
+      "catalogFileSize": 1468134,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023_4/BGM_TITLE_2023_4.wav",
+          "sha256": "cafc235977a0f27ad6e48d514408e25c7a5d8267ca7dde430fa31b808de4747f",
+          "size": 17568544
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023_5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "01b812dfe3801f5a0b8594dd75504fbc",
+      "catalogFileSize": 1493206,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023_5/BGM_TITLE_2023_5.wav",
+          "sha256": "ccbcb298f7a93826291032cb5360add47a70b0f32c1ffcd6415b08654c10e844",
+          "size": 17885240
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023_6",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "96a5f05c239f1ce259e0dd0d3c0272fe",
+      "catalogFileSize": 1494728,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023_6/BGM_TITLE_2023_6.wav",
+          "sha256": "80da9e6217ab49e509e1f506a8363185faca5a711226eecab9cd5a02e24f0826",
+          "size": 17885352
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/bgm_title_2023_7",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c30a5b47aa504d28d0f1492a6352519a",
+      "catalogFileSize": 1494758,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/bgm_title_2023_7/BGM_TITLE_2023_7.wav",
+          "sha256": "b6fa1f25d7c9da2f014b8c0a9f32c444706e6d9a8fcaf128a9a5a52199b6447e",
+          "size": 17885240
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/default_bg",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "de946442f7044b3882faac4ce28fc9a9",
+      "catalogFileSize": 2518913,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/default_bg/texture_01.png",
+          "sha256": "a78adcdf0262a4fa278ecd27e970ba9698e858b3a1e5221e5bf46f70fbe99beb",
+          "size": 2724329,
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "path": "title_screen/default_bg/tex_common_tri_02.png",
+          "sha256": "4bff72d67e1bc0b847f68dc9d34e3525ddbb05ef9967c5831d6d2cd993b20bbb",
+          "size": 5482,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/default_bg/tex_common_tri_02-2.png",
+          "sha256": "dbad8d68229200ab4f8cc709f3dd7f3d7fe603ccf2ad7cb2dfa3adf1a13263e4",
+          "size": 5533,
+          "width": 128,
+          "height": 117
+        },
+        {
+          "path": "title_screen/default_bg/texture_02.png",
+          "sha256": "bcdbf557099ca644d23fd4c67810233465fbe72ee18b8bdb10f17cc0dea7b14f",
+          "size": 2699937,
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "path": "title_screen/default_bg/title_background.png",
+          "sha256": "6e1e5c28ddafe9fc22227d2dabd7126c09650cac63a57d3e65062ab3af492a9f",
+          "size": 545993,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "title_screen/default_bg/tex_common_tri_03.png",
+          "sha256": "82c99bf017576e0db4269d4be4bec4d025f1af87f0e9dfc6a9e5be31215e2a00",
+          "size": 7125,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/default_bg/title_background-2.png",
+          "sha256": "6e1e5c28ddafe9fc22227d2dabd7126c09650cac63a57d3e65062ab3af492a9f",
+          "size": 545993,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "title_screen/default_bg/tex_common_tri_01.png",
+          "sha256": "d8230f494bab9880f689d216a8f251b613940eadb41dec9cb3eda5e08fe03a9a",
+          "size": 3826,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/default_bg/tex_common_tri_03-2.png",
+          "sha256": "8193c1207331f805be49bad45b7433c43ee77b74536b718626808a27d5eca854",
+          "size": 6968,
+          "width": 124,
+          "height": 114
+        },
+        {
+          "path": "title_screen/default_bg/tex_common_tri_01-2.png",
+          "sha256": "5136ce6e460c35065c2e8fa71829318f9f27ea0605be77679c5789a3546d2aa8",
+          "size": 3867,
+          "width": 128,
+          "height": 117
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/default_logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7a6c0eafb555139a22af0b648d10e6b7",
+      "catalogFileSize": 326137,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/default_logo/08_L.png",
+          "sha256": "50f2a3b30b3f1b706cdfc61135a7503a9318bfb31054b245be2b329f12c1cba6",
+          "size": 2750,
+          "width": 95,
+          "height": 169
+        },
+        {
+          "path": "title_screen/default_logo/o_02_star.png",
+          "sha256": "a519e2f8cb1eaec090a0add6c8cb7bd6899671d3fce7357f9af9198108f74ecf",
+          "size": 4131,
+          "width": 113,
+          "height": 113
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_03.png",
+          "sha256": "d7fc8972e10e98846af129cb5221a6e3e42bb8283f203cf1eb329680c9de3864",
+          "size": 3817,
+          "width": 167,
+          "height": 12
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_mult_01.png",
+          "sha256": "2fbf58840c8e7a2b478fb96b87df24646c372fde347e7be754817edc0305685b",
+          "size": 136712,
+          "width": 1968,
+          "height": 416
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_sweep_01.png",
+          "sha256": "c04c8a7b6d6cddd4dd83009766793c92a85fd07c01fd6319ee2538f168261b1f",
+          "size": 12432,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_02.png",
+          "sha256": "b7a86edaccb5ebc5379cab482f03afe9859f72732334d5fa25cc50fb2d2a4097",
+          "size": 81544,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_02.png",
+          "sha256": "cd9b7d05a84efed354a38ae27235c9d67a75b37d55188aa3f92383542cf368c4",
+          "size": 4652,
+          "width": 193,
+          "height": 21
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_02_kana.png",
+          "sha256": "4f6a058312abda1f2865ecdc9c6017690f956b24f4bed6f062f99a02b945cd98",
+          "size": 5814,
+          "width": 250,
+          "height": 17
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_01.png",
+          "sha256": "e96df0a3cc5d5ad1baa115f3451eb88004c11978c3397e72b643665391915ab1",
+          "size": 119884,
+          "width": 786,
+          "height": 307
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_02_all.png",
+          "sha256": "a42817f763da43ec1bc447f02008ad8c9f58a618079b8d443ce0abbd8985a805",
+          "size": 83010,
+          "width": 713,
+          "height": 243
+        },
+        {
+          "path": "title_screen/default_logo/tex_common_glow_01.png",
+          "sha256": "2c71163409b0ad997fb1190d11ab066740bfc88d8334277418493cc52ebdba3d",
+          "size": 25390,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "title_screen/default_logo/07_U.png",
+          "sha256": "e281e7a01969212b387bd8a43e6d37fedbf54d6a686b25f9ea649ed585ca6a21",
+          "size": 6942,
+          "width": 139,
+          "height": 175
+        },
+        {
+          "path": "title_screen/default_logo/o_04_star.png",
+          "sha256": "ac7dde5de0c162703d4a658e081b7e8156e0fbda0d9e58f9c57089290be137af",
+          "size": 3668,
+          "width": 93,
+          "height": 93
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_01-2.png",
+          "sha256": "acf3abd3964a4bb7552b3dea459f4b3e13d83ffff37491fa86b7d8527708472a",
+          "size": 120653,
+          "width": 786,
+          "height": 307
+        },
+        {
+          "path": "title_screen/default_logo/06_F.png",
+          "sha256": "57a278e812609aca402c0f3612a099c1a61a0b837b85bddae458b0adabb2a5ed",
+          "size": 2274,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/default_logo/o_01_star.png",
+          "sha256": "48104bba4b4722267115d24a2fd55ea1d8b0f3376b0fd1a0ff31e17825016233",
+          "size": 3712,
+          "width": 99,
+          "height": 98
+        },
+        {
+          "path": "title_screen/default_logo/tex_logo_projectSEKAI_back.png",
+          "sha256": "ba61823a733e32024c1fa9c6d42c2047daf27440acd69552ce665ade053fe226",
+          "size": 14380,
+          "width": 212,
+          "height": 140
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_02_feat.png",
+          "sha256": "87b28240fd4b32eb51773961b8efaa499822b2c51fea5773f6c83161d4dca343",
+          "size": 1951,
+          "width": 81,
+          "height": 20
+        },
+        {
+          "path": "title_screen/default_logo/o_05_star.png",
+          "sha256": "196cd35ece778503d92572d1876b1a19d8de5783ba9f97f56ad115f16829086d",
+          "size": 11785,
+          "width": 179,
+          "height": 179
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_02_SEKAI.png",
+          "sha256": "91c3d2c59fdee9cd95ad7da7ec991df6ea0112abab8eef54ddf6d5ebd7b75466",
+          "size": 6528,
+          "width": 289,
+          "height": 31
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_5.png",
+          "sha256": "6b46973198be3a0742b609c332aa216e19c38925320525e6fc9065c0f3943488",
+          "size": 595,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "path": "title_screen/default_logo/tex_common_glow_01-2.png",
+          "sha256": "22fb28a3ba5fce4aa5aa29fcc5785ad146ed1a632813d956ddd920c17904d82b",
+          "size": 25040,
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front.png",
+          "sha256": "2882c4560ed5296d8781f524541ee5d8a5efb43640d29b2795b252bf08f14b38",
+          "size": 42803,
+          "width": 476,
+          "height": 164
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_sweep_01-2.png",
+          "sha256": "61ab6081b7d5c97065f13bc1f8127c7fab7c6373cca3c542799379c4257aabdd",
+          "size": 12402,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/default_logo/11_A.png",
+          "sha256": "111056e724b39d2eb026a9c80345c698ff543d1357cdd26e3a4db55a2d918b02",
+          "size": 8730,
+          "width": 171,
+          "height": 165
+        },
+        {
+          "path": "title_screen/default_logo/04_O.png",
+          "sha256": "1f084d7b2bf5571672cf1c3e0331408a0b39e3d891644ae803eaabf5e56406d4",
+          "size": 11122,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_6.png",
+          "sha256": "c3f7c369be8ca51bb1bbc46373f783dc19435ec684280fdd707738925a35ccfa",
+          "size": 671,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "path": "title_screen/default_logo/10_T.png",
+          "sha256": "e98c1f70193156581b6bd01dea7c6e1120934ada5bfedcf25a5e0fe5d81a60b3",
+          "size": 3450,
+          "width": 110,
+          "height": 164
+        },
+        {
+          "path": "title_screen/default_logo/14_!.png",
+          "sha256": "0aa00b885ba69a9c151c01d99a3f424d239c5b7941fa48028f07bd2f0ec3befb",
+          "size": 1288,
+          "width": 40,
+          "height": 166
+        },
+        {
+          "path": "title_screen/default_logo/02_O.png",
+          "sha256": "220fff487ae2c14ef4d335501f5a524dbb33f40a6ad246742bd86e8e3f285833",
+          "size": 11388,
+          "width": 175,
+          "height": 171
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_3.png",
+          "sha256": "86e19b95281c675f7a742a7419bf7ea3b96f32ee9dc98164d87a1764070c931c",
+          "size": 728,
+          "width": 27,
+          "height": 27
+        },
+        {
+          "path": "title_screen/default_logo/tex_logo_projectSEKAI_back-2.png",
+          "sha256": "ef9e4fa12198b1471ab7b4e19a251e971e59007ce636235f2dffcd84d87833ae",
+          "size": 14552,
+          "width": 212,
+          "height": 140
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_logo_all_02_miku.png",
+          "sha256": "89d40c959a3fd73e5de56444835f4cf18d633767e6fe50a362fc4c4907db3d6c",
+          "size": 9901,
+          "width": 187,
+          "height": 83
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_soft 1.png",
+          "sha256": "dedab844f52e5910b259eb03331ec3e73ac907b9bc69e740246feaeb8ef4e9e4",
+          "size": 10176,
+          "width": 268,
+          "height": 80
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_05.png",
+          "sha256": "fc3cd63d1c4b68cbeccbf0779afa57ba062ca4c2b1015333bcd72f2910ff6f22",
+          "size": 6051,
+          "width": 125,
+          "height": 56
+        },
+        {
+          "path": "title_screen/default_logo/tex_title_soft 1-2.png",
+          "sha256": "d512e0353854eac26fbd4119eaadf788d07f7a686c93bdadd1be56a390615287",
+          "size": 9673,
+          "width": 268,
+          "height": 80
+        },
+        {
+          "path": "title_screen/default_logo/tex_common_square_01.png",
+          "sha256": "d788bde41e36bffc76e2400ae4184e4bf51fe2fe79b152c7a62719243dbd69f3",
+          "size": 111,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "path": "title_screen/default_logo/01_C.png",
+          "sha256": "db3b1177e85fa209b9bc9f3cb3f27f9b9825d9566e9326571b16b11aa8048453",
+          "size": 6108,
+          "width": 128,
+          "height": 165
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_4.png",
+          "sha256": "5367bdf597ac43f90d66c895e7166e95b2d626d26c3c7f641204cd7617dba057",
+          "size": 829,
+          "width": 31,
+          "height": 30
+        },
+        {
+          "path": "title_screen/default_logo/09_S.png",
+          "sha256": "1db78441127141a82ca8ab42b98c03f0f519b862dee18cf84bff346daeebb7a6",
+          "size": 8783,
+          "width": 155,
+          "height": 171
+        },
+        {
+          "path": "title_screen/default_logo/o_03_star.png",
+          "sha256": "16dc6d1d02cb8b7af83d761c70008f4a94440e21be409e36944176b93afca418",
+          "size": 3332,
+          "width": 87,
+          "height": 86
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_01.png",
+          "sha256": "8e326b4079b6c4160b2393831e208900bf61c51519890244c61755dba8079013",
+          "size": 17815,
+          "width": 476,
+          "height": 43
+        },
+        {
+          "path": "title_screen/default_logo/13_E.png",
+          "sha256": "f8545742f29b89a16dda4086e055324d40ed697bb3be069141eb0d5af0b473c5",
+          "size": 2294,
+          "width": 94,
+          "height": 165
+        },
+        {
+          "path": "title_screen/default_logo/03_L.png",
+          "sha256": "1c7c987b425c69c4c73a344e4f60c895fd56b3b575748703b7900dedfdd6bc24",
+          "size": 2608,
+          "width": 91,
+          "height": 165
+        },
+        {
+          "path": "title_screen/default_logo/tex_projectSEKAI_front_04.png",
+          "sha256": "fca665aaecbcdd9656f37d0821f63a2fbfe898e453d721141f1be5e87d7431e5",
+          "size": 1326,
+          "width": 54,
+          "height": 14
+        },
+        {
+          "path": "title_screen/default_logo/o_06_star.png",
+          "sha256": "775b8f77feb400bd4a38c124ee1ff73b100a41ae1c3cdaaf2eef8fbd455d2855",
+          "size": 3966,
+          "width": 101,
+          "height": 101
+        },
+        {
+          "path": "title_screen/default_logo/05_R.png",
+          "sha256": "5efc18a9fb5898eaa6b77614bd31642c85a314e78ee75ec1a251897f29dc77e9",
+          "size": 6960,
+          "width": 143,
+          "height": 165
+        },
+        {
+          "path": "title_screen/default_logo/12_G.png",
+          "sha256": "9d1ba835a52b6a88c1d0a50f32b440d25a6ba9a47a22a42d2be3f6351dc213e9",
+          "size": 6380,
+          "width": 152,
+          "height": 165
+        }
+      ]
+    },
+    {
+      "bundleName": "title_screen/default_start_effect",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1576589a66afef62163ceba634035fed",
+      "catalogFileSize": 109742,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "title_screen/default_start_effect/tex_common_tri_02.png",
+          "sha256": "dbad8d68229200ab4f8cc709f3dd7f3d7fe603ccf2ad7cb2dfa3adf1a13263e4",
+          "size": 5533,
+          "width": 128,
+          "height": 117
+        },
+        {
+          "path": "title_screen/default_start_effect/tex_common_tri_03.png",
+          "sha256": "8193c1207331f805be49bad45b7433c43ee77b74536b718626808a27d5eca854",
+          "size": 6968,
+          "width": 124,
+          "height": 114
+        },
+        {
+          "path": "title_screen/default_start_effect/tex_common_tri_01.png",
+          "sha256": "5136ce6e460c35065c2e8fa71829318f9f27ea0605be77679c5789a3546d2aa8",
+          "size": 3867,
+          "width": 128,
+          "height": 117
+        },
+        {
+          "path": "title_screen/default_start_effect/tex_select_common_tri_01.png",
+          "sha256": "95633f6ea62c5d32c6ae0b6edf9fca1f5f09e661c9d652aed2537e41adc40715",
+          "size": 53703,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "title_screen/default_start_effect/Default-ParticleSystem.png",
+          "sha256": "aab21040af4cba352f21eedcdc26daf516e9341126c3734ae89be6909f590c5f",
+          "size": 2180,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "path": "title_screen/default_start_effect/tex_common_tri_03-2.png",
+          "sha256": "82c99bf017576e0db4269d4be4bec4d025f1af87f0e9dfc6a9e5be31215e2a00",
+          "size": 7125,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/default_start_effect/tex_common_tri_01-2.png",
+          "sha256": "d8230f494bab9880f689d216a8f251b613940eadb41dec9cb3eda5e08fe03a9a",
+          "size": 3826,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "title_screen/default_start_effect/tex_common_tri_02-2.png",
+          "sha256": "4bff72d67e1bc0b847f68dc9d34e3525ddbb05ef9967c5831d6d2cd993b20bbb",
+          "size": 5482,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    }
+  ]
+}
