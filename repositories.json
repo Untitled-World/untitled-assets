@@ -23,11 +23,6 @@
       "url": null
     },
     {
-      "name": "untitled-jacket",
-      "status": "partial",
-      "url": "https://untitled-world.github.io/untitled-jacket/"
-    },
-    {
       "name": "untitled-banner",
       "status": "ready",
       "url": "https://untitled-world.github.io/untitled-banner/"
@@ -324,8 +319,13 @@
       "status": "planned",
       "parent": "untitled-music",
       "coverage": "partial",
-      "alsoParents": [
-        "untitled-jacket"
+      "children": [
+        {
+          "name": "untitled-jacket",
+          "status": "partial",
+          "url": "https://untitled-world.github.io/untitled-jacket/",
+          "covers": "music/jacket"
+        }
       ]
     },
     {
