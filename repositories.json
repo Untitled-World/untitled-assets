@@ -33,6 +33,11 @@
       "url": "https://untitled-world.github.io/untitled-event/"
     },
     {
+      "name": "untitled-event-story",
+      "status": "planned",
+      "url": null
+    },
+    {
       "name": "untitled-honor",
       "status": "ready",
       "url": "https://untitled-world.github.io/untitled-honor/"
@@ -1271,8 +1276,27 @@
     {
       "prefix": "event_story",
       "bundles": 807,
-      "status": "catalog-only",
-      "parent": null
+      "status": "partial",
+      "parent": "untitled-event-story",
+      "coverage": "partial",
+      "children": [
+        {
+          "name": "untitled-event-story-2020",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-event-story-2020/",
+          "covers": [
+            {"match": "prefix", "value": "event_story/event_culturalfestival_2020"},
+            {"match": "prefix", "value": "event_story/event_forward_2020"},
+            {"match": "prefix", "value": "event_story/event_jackpod_2020"},
+            {"match": "prefix", "value": "event_story/event_newyear_2020"},
+            {"match": "prefix", "value": "event_story/event_nijiiro_2020"},
+            {"match": "prefix", "value": "event_story/event_potato_2020"},
+            {"match": "prefix", "value": "event_story/event_restart_2020"},
+            {"match": "prefix", "value": "event_story/event_sportsfestival_2020"},
+            {"match": "prefix", "value": "event_story/event_stella_2020"}
+          ]
+        }
+      ]
     },
     {
       "prefix": "movie",

@@ -1287,6 +1287,69 @@
         "type": "prefix",
         "value": "character/trim"
       }
+    },
+    {
+      "id": "event-story-culturalfestival-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_culturalfestival_2020"
+      }
+    },
+    {
+      "id": "event-story-forward-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_forward_2020"
+      }
+    },
+    {
+      "id": "event-story-jackpod-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_jackpod_2020"
+      }
+    },
+    {
+      "id": "event-story-newyear-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_newyear_2020"
+      }
+    },
+    {
+      "id": "event-story-nijiiro-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_nijiiro_2020"
+      }
+    },
+    {
+      "id": "event-story-potato-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_potato_2020"
+      }
+    },
+    {
+      "id": "event-story-restart-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_restart_2020"
+      }
+    },
+    {
+      "id": "event-story-sportsfestival-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_sportsfestival_2020"
+      }
+    },
+    {
+      "id": "event-story-stella-2020",
+      "match": {
+        "type": "prefix",
+        "value": "event_story/event_stella_2020"
+      }
     }
   ]
 }
