@@ -44,13 +44,28 @@
     },
     {
       "name": "untitled-bonds-honor",
-      "status": "planned",
-      "url": null
+      "status": "created",
+      "url": "https://untitled-world.github.io/untitled-bonds-honor/"
+    },
+    {
+      "name": "untitled-honor-frame",
+      "status": "created",
+      "url": "https://untitled-world.github.io/untitled-honor-frame/"
+    },
+    {
+      "name": "untitled-honor-background",
+      "status": "created",
+      "url": "https://untitled-world.github.io/untitled-honor-background/"
+    },
+    {
+      "name": "untitled-honor-word",
+      "status": "created",
+      "url": "https://untitled-world.github.io/untitled-honor-word/"
     },
     {
       "name": "untitled-mysekai",
-      "status": "planned",
-      "url": null
+      "status": "created",
+      "url": "https://untitled-world.github.io/untitled-mysekai/"
     },
     {
       "name": "untitled-stamp",
@@ -222,8 +237,8 @@
     {
       "prefix": "honor_word",
       "bundles": 208,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-honor-word"
     },
     {
       "prefix": "loginbonus",
@@ -246,8 +261,8 @@
     {
       "prefix": "honor_frame",
       "bundles": 112,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-honor-frame"
     },
     {
       "prefix": "model3d",
@@ -283,8 +298,8 @@
     {
       "prefix": "honor_background",
       "bundles": 52,
-      "status": "catalog-only",
-      "parent": null
+      "status": "planned",
+      "parent": "untitled-honor-background"
     },
     {
       "prefix": "area",
