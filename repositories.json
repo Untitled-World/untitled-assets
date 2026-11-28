@@ -1553,6 +1553,17 @@
           "covers": [
             {"match": "prefix", "value": "title_screen/anniversary_3rd_bg"}
           ]
+        },
+        {
+          "name": "untitled-title-screen-anniversary-bg",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-title-screen-anniversary-bg/",
+          "covers": [
+            {"match": "prefix", "value": "title_screen/anniversary_2nd_bg"},
+            {"match": "prefix", "value": "title_screen/anniversary_4th_bg"},
+            {"match": "prefix", "value": "title_screen/anniversary_5th_bg"},
+            {"match": "prefix", "value": "title_screen/anniversary_6th_bg"}
+          ]
         }
       ]
     },
