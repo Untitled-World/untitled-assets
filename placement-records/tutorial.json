@@ -1,0 +1,1976 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-tutorial",
+  "kind": "tutorial",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T21:55:05+09:00",
+  "repository": "Untitled-World/untitled-tutorial",
+  "publicationCommit": "a12b1b959bc87c5c4423f4bed52bb634cff65ae1",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "tutorial/balloon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c6a9732726c0855b3c33cad04ebf8994",
+      "catalogFileSize": 87439,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/balloon/balloon_tutorial_home_mission.png",
+          "sha256": "c154ed931f02b8b3112fbb583f79809ce10aef1726094aee364b89c7493890cc",
+          "size": 42876,
+          "width": 804,
+          "height": 156
+        },
+        {
+          "path": "tutorial/balloon/balloon_tutorial_home_live.png",
+          "sha256": "4a5b9a3afd858d15479e905fb31cf152c4e46abfe89ee508c6c3372cd447e2df",
+          "size": 43248,
+          "width": 736,
+          "height": 188
+        },
+        {
+          "path": "tutorial/balloon/balloon_tutorial_liveBonus.png",
+          "sha256": "0491d042a5f97015fd2c182523164c0adccdb20af10c88fa47aaacc04ce4b713",
+          "size": 45982,
+          "width": 1064,
+          "height": 144
+        },
+        {
+          "path": "tutorial/balloon/balloon_tutorial_home_story.png",
+          "sha256": "bcd7683e4ada9a06d28e7d945f5cc372eb681e8566340cddb439dd11ed310c18",
+          "size": 46547,
+          "width": 904,
+          "height": 180
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/movie/live_tutorial01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "53a85dde9fa40d179cbe4426726006c9",
+      "catalogFileSize": 5065636,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/movie/live_tutorial01/live_tutorial01.usm",
+          "sha256": "965d883caa4fa997cdc7312a99d1982d4d912f578566ae93b65baf645ebb1273",
+          "size": 5521344
+        },
+        {
+          "path": "tutorial/movie/live_tutorial01/live_tutorial01.mp4",
+          "sha256": "7dfcfcd5a612d3021ea543cc800e70f88246ae22348e6e341f3d5611365ff978",
+          "size": 2031589
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/movie/live_tutorial02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2e1abb94688b6d92f084da45a35bcfaa",
+      "catalogFileSize": 8425835,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/movie/live_tutorial02/live_tutorial02.usm",
+          "sha256": "f86e97ef7502f9a78250f8d6ee81f02c509d6ccbeb4925c0555d65c3fa285a1f",
+          "size": 8757088
+        },
+        {
+          "path": "tutorial/movie/live_tutorial02/live_tutorial02.mp4",
+          "sha256": "2af7dfb653787423114a4f9cf1b82dbdd429ef8f048605fc22f841eeb021cbc1",
+          "size": 4044068
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/movie/live_tutorial03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2b9defb7d5455021c73c87f79a96cd85",
+      "catalogFileSize": 3587641,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/movie/live_tutorial03/live_tutorial03.usm",
+          "sha256": "822526a11e1f8af2ca761335a47b1544e01cde113f60f631f6b963fc36c6359c",
+          "size": 3835648
+        },
+        {
+          "path": "tutorial/movie/live_tutorial03/live_tutorial03.mp4",
+          "sha256": "913f5839c6c571422e27d93e46e0d798fb4acded0c4ed316451c2c55d25f6dc0",
+          "size": 1402684
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/movie/live_tutorial04",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "812f08a1b78cfc9b9206ac3e7ced210a",
+      "catalogFileSize": 6853348,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/movie/live_tutorial04/live_tutorial04.usm",
+          "sha256": "f79bd4a5f59bc540d7122169962c339d8bef5459c5b16846fc9f92eb59947ab0",
+          "size": 7243552
+        },
+        {
+          "path": "tutorial/movie/live_tutorial04/live_tutorial04.mp4",
+          "sha256": "fb4bcebb91e6a4cf7672fe845902e5eaf7b103e66c0906c995b0df09ea253d78",
+          "size": 2866685
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/movie/live_tutorial05",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a8a34d885501c51d621f14d3fbe38bc",
+      "catalogFileSize": 10829281,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/movie/live_tutorial05/live_tutorial05.usm",
+          "sha256": "42b9f5334b52d31c63db226533d16b4a886a4d191ab622f7b5e4bac07f48cec5",
+          "size": 11378176
+        },
+        {
+          "path": "tutorial/movie/live_tutorial05/live_tutorial05.mp4",
+          "sha256": "6294ac96edd3e4fc39586839c40789a3e255f117458c2863784a55a4de837607",
+          "size": 4836950
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/another_vocal_shop",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cdd4938aafa747c4fa98e186f0606305",
+      "catalogFileSize": 165688,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/another_vocal_shop/ANOTHER_VOCAL_SHOP.png",
+          "sha256": "8587316783f3befcb05e5da8f53086c74308158f68db6eaa5fa766f3e4caf57a",
+          "size": 431463,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/another_vocal_shop/ANOTHER_VOCAL_SHOP-2.png",
+          "sha256": "8587316783f3befcb05e5da8f53086c74308158f68db6eaa5fa766f3e4caf57a",
+          "size": 431463,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/area_shop_school",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6eff3f8be22747e6a2815620a5651651",
+      "catalogFileSize": 177480,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/area_shop_school/AREA_SHOP_SCHOOL_01.png",
+          "sha256": "dc218da6c2e20a2da85952af7ddbc358695af3ffc44e908a2e312806d9625c93",
+          "size": 498848,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/area_shop_school/AREA_SHOP_SCHOOL_01-2.png",
+          "sha256": "dc218da6c2e20a2da85952af7ddbc358695af3ffc44e908a2e312806d9625c93",
+          "size": 498848,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/area_shop_sekai",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "92cc4ed8e802ed0ebf83a4a485d37aff",
+      "catalogFileSize": 173049,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/area_shop_sekai/AREA_SHOP_SKEAI_01.png",
+          "sha256": "25311aa9daba29d72f4893ee01350c7086d3eecb078a35ea59bae5ae1e3ff830",
+          "size": 421170,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/area_shop_sekai/AREA_SHOP_SKEAI_01-2.png",
+          "sha256": "25311aa9daba29d72f4893ee01350c7086d3eecb078a35ea59bae5ae1e3ff830",
+          "size": 421170,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/auto_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "09c886bd045c6e9426cf67bea54dbdca",
+      "catalogFileSize": 295434,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/auto_live/AUTO_LIVE_01.png",
+          "sha256": "00482ed13d9a94f93e203a1df2abd85441485360995842e009689facf799676e",
+          "size": 468488,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/auto_live/AUTO_LIVE_02.png",
+          "sha256": "0d14c6dae5df716474b81b4753be3a61f891a61a4779a752e01088d9af4c60f7",
+          "size": 234775,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/auto_live/AUTO_LIVE_02-2.png",
+          "sha256": "0d14c6dae5df716474b81b4753be3a61f891a61a4779a752e01088d9af4c60f7",
+          "size": 234775,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/auto_live/AUTO_LIVE_01-2.png",
+          "sha256": "00482ed13d9a94f93e203a1df2abd85441485360995842e009689facf799676e",
+          "size": 468488,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/bonds",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "05581f73497ec73934ad9e72d76c021d",
+      "catalogFileSize": 172105,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/bonds/BONDS_01.png",
+          "sha256": "15293ee8e92c3247c8295a82ac7f9b74231416b14e57d77e9e63c67c5920e2aa",
+          "size": 448127,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/bonds/BONDS_01-2.png",
+          "sha256": "15293ee8e92c3247c8295a82ac7f9b74231416b14e57d77e9e63c67c5920e2aa",
+          "size": 448127,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/challenge_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a06a601015ad77f439705ac70bdccf54",
+      "catalogFileSize": 743062,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_STAMP.png",
+          "sha256": "a8585a7c3a0521bd690e30ebd941c2318a20c6d92639ce5a90bbece7eba42b1d",
+          "size": 327614,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_01.png",
+          "sha256": "347b267d119c875ea2416158668ed8234bdf18f3c836b464f909a8ca3fb26104",
+          "size": 592566,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_02.png",
+          "sha256": "f8dd6badfa2aee96b41ec4c174edb413674cff029a4f3af68766dc36320b1c8e",
+          "size": 284071,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_STAMP-2.png",
+          "sha256": "a8585a7c3a0521bd690e30ebd941c2318a20c6d92639ce5a90bbece7eba42b1d",
+          "size": 327614,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_03.png",
+          "sha256": "d7e236bda5edbaaec417a2f5da10ef587c358dbec1d65c7d5f524cdcd6958ee8",
+          "size": 822535,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_01-2.png",
+          "sha256": "347b267d119c875ea2416158668ed8234bdf18f3c836b464f909a8ca3fb26104",
+          "size": 592566,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_03-2.png",
+          "sha256": "d7e236bda5edbaaec417a2f5da10ef587c358dbec1d65c7d5f524cdcd6958ee8",
+          "size": 822535,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live/CHALLENGE_LIVE_02-2.png",
+          "sha256": "f8dd6badfa2aee96b41ec4c174edb413674cff029a4f3af68766dc36320b1c8e",
+          "size": 284071,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/challenge_live_character_add",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6ce01d9e6263c3f44ffab87b8578f96d",
+      "catalogFileSize": 116989,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/challenge_live_character_add/CHALLENGE_LIVE_CHARACTER_ADD.png",
+          "sha256": "974872888aa2d9cb07ee121762ca9edb4a17794f1177b228d5ee980c8f78833d",
+          "size": 298570,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live_character_add/CHALLENGE_LIVE_CHARACTER_ADD-2.png",
+          "sha256": "974872888aa2d9cb07ee121762ca9edb4a17794f1177b228d5ee980c8f78833d",
+          "size": 298570,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/challenge_live_character_select",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1d502300ae0e9fdbc2735941cd641eb2",
+      "catalogFileSize": 147531,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/challenge_live_character_select/CHALLENGE_LIVE_CHARACTER_SELECT.png",
+          "sha256": "815145a3b6c42c5fe96b239ff9a7b82d1e6484f4a3ee322cd8e8122d46845dd0",
+          "size": 378463,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/challenge_live_character_select/CHALLENGE_LIVE_CHARACTER_SELECT-2.png",
+          "sha256": "815145a3b6c42c5fe96b239ff9a7b82d1e6484f4a3ee322cd8e8122d46845dd0",
+          "size": 378463,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/changeroom_member",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c06df0cd314394b3de7abd7274ea0751",
+      "catalogFileSize": 150811,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/changeroom_member/CHANGEROOM_MEMBER.png",
+          "sha256": "759401dd3a11cd0a3f4649ad85c1891f39565ee9140b91dc560cec6b7aa27e91",
+          "size": 353937,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/changeroom_member/CHANGEROOM_MEMBER-2.png",
+          "sha256": "759401dd3a11cd0a3f4649ad85c1891f39565ee9140b91dc560cec6b7aa27e91",
+          "size": 353937,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/character_rank",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1447f13c1859f39ded2027db8cff386",
+      "catalogFileSize": 143936,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/character_rank/CHARACTER_RANK_01.png",
+          "sha256": "b30878757ccd519d6c33fc98f18c707a8664e926324947447596e4e2516ddf24",
+          "size": 345720,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/character_rank/CHARACTER_RANK_01-2.png",
+          "sha256": "b30878757ccd519d6c33fc98f18c707a8664e926324947447596e4e2516ddf24",
+          "size": 345720,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/colorful_select_and_fortune_flower",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "575464403ea3fcbbe012720d17ef5b37",
+      "catalogFileSize": 282946,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/colorful_select_and_fortune_flower/DREAMPICKUP_01.png",
+          "sha256": "123a527eaf0b3ee314a8deaa0e4196794049c650905f62a783b728e6244eccdf",
+          "size": 362250,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/colorful_select_and_fortune_flower/DREAMPICKUP_02.png",
+          "sha256": "dea5b77d548d1995664d8ce1359934ba60480873abccb97a5695502c903ab1c8",
+          "size": 322290,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/colorful_select_and_fortune_flower/DREAMPICKUP_02-2.png",
+          "sha256": "dea5b77d548d1995664d8ce1359934ba60480873abccb97a5695502c903ab1c8",
+          "size": 322290,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/colorful_select_and_fortune_flower/DREAMPICKUP_01-2.png",
+          "sha256": "123a527eaf0b3ee314a8deaa0e4196794049c650905f62a783b728e6244eccdf",
+          "size": 362250,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/colorful_select_list",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e3cc6a88203c33a694bfbb236b6cb42d",
+      "catalogFileSize": 151713,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/colorful_select_list/DREAMPICKUP_01.png",
+          "sha256": "254bd8b73d8d2e1741e5401436335f9fa7f1891082ad1dafb807b2da4e5089f8",
+          "size": 373937,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/colorful_select_list/DREAMPICKUP_01-2.png",
+          "sha256": "254bd8b73d8d2e1741e5401436335f9fa7f1891082ad1dafb807b2da4e5089f8",
+          "size": 373937,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/costume_change",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8b2b00222fdda6f86e1265079fe30d43",
+      "catalogFileSize": 420751,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/costume_change/COSTUME_CHANGE_02.png",
+          "sha256": "e16c6dcd8aa3371a9ef5fcfecbf81ccc283b1db4d82ecf93214fdb1a785b96a0",
+          "size": 516912,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/costume_change/COSTUME_CHANGE_01.png",
+          "sha256": "d10aa9a87234709580613f9d057fb3603813d8f29777679f50f435cf6a0fbc5f",
+          "size": 654424,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/costume_change/COSTUME_CHANGE_02-2.png",
+          "sha256": "e16c6dcd8aa3371a9ef5fcfecbf81ccc283b1db4d82ecf93214fdb1a785b96a0",
+          "size": 516912,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/costume_change/COSTUME_CHANGE_01-2.png",
+          "sha256": "d10aa9a87234709580613f9d057fb3603813d8f29777679f50f435cf6a0fbc5f",
+          "size": 654424,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/costume_change_miku",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "949be35c05d2c264700072f1ce7e90da",
+      "catalogFileSize": 243539,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/costume_change_miku/COSTUME_CHANGE_MIKU_01.png",
+          "sha256": "d3bfa9078b6a6ccfa6e787eb6daff1df3453acddd776446094c2cf4e3d8a6e71",
+          "size": 767916,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/costume_change_miku/COSTUME_CHANGE_MIKU_01-2.png",
+          "sha256": "d3bfa9078b6a6ccfa6e787eb6daff1df3453acddd776446094c2cf4e3d8a6e71",
+          "size": 767916,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/costume_shop",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0f729bf314ff070e1c6217064aa9fd13",
+      "catalogFileSize": 199353,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/costume_shop/COSTUME_SHOP_01.png",
+          "sha256": "236d5be2a29341a0a1598afd053747ff47bd5fb1d24308a2409685162cdea421",
+          "size": 588024,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/costume_shop/COSTUME_SHOP_01-2.png",
+          "sha256": "236d5be2a29341a0a1598afd053747ff47bd5fb1d24308a2409685162cdea421",
+          "size": 588024,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/custom_profile",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9ac5ede4ff6ccc50a23339d83894f68a",
+      "catalogFileSize": 157660,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/custom_profile/CUSTOMPROFILE.png",
+          "sha256": "807850d5fc12993c3173ecdd253da8ccb38c87c1a77d130afcbe7f699705b430",
+          "size": 492828,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/custom_profile/CUSTOMPROFILE-2.png",
+          "sha256": "807850d5fc12993c3173ecdd253da8ccb38c87c1a77d130afcbe7f699705b430",
+          "size": 492828,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/free_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b7a6bc61b3864e49e61591093bdf83cd",
+      "catalogFileSize": 178660,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/free_live/FREE_LIVE.png",
+          "sha256": "5918f1361ba94efa8d1d8d5283b8f1ddedf17974ad91efc481e5364d19fa1db2",
+          "size": 564489,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/free_live/FREE_LIVE-2.png",
+          "sha256": "5918f1361ba94efa8d1d8d5283b8f1ddedf17974ad91efc481e5364d19fa1db2",
+          "size": 564489,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/free_stamp",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "40d9bf1dd4a64e9019bdac92c655868b",
+      "catalogFileSize": 127708,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/free_stamp/FREE_STAMP.png",
+          "sha256": "2db05021ceca88446a11d9b48d99bb0a716fd29d258ef2809b4465d1291d8d95",
+          "size": 378756,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/free_stamp/FREE_STAMP-2.png",
+          "sha256": "2db05021ceca88446a11d9b48d99bb0a716fd29d258ef2809b4465d1291d8d95",
+          "size": 378756,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/friend_list",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6b3552fb094791a6ea5620e70d541dc4",
+      "catalogFileSize": 173931,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/friend_list/FRIEND_01.png",
+          "sha256": "c38d130e80029d8c7dc31c01009517ebc2ad67baac72f5ad5e9bdbeb0263cd94",
+          "size": 473616,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/friend_list/FRIEND_01-2.png",
+          "sha256": "c38d130e80029d8c7dc31c01009517ebc2ad67baac72f5ad5e9bdbeb0263cd94",
+          "size": 473616,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/gacha_bonus",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "26b9110a8fead4b854aed351b1000968",
+      "catalogFileSize": 261402,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/gacha_bonus/GACHA_BONUS_01.png",
+          "sha256": "4007ff8004e0ea7fef513631bdb7e7c5e412a9a61f53909e624ca9c310bc941c",
+          "size": 280779,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gacha_bonus/GACHA_BONUS_02.png",
+          "sha256": "2f6153d5461b7d2f7f4b97f82e30b39138f62c0049817c7276c285a157bd473c",
+          "size": 274999,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gacha_bonus/GACHA_BONUS_01-2.png",
+          "sha256": "4007ff8004e0ea7fef513631bdb7e7c5e412a9a61f53909e624ca9c310bc941c",
+          "size": 280779,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gacha_bonus/GACHA_BONUS_02-2.png",
+          "sha256": "2f6153d5461b7d2f7f4b97f82e30b39138f62c0049817c7276c285a157bd473c",
+          "size": 274999,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/gacha_item",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bc35bcbb9534d231eb45b2a9c54a2bc8",
+      "catalogFileSize": 141920,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/gacha_item/GACHA_ITEM.png",
+          "sha256": "ace8312a5b571e0344219c17a97518564a2ad345aa1a4d594d4bc87541fe590a",
+          "size": 351578,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gacha_item/GACHA_ITEM-2.png",
+          "sha256": "ace8312a5b571e0344219c17a97518564a2ad345aa1a4d594d4bc87541fe590a",
+          "size": 351578,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/gacha_recollection_select",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1a2ceed0212086a3f8f2656591cb0b8f",
+      "catalogFileSize": 273489,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/gacha_recollection_select/RECOLLECTIONFESTIVALGACHA_02.png",
+          "sha256": "035457b72b8ac182bfb0a48c1560cc185063c090758edd7222770c35c4778b1a",
+          "size": 275114,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gacha_recollection_select/RECOLLECTIONFESTIVALGACHA_01.png",
+          "sha256": "4482844519799ace412f72764cd3dc33ba77fef1cd7c01d2142c22f775afbff2",
+          "size": 367357,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gacha_recollection_select/RECOLLECTIONFESTIVALGACHA_01-2.png",
+          "sha256": "4482844519799ace412f72764cd3dc33ba77fef1cd7c01d2142c22f775afbff2",
+          "size": 367357,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gacha_recollection_select/RECOLLECTIONFESTIVALGACHA_02-2.png",
+          "sha256": "035457b72b8ac182bfb0a48c1560cc185063c090758edd7222770c35c4778b1a",
+          "size": 275114,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/gift_gacha",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "28b5675a1975d68f521a436b7cea2aef",
+      "catalogFileSize": 182545,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/gift_gacha/HAPPINESSPACKAGEGACHA.png",
+          "sha256": "31d2f2d0746675203e43d1091adb83bb67bee39bd43c56e5d9eed9fe4bbaa217",
+          "size": 408634,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/gift_gacha/HAPPINESSPACKAGEGACHA-2.png",
+          "sha256": "31d2f2d0746675203e43d1091adb83bb67bee39bd43c56e5d9eed9fe4bbaa217",
+          "size": 408634,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/lesson",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ad38c1511a7f5104325112d433a12e8c",
+      "catalogFileSize": 181650,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/lesson/LESSON_01.png",
+          "sha256": "1ae5e1825527d409833548f7e66ffbade4f9901e96c431783618636668cf0792",
+          "size": 460748,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/lesson/LESSON_01-2.png",
+          "sha256": "1ae5e1825527d409833548f7e66ffbade4f9901e96c431783618636668cf0792",
+          "size": 460748,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/master_training",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "93709f15a0d4fd368dab8630fe033071",
+      "catalogFileSize": 132450,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/master_training/MASTER_TRAINING_01.png",
+          "sha256": "9fa02e5976cab831318a50385b1c1d1fcc5365fe6ee71ce032bddcbdc46f67fa",
+          "size": 331717,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/master_training/MASTER_TRAINING_01-2.png",
+          "sha256": "9fa02e5976cab831318a50385b1c1d1fcc5365fe6ee71ce032bddcbdc46f67fa",
+          "size": 331717,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/mission",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1c6e274bba7c122b2795ee399bfc31bd",
+      "catalogFileSize": 172176,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/mission/MISSION_01.png",
+          "sha256": "e603487fabc9e318a01b67e193b3899298a001d0333bdc41eb4f1562ec3f3ad6",
+          "size": 440908,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/mission/MISSION_01-2.png",
+          "sha256": "e603487fabc9e318a01b67e193b3899298a001d0333bdc41eb4f1562ec3f3ad6",
+          "size": 440908,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/multi_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "da7bb8b1a76372eda7d6229848eb4436",
+      "catalogFileSize": 223603,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/multi_live/MULTI_LIVE_01.png",
+          "sha256": "6049fc9c3487847c2e91f0acee9132e6ec684fe5ba19ba1586cfb82cf5d3bb8a",
+          "size": 737335,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/multi_live/MULTI_LIVE_01-2.png",
+          "sha256": "6049fc9c3487847c2e91f0acee9132e6ec684fe5ba19ba1586cfb82cf5d3bb8a",
+          "size": 737335,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/music_score_maker_ingame_bpm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4646175db0fcb4eb5cabc35c60470e0c",
+      "catalogFileSize": 180440,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_bpm/slide.png",
+          "sha256": "31fef83af358d6a18613bdc069d900b3ac2461ca0e5237ef83ff56962a807e52",
+          "size": 384950,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_bpm/slide-2.png",
+          "sha256": "31fef83af358d6a18613bdc069d900b3ac2461ca0e5237ef83ff56962a807e52",
+          "size": 384950,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/music_score_maker_ingame_copy",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a546e6e5097116f8a42aba40e75ec480",
+      "catalogFileSize": 182998,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_copy/slide.png",
+          "sha256": "5c005a00b6b0d742525a57b6f701d58d584b7407aaeaf73991edb5c0cdf16738",
+          "size": 407988,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_copy/slide-2.png",
+          "sha256": "5c005a00b6b0d742525a57b6f701d58d584b7407aaeaf73991edb5c0cdf16738",
+          "size": 407988,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/music_score_maker_ingame_enter",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "323c106bd3fbcdafb5c0f0c5e29b5d50",
+      "catalogFileSize": 511479,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_enter/slide_02.png",
+          "sha256": "0472bd87a81418eba056dfbe744e8c20fb7c7553834586859d08749e3ec3e712",
+          "size": 362293,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_enter/slide_03.png",
+          "sha256": "5308165254cb356bebc62c39bc7d7d6e7fb4a0214c8037e7a0ab503d0e68d140",
+          "size": 342321,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_enter/slide_02-2.png",
+          "sha256": "0472bd87a81418eba056dfbe744e8c20fb7c7553834586859d08749e3ec3e712",
+          "size": 362293,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_enter/slide_03-2.png",
+          "sha256": "5308165254cb356bebc62c39bc7d7d6e7fb4a0214c8037e7a0ab503d0e68d140",
+          "size": 342321,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_enter/slide_01.png",
+          "sha256": "e2967ce84f7c5af07bf91ef2bb2f3e6c63033021e6d5f81037397f5660527b22",
+          "size": 348442,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_enter/slide_01-2.png",
+          "sha256": "e2967ce84f7c5af07bf91ef2bb2f3e6c63033021e6d5f81037397f5660527b22",
+          "size": 348442,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/music_score_maker_ingame_error",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ba21d86a281af54b22f3947dae677b97",
+      "catalogFileSize": 285881,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_error/slide_02.png",
+          "sha256": "b23fee9c148d37e85e63dac7ddd4d3da5b308b5a6bb8792dfde671a2d8048327",
+          "size": 253171,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_error/slide_01.png",
+          "sha256": "d3c197caebb0e422059312edaeb17288e51be3edcd674f3587e4f20576ed8598",
+          "size": 359557,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_error/slide_02-2.png",
+          "sha256": "b23fee9c148d37e85e63dac7ddd4d3da5b308b5a6bb8792dfde671a2d8048327",
+          "size": 253171,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_error/slide_01-2.png",
+          "sha256": "d3c197caebb0e422059312edaeb17288e51be3edcd674f3587e4f20576ed8598",
+          "size": 359557,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/music_score_maker_ingame_long",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0c30396eb0f5d9a5af492d28ac897ff8",
+      "catalogFileSize": 459271,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_long/slide_03.png",
+          "sha256": "2cbf4f23c29ba3f4804e5bb8fd5af2b9b933b531a24fbcaf9c208b9f4551e3a7",
+          "size": 402007,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_long/slide_01.png",
+          "sha256": "efbae719c25fd29b648c4b7d2ffff83f6784dbd608b135b55d7f45e5c27fa0f2",
+          "size": 358759,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_long/slide_01-2.png",
+          "sha256": "efbae719c25fd29b648c4b7d2ffff83f6784dbd608b135b55d7f45e5c27fa0f2",
+          "size": 358759,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_long/slide_02.png",
+          "sha256": "559709d446b444065b454663b0a7b1088fa05293999fe59e32e8f93204374b86",
+          "size": 222625,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_long/slide_03-2.png",
+          "sha256": "2cbf4f23c29ba3f4804e5bb8fd5af2b9b933b531a24fbcaf9c208b9f4551e3a7",
+          "size": 402007,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_ingame_long/slide_02-2.png",
+          "sha256": "559709d446b444065b454663b0a7b1088fa05293999fe59e32e8f93204374b86",
+          "size": 222625,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/music_score_maker_outgame",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "047dce4fb5947beba5bf7583bff94739",
+      "catalogFileSize": 365822,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/music_score_maker_outgame/slide_02.png",
+          "sha256": "b44bf6f510f84a9cdcd470231fd372932c02e026dac0a9df01446a28b90ca83a",
+          "size": 574333,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_outgame/slide_02-2.png",
+          "sha256": "b44bf6f510f84a9cdcd470231fd372932c02e026dac0a9df01446a28b90ca83a",
+          "size": 574333,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_outgame/slide_01.png",
+          "sha256": "59fef2944e1c73648dde7c0a5563ca95c1a43ef2c3f339ecbcfc272db28503e8",
+          "size": 373151,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_score_maker_outgame/slide_01-2.png",
+          "sha256": "59fef2944e1c73648dde7c0a5563ca95c1a43ef2c3f339ecbcfc272db28503e8",
+          "size": 373151,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/music_shop",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "66a895b8dbace5af8c35e1858287f71a",
+      "catalogFileSize": 231503,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/music_shop/MUSIC_SHOP_01.png",
+          "sha256": "4bc059eb23e13909f2799980235f49a1e2761424a6a41bf238cc465470707d7f",
+          "size": 672767,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/music_shop/MUSIC_SHOP_01-2.png",
+          "sha256": "4bc059eb23e13909f2799980235f49a1e2761424a6a41bf238cc465470707d7f",
+          "size": 672767,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/mylist",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7ee7bebf12bfea2814a462394018ada4",
+      "catalogFileSize": 186807,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/mylist/MYLIST.png",
+          "sha256": "794395e173c54b1e6b97a24bec62e987350ca6b645bd872a44979bf36f0ce07f",
+          "size": 577146,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/mylist/MYLIST-2.png",
+          "sha256": "794395e173c54b1e6b97a24bec62e987350ca6b645bd872a44979bf36f0ce07f",
+          "size": 577146,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/piapro_bonus",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "601f74f5fe0788ca54a92e6133a1d862",
+      "catalogFileSize": 122793,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/piapro_bonus/PIAPRO_BONUS.png",
+          "sha256": "3d5507b3c58ac3cc2b295a884ff49f5c6eabfada853902aed6b80e78aaf8a90f",
+          "size": 293785,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/piapro_bonus/PIAPRO_BONUS-2.png",
+          "sha256": "3d5507b3c58ac3cc2b295a884ff49f5c6eabfada853902aed6b80e78aaf8a90f",
+          "size": 293785,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/player_frame",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e734616b6f6e54ff45317e22ea06b4aa",
+      "catalogFileSize": 231700,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/player_frame/ruleslide_frame_setting_01.png",
+          "sha256": "9e42dc706250d4038723233548ca31ce491e51f6818375215cbd1d1a71a43df6",
+          "size": 833651,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/player_frame/ruleslide_frame_setting_01-2.png",
+          "sha256": "9e42dc706250d4038723233548ca31ce491e51f6818375215cbd1d1a71a43df6",
+          "size": 833651,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/rank_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "14f6f87afd98c00c129d5f0d5aafd5b3",
+      "catalogFileSize": 231106,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/rank_live/RANKMATCH_01.png",
+          "sha256": "80f753be4dd0d6e0131611b7befb56ee654f50c4d9be0295e55c9fce81f66600",
+          "size": 336080,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/rank_live/RANKMATCH_01-2.png",
+          "sha256": "80f753be4dd0d6e0131611b7befb56ee654f50c4d9be0295e55c9fce81f66600",
+          "size": 336080,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/rank_live/RANKMATCH_02.png",
+          "sha256": "eedba1bb06c4092413bc73932053c138053bc23d3bf63c34bad64aae39c0cece",
+          "size": 219713,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/rank_live/RANKMATCH_02-2.png",
+          "sha256": "eedba1bb06c4092413bc73932053c138053bc23d3bf63c34bad64aae39c0cece",
+          "size": 219713,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/rate_choice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "82482b1b0d1b5d8dc2ec68579124feeb",
+      "catalogFileSize": 138321,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/rate_choice/RATE_CHOICE_01.png",
+          "sha256": "81a50b2678eea9b7e713e0fcb3ce71a9fbefdd94aa9707d12d5dff0cdde18338",
+          "size": 319318,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/rate_choice/RATE_CHOICE_01-2.png",
+          "sha256": "81a50b2678eea9b7e713e0fcb3ce71a9fbefdd94aa9707d12d5dff0cdde18338",
+          "size": 319318,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/select_list",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a3ee79fe41768a68f91a7ecfdf48ff5d",
+      "catalogFileSize": 378736,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/select_list/SELECTLIST_GACHA_01.png",
+          "sha256": "21d725002ea04fc3290ef9087cdb5714082a914f54e6e4aac36bd47f1eb557ce",
+          "size": 544158,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/select_list/SELECTLIST_GACHA_01-2.png",
+          "sha256": "21d725002ea04fc3290ef9087cdb5714082a914f54e6e4aac36bd47f1eb557ce",
+          "size": 544158,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/select_list/SELECTLIST_GACHA_02.png",
+          "sha256": "9d756d1d0eda10d069c7b0b64e7e50c1eca8902d0cd8bc92e78ccfa6c603a1ea",
+          "size": 633107,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/select_list/SELECTLIST_GACHA_02-2.png",
+          "sha256": "9d756d1d0eda10d069c7b0b64e7e50c1eca8902d0cd8bc92e78ccfa6c603a1ea",
+          "size": 633107,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/skill_up",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bd5bd3e64901525d5dec59b26581aa7f",
+      "catalogFileSize": 145497,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/skill_up/SKILL_UP_01.png",
+          "sha256": "36d999bc2bf08fa0c79dcd71df7cc5bf1777ddd61a0219abd4edebcb3ad8c110",
+          "size": 351463,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/skill_up/SKILL_UP_01-2.png",
+          "sha256": "36d999bc2bf08fa0c79dcd71df7cc5bf1777ddd61a0219abd4edebcb3ad8c110",
+          "size": 351463,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/special_training",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b35717097258f38eb5cf09f3e536bbeb",
+      "catalogFileSize": 202450,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/special_training/SPECIAL_TRAINING_01.png",
+          "sha256": "b1d8097cbac4e77082c87309fcd8d90c6d46aace1570d8dde2401d0600fb5ce3",
+          "size": 700867,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/special_training/SPECIAL_TRAINING_01-2.png",
+          "sha256": "b1d8097cbac4e77082c87309fcd8d90c6d46aace1570d8dde2401d0600fb5ce3",
+          "size": 700867,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/stamp_mission",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "45db35d07d20495d0595b99337dce547",
+      "catalogFileSize": 164591,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/stamp_mission/STAMPMISSON.png",
+          "sha256": "f8473c2f89efaeba4c87d6c98bceda135fd665d9d374f39adcea48cbc19e8e85",
+          "size": 379097,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/stamp_mission/STAMPMISSON-2.png",
+          "sha256": "f8473c2f89efaeba4c87d6c98bceda135fd665d9d374f39adcea48cbc19e8e85",
+          "size": 379097,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/stamp_mission_3rd_anniv",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7c31ebbb5fe8b019b507b858062fa5a3",
+      "catalogFileSize": 171457,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/stamp_mission_3rd_anniv/STAMPMISSION_3rdanv.png",
+          "sha256": "8a2e20b9c36957c27d7c4772c94ed25eb922fbac776861811a2068369fc5e685",
+          "size": 450534,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/stamp_mission_3rd_anniv/STAMPMISSION_3rdanv-2.png",
+          "sha256": "8a2e20b9c36957c27d7c4772c94ed25eb922fbac776861811a2068369fc5e685",
+          "size": 450534,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/stamp_shop",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b13491a002f3ab0b88e1ab09aa9c23d1",
+      "catalogFileSize": 170934,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/stamp_shop/STAMP_SHOP.png",
+          "sha256": "1b325dec7c3611c566dfd822e6e07d5ca726a96e32487dfeba666b6da79e46ad",
+          "size": 488716,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/stamp_shop/STAMP_SHOP-2.png",
+          "sha256": "1b325dec7c3611c566dfd822e6e07d5ca726a96e32487dfeba666b6da79e46ad",
+          "size": 488716,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/story_event",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "835d03535f0338f8436daf6a98fdc709",
+      "catalogFileSize": 162162,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/story_event/STORY_EVENT.png",
+          "sha256": "6dedcca880fec2510050b4b17857d3b9a7b0fb395001201fc6e9d76cf15a791a",
+          "size": 465747,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/story_event/STORY_EVENT-2.png",
+          "sha256": "6dedcca880fec2510050b4b17857d3b9a7b0fb395001201fc6e9d76cf15a791a",
+          "size": 465747,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/virtual_in_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "eaa76f05429be1383e536efbd9b61fbc",
+      "catalogFileSize": 1046613,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_01.png",
+          "sha256": "44819ac30d82c2fbf2a29bb173318bc56016b96a206fd842c174747a1cb0023a",
+          "size": 763837,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_04.png",
+          "sha256": "8c006b55078bc035a18af57c683fef4c7d8b8753b4c13b8fe7af5a07d8449758",
+          "size": 264049,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_02.png",
+          "sha256": "08e81fbff147b24087b73cf31560bf6e4743f3d371d30bad1fbc07e7522548e6",
+          "size": 743657,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_04-2.png",
+          "sha256": "8c006b55078bc035a18af57c683fef4c7d8b8753b4c13b8fe7af5a07d8449758",
+          "size": 264049,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_02-2.png",
+          "sha256": "08e81fbff147b24087b73cf31560bf6e4743f3d371d30bad1fbc07e7522548e6",
+          "size": 743657,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_03.png",
+          "sha256": "d63810868dfce12a5a6d0178b78ca5e26cd633c8750e9f597d6da8adc2eceeaf",
+          "size": 753549,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_01-2.png",
+          "sha256": "44819ac30d82c2fbf2a29bb173318bc56016b96a206fd842c174747a1cb0023a",
+          "size": 763837,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_in_live/virtual_in_live_03-2.png",
+          "sha256": "d63810868dfce12a5a6d0178b78ca5e26cd633c8750e9f597d6da8adc2eceeaf",
+          "size": 753549,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/virtual_live_message",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "50074a0cb5230f127df043efcc6724f5",
+      "catalogFileSize": 223868,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/virtual_live_message/VIRTUAL_LIVE_MESSAGE.png",
+          "sha256": "765a29754fa352e0e00083069a0091893d0244a3502377eb242cd10017b857bc",
+          "size": 573513,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_live_message/VIRTUAL_LIVE_MESSAGE-2.png",
+          "sha256": "765a29754fa352e0e00083069a0091893d0244a3502377eb242cd10017b857bc",
+          "size": 573513,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/virtual_live_overview",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f92bb2027df49d42554dbe64d15d670d",
+      "catalogFileSize": 567496,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/virtual_live_overview/VIRTUAL_LIVE_OVERVIEW_03.png",
+          "sha256": "c2965dfa696698c35fbeacfec7a703d3930333decc31b83a3d140fcfe9e76763",
+          "size": 262363,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_live_overview/VIRTUAL_LIVE_OVERVIEW_03-2.png",
+          "sha256": "c2965dfa696698c35fbeacfec7a703d3930333decc31b83a3d140fcfe9e76763",
+          "size": 262363,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_live_overview/VIRTUAL_LIVE_OVERVIEW_02.png",
+          "sha256": "73ba91629ec3ee5d9dcd5d22979410e80e0a691c8f808d71f99f4c66e876ebba",
+          "size": 562131,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_live_overview/VIRTUAL_LIVE_OVERVIEW_02-2.png",
+          "sha256": "73ba91629ec3ee5d9dcd5d22979410e80e0a691c8f808d71f99f4c66e876ebba",
+          "size": 562131,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_live_overview/VIRTUAL_LIVE_OVERVIEW_01.png",
+          "sha256": "269128265df7bcc41084eebce389613c4af401db48ebc3b9469070a10bda46b9",
+          "size": 813730,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_live_overview/VIRTUAL_LIVE_OVERVIEW_01-2.png",
+          "sha256": "269128265df7bcc41084eebce389613c4af401db48ebc3b9469070a10bda46b9",
+          "size": 813730,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/virtual_waiting_room",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e5a3174e8d59e20948527353a2c3eef9",
+      "catalogFileSize": 170134,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/virtual_waiting_room/virtual_waiting_room_01.png",
+          "sha256": "f23925b15ec997baa6dc633f1a4927bd1135ae2ca93635f62f1a5ee5cdcaa9ba",
+          "size": 402173,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/virtual_waiting_room/virtual_waiting_room_01-2.png",
+          "sha256": "f23925b15ec997baa6dc633f1a4927bd1135ae2ca93635f62f1a5ee5cdcaa9ba",
+          "size": 402173,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/waiting_room",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1c2ed173899f395cf735eda89b6f65e8",
+      "catalogFileSize": 163045,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/waiting_room/WAITING_ROOM.png",
+          "sha256": "ce2075975976fe3e9cc3e3bb9e15f798557c027e5f7adaa1bf9a893f74bc8505",
+          "size": 427046,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/waiting_room/WAITING_ROOM-2.png",
+          "sha256": "ce2075975976fe3e9cc3e3bb9e15f798557c027e5f7adaa1bf9a893f74bc8505",
+          "size": 427046,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/world_map",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9fefb09a90cdabfb3de9b9fd60b6d6a3",
+      "catalogFileSize": 232644,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/world_map/WORLD_MAP_01.png",
+          "sha256": "9d9dfad98615d17ed7a68be05ccc9e1d2171baa7e638625eea86216c89af0251",
+          "size": 540169,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/world_map/WORLD_MAP_01-2.png",
+          "sha256": "9d9dfad98615d17ed7a68be05ccc9e1d2171baa7e638625eea86216c89af0251",
+          "size": 540169,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/slide/world_map_v2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "228bab5bcadba15c7e739eb929770ec6",
+      "catalogFileSize": 461185,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/slide/world_map_v2/WORLD_MAP_V2_01.png",
+          "sha256": "23fee55848ab37f7998d29091a95af3ac12fd80c55d2776cfe809b7ae58eacab",
+          "size": 513634,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/world_map_v2/WORLD_MAP_V2_02.png",
+          "sha256": "0c2883ebd455469c08ee60b8c903c10fc4316f4a9a32d93b311c26d49af89b9e",
+          "size": 609069,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/world_map_v2/WORLD_MAP_V2_01-2.png",
+          "sha256": "23fee55848ab37f7998d29091a95af3ac12fd80c55d2776cfe809b7ae58eacab",
+          "size": 513634,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "tutorial/slide/world_map_v2/WORLD_MAP_V2_02-2.png",
+          "sha256": "0c2883ebd455469c08ee60b8c903c10fc4316f4a9a32d93b311c26d49af89b9e",
+          "size": 609069,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/unit_select",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "be1f9d868c79efb4ce44abb169ff2f4c",
+      "catalogFileSize": 451504,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/unit_select/text_tutorial_12.png",
+          "sha256": "cc13c2eaebaa9480a37d27326c76bd1bffd1cd06432f362e2694cf37fcf69dbc",
+          "size": 20170,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_15.png",
+          "sha256": "84d4ec657ec378fec34dd41187f41a3cf19de29f5d301f49e16f02568cbdcdbc",
+          "size": 12684,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_sekai_ln.png",
+          "sha256": "c07fd4a1abe7f2d091de15d1d4cececffa4cbc393d92dd85bff73271112f355e",
+          "size": 34183,
+          "width": 684,
+          "height": 212
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_14.png",
+          "sha256": "0885017a53f00c9d7bc7d6337c17932fa542b118b5d7003d4817709e3645ada3",
+          "size": 17623,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_sekai_25.png",
+          "sha256": "4f74688930432a92a23a6fd9102dfa4af62508d2da69fb5bb6733e9452995b9f",
+          "size": 33714,
+          "width": 684,
+          "height": 212
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_13.png",
+          "sha256": "2473e31538e904fbe61b05e8f48027e97ce5219e30d8c037acda04b1751df85b",
+          "size": 16289,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_center_vb.png",
+          "sha256": "a0b74cd226e66b624bccb81dcab28ad64069c483143a98da88454e07181df6a1",
+          "size": 36502,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_05.png",
+          "sha256": "28aa861431ad0f30cf660b21294fefb98d27a93f414ba720b996c39b8ffe9944",
+          "size": 13056,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_25.png",
+          "sha256": "24e4f3eea4492257d72a38a04ebc148605870d3fdc64c990c3016957949c0ba9",
+          "size": 20848,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_center_ln.png",
+          "sha256": "971938b49242da462dc4116756c934200676baff0f35fb6688fb2098e0f4c24b",
+          "size": 37284,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_center_ws.png",
+          "sha256": "95515a1895d2b636aa7d079bf50d1aecca3672500397350ef8a1b257d33aa47f",
+          "size": 38133,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_09.png",
+          "sha256": "0aef1667e73a5114a2d96400a64612da517200e3aa8a155504545e3caef0c119",
+          "size": 12614,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_ln.png",
+          "sha256": "9a19aa8469d7b985417b47c865a3b038516f090491e9f2614747d7669e89b373",
+          "size": 20877,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_centerDefault.png",
+          "sha256": "fb7bc67d23aa9743187c3fc502ab4cc7c574815b7a834c7b707f34b75466372b",
+          "size": 34775,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_sekai_vb.png",
+          "sha256": "2d5219f506c75ead510bce5957fa5f10901c13057b54c2252927031282713cad",
+          "size": 37693,
+          "width": 684,
+          "height": 212
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_06.png",
+          "sha256": "51021150d29b865e31d6f99e25dba2414d7c7096bf32114d2cef3d8791c194b9",
+          "size": 12959,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_07.png",
+          "sha256": "7d8e5a87426c7daa653754fafdbd74d5d0019d0191948cb8efa36877a84dba8b",
+          "size": 14103,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_11.png",
+          "sha256": "45df8c1e323f9ddcb33542791b7c1f60797306bfec6d6102d0ae5ec948bef148",
+          "size": 8661,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_02.png",
+          "sha256": "20720d8ba872449b4e8cc95f355cf03a85921804505c0d3ea8e23fc6f52314a0",
+          "size": 14028,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_04.png",
+          "sha256": "4920ec831398499ab56e2946c07e41aa87614afcada74b1f71411fada61c7884",
+          "size": 12537,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_center_25.png",
+          "sha256": "18e1d54dce56123ef126bcf503991c36eb27b331fbb84b563532259180780578",
+          "size": 36064,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_ws.png",
+          "sha256": "8b3d87fde36b6c1ce339a217ad4f23d35af5d4874bf2fe6f580a8f82d7875346",
+          "size": 20691,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_08.png",
+          "sha256": "0bca2c66a1d28275e36d2f2054e2e30a8bda6120c5a9a42841fc08fb284e3bf3",
+          "size": 13023,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_vb.png",
+          "sha256": "5d136bbbff01c989283d6ea3014f2f7e37ddc7d776841f17d75eab05f07dca32",
+          "size": 20690,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_03.png",
+          "sha256": "1af1c4c9a5c3e1008d661c4f5465c10f834f1b30a49932001c8ee0f83e6df249",
+          "size": 14592,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_sekai_ws.png",
+          "sha256": "ee15b4b7beea7df2e1c90c4e81a25265fab79f15b1e266a9b367d8f3e5213e80",
+          "size": 40726,
+          "width": 684,
+          "height": 212
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_mj.png",
+          "sha256": "aa377bbae0b9b123a9bb07ef04635a60dad85cac12df388d7b84c7c7d29f4fa6",
+          "size": 21607,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/icon_tutorial_note_center_mj.png",
+          "sha256": "5958bc989d25cd7b8e225df6b5cc722d62e19e31b7640ec6c98625965e7458ed",
+          "size": 38672,
+          "width": 360,
+          "height": 360
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_10.png",
+          "sha256": "7ee33075410fd4dc7e745ae2c894e1630a758f917951432b4be9fba66214a07d",
+          "size": 12659,
+          "width": 624,
+          "height": 96
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_sekai_mj.png",
+          "sha256": "02eca4970d1a2406ece886aea3d17c1e0f41e3a834f1981fb67b99650bbd63cb",
+          "size": 37815,
+          "width": 684,
+          "height": 212
+        },
+        {
+          "path": "tutorial/unit_select/text_tutorial_01.png",
+          "sha256": "9f18502d7a52cb7bb1ca5207b6eebc02b7539e8963e7ab1bccb4079c4a0d6379",
+          "size": 13458,
+          "width": 624,
+          "height": 96
+        }
+      ]
+    },
+    {
+      "bundleName": "tutorial/virtual_singer_icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "254003e0fa2e2b8100f6299254adfd68",
+      "catalogFileSize": 55383,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_8.png",
+          "sha256": "36e287476a932641a2e8cf2c98468c9555f0c4e537a61d6eac5bf8027eb51bb2",
+          "size": 25778,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_4.png",
+          "sha256": "f42788331999924c589831f6d2e33e12269d85fe450e724c1b2543e24f2e2e35",
+          "size": 25054,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_5.png",
+          "sha256": "4a7a82213025bb31de93b8ae6c6e5756c1a27faf2a0ea1531185dc17a98792fb",
+          "size": 24797,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_1.png",
+          "sha256": "818f7b180d84ffa3e999529176ec96362cd925900e16b74913c97477b743de8e",
+          "size": 22730,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_6.png",
+          "sha256": "746694b19557d775bb673837898f6bee5181a07ba9536e505494cd7353f4ee2d",
+          "size": 20976,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_7.png",
+          "sha256": "227c8be9268909c5953c8f71641830192656d7c2d451fea211d381e87889fde6",
+          "size": 25376,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_9.png",
+          "sha256": "7fe218fca67ba607a644094a058c03034268d6df48a0fb9633632e81764d3fa6",
+          "size": 21291,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_3.png",
+          "sha256": "7b7baf60db4a25ee3bb0201f50b5bf7a18cd13966378235393f685f37a20408c",
+          "size": 25396,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_2.png",
+          "sha256": "f6d6a227f2c25c34882ac2112b4bcc67c032f7edde70bc352cdf549d7ecafce9",
+          "size": 24797,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "path": "tutorial/virtual_singer_icon/chr_tutorial_10.png",
+          "sha256": "8d1d0e77f29d4d68cd0679cac859a0375aeb2e48e9b9d608aa7af33ef951ddeb",
+          "size": 27203,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    }
+  ]
+}
