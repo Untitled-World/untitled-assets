@@ -337,6 +337,18 @@
           "covers": [
             {"match": "prefix", "value": "mysekai/talk/birthday"}
           ]
+        },
+        {
+          "name": "untitled-mysekai-talk-release-001-005",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-mysekai-talk-release-001-005/",
+          "covers": [
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_001"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_002"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_003"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_004"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_005"}
+          ]
         }
       ]
     },
