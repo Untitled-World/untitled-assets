@@ -1077,6 +1077,13 @@
         "type": "prefix",
         "value": "character/member_cutout_trm/res026"
       }
+    },
+    {
+      "id": "character-member-gacha",
+      "match": {
+        "type": "prefix",
+        "value": "character/member_gacha"
+      }
     }
   ]
 }
