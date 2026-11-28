@@ -373,6 +373,18 @@
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_014"},
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_015"}
           ]
+        },
+        {
+          "name": "untitled-mysekai-talk-release-016-020",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-mysekai-talk-release-016-020/",
+          "covers": [
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_016"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_017"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_018"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_019"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_020"}
+          ]
         }
       ]
     },
@@ -1257,7 +1269,7 @@
     {
       "prefix": "music",
       "bundles": 5223,
-      "status": "planned",
+      "status": "partial",
       "parent": "untitled-music",
       "coverage": "partial",
       "children": [
@@ -1267,6 +1279,40 @@
           "url": "https://untitled-world.github.io/untitled-jacket/",
           "covers": [
             {"match": "prefix", "value": "music/jacket"}
+          ]
+        },
+        {
+          "name": "untitled-music-long-0001-0020",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-music-long-0001-0020/",
+          "covers": [
+            {"match": "prefix", "value": "music/long/0001"},
+            {"match": "prefix", "value": "music/long/0002"},
+            {"match": "prefix", "value": "music/long/0003"},
+            {"match": "prefix", "value": "music/long/0006"},
+            {"match": "prefix", "value": "music/long/0008"},
+            {"match": "prefix", "value": "music/long/0010"},
+            {"match": "prefix", "value": "music/long/0011"},
+            {"match": "prefix", "value": "music/long/0013"},
+            {"match": "prefix", "value": "music/long/0015"},
+            {"match": "prefix", "value": "music/long/0018"},
+            {"match": "prefix", "value": "music/long/0019"},
+            {"match": "prefix", "value": "music/long/af_0010"},
+            {"match": "prefix", "value": "music/long/an_0002"},
+            {"match": "prefix", "value": "music/long/an_0003"},
+            {"match": "prefix", "value": "music/long/an_0006"},
+            {"match": "prefix", "value": "music/long/an_0008"},
+            {"match": "prefix", "value": "music/long/an_0010"},
+            {"match": "prefix", "value": "music/long/an_0011"},
+            {"match": "prefix", "value": "music/long/an_0013"},
+            {"match": "prefix", "value": "music/long/an_0015"},
+            {"match": "prefix", "value": "music/long/an_0019"},
+            {"match": "prefix", "value": "music/long/cl_0006"},
+            {"match": "prefix", "value": "music/long/cl_0015"},
+            {"match": "prefix", "value": "music/long/cl_0019"},
+            {"match": "prefix", "value": "music/long/vs_0006"},
+            {"match": "prefix", "value": "music/long/vs_0008"},
+            {"match": "prefix", "value": "music/long/vs_0010"}
           ]
         }
       ]
