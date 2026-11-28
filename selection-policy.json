@@ -1205,6 +1205,13 @@
       }
     },
     {
+      "id": "mysekai-talk-birthday",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/talk/birthday"
+      }
+    },
+    {
       "id": "character-character-select",
       "match": {
         "type": "prefix",
