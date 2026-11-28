@@ -1,0 +1,3241 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-loginbonus",
+  "kind": "loginbonus",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T23:34:48+09:00",
+  "repository": "Untitled-World/untitled-loginbonus",
+  "publicationCommit": "f1b568ec44be515db6232388673045745f013f36",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_01/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f7f0140d8feefeda6ac62960622a6bf5",
+      "catalogFileSize": 479337,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_01/bgm/BGM_LOGIN_PRAISE.wav",
+          "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+          "size": 5687652
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_01/voice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b0cc3668c5bdcfa9442495592d71f3be",
+      "catalogFileSize": 17374,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_01/voice/add_5th_praise_login_01.wav",
+          "sha256": "0050b4556ae3176766eed620a71b7631fa95f371a0c5d8e2f836d83f97d86ee7",
+          "size": 133874
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_02/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4116fa8a45773441c26b3cc6377a8445",
+      "catalogFileSize": 479317,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_02/bgm/BGM_LOGIN_PRAISE.wav",
+          "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+          "size": 5687652
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_02/voice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1b22cd8dd1396a83270394c3767c82a",
+      "catalogFileSize": 23158,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_02/voice/add_5th_praise_login_02.wav",
+          "sha256": "2ed260c43719e177df6f09a1ff362a5bd2c27cab3b6c311a796d59fa1a3ecfc1",
+          "size": 190812
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_03/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "496d16edbdd7d965ee375d077bb17a2a",
+      "catalogFileSize": 479338,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_03/bgm/BGM_LOGIN_PRAISE.wav",
+          "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+          "size": 5687652
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_03/voice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "38ec229ce61548ee3a1fa4b1b98286ff",
+      "catalogFileSize": 23814,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_03/voice/add_5th_praise_login_03.wav",
+          "sha256": "28a29a5a21d7587d6d1b9217be5a54b3f9acd9926b5b3d6c5a0433ce9f0a4056",
+          "size": 200632
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_04/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cb4dd31da37ffa688b47afde0f659017",
+      "catalogFileSize": 479342,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_04/bgm/BGM_LOGIN_PRAISE.wav",
+          "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+          "size": 5687652
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_04/voice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8f52a00f7699bf55ddddfcb607e8a7c2",
+      "catalogFileSize": 22000,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_04/voice/add_5th_praise_login_04.wav",
+          "sha256": "3ab0b287d2ca5fc4ab8080e023c849d55da1da16342858b43d8a1f81582b7358",
+          "size": 178198
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_05/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c544770f6f3191cd832f51f41cf10117",
+      "catalogFileSize": 479342,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_05/bgm/BGM_LOGIN_PRAISE.wav",
+          "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+          "size": 5687652
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_05/voice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "54b000554eebb39a30a15d1115df5b28",
+      "catalogFileSize": 26885,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_05/voice/add_5th_praise_login_05.wav",
+          "sha256": "8e4642123cdbb0d7b4ed6458056ad391fd684ff7423c52adae2f5e5f2b15da0f",
+          "size": 231872
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_06/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a0ca369e7548abe55952b2b4e4ecb130",
+      "catalogFileSize": 479272,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_06/bgm/BGM_LOGIN_PRAISE.wav",
+          "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+          "size": 5687652
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_06/voice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4ac38a3f7ebc811142835e1f3e12eb06",
+      "catalogFileSize": 27881,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_06/voice/add_5th_praise_login_06.wav",
+          "sha256": "571d7eb090a3cb45696ebc39673be007047032ec2dc3313151b7fdb190a9fefc",
+          "size": 243798
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_07/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f0bc15ab1e5ba1c9445559f878e987e1",
+      "catalogFileSize": 479271,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_07/bgm/BGM_LOGIN_PRAISE.wav",
+          "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+          "size": 5687652
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_07/voice",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e5dfb978f670b6100846554974ade71f",
+      "catalogFileSize": 30900,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/additional_asset/add_5th_praise_login_07/voice/add_5th_praise_login_07.wav",
+          "sha256": "23f5ebf7593df4d748c96b34973b91b8a30de33beb65e37280f37293fe7ae9f9",
+          "size": 272774
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/beginner",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1f2db071bf2980a63bd76dba16e049af",
+      "catalogFileSize": 1223968,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/beginner/bg.png",
+          "sha256": "fcf9cd719646520a66f970de17c8587eadb79e1f99d330ba59287a66c8bf64f0",
+          "size": 4219097,
+          "width": 2520,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/beginner/bg-2.png",
+          "sha256": "fcf9cd719646520a66f970de17c8587eadb79e1f99d330ba59287a66c8bf64f0",
+          "size": 4219097,
+          "width": 2520,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4-5th_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5189fe983f4a6ae4446a3b737788ebbb",
+      "catalogFileSize": 1195492,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4-5th_anniversary/bg.png",
+          "sha256": "75bf680cb7ebcd9aee3428c09415f3d5b89fd3debb3f079a0fbf34a4279bd64e",
+          "size": 3571258,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4-5th_anniversary/bg-2.png",
+          "sha256": "75bf680cb7ebcd9aee3428c09415f3d5b89fd3debb3f079a0fbf34a4279bd64e",
+          "size": 3571258,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4-5th_pre_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "de7764dae7137b62e167131640ccc1ee",
+      "catalogFileSize": 1250084,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4-5th_pre_anniversary/bg.png",
+          "sha256": "686aa654095e469ff949fc0855579627aeeee913087dbd02ef08977a647cd292",
+          "size": 3705245,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4-5th_pre_anniversary/bg-2.png",
+          "sha256": "686aa654095e469ff949fc0855579627aeeee913087dbd02ef08977a647cd292",
+          "size": 3705245,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ce13373dca14533808f9343fbeea12b8",
+      "catalogFileSize": 1298776,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_anniversary/bg.png",
+          "sha256": "d7dd0bd3f1afaa0689b82249da55b924c0423c25e5061a10ede4d4193279c946",
+          "size": 3807836,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_anniversary/bg-2.png",
+          "sha256": "d7dd0bd3f1afaa0689b82249da55b924c0423c25e5061a10ede4d4193279c946",
+          "size": 3807836,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cc2ca43b55c58ea9d0fcb5f86a93bfac",
+      "catalogFileSize": 1287996,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_anniversary_countdown_01/bg.png",
+          "sha256": "c62fc9c4d8e059060ce4e4c79c66a448ef7b2f7393c2b13e12f00692ec0c77a3",
+          "size": 3348680,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_anniversary_countdown_01/bg-2.png",
+          "sha256": "c62fc9c4d8e059060ce4e4c79c66a448ef7b2f7393c2b13e12f00692ec0c77a3",
+          "size": 3348680,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4bb1c32d6f0bce4c9217b66541137a29",
+      "catalogFileSize": 1287824,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_anniversary_countdown_02/bg.png",
+          "sha256": "5230706851636844740f155bee3540e09a402a9ca6a30b483a4ef4983ef19ad1",
+          "size": 3348251,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_anniversary_countdown_02/bg-2.png",
+          "sha256": "5230706851636844740f155bee3540e09a402a9ca6a30b483a4ef4983ef19ad1",
+          "size": 3348251,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5faa71ed154cfc8ac8d33d350537800f",
+      "catalogFileSize": 1287377,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_anniversary_countdown_03/bg.png",
+          "sha256": "c43ac2c3848114759d37a98778d19365a08daaa2e06b6232cf8bfbd287ad6f2d",
+          "size": 3352815,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_anniversary_countdown_03/bg-2.png",
+          "sha256": "c43ac2c3848114759d37a98778d19365a08daaa2e06b6232cf8bfbd287ad6f2d",
+          "size": 3352815,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_present4you_001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "74beefa71d5e88f12848ab34539443ff",
+      "catalogFileSize": 1200741,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_present4you_001/bg.png",
+          "sha256": "7e3f26af61fddc4754b6977963c1528c82a793f25b87403fd38c04451a4a4ee6",
+          "size": 2885940,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_001/bg-2.png",
+          "sha256": "7e3f26af61fddc4754b6977963c1528c82a793f25b87403fd38c04451a4a4ee6",
+          "size": 2885940,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_present4you_002",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "22be47f9dedc5e7c0609e3f74635dfcb",
+      "catalogFileSize": 1180533,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_present4you_002/bg.png",
+          "sha256": "cfff9319008d306f56e13e3290170a1f559db007776f9bb98e3501d3072a3b4b",
+          "size": 2818334,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_002/bg-2.png",
+          "sha256": "cfff9319008d306f56e13e3290170a1f559db007776f9bb98e3501d3072a3b4b",
+          "size": 2818334,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_present4you_003",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "13559eb7eb2885182798f5f1352d3801",
+      "catalogFileSize": 2151497,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_present4you_003/loginBonus_sample_003.png",
+          "sha256": "785e35da500c8a4d647acaa6fb48dccf536318946c6eb22a59c87ace5c641eee",
+          "size": 2307814,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_003/loginBonus_sample_003-2.png",
+          "sha256": "785e35da500c8a4d647acaa6fb48dccf536318946c6eb22a59c87ace5c641eee",
+          "size": 2307814,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_003/bg.png",
+          "sha256": "4cae08a88b2853d009070327cb771fdc9ed6c28b05cd28ea95400f896df03f43",
+          "size": 2845900,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_003/bg-2.png",
+          "sha256": "4cae08a88b2853d009070327cb771fdc9ed6c28b05cd28ea95400f896df03f43",
+          "size": 2845900,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_present4you_004",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6a5f4272dbcb624cd073ba074dbe9667",
+      "catalogFileSize": 2147600,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_present4you_004/bg.png",
+          "sha256": "a708f22b3907a11d6c8e8061eff3653374eb92562f2479c90c94b6b69001d608",
+          "size": 2811126,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_004/bg-2.png",
+          "sha256": "a708f22b3907a11d6c8e8061eff3653374eb92562f2479c90c94b6b69001d608",
+          "size": 2811126,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_004/loginBonus_sample_004.png",
+          "sha256": "129274084c781adcf43d2ac8e46f04fd87d4dafe16afc644e62ba25a13167337",
+          "size": 2326149,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_004/loginBonus_sample_004-2.png",
+          "sha256": "129274084c781adcf43d2ac8e46f04fd87d4dafe16afc644e62ba25a13167337",
+          "size": 2326149,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/4th_present4you_005",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "617dfc3509b4475c2cf972bd99cd9e5a",
+      "catalogFileSize": 2141327,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/4th_present4you_005/loginBonus_sample_005.png",
+          "sha256": "8ddcd5adeffb26487fb478983f8a5bb80564c8a28468b1a6a61298fc4a878201",
+          "size": 2313077,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_005/loginBonus_sample_005-2.png",
+          "sha256": "8ddcd5adeffb26487fb478983f8a5bb80564c8a28468b1a6a61298fc4a878201",
+          "size": 2313077,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_005/bg.png",
+          "sha256": "e902671cdc215176a02311d0c5b62b7bae5f128167261e34c99096315d9463da",
+          "size": 2810430,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/4th_present4you_005/bg-2.png",
+          "sha256": "e902671cdc215176a02311d0c5b62b7bae5f128167261e34c99096315d9463da",
+          "size": 2810430,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5-5th_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "878902861f4c4d88db2a34d2a3f3f774",
+      "catalogFileSize": 1215630,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5-5th_anniversary/bg.png",
+          "sha256": "0bb0aff46e5319c55aa57efb10ec2d23909c8631f652eb7629cafb647390cf65",
+          "size": 3889239,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5-5th_anniversary/bg-2.png",
+          "sha256": "0bb0aff46e5319c55aa57efb10ec2d23909c8631f652eb7629cafb647390cf65",
+          "size": 3889239,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5-5th_pre_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ffca86d6d2aa048ee758061b025245f",
+      "catalogFileSize": 1192536,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5-5th_pre_anniversary/bg.png",
+          "sha256": "e0113503683a9d98e82d8df124249e99caedb9c12eb1a2968d6eb42b3b1a00a5",
+          "size": 3630213,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5-5th_pre_anniversary/bg-2.png",
+          "sha256": "e0113503683a9d98e82d8df124249e99caedb9c12eb1a2968d6eb42b3b1a00a5",
+          "size": 3630213,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "99b3adfe5eec39dd19143aa80efb96bb",
+      "catalogFileSize": 1356067,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_anniversary/bg.png",
+          "sha256": "fdb00dbf52849459e9dc18eeb3bf49a28ef6840125df6797d91bb45b708acadc",
+          "size": 4093924,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_anniversary/bg-2.png",
+          "sha256": "fdb00dbf52849459e9dc18eeb3bf49a28ef6840125df6797d91bb45b708acadc",
+          "size": 4093924,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ea6cdafd264c67d784264f614c5c487",
+      "catalogFileSize": 1144661,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_anniversary_countdown_01/bg.png",
+          "sha256": "22b73dec3209847d7288b4df1f0a4f5cf9e6fbe7e26c6d1fa0f1ecb04f15e87c",
+          "size": 2686002,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_anniversary_countdown_01/bg-2.png",
+          "sha256": "22b73dec3209847d7288b4df1f0a4f5cf9e6fbe7e26c6d1fa0f1ecb04f15e87c",
+          "size": 2686002,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5772770aaf987e5d02cb9c4cc2a56a3f",
+      "catalogFileSize": 1144572,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_anniversary_countdown_02/bg.png",
+          "sha256": "2d42f36e33b7bcdb5b573f8c67cdd42d6f5cf27bdfc4f0b6a96b32276c93d4ef",
+          "size": 2685664,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_anniversary_countdown_02/bg-2.png",
+          "sha256": "2d42f36e33b7bcdb5b573f8c67cdd42d6f5cf27bdfc4f0b6a96b32276c93d4ef",
+          "size": 2685664,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bf8395b14a3f4fdd515be4c5db24ac79",
+      "catalogFileSize": 1144125,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_anniversary_countdown_03/bg.png",
+          "sha256": "d7cea67ab155f7ed744ec707f25242a018cd94f373fe355047fc2c789525fc58",
+          "size": 2684463,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_anniversary_countdown_03/bg-2.png",
+          "sha256": "d7cea67ab155f7ed744ec707f25242a018cd94f373fe355047fc2c789525fc58",
+          "size": 2684463,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_01_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c0ab34203f4562a21173dcc41cb43c6a",
+      "catalogFileSize": 1248808,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_01_00/bg.png",
+          "sha256": "90a381ef8b0c29476e4dbe3e183d78892a70deae8e26667e8fa088d56f869e00",
+          "size": 3740826,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_01_00/bg-2.png",
+          "sha256": "90a381ef8b0c29476e4dbe3e183d78892a70deae8e26667e8fa088d56f869e00",
+          "size": 3740826,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_01_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ec8164c86ccf7f0a77ed6e7cf35120d4",
+      "catalogFileSize": 1246427,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_01_01/bg.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_01_01/bg-2.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_01_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3d05f260b43b105ead7b25032ee8a836",
+      "catalogFileSize": 1251948,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_01_02/bg.png",
+          "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+          "size": 3735330,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_01_02/bg-2.png",
+          "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+          "size": 3735330,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_01_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f45b28caec23bc92ddf54151e124df2e",
+      "catalogFileSize": 1248920,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_01_03/bg.png",
+          "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+          "size": 3730121,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_01_03/bg-2.png",
+          "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+          "size": 3730121,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_02_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "91039b5285e1b175930ad2d32409cf46",
+      "catalogFileSize": 1248208,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_02_00/bg.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_02_00/bg-2.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_02_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0c2e7b8f46965e8731df0c30b845ef3e",
+      "catalogFileSize": 1251948,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_02_01/bg.png",
+          "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+          "size": 3734151,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_02_01/bg-2.png",
+          "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+          "size": 3734151,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_02_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "23a83aaf25d43be054aeb1b9a59df0a9",
+      "catalogFileSize": 1248644,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_02_02/bg.png",
+          "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+          "size": 3736143,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_02_02/bg-2.png",
+          "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+          "size": 3736143,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_02_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f66c0da0f18513e77a6245221cd8f25c",
+      "catalogFileSize": 1246395,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_02_03/bg.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_02_03/bg-2.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_03_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5806ad985d410499c69357bab33e5198",
+      "catalogFileSize": 1252383,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_03_00/bg.png",
+          "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+          "size": 3745157,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_03_00/bg-2.png",
+          "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+          "size": 3745157,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_03_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "71b8555b45db99eee567d5f53937bc70",
+      "catalogFileSize": 1248176,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_03_01/bg.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_03_01/bg-2.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_03_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0614370667f52594e2d57f5d1d321d83",
+      "catalogFileSize": 1246395,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_03_02/bg.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_03_02/bg-2.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_03_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ff566efa417f624e093f8bb582a2367e",
+      "catalogFileSize": 1251948,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_03_03/bg.png",
+          "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+          "size": 3735330,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_03_03/bg-2.png",
+          "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+          "size": 3735330,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_04_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b001d4712b3b4cdaeaa300d6f4c5eadf",
+      "catalogFileSize": 1247704,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_04_00/bg.png",
+          "sha256": "a1c219ed6edf4680b3733c4d8f08551608c3c9468806e3fd6d1b9fb6a4fc1e59",
+          "size": 3720425,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_04_00/bg-2.png",
+          "sha256": "a1c219ed6edf4680b3733c4d8f08551608c3c9468806e3fd6d1b9fb6a4fc1e59",
+          "size": 3720425,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_04_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c4110cbf675f4a3b5b8d52415c801852",
+      "catalogFileSize": 1246387,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_04_01/bg.png",
+          "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+          "size": 3726404,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_04_01/bg-2.png",
+          "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+          "size": 3726404,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_04_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fcd917fb46792b3be3ec6983f6b51c68",
+      "catalogFileSize": 1248622,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_04_02/bg.png",
+          "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+          "size": 3736143,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_04_02/bg-2.png",
+          "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+          "size": 3736143,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_04_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4abd7923acf00166bbdeba0a47b05e5f",
+      "catalogFileSize": 1248175,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_04_03/bg.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_04_03/bg-2.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_05_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "034cba89bb931b507fca6215b85e2c6a",
+      "catalogFileSize": 1246427,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_05_00/bg.png",
+          "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+          "size": 3726404,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_05_00/bg-2.png",
+          "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+          "size": 3726404,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_05_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "84a48358a937be24d3b5b9809307ce38",
+      "catalogFileSize": 1252367,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_05_01/bg.png",
+          "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+          "size": 3745157,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_05_01/bg-2.png",
+          "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+          "size": 3745157,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_05_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d3a8817a120191d6cf0beb16313dcf1d",
+      "catalogFileSize": 1248899,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_05_02/bg.png",
+          "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+          "size": 3730121,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_05_02/bg-2.png",
+          "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+          "size": 3730121,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_05_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ae5e32e771d4fb60eab69cda463a8123",
+      "catalogFileSize": 1251922,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_05_03/bg.png",
+          "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+          "size": 3735330,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_05_03/bg-2.png",
+          "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+          "size": 3735330,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_06_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2e5d382adc830feec1b6a38afbc95729",
+      "catalogFileSize": 1249114,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_06_00/bg.png",
+          "sha256": "ca205309cd5b9daf073ea5df631b98b3604577951ad216522b510854d916223b",
+          "size": 3742815,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_06_00/bg-2.png",
+          "sha256": "ca205309cd5b9daf073ea5df631b98b3604577951ad216522b510854d916223b",
+          "size": 3742815,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_06_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "95d40770e8840de2ca95c2e700a7cb66",
+      "catalogFileSize": 1252367,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_06_01/bg.png",
+          "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+          "size": 3745157,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_06_01/bg-2.png",
+          "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+          "size": 3745157,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_06_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5a1be580d7ed4c32b75bcca711d5a6ed",
+      "catalogFileSize": 1248192,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_06_02/bg.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_06_02/bg-2.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_06_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7546404cfd8a90b9e0a1d70b1ab1c40b",
+      "catalogFileSize": 1248644,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_06_03/bg.png",
+          "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+          "size": 3736143,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_06_03/bg-2.png",
+          "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+          "size": 3736143,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_07_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a6da0ffe0aabb2709752af8b56a3a316",
+      "catalogFileSize": 1246427,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_07_00/bg.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_07_00/bg-2.png",
+          "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+          "size": 3725409,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_07_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a8e01d00bd0974094d070950120a4a6",
+      "catalogFileSize": 1248923,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_07_01/bg.png",
+          "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+          "size": 3730121,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_07_01/bg-2.png",
+          "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+          "size": 3730121,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_07_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "204bd90d3cbb1036755a9642b4a2bb31",
+      "catalogFileSize": 1248176,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_07_02/bg.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_07_02/bg-2.png",
+          "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+          "size": 3724750,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/5th_praise_login_07_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d8fc134e759e63d5568d390afa51f59a",
+      "catalogFileSize": 1251948,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/5th_praise_login_07_03/bg.png",
+          "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+          "size": 3734151,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/5th_praise_login_07_03/bg-2.png",
+          "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+          "size": 3734151,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/6th_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0119f5def13ac7c7c0750863138802cf",
+      "catalogFileSize": 1304985,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/6th_anniversary/bg.png",
+          "sha256": "302c239eac5b3bb0f4b08ab57e6acff7053a2820ceb0d1f3bdf2ad13a4a381db",
+          "size": 3914659,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/6th_anniversary/bg-2.png",
+          "sha256": "302c239eac5b3bb0f4b08ab57e6acff7053a2820ceb0d1f3bdf2ad13a4a381db",
+          "size": 3914659,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "842d1167e609937757c02bde0bbf6878",
+      "catalogFileSize": 1179563,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/6th_anniversary_countdown_01/bg.png",
+          "sha256": "51e91be0d0a613ab4da166ffe1eddf58288bcfd4cb118285f656fdd2dd56f84f",
+          "size": 2551125,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/6th_anniversary_countdown_01/bg-2.png",
+          "sha256": "51e91be0d0a613ab4da166ffe1eddf58288bcfd4cb118285f656fdd2dd56f84f",
+          "size": 2551125,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3a35e1364c7fe84df033ab138055b67f",
+      "catalogFileSize": 1179468,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/6th_anniversary_countdown_02/bg.png",
+          "sha256": "8bc54c4c6b5d14b163493df160ece23c470a861d70939437b4458a6754b41a0a",
+          "size": 2550730,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/6th_anniversary_countdown_02/bg-2.png",
+          "sha256": "8bc54c4c6b5d14b163493df160ece23c470a861d70939437b4458a6754b41a0a",
+          "size": 2550730,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a300160c40d9c832d2229201d6f8ab0d",
+      "catalogFileSize": 1179031,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/6th_anniversary_countdown_03/bg.png",
+          "sha256": "0b481d18e5d93a9336f35a2526ae1d6e22d44ba12fb19d7b4915d2e3f5f9be2d",
+          "size": 2549572,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/6th_anniversary_countdown_03/bg-2.png",
+          "sha256": "0b481d18e5d93a9336f35a2526ae1d6e22d44ba12fb19d7b4915d2e3f5f9be2d",
+          "size": 2549572,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/akuno_collab_revival_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a56eb521a24a2a91140ede309957835a",
+      "catalogFileSize": 1445020,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/akuno_collab_revival_2025/bg.png",
+          "sha256": "b43e73614e0ff1929484f3fcbfa57363cce9132b2f2e9ebc38e76212907d7d9b",
+          "size": 4772163,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/akuno_collab_revival_2025/bg-2.png",
+          "sha256": "b43e73614e0ff1929484f3fcbfa57363cce9132b2f2e9ebc38e76212907d7d9b",
+          "size": 4772163,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/championship_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "93159cab9b9a19343c2dedaf6b299882",
+      "catalogFileSize": 1163653,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/championship_2025/bg.png",
+          "sha256": "e3af4393f79bac4f5e926e3c703471363ec9d411a5d1b111bd692e8e06f54d67",
+          "size": 3054080,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/championship_2025/bg-2.png",
+          "sha256": "e3af4393f79bac4f5e926e3c703471363ec9d411a5d1b111bd692e8e06f54d67",
+          "size": 3054080,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/championship_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "506b760374b6cd3cf348bd012a92e7e9",
+      "catalogFileSize": 619200,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/championship_2026/bg.png",
+          "sha256": "65e1e726920b09144422e50db20f9b9c5e459cdc4e20d94e891090efee499039",
+          "size": 1921449,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/championship_2026/bg-2.png",
+          "sha256": "65e1e726920b09144422e50db20f9b9c5e459cdc4e20d94e891090efee499039",
+          "size": 1921449,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/christmas_2023",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "af8686c413643c7c44709c8e6f2c3518",
+      "catalogFileSize": 1255558,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/christmas_2023/bg.png",
+          "sha256": "c1ad547ff352f45625da44f96ab373dcee6e8d81d3331fe14f47e29a353ca06f",
+          "size": 3279705,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/christmas_2023/bg-2.png",
+          "sha256": "c1ad547ff352f45625da44f96ab373dcee6e8d81d3331fe14f47e29a353ca06f",
+          "size": 3279705,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/christmas_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fbf74b50df1be342ed49725f09cb8bb3",
+      "catalogFileSize": 1359506,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/christmas_2024/bg.png",
+          "sha256": "a39638854085b908df1b12fb84ee607fd9376c048d6fe51fe6f4362cf1f512aa",
+          "size": 3887664,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/christmas_2024/bg-2.png",
+          "sha256": "a39638854085b908df1b12fb84ee607fd9376c048d6fe51fe6f4362cf1f512aa",
+          "size": 3887664,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/christmas_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f65067042ce68ca9519983e9dc790a60",
+      "catalogFileSize": 1252654,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/christmas_2025/bg.png",
+          "sha256": "447f1f4ae2be4312416c8b65085a7ed9d87e29bb369b8cf596eb8962fdc0b786",
+          "size": 3005087,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/christmas_2025/bg-2.png",
+          "sha256": "447f1f4ae2be4312416c8b65085a7ed9d87e29bb369b8cf596eb8962fdc0b786",
+          "size": 3005087,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/cinema_logincp_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bd82e022ba1eec3426efd22847c3ffac",
+      "catalogFileSize": 1288903,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/cinema_logincp_2025/bg.png",
+          "sha256": "6524657ccc53f4b2d9ff22364d9570010c6dc3a2fc9a92a842605f7934711c35",
+          "size": 3243565,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/cinema_logincp_2025/bg-2.png",
+          "sha256": "6524657ccc53f4b2d9ff22364d9570010c6dc3a2fc9a92a842605f7934711c35",
+          "size": 3243565,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/compass_collabo_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c89613bc2b18d72e34224b9d0e931392",
+      "catalogFileSize": 401643,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/compass_collabo_2026/bg.png",
+          "sha256": "fb2e76d002af657e2ea74573375cf67fe639d7f061fcf4e17da14831cd2f2e07",
+          "size": 956823,
+          "width": 2520,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/compass_collabo_2026/bg-2.png",
+          "sha256": "fb2e76d002af657e2ea74573375cf67fe639d7f061fcf4e17da14831cd2f2e07",
+          "size": 956823,
+          "width": 2520,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_2023",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "31ae5a4b5d277bfd1622f73a8e537e63",
+      "catalogFileSize": 1385465,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_2023/bg.png",
+          "sha256": "3d59b9611d41d8514cb82e40558e9d1c50430e70aa864714bd0fbe8ec6ac5661",
+          "size": 4138989,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_2023/bg-2.png",
+          "sha256": "3d59b9611d41d8514cb82e40558e9d1c50430e70aa864714bd0fbe8ec6ac5661",
+          "size": 4138989,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "689329e406ec1ff936877981a9c23722",
+      "catalogFileSize": 1119402,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_2025/bg.png",
+          "sha256": "332fd1e5d8dad309f48ce879e8e924020c1b25478b63fc71482f59ef75d0c099",
+          "size": 2632264,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_2025/bg-2.png",
+          "sha256": "332fd1e5d8dad309f48ce879e8e924020c1b25478b63fc71482f59ef75d0c099",
+          "size": 2632264,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ccd558fae691fd24d102c003e72966b3",
+      "catalogFileSize": 1220982,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_2026/bg.png",
+          "sha256": "d4c94aeb9cc265afae29ef1c6db9e5bb91bd1e71f3de1c69ec5dd91ec23e71de",
+          "size": 2740231,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_2026/bg-2.png",
+          "sha256": "d4c94aeb9cc265afae29ef1c6db9e5bb91bd1e71f3de1c69ec5dd91ec23e71de",
+          "size": 2740231,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "81e3b3a54c597b679787238f5759ac00",
+      "catalogFileSize": 1139152,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_01/bg.png",
+          "sha256": "54cca2ff8732329a85c78759f27df02bd8a5d3c4451235d99e2be77e20621a20",
+          "size": 3593725,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_01/bg-2.png",
+          "sha256": "18a12e97a0a71b52131cf117270389b03c9505bf5f04f362128d4277a8e2054a",
+          "size": 3593738,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f51f22992d70c0bab3fd23a5f96aade0",
+      "catalogFileSize": 1138714,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_02/bg.png",
+          "sha256": "757ae4a7ca72a81b46a3240d3d127baae7afda44750f12390db78defdf67fcae",
+          "size": 3592742,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_02/bg-2.png",
+          "sha256": "7dcc6d16667b205698b0b6a791e919123e64981a80ed16e301406e1aca8a8944",
+          "size": 3592754,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f11d0fe33d346c490af5715bb76aac42",
+      "catalogFileSize": 1140894,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_03/bg.png",
+          "sha256": "3d285c16375ffa969082d6126928c4f31563dd6cc6b4be440d97ff8cef223909",
+          "size": 3596735,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_03/bg-2.png",
+          "sha256": "a8f0a75c586a606f77c685ec645af459cb24542a00abd7d433b49df57a8b9301",
+          "size": 3596747,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "41f25194ed922aec17f12b20d7ae6b29",
+      "catalogFileSize": 1232903,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_01/bg.png",
+          "sha256": "4b19a7d5f14c4ded2a83ed80e937c2219b4288d6615a1a1a6bf1bed0c93b7aa3",
+          "size": 3307249,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_01/bg-2.png",
+          "sha256": "4b19a7d5f14c4ded2a83ed80e937c2219b4288d6615a1a1a6bf1bed0c93b7aa3",
+          "size": 3307249,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "78ea56662ed0e559c2d79398c10ecbf7",
+      "catalogFileSize": 1232430,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_02/bg.png",
+          "sha256": "02c3420414155464301ed18ea7d350a3f8bc02811291c911b1a9d8d32af9cee3",
+          "size": 3306360,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_02/bg-2.png",
+          "sha256": "02c3420414155464301ed18ea7d350a3f8bc02811291c911b1a9d8d32af9cee3",
+          "size": 3306360,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d2aa166364f755b2a1d9581c0fc10bda",
+      "catalogFileSize": 1234337,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_03/bg.png",
+          "sha256": "ba4c1c7ac12f2e7562baf60e69746a42706e9f400db6968c169376ff67c464a9",
+          "size": 3310292,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_03/bg-2.png",
+          "sha256": "ba4c1c7ac12f2e7562baf60e69746a42706e9f400db6968c169376ff67c464a9",
+          "size": 3310292,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8e8f2151211d601ecf0975b4ff8401eb",
+      "catalogFileSize": 1142421,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_01/bg.png",
+          "sha256": "99fc9e613bffca5afd61c44b5710cb1cb9543edc640ff4701daf94e4f6e02631",
+          "size": 3007127,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_01/bg-2.png",
+          "sha256": "99fc9e613bffca5afd61c44b5710cb1cb9543edc640ff4701daf94e4f6e02631",
+          "size": 3007127,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5a5edf24381f471ec19dbf33904acafe",
+      "catalogFileSize": 1141967,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_02/bg.png",
+          "sha256": "c7bac8c70f261812bc22c8107696324de00f001fed28290e9499b0871ca2fe97",
+          "size": 3006607,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_02/bg-2.png",
+          "sha256": "c7bac8c70f261812bc22c8107696324de00f001fed28290e9499b0871ca2fe97",
+          "size": 3006607,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e5f7fe4dc9eaede235ba743c2d6cc06",
+      "catalogFileSize": 1143937,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_03/bg.png",
+          "sha256": "7e90e65aae648f0da829460f4a8e0bfc383531e6bcecd13c01ae94560775dd94",
+          "size": 3009879,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_03/bg-2.png",
+          "sha256": "7e90e65aae648f0da829460f4a8e0bfc383531e6bcecd13c01ae94560775dd94",
+          "size": 3009879,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "983b1c064ded4414131f83d839a907b9",
+      "catalogFileSize": 858395,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_007_joint_sp_01/bg.png",
+          "sha256": "c3d965e6721cfcbc1afd98418c4032324579a5770377d85ff269888420c2b90d",
+          "size": 2643720,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_007_joint_sp_01/bg-2.png",
+          "sha256": "c3d965e6721cfcbc1afd98418c4032324579a5770377d85ff269888420c2b90d",
+          "size": 2643720,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9cb1e6c0629d07d6438a9b4c21d6d82c",
+      "catalogFileSize": 857980,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_007_joint_sp_02/bg.png",
+          "sha256": "3ad6efcaa49ec98cbca6802b4b7b90272714c211e4a0a8286aa688b1abba5f15",
+          "size": 2642762,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_007_joint_sp_02/bg-2.png",
+          "sha256": "3ad6efcaa49ec98cbca6802b4b7b90272714c211e4a0a8286aa688b1abba5f15",
+          "size": 2642762,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "334d2855ac6b071bb70e2d0428f08e39",
+      "catalogFileSize": 859979,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_007_joint_sp_03/bg.png",
+          "sha256": "08d183e8d4854b7707007c4d36de4b08f517833f4fd3f180671efcabe522adb2",
+          "size": 2646632,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_007_joint_sp_03/bg-2.png",
+          "sha256": "08d183e8d4854b7707007c4d36de4b08f517833f4fd3f180671efcabe522adb2",
+          "size": 2646632,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4f5e2ef8d18bb05e090c7ddf0d91f383",
+      "catalogFileSize": 1292079,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_01/bg.png",
+          "sha256": "860fa832ba28c31d838eb19d972bcbb65f5049ebb4d8714cb33c43f22686155c",
+          "size": 4282943,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_01/bg-2.png",
+          "sha256": "860fa832ba28c31d838eb19d972bcbb65f5049ebb4d8714cb33c43f22686155c",
+          "size": 4282943,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1a047ba65b8d90985085892e5c19f769",
+      "catalogFileSize": 1291650,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_02/bg.png",
+          "sha256": "d2da959f3b76ee5be050ce3dc82f3f428f3174b089fcab76f68043c32495766b",
+          "size": 4281977,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_02/bg-2.png",
+          "sha256": "d2da959f3b76ee5be050ce3dc82f3f428f3174b089fcab76f68043c32495766b",
+          "size": 4281977,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dce8990d4194e43912572973e264e5a9",
+      "catalogFileSize": 1293168,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_03/bg.png",
+          "sha256": "35d496cb507e9839d1b55cae5f0a6e3f206c8be2cafbc77ff654192ed1f6ee57",
+          "size": 4280784,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_03/bg-2.png",
+          "sha256": "35d496cb507e9839d1b55cae5f0a6e3f206c8be2cafbc77ff654192ed1f6ee57",
+          "size": 4280784,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_04",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dead328a29c1877932bce1547d961f4a",
+      "catalogFileSize": 1293315,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_04/bg.png",
+          "sha256": "887306adb1078b3c2e02df92fb98fbde2358bc50dc9d4209b321b8a07a239330",
+          "size": 4281102,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_008_joint_sp_04/bg-2.png",
+          "sha256": "887306adb1078b3c2e02df92fb98fbde2358bc50dc9d4209b321b8a07a239330",
+          "size": 4281102,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9e7b566e6ad185d20ca86708282dabb5",
+      "catalogFileSize": 1400169,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_01/bg.png",
+          "sha256": "eaf5f18eeb265ee0bb1ce4ecb782afd047b1acbe39863e54f6fc44b7747bcb14",
+          "size": 4860786,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_01/bg-2.png",
+          "sha256": "eaf5f18eeb265ee0bb1ce4ecb782afd047b1acbe39863e54f6fc44b7747bcb14",
+          "size": 4860786,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5886a6d02118a25d0aa3c0d71174f2e4",
+      "catalogFileSize": 1399671,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_02/bg.png",
+          "sha256": "f200e9e6764e6e877d968a45e2df4bbfc1f5989925492253c0860e84d3b51789",
+          "size": 4859654,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_02/bg-2.png",
+          "sha256": "f200e9e6764e6e877d968a45e2df4bbfc1f5989925492253c0860e84d3b51789",
+          "size": 4859654,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5768bcc5f105a00e081a6d1d7f5b9ec7",
+      "catalogFileSize": 1400540,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_03/bg.png",
+          "sha256": "79a09ecb84793c8861a200f01e7c7efa8d09ca19202b2fb296cb81712d1d5666",
+          "size": 4858310,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_03/bg-2.png",
+          "sha256": "79a09ecb84793c8861a200f01e7c7efa8d09ca19202b2fb296cb81712d1d5666",
+          "size": 4858310,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_04",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "df8798c81e8efef0dbf4a44976ee6df0",
+      "catalogFileSize": 1400762,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_04/bg.png",
+          "sha256": "c11090ca1e4f13ec6bb8a9a68ea4fcc32fb2e8641fe0e0e3c47b489fb51f80e6",
+          "size": 4858853,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/countdown_connectlive_010_joint_sp_04/bg-2.png",
+          "sha256": "c11090ca1e4f13ec6bb8a9a68ea4fcc32fb2e8641fe0e0e3c47b489fb51f80e6",
+          "size": 4858853,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/dc_tieup_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ed4bf0fd097bc27674d9abdfbce75d86",
+      "catalogFileSize": 1019122,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/dc_tieup_2026/bg.png",
+          "sha256": "54f96298744e4e04ff54d75f8984113bc091cff01d364ac89062fe053888b5b8",
+          "size": 2672455,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/dc_tieup_2026/bg-2.png",
+          "sha256": "54f96298744e4e04ff54d75f8984113bc091cff01d364ac89062fe053888b5b8",
+          "size": 2672455,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/egg_collab_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "18b2bcf8c38a3e51e6fc770b84ac43c4",
+      "catalogFileSize": 1150062,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/egg_collab_2025/bg.png",
+          "sha256": "0375b48d28f2fbc7a61c92627453e4a1e37ef3b2dbe07c1d08629463dfad37d3",
+          "size": 3203012,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/egg_collab_2025/bg-2.png",
+          "sha256": "0375b48d28f2fbc7a61c92627453e4a1e37ef3b2dbe07c1d08629463dfad37d3",
+          "size": 3203012,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/ensemble_collab_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dc43fb8695d11a2d8471fd45397574fb",
+      "catalogFileSize": 1137186,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/ensemble_collab_2025/bg.png",
+          "sha256": "d53e794cb80f616df73d9d5b05dc95cea4440023b43ded5003a2512b843fd5f4",
+          "size": 2691758,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/ensemble_collab_2025/bg-2.png",
+          "sha256": "d53e794cb80f616df73d9d5b05dc95cea4440023b43ded5003a2512b843fd5f4",
+          "size": 2691758,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/ensemble_collab_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "13cbbff2870b939311cf36be3a0b3a74",
+      "catalogFileSize": 1137162,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/ensemble_collab_2026/bg.png",
+          "sha256": "61f6fc525d6cc170595e34b1acab9ea703645eebe5ed009c8b9ac749d8cb5985",
+          "size": 2698602,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/ensemble_collab_2026/bg-2.png",
+          "sha256": "61f6fc525d6cc170595e34b1acab9ea703645eebe5ed009c8b9ac749d8cb5985",
+          "size": 2698602,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/event",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1fb90a564786624846bbca7b9fb7ee00",
+      "catalogFileSize": 1339677,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/event/bg.png",
+          "sha256": "ca2bba6644e523efd69279a82a9ab5ddc0ef4c8aee6c2e7638d4e3f53d9f0016",
+          "size": 4227383,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/event/bg-2.png",
+          "sha256": "ca2bba6644e523efd69279a82a9ab5ddc0ef4c8aee6c2e7638d4e3f53d9f0016",
+          "size": 4227383,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/gw_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "40a0231320b61e91c1160c7c2d0549ce",
+      "catalogFileSize": 1287075,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/gw_2024/bg.png",
+          "sha256": "88ab2924a31d22be7c0f373f32cb7cf518a44b314e4843378f6ec4d4b6bab266",
+          "size": 4396396,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/gw_2024/bg-2.png",
+          "sha256": "88ab2924a31d22be7c0f373f32cb7cf518a44b314e4843378f6ec4d4b6bab266",
+          "size": 4396396,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/gw_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "406814033dfe5c79a6025d377dcf5750",
+      "catalogFileSize": 984293,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/gw_2025/bg.png",
+          "sha256": "39d6502733630b61c02a048eb65aef7d56233ba0f6d4b4ca064ceb402a765596",
+          "size": 1789213,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/gw_2025/bg-2.png",
+          "sha256": "39d6502733630b61c02a048eb65aef7d56233ba0f6d4b4ca064ceb402a765596",
+          "size": 1789213,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/gw_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a9832684cdb9fa112bb3b5dfcfe51cdb",
+      "catalogFileSize": 1108517,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/gw_2026/bg.png",
+          "sha256": "31d2fa1b0c93d6901d5ae4be893e75fba2f46d5dbb5096ca71bafbfc421c503f",
+          "size": 3162634,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/gw_2026/bg-2.png",
+          "sha256": "31d2fa1b0c93d6901d5ae4be893e75fba2f46d5dbb5096ca71bafbfc421c503f",
+          "size": 3162634,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/halloween_2023",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ce561f385ed63b088ea395d21f489709",
+      "catalogFileSize": 1254556,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/halloween_2023/bg.png",
+          "sha256": "81bc90c71c05098645a787338a1f643d3391946f39801e6a18f28feb3d7cb2c0",
+          "size": 3078386,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/halloween_2023/bg-2.png",
+          "sha256": "81bc90c71c05098645a787338a1f643d3391946f39801e6a18f28feb3d7cb2c0",
+          "size": 3078386,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/halloween_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a8e067b1aa1f006bf17f23e07a2224ef",
+      "catalogFileSize": 1414612,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/halloween_2024/bg.png",
+          "sha256": "cec916ad45a64722e6da1ae861d81b4140ccbd818a51955b1302c2c870003d4b",
+          "size": 4365800,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/halloween_2024/bg-2.png",
+          "sha256": "cec916ad45a64722e6da1ae861d81b4140ccbd818a51955b1302c2c870003d4b",
+          "size": 4365800,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/halloween_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f2a28ff1ed17352132d1eb7a2b096ceb",
+      "catalogFileSize": 1368022,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/halloween_2025/bg.png",
+          "sha256": "9affdc0bedeadc625da7c7a6c0c988e75223a16d36e045d7234c94774d2b0f44",
+          "size": 3980740,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/halloween_2025/bg-2.png",
+          "sha256": "9affdc0bedeadc625da7c7a6c0c988e75223a16d36e045d7234c94774d2b0f44",
+          "size": 3980740,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/halloween_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5a0aa6993cd4af9de36df5133e520f77",
+      "catalogFileSize": 1282379,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/halloween_2026/bg.png",
+          "sha256": "fda684de9e5b2584f19f573eac5db89724cd86dfba85af0511a78a245d72a58c",
+          "size": 3827673,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/halloween_2026/bg-2.png",
+          "sha256": "fda684de9e5b2584f19f573eac5db89724cd86dfba85af0511a78a245d72a58c",
+          "size": 3827673,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/magicalmirai_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "68bfea1972b8244de5a3277a0743901f",
+      "catalogFileSize": 1127320,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/magicalmirai_2024/bg.png",
+          "sha256": "1ff4d78b6813364735d1d67b69f0ddd422d0ef6f5b1563282448a3ad888efa32",
+          "size": 3632919,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/magicalmirai_2024/bg-2.png",
+          "sha256": "1ff4d78b6813364735d1d67b69f0ddd422d0ef6f5b1563282448a3ad888efa32",
+          "size": 3632919,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/magicalmirai_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c9ff1c1ed1e8bd1bd862a0ba1ede8936",
+      "catalogFileSize": 1333507,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/magicalmirai_2025/bg.png",
+          "sha256": "1abd74a69acdb46c5824ead11fc697261b3a5e0608e771e41f779b4967aca931",
+          "size": 4346833,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/magicalmirai_2025/bg-2.png",
+          "sha256": "1abd74a69acdb46c5824ead11fc697261b3a5e0608e771e41f779b4967aca931",
+          "size": 4346833,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/magicalmirai_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "03434b6bec4c5e686e6861a7b27ae971",
+      "catalogFileSize": 1192059,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/magicalmirai_2026/bg.png",
+          "sha256": "76ccf9d10d6349c7aadf1da358638f6d37e344040d31ae8e85485f74b4252356",
+          "size": 3511792,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/magicalmirai_2026/bg-2.png",
+          "sha256": "76ccf9d10d6349c7aadf1da358638f6d37e344040d31ae8e85485f74b4252356",
+          "size": 3511792,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/memorieseevent_1_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e29414964d1378d2eb7cd3a778e6ba06",
+      "catalogFileSize": 1288703,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/memorieseevent_1_2026/bg.png",
+          "sha256": "8d9bfa2d4c303f1a6cb99ccb80406fa83218cf1b863e4f72bdd986dc8b70b3c4",
+          "size": 3702125,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/memorieseevent_1_2026/bg-2.png",
+          "sha256": "8d9bfa2d4c303f1a6cb99ccb80406fa83218cf1b863e4f72bdd986dc8b70b3c4",
+          "size": 3702125,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/memorieseevent_2_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ec4586ba72efa491671d41060f731f1b",
+      "catalogFileSize": 1313584,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/memorieseevent_2_2026/bg.png",
+          "sha256": "24f80e8cc4cd3936a5b8da837975c2726f2a3e72aa1a0fe2fbd2c85eca5875be",
+          "size": 4704198,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/memorieseevent_2_2026/bg-2.png",
+          "sha256": "24f80e8cc4cd3936a5b8da837975c2726f2a3e72aa1a0fe2fbd2c85eca5875be",
+          "size": 4704198,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/memorieseevent_3_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a5385d4a00b052c0dd7f7902fec2011f",
+      "catalogFileSize": 1300371,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/memorieseevent_3_2026/bg.png",
+          "sha256": "f688eebb9e0f55da43527578d8b01c3f936bbf50e9f12d3fcc6f32e49e5d80c2",
+          "size": 4372851,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/memorieseevent_3_2026/bg-2.png",
+          "sha256": "f688eebb9e0f55da43527578d8b01c3f936bbf50e9f12d3fcc6f32e49e5d80c2",
+          "size": 4372851,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/memorieseevent_4_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "27de162b320fcfdf42388d9b3467ade9",
+      "catalogFileSize": 1201361,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/memorieseevent_4_2026/bg.png",
+          "sha256": "ee2eeb43abd0357e9349d2111f1e9563ad52c8e75463a07bcd5ca44fd3ecc971",
+          "size": 4231327,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/memorieseevent_4_2026/bg-2.png",
+          "sha256": "ee2eeb43abd0357e9349d2111f1e9563ad52c8e75463a07bcd5ca44fd3ecc971",
+          "size": 4231327,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/mikusday_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c509a1ddf4efb287bc264d1bc6b606ec",
+      "catalogFileSize": 1335945,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/mikusday_2024/bg.png",
+          "sha256": "bc6aff4755cfb33a97b40b5bf2492ee97c1cc7cef0f72f5c38b86c6d2ac02b95",
+          "size": 4034221,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/mikusday_2024/bg-2.png",
+          "sha256": "bc6aff4755cfb33a97b40b5bf2492ee97c1cc7cef0f72f5c38b86c6d2ac02b95",
+          "size": 4034221,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/mikusday_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "46ce1ccdf3350b5da06d8a3041434287",
+      "catalogFileSize": 1393443,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/mikusday_2025/bg.png",
+          "sha256": "0a67414ffa0577635d608a98bf37a3b7607330469da295f04d87bbdfb1331e4c",
+          "size": 4221396,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/mikusday_2025/bg-2.png",
+          "sha256": "0a67414ffa0577635d608a98bf37a3b7607330469da295f04d87bbdfb1331e4c",
+          "size": 4221396,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/mikusday_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "949513226fabede7c0e37105dd5fbc6b",
+      "catalogFileSize": 1214176,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/mikusday_2026/bg.png",
+          "sha256": "3c5b6eb66f50096053fdf30f24a95ef477dd4b604c261db798da65ec97fef1e6",
+          "size": 2883626,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/mikusday_2026/bg-2.png",
+          "sha256": "3c5b6eb66f50096053fdf30f24a95ef477dd4b604c261db798da65ec97fef1e6",
+          "size": 2883626,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/movie_countdown_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e98102ed7d56f19e4b1fa343db7ee8a",
+      "catalogFileSize": 1059628,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/movie_countdown_01/bg.png",
+          "sha256": "4bcf1aae04b65b7ec5115e7e9f850678253e1155bf6b3697d120ef51f3db6a90",
+          "size": 2683520,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/movie_countdown_01/bg-2.png",
+          "sha256": "4bcf1aae04b65b7ec5115e7e9f850678253e1155bf6b3697d120ef51f3db6a90",
+          "size": 2683520,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/movie_countdown_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d54a7dd599fb703b2b2cc3686b89a7fa",
+      "catalogFileSize": 1063767,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/movie_countdown_02/bg.png",
+          "sha256": "d019cefe52b71fac8bb603854e80720390aa5ad53c6c89de2af164c0eaa53e15",
+          "size": 2917214,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/movie_countdown_02/bg-2.png",
+          "sha256": "d019cefe52b71fac8bb603854e80720390aa5ad53c6c89de2af164c0eaa53e15",
+          "size": 2917214,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/movie_countdown_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b2bbd134b41081f70a5813574b207dd1",
+      "catalogFileSize": 1070541,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/movie_countdown_03/bg.png",
+          "sha256": "d0e43938414fd01569cae20e940956e662f46507338aa5a193a9c3b0019c0e7f",
+          "size": 2775506,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/movie_countdown_03/bg-2.png",
+          "sha256": "d0e43938414fd01569cae20e940956e662f46507338aa5a193a9c3b0019c0e7f",
+          "size": 2775506,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/movie_countdown_04",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "81d0d0048ce0fc9dbd3dfb36d34f2ec7",
+      "catalogFileSize": 1043689,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/movie_countdown_04/bg.png",
+          "sha256": "014dd75038fe4eb80f4abeeaf7538a69479b7ed5da64e7acfa31701265d4c74c",
+          "size": 2820560,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/movie_countdown_04/bg-2.png",
+          "sha256": "014dd75038fe4eb80f4abeeaf7538a69479b7ed5da64e7acfa31701265d4c74c",
+          "size": 2820560,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/movie_countdown_05",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ad776ea8b581d81e1e5fbc5a32503f2",
+      "catalogFileSize": 1060085,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/movie_countdown_05/bg.png",
+          "sha256": "3db07099a20927f27169bc72bbc5b79f298013fcf28d1b009036b0a100f859dc",
+          "size": 2820734,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/movie_countdown_05/bg-2.png",
+          "sha256": "3db07099a20927f27169bc72bbc5b79f298013fcf28d1b009036b0a100f859dc",
+          "size": 2820734,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/movie_countdown_06",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fdadf902e893252139df79855af4b8e6",
+      "catalogFileSize": 1151416,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/movie_countdown_06/bg.png",
+          "sha256": "a447e990a5a95f3029c70eb757f92c06604cbe8114bee58ea29cef2caa15ed90",
+          "size": 3172975,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/movie_countdown_06/bg-2.png",
+          "sha256": "a447e990a5a95f3029c70eb757f92c06604cbe8114bee58ea29cef2caa15ed90",
+          "size": 3172975,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/newyear_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c88e609daaf81c817bff4e086b18a7e0",
+      "catalogFileSize": 1315958,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/newyear_2024/bg.png",
+          "sha256": "4eaafd576af7d82d3853055b0df3d114847f149892623a788a4e61f10826e4e8",
+          "size": 3723694,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/newyear_2024/bg-2.png",
+          "sha256": "4eaafd576af7d82d3853055b0df3d114847f149892623a788a4e61f10826e4e8",
+          "size": 3723694,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/newyear_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ed00acd32ba8420824f272f46775094f",
+      "catalogFileSize": 1359272,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/newyear_2025/bg.png",
+          "sha256": "8f0adb0af89de9751ed41756914f4d879ca322fbdf9efe706b64317dc3e63d80",
+          "size": 4336490,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/newyear_2025/bg-2.png",
+          "sha256": "8f0adb0af89de9751ed41756914f4d879ca322fbdf9efe706b64317dc3e63d80",
+          "size": 4336490,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/newyear_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "73fa15e0058eeb35345dd59ef222726c",
+      "catalogFileSize": 1303900,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/newyear_2026/bg.png",
+          "sha256": "6cb706ef879b25f433532a2453b7bbf78c53775ad085db15f88f2cb6b6017ec0",
+          "size": 3009923,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/newyear_2026/bg-2.png",
+          "sha256": "6cb706ef879b25f433532a2453b7bbf78c53775ad085db15f88f2cb6b6017ec0",
+          "size": 3009923,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/persona5royal_collab_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "887c71e37654b1b66f4e060f6f393a83",
+      "catalogFileSize": 560497,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/persona5royal_collab_2025/bg.png",
+          "sha256": "93edd6b2dc74048cee8732caae38b49570853daff0ac0e68b8733b4c3184ee1e",
+          "size": 1617004,
+          "width": 2520,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/persona5royal_collab_2025/bg-2.png",
+          "sha256": "93edd6b2dc74048cee8732caae38b49570853daff0ac0e68b8733b4c3184ee1e",
+          "size": 1617004,
+          "width": 2520,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/sanrio_collab_2023",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "66baac2e096530f17b51a639ed3389e6",
+      "catalogFileSize": 1012623,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/sanrio_collab_2023/bg.png",
+          "sha256": "459b14942cb95892e43de64c724800e4de5f8d9269a22b0d914cb8fc62f384a6",
+          "size": 2300224,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/sanrio_collab_2023/bg-2.png",
+          "sha256": "29aebfe0f665a9892e5a57947f99b56436b8726c7555bfc1673b975030512b18",
+          "size": 2300511,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/sanrio_collab_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b75b45083dff9f08358d837cc6a48865",
+      "catalogFileSize": 1026428,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/sanrio_collab_2026/bg.png",
+          "sha256": "7a184c0c96dcb459daa3e221b6ce047b446cccd39b3fd8ec3e7175a5addf3023",
+          "size": 2290145,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/sanrio_collab_2026/bg-2.png",
+          "sha256": "7a184c0c96dcb459daa3e221b6ce047b446cccd39b3fd8ec3e7175a5addf3023",
+          "size": 2290145,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/the_music_style_collab_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1b92eae345b0bdc6bee51acb26e94ca0",
+      "catalogFileSize": 1105946,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/the_music_style_collab_2026/bg.png",
+          "sha256": "e3cfab2795103fb19aa4dfd206248de0c482e09e7e152518eb8d6185137c993a",
+          "size": 3100940,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/the_music_style_collab_2026/bg-2.png",
+          "sha256": "e3cfab2795103fb19aa4dfd206248de0c482e09e7e152518eb8d6185137c993a",
+          "size": 3100940,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/touhouproject_collab_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1a5b464e97fa975557aeedc66c575132",
+      "catalogFileSize": 1149730,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/touhouproject_collab_2025/bg.png",
+          "sha256": "f3d8fdef86779939efb81333ac0b9f3fdb12a9292ed27c6c6f2465dd51acd43e",
+          "size": 2825198,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/touhouproject_collab_2025/bg-2.png",
+          "sha256": "f3d8fdef86779939efb81333ac0b9f3fdb12a9292ed27c6c6f2465dd51acd43e",
+          "size": 2825198,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/valentine_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b901f1d045aecd94b17e364910c7bc64",
+      "catalogFileSize": 1287204,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/valentine_2024/bg.png",
+          "sha256": "81934f6cb21afdd93a393431c53a4d86b8282fe72632c13f21ade528c1b17321",
+          "size": 3354311,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/valentine_2024/bg-2.png",
+          "sha256": "81934f6cb21afdd93a393431c53a4d86b8282fe72632c13f21ade528c1b17321",
+          "size": 3354311,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/valentine_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3abb1d8bb6a8350a1af23fc4dd0e142f",
+      "catalogFileSize": 1357185,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/valentine_2025/bg.png",
+          "sha256": "7406a53f2e43945a46675f0dc73de46686e1be0cd5ac898e7bbde5bd80e2050a",
+          "size": 3914883,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/valentine_2025/bg-2.png",
+          "sha256": "7406a53f2e43945a46675f0dc73de46686e1be0cd5ac898e7bbde5bd80e2050a",
+          "size": 3914883,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/valentine_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c8e93e79acd1de8dc4c0a168f7169585",
+      "catalogFileSize": 1225712,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/valentine_2026/bg.png",
+          "sha256": "05f7dc5dea8699628662d7ef36ff23e64e108e3bdf4d1af74357034ed372121f",
+          "size": 3383655,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/valentine_2026/bg-2.png",
+          "sha256": "05f7dc5dea8699628662d7ef36ff23e64e108e3bdf4d1af74357034ed372121f",
+          "size": 3383655,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/whiteday_2024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5e86633308462fe1f242158896dadde8",
+      "catalogFileSize": 1240562,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/whiteday_2024/bg.png",
+          "sha256": "3797f5887e0df81d72945266deb10520f63b5e68d75c2b003dfba3e7383e35e9",
+          "size": 3131607,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/whiteday_2024/bg-2.png",
+          "sha256": "3797f5887e0df81d72945266deb10520f63b5e68d75c2b003dfba3e7383e35e9",
+          "size": 3131607,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/whiteday_2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "09f7b657835dedad926efcb17780e596",
+      "catalogFileSize": 1230337,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/whiteday_2025/bg.png",
+          "sha256": "ae6bf60e2b392461fdb00e5a9d7458dbfc5ecf296f63642dd0426a72a9bdbb72",
+          "size": 2722816,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/whiteday_2025/bg-2.png",
+          "sha256": "ae6bf60e2b392461fdb00e5a9d7458dbfc5ecf296f63642dd0426a72a9bdbb72",
+          "size": 2722816,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/whiteday_2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ab06b7e262c54d928769bd201311ddad",
+      "catalogFileSize": 1246630,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/whiteday_2026/bg.png",
+          "sha256": "0e104341678f5425faeebca271a7e0ad450e5155c4243642588902eaf55504f9",
+          "size": 3264590,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/whiteday_2026/bg-2.png",
+          "sha256": "0e104341678f5425faeebca271a7e0ad450e5155c4243642588902eaf55504f9",
+          "size": 3264590,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/world_3900_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a3d8a2d5928e62695eae7c47c936cdfe",
+      "catalogFileSize": 1266266,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/world_3900_anniversary/bg.png",
+          "sha256": "ed29961f3cd3986eb3577e2388023b90eed6ae0a346866b046f33c0dc1265c6d",
+          "size": 3579865,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/world_3900_anniversary/bg-2.png",
+          "sha256": "ed29961f3cd3986eb3577e2388023b90eed6ae0a346866b046f33c0dc1265c6d",
+          "size": 3579865,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/world_3900_pre_anniversary",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "04fd588de3d00f2310c116466a411697",
+      "catalogFileSize": 1294243,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/world_3900_pre_anniversary/bg.png",
+          "sha256": "3e0a83a276a750a83ab7bfe1f45de309b7b1b524dbd204bc9481e61142b4e65c",
+          "size": 4150127,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/world_3900_pre_anniversary/bg-2.png",
+          "sha256": "3e0a83a276a750a83ab7bfe1f45de309b7b1b524dbd204bc9481e61142b4e65c",
+          "size": 4150127,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/event/world_championship_2024_spring",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "26cf84ae4339b56ede5a4d62d9cee2b7",
+      "catalogFileSize": 881588,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/event/world_championship_2024_spring/bg.png",
+          "sha256": "f988e2b79dd3d379e83bb29e9e574248660f4b3cc27a853f8c57b039ea30b479",
+          "size": 2674553,
+          "width": 2338,
+          "height": 1440
+        },
+        {
+          "path": "loginbonus/event/world_championship_2024_spring/bg-2.png",
+          "sha256": "f988e2b79dd3d379e83bb29e9e574248660f4b3cc27a853f8c57b039ea30b479",
+          "size": 2674553,
+          "width": 2338,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "bundleName": "loginbonus/normal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b94253a3991b7d9816ea3615ba3c231d",
+      "catalogFileSize": 5543010,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "loginbonus/normal/bg_light_sound.png",
+          "sha256": "4565c2a1403794b0544b6c313e1f6835f2076c53b26c85970590a67541b29ba6",
+          "size": 3270354,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_street.png",
+          "sha256": "53e4d7fbd70af0197163beb9452aecac4e10f98f4c799b6af521e854cef2baed",
+          "size": 3568737,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_light_sound-2.png",
+          "sha256": "4565c2a1403794b0544b6c313e1f6835f2076c53b26c85970590a67541b29ba6",
+          "size": 3270354,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_piapro.png",
+          "sha256": "aef042932ac9f9276787730a7d0dbdedc84ef2fd7f6ea4f3f278f0b183034b82",
+          "size": 2360315,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_idol.png",
+          "sha256": "5b6541ae715ace1c41077e2d99ad6bbdfab61a4a4aaff66a7e5d15096807bc29",
+          "size": 3671598,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_piapro-2.png",
+          "sha256": "aef042932ac9f9276787730a7d0dbdedc84ef2fd7f6ea4f3f278f0b183034b82",
+          "size": 2360315,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_idol-2.png",
+          "sha256": "5b6541ae715ace1c41077e2d99ad6bbdfab61a4a4aaff66a7e5d15096807bc29",
+          "size": 3671598,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_street-2.png",
+          "sha256": "53e4d7fbd70af0197163beb9452aecac4e10f98f4c799b6af521e854cef2baed",
+          "size": 3568737,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_theme_park.png",
+          "sha256": "170e5a17fb7542f5306d89c49849ff4c9d3124c97a823df997bf70ac93a76b4c",
+          "size": 3761767,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_school_refusal.png",
+          "sha256": "737907bf985b974f6e7f04725f368899fe37d5da53b251fdbf5426b6dbfdb1fa",
+          "size": 2789886,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_theme_park-2.png",
+          "sha256": "170e5a17fb7542f5306d89c49849ff4c9d3124c97a823df997bf70ac93a76b4c",
+          "size": 3761767,
+          "width": 2048,
+          "height": 1170
+        },
+        {
+          "path": "loginbonus/normal/bg_school_refusal-2.png",
+          "sha256": "737907bf985b974f6e7f04725f368899fe37d5da53b251fdbf5426b6dbfdb1fa",
+          "size": 2789886,
+          "width": 2048,
+          "height": 1170
+        }
+      ]
+    }
+  ]
+}

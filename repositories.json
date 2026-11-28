@@ -286,6 +286,11 @@
       "name": "untitled-area",
       "status": "ready",
       "url": "https://untitled-world.github.io/untitled-area/"
+    },
+    {
+      "name": "untitled-loginbonus",
+      "status": "ready",
+      "url": "https://untitled-world.github.io/untitled-loginbonus/"
     }
   ],
   "categories": [
@@ -451,8 +456,8 @@
     {
       "prefix": "loginbonus",
       "bundles": 141,
-      "status": "catalog-only",
-      "parent": null
+      "status": "ready",
+      "parent": "untitled-loginbonus"
     },
     {
       "prefix": "score_maker",
