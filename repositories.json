@@ -38,6 +38,11 @@
       "url": null
     },
     {
+      "name": "untitled-title-screen",
+      "status": "planned",
+      "url": null
+    },
+    {
       "name": "untitled-honor",
       "status": "ready",
       "url": "https://untitled-world.github.io/untitled-honor/"
@@ -1525,8 +1530,19 @@
     {
       "prefix": "title_screen",
       "bundles": 29,
-      "status": "catalog-only",
-      "parent": null
+      "status": "partial",
+      "parent": "untitled-title-screen",
+      "coverage": "partial",
+      "children": [
+        {
+          "name": "untitled-title-screen-anniversary-3rd-bg",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-title-screen-anniversary-3rd-bg/",
+          "covers": [
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg"}
+          ]
+        }
+      ]
     },
     {
       "prefix": "unit_story",
