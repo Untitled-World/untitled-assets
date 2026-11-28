@@ -1611,8 +1611,19 @@
     {
       "prefix": "custom_profile",
       "bundles": 35,
-      "status": "ready",
-      "parent": "untitled-custom-profile"
+      "status": "partial",
+      "parent": "untitled-custom-profile",
+      "coverage": "partial",
+      "children": [
+        {
+          "name": "untitled-custom-profile-collection",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-custom-profile-collection/",
+          "covers": [
+            {"match": "prefix", "value": "custom_profile/collection"}
+          ]
+        }
+      ]
     },
     {
       "prefix": "crystal_shop",
