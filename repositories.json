@@ -438,6 +438,14 @@
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_025"},
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_026"}
           ]
+        },
+        {
+          "name": "untitled-mysekai-talk-shgate",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-mysekai-talk-shgate/",
+          "covers": [
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_shgate"}
+          ]
         }
       ]
     },
@@ -1366,6 +1374,25 @@
             {"match": "prefix", "value": "music/long/vs_0006"},
             {"match": "prefix", "value": "music/long/vs_0008"},
             {"match": "prefix", "value": "music/long/vs_0010"}
+          ]
+        },
+        {
+          "name": "untitled-music-long-0021-0040",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-music-long-0021-0040/",
+          "covers": [
+            {"match": "prefix", "value": "music/long/0021"},
+            {"match": "prefix", "value": "music/long/0022"},
+            {"match": "prefix", "value": "music/long/0026"},
+            {"match": "prefix", "value": "music/long/0027"},
+            {"match": "prefix", "value": "music/long/0028"},
+            {"match": "prefix", "value": "music/long/0036"},
+            {"match": "prefix", "value": "music/long/0038"},
+            {"match": "prefix", "value": "music/long/an_0021"},
+            {"match": "prefix", "value": "music/long/an_0022"},
+            {"match": "prefix", "value": "music/long/an_0027"},
+            {"match": "prefix", "value": "music/long/an_0028"},
+            {"match": "prefix", "value": "music/long/an_0038"}
           ]
         },
         {
