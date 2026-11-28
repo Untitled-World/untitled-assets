@@ -323,7 +323,9 @@
           "name": "untitled-bgm",
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-bgm/",
-          "covers": "sound配下でBGMと名の付くバンドル"
+          "covers": [
+            {"match": "contains", "value": "bgm"}
+          ]
         }
       ]
     },
@@ -350,631 +352,841 @@
           "name": "untitled-character-member-res001",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res001"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res001"}
+          ]
         },
         {
           "name": "untitled-character-member-res002",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res002"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res002"}
+          ]
         },
         {
           "name": "untitled-character-member-res003",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res003"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res003"}
+          ]
         },
         {
           "name": "untitled-character-member-res004",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res004"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res004"}
+          ]
         },
         {
           "name": "untitled-character-member-res005",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res005"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res005"}
+          ]
         },
         {
           "name": "untitled-character-member-res006",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res006"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res006"}
+          ]
         },
         {
           "name": "untitled-character-member-res007",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res007"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res007"}
+          ]
         },
         {
           "name": "untitled-character-member-res008",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res008"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res008"}
+          ]
         },
         {
           "name": "untitled-character-member-res009",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res009"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res009"}
+          ]
         },
         {
           "name": "untitled-character-member-res010",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res010"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res010"}
+          ]
         },
         {
           "name": "untitled-character-member-res011",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res011"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res011"}
+          ]
         },
         {
           "name": "untitled-character-member-res012",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res012"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res012"}
+          ]
         },
         {
           "name": "untitled-character-member-res013",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res013"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res013"}
+          ]
         },
         {
           "name": "untitled-character-member-res014",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res014"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res014"}
+          ]
         },
         {
           "name": "untitled-character-member-res015",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res015"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res015"}
+          ]
         },
         {
           "name": "untitled-character-member-res016",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res016"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res016"}
+          ]
         },
         {
           "name": "untitled-character-member-res017",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res017"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res017"}
+          ]
         },
         {
           "name": "untitled-character-member-res018",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res018"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res018"}
+          ]
         },
         {
           "name": "untitled-character-member-res019",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res019"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res019"}
+          ]
         },
         {
           "name": "untitled-character-member-res020",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res020"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res020"}
+          ]
         },
         {
           "name": "untitled-character-member-res021",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res021"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res021"}
+          ]
         },
         {
           "name": "untitled-character-member-res022",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res022"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res022"}
+          ]
         },
         {
           "name": "untitled-character-member-res023",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res023"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res023"}
+          ]
         },
         {
           "name": "untitled-character-member-res024",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res024"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res024"}
+          ]
         },
         {
           "name": "untitled-character-member-res025",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res025"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res025"}
+          ]
         },
         {
           "name": "untitled-character-member-res026",
           "status": "planned",
           "url": null,
-          "covers": "character/member/res026"
+          "covers": [
+            {"match": "prefix", "value": "character/member/res026"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res001",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res001"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res001"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res002",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res002"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res002"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res003",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res003"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res003"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res004",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res004"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res004"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res005",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res005"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res005"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res006",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res006"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res006"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res007",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res007"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res007"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res008",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res008"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res008"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res009",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res009"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res009"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res010",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res010"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res010"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res011",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res011"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res011"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res012",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res012"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res012"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res013",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res013"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res013"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res014",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res014"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res014"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res015",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res015"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res015"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res016",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res016"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res016"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res017",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res017"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res017"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res018",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res018"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res018"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res019",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res019"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res019"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res020",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res020"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res020"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res021",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res021"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res021"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res022",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res022"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res022"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res023",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res023"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res023"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res024",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res024"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res024"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res025",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res025"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res025"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-res026",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout/res026"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout/res026"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res001",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res001"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res001"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res002",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res002"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res002"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res003",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res003"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res003"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res004",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res004"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res004"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res005",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res005"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res005"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res006",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res006"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res006"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res007",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res007"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res007"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res008",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res008"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res008"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res009",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res009"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res009"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res010",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res010"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res010"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res011",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res011"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res011"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res012",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res012"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res012"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res013",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res013"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res013"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res014",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res014"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res014"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res015",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res015"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res015"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res016",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res016"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res016"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res017",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res017"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res017"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res018",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res018"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res018"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res019",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res019"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res019"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res020",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res020"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res020"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res021",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res021"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res021"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res022",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res022"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res022"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res023",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res023"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res023"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res024",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res024"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res024"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res025",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res025"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res025"}
+          ]
         },
         {
           "name": "untitled-character-member-small-res026",
           "status": "planned",
           "url": null,
-          "covers": "character/member_small/res026"
+          "covers": [
+            {"match": "prefix", "value": "character/member_small/res026"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res001",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res001"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res001"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res002",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res002"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res002"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res003",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res003"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res003"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res004",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res004"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res004"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res005",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res005"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res005"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res006",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res006"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res006"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res007",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res007"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res007"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res008",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res008"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res008"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res009",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res009"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res009"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res010",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res010"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res010"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res011",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res011"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res011"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res012",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res012"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res012"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res013",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res013"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res013"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res014",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res014"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res014"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res015",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res015"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res015"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res016",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res016"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res016"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res017",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res017"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res017"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res018",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res018"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res018"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res019",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res019"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res019"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res020",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res020"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res020"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res021",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res021"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res021"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res022",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res022"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res022"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res023",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res023"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res023"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res024",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res024"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res024"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res025",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res025"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res025"}
+          ]
         },
         {
           "name": "untitled-character-member-cutout-trm-res026",
           "status": "planned",
           "url": null,
-          "covers": "character/member_cutout_trm/res026"
+          "covers": [
+            {"match": "prefix", "value": "character/member_cutout_trm/res026"}
+          ]
         },
         {
           "name": "untitled-character-member-gacha",
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-character-member-gacha/",
-          "covers": "character/member_gacha"
+          "covers": [
+            {"match": "prefix", "value": "character/member_gacha"}
+          ]
         }
       ]
     },
@@ -989,7 +1201,9 @@
           "name": "untitled-jacket",
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-jacket/",
-          "covers": "music/jacket"
+          "covers": [
+            {"match": "prefix", "value": "music/jacket"}
+          ]
         }
       ]
     },
