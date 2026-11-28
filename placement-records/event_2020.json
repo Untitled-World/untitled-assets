@@ -1,0 +1,1770 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-event-2020",
+  "kind": "event",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T04:41:47.068263+09:00",
+  "repository": "Untitled-World/untitled-event-2020",
+  "publicationCommit": "36c560747dd5b96d6df527516f29b638c1e9ee5f",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "event/event_culturalfestival_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "55fbaef79db45f41d938f7f5965c64b1",
+      "catalogFileSize": 921227,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_culturalfestival_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e43b7e02443cb0b8dbbf2d004b6ffe3a",
+      "catalogFileSize": 11173,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventBadge_2.png",
+          "sha256": "fd3d224daf951bb91b7d9c2afc695218ac291a591b9f7c536ba7103c83549be2",
+          "size": 3554,
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventBadge_1.png",
+          "sha256": "979d7374a3ab6d270b9aba0064e97ef24490e6a23284a04deaa929e32c0d9af1",
+          "size": 7781,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventPoint_1.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventPoint_2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "4227ee40917ba8532de219de480f8415e9ad5d8ab604dabfe3c9030e0ed5e3f9",
+          "size": 3598,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_culturalfestival_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "92362b7357b28001aa09340fdea6dde792629572ab405007db93fb94188903a3",
+          "size": 7768,
+          "width": 73,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_culturalfestival_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "48aedb4800fbff4b718fa18ac1d3c3a6",
+      "catalogFileSize": 41175,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_culturalfestival_2020/logo/logo.png",
+          "sha256": "bab6f3a6841c78574a4ec1dd1c610a6fbd3ef88fde3e2569b9045433157b9f43",
+          "size": 104495,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_culturalfestival_2020/logo/logo-2.png",
+          "sha256": "e32a86d2e79aee592ec3ec20d6bd44b7bf5b6a7563f0ca58e7b0316874fc4d91",
+          "size": 102729,
+          "width": 598,
+          "height": 234
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_culturalfestival_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "83e6c5802ab9b10c8f82f3f3df7578c8",
+      "catalogFileSize": 1320639,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_culturalfestival_2020/screen/character.png",
+          "sha256": "1ef74a2ff2adecf948a33275ebee656aa6e6f0966dccc79db9598fa1babef17a",
+          "size": 818316,
+          "width": 983,
+          "height": 1068
+        },
+        {
+          "path": "event/event_culturalfestival_2020/screen/character-2.png",
+          "sha256": "9a4082a3746574ea2d3f0941582f11c85e0cf911ca2d39d439becf98ca81048a",
+          "size": 860903,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_culturalfestival_2020/screen/bg.png",
+          "sha256": "8e905c137f4b087b08212847ad6e09a526172b4e97d75081ef6529691e8dc110",
+          "size": 2336634,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_culturalfestival_2020/screen/bg-2.png",
+          "sha256": "8e905c137f4b087b08212847ad6e09a526172b4e97d75081ef6529691e8dc110",
+          "size": 2336634,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_culturalfestival_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9a1d7406b64c643771d6533de4cfb950",
+      "catalogFileSize": 89555,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_culturalfestival_2020/slide/deck/event_04.png",
+          "sha256": "92b3ac6f1774c5dd33fdc97decbe291760b5bae4609189a1dd45a40119ff2aff",
+          "size": 261482,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_culturalfestival_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9922183ecf1057a0c037e8bb0f80dd0e",
+      "catalogFileSize": 478395,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_culturalfestival_2020/slide/top/event_01.png",
+          "sha256": "1cdcbb7f14125b7bf6274e7479e96e0472eb511cdadb5810f3aadc818f2f0c5d",
+          "size": 554261,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_culturalfestival_2020/slide/top/event_02.png",
+          "sha256": "4813485290376d1685dc1464629cff23020548cfd6be13c36ccfc3acd8177093",
+          "size": 485443,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_culturalfestival_2020/slide/top/event_03.png",
+          "sha256": "71b2d5bc798dfb47cb5d975f7e57c2f0fb569bc4f03b5802b4236108c2a1b99e",
+          "size": 256810,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_culturalfestival_2020/slide/top/event_04.png",
+          "sha256": "92b3ac6f1774c5dd33fdc97decbe291760b5bae4609189a1dd45a40119ff2aff",
+          "size": 261482,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_forward_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c0f317771ed95719b6f2bc11af123a23",
+      "catalogFileSize": 582688,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_forward_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "24930f4cf39bf6907fb535568a3ac727",
+      "catalogFileSize": 11156,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_forward_2020/icon/icon_eventPoint_2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_forward_2020/icon/icon_eventBadge_1.png",
+          "sha256": "83b9a608d3eb5836fe58449ab36cd7bbb817f59d95aeafb50721db738992686e",
+          "size": 7886,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_forward_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "61206db5b649b79260e5b2fb3ed0c725ab735b294dc0a35f5579eb67ce50f134",
+          "size": 7855,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_forward_2020/icon/icon_eventPoint_1.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_forward_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_forward_2020/icon/icon_eventBadge_2.png",
+          "sha256": "0f03c289e97c32318921f62c53be2d0901fac4c8489ca234088738bfc95a0fa5",
+          "size": 3570,
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "event/event_forward_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "073e865c2129da444bc6e7771bbc927e41a1d5beb1705090eb93daeb83390daf",
+          "size": 3591,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_forward_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_forward_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a9be098414fc17c2e1f2cebf92f4f83d",
+      "catalogFileSize": 35423,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_forward_2020/logo/logo.png",
+          "sha256": "40b9f4cc125298fe595c82efcc5955f2466f7275dc592a86f3dc6a4c3d29a58a",
+          "size": 67628,
+          "width": 544,
+          "height": 285
+        },
+        {
+          "path": "event/event_forward_2020/logo/logo-2.png",
+          "sha256": "7c40bbea8b031df339c602987214f7c231a450ab2213f5559b7edad9065898a8",
+          "size": 68258,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_forward_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6849a9b28bcf2fda558a5466647a70a8",
+      "catalogFileSize": 1362824,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_forward_2020/screen/character.png",
+          "sha256": "7328af405719af8e34c2bea0569d45b0ae6fbe3ff54f9f67ce22a920643be33d",
+          "size": 902878,
+          "width": 1136,
+          "height": 1012
+        },
+        {
+          "path": "event/event_forward_2020/screen/banner.png",
+          "sha256": "cc9ac7ee55f9321e76d21ad185e50a4d1bf5c9bf432540d29f8812fcc2b44603",
+          "size": 133804,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_forward_2020/screen/character-2.png",
+          "sha256": "34f75b94180956b1e180ea86225ed2a2cfb473693da87d097f30f1f5fa43db4b",
+          "size": 1099289,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_forward_2020/screen/bg.png",
+          "sha256": "b450e9a7b4eb8a31ea6bd7aec8e24fa8b8137e72f7cee908500dcb781f119ebb",
+          "size": 2363065,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_forward_2020/screen/bg-2.png",
+          "sha256": "b450e9a7b4eb8a31ea6bd7aec8e24fa8b8137e72f7cee908500dcb781f119ebb",
+          "size": 2363065,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_forward_2020/screen/banner-2.png",
+          "sha256": "cc9ac7ee55f9321e76d21ad185e50a4d1bf5c9bf432540d29f8812fcc2b44603",
+          "size": 133804,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_forward_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2f4104a6a42ba375cb6722e8452566f6",
+      "catalogFileSize": 90133,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_forward_2020/slide/deck/event_04.png",
+          "sha256": "7814e58588d18e40d638bd608894283481f594bd3aadf1ff05635d191a5228b5",
+          "size": 260426,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_forward_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "32d115976355f889216285fc32f5b5ec",
+      "catalogFileSize": 479434,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_forward_2020/slide/top/event_03.png",
+          "sha256": "2c51423f7327fb45ec187fdfb9c20543180d370dc84cbd586bac22b240bc5dfa",
+          "size": 255343,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_forward_2020/slide/top/event_04.png",
+          "sha256": "7814e58588d18e40d638bd608894283481f594bd3aadf1ff05635d191a5228b5",
+          "size": 260426,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_forward_2020/slide/top/event_02.png",
+          "sha256": "72cd49b5d0d50fc8c9ad5aa2fb5de0c072f500a0553ef67035eb4214943ca13b",
+          "size": 471922,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_forward_2020/slide/top/event_01.png",
+          "sha256": "8a07312baecc82e82914f779fceff899a8fe3fe7d7d06d3378730307f3af3a89",
+          "size": 533925,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_jackpod_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4e5c4b321951e8602e2dd8feb20a1726",
+      "catalogFileSize": 715268,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_jackpod_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "598e9828cf5ff8d46016de460112d77f",
+      "catalogFileSize": 11128,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventBadge_1.png",
+          "sha256": "526bf0f54982ef03f162d24d0be7d749c466e10907a8c9a66290961021cfff8a",
+          "size": 7841,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventPoint_2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventBadge_2.png",
+          "sha256": "073e865c2129da444bc6e7771bbc927e41a1d5beb1705090eb93daeb83390daf",
+          "size": 3591,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventPoint_1.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "0f03c289e97c32318921f62c53be2d0901fac4c8489ca234088738bfc95a0fa5",
+          "size": 3570,
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "561f148b194753e5c23ba0f2a54cc827a47701475f053531f8e1d700d7878e04",
+          "size": 7901,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_jackpod_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_jackpod_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8c52242c345206ad23a80b352c7a858f",
+      "catalogFileSize": 61501,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_jackpod_2020/logo/logo.png",
+          "sha256": "4d92b3c8ade2c3b55bb9daf93e22bdd92df407ab8ed0cf6f292fe50d9e92f6a4",
+          "size": 220046,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_jackpod_2020/logo/logo-2.png",
+          "sha256": "04a0fad106f5e432f33d304c4a7cd7934043045ec0eb45d45605f0bf3931b31e",
+          "size": 220055,
+          "width": 596,
+          "height": 298
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_jackpod_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fa638114ca35654271485ec5a365f2ad",
+      "catalogFileSize": 1343729,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_jackpod_2020/screen/banner.png",
+          "sha256": "a6838e4880ce249d8e99e7c6f2450b492ff50663a41b1f6fc05cba7a32506bf9",
+          "size": 146860,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_jackpod_2020/screen/character.png",
+          "sha256": "5b60274c9fe967d23554fba9068fe68ac824d0dbb3b84e8dfa1820131e607d41",
+          "size": 729846,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_jackpod_2020/screen/banner-2.png",
+          "sha256": "a6838e4880ce249d8e99e7c6f2450b492ff50663a41b1f6fc05cba7a32506bf9",
+          "size": 146860,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_jackpod_2020/screen/character-2.png",
+          "sha256": "112736651309857ac1f93982619e41e0d000939a5ee71cd3fef65c8f947b0f18",
+          "size": 658776,
+          "width": 751,
+          "height": 1044
+        },
+        {
+          "path": "event/event_jackpod_2020/screen/bg.png",
+          "sha256": "d097f829e596538cc745f7e0ba6c1546be5569b3ca31719c53e822ced9d1aa6d",
+          "size": 2525502,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_jackpod_2020/screen/bg-2.png",
+          "sha256": "3de394c09f0b963e4b71e7a338c5473ef20f24c74aa9d24e97b43d6f932df5eb",
+          "size": 2525506,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_jackpod_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e06f339f6853751231eb1638907eca89",
+      "catalogFileSize": 89786,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_jackpod_2020/slide/deck/event_04.png",
+          "sha256": "67696b686c7ed40285abc6397ae6ec74f4ab926ed27ae927c3fa2bb51c056ba6",
+          "size": 260172,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_jackpod_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d7fbd0b393fdc61e8d5ed927ca785351",
+      "catalogFileSize": 479404,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_jackpod_2020/slide/top/event_01.png",
+          "sha256": "3e8c93e32f70556ff1772c686f96402412ad4578547d0008503793054b85aabc",
+          "size": 572585,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_jackpod_2020/slide/top/event_02.png",
+          "sha256": "ec2b1ee79e55e551a31bc0f4c81ee15b8e70d91da573945a37fe5bbaf14f0b15",
+          "size": 502383,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_jackpod_2020/slide/top/event_03.png",
+          "sha256": "d67ad5e8c53820419252f44f59e461b8f1028922331fc640e72b1b54d727545e",
+          "size": 256612,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_jackpod_2020/slide/top/event_04.png",
+          "sha256": "67696b686c7ed40285abc6397ae6ec74f4ab926ed27ae927c3fa2bb51c056ba6",
+          "size": 260172,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_newyear_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ae9e7fa298c3b9b4c69764a3d6307585",
+      "catalogFileSize": 1422693,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_newyear_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "828b7e4990ee9a2da42c52c70d32dca3",
+      "catalogFileSize": 11164,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventBadge_1.png",
+          "sha256": "57ec1d034bf0c36e27eedd340515a47c861c1202f64f69f839cbccd30799ec50",
+          "size": 7652,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventBadge_2.png",
+          "sha256": "14ff77c4fc9b7ecdc2ca56970845a88556a709b25653f5be048736cc411d7b3d",
+          "size": 3598,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "68559f1e638e7b9e2d4406e0248ded8686998a7e8a259d8ad06066badc894127",
+          "size": 3573,
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventPoint_2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "ab0549f2ec4f0a50324bac1786d53dd08aeb0a170c88777e5c790fe3123e39d9",
+          "size": 7664,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventPoint_1.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_newyear_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_newyear_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "62bc6d651fb1939cf488701a66fab024",
+      "catalogFileSize": 46016,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_newyear_2020/logo/logo.png",
+          "sha256": "c59a083193c810859d0f36ef25d8e49dfca447d8bad3a3b4bbc629f32e7c7f8b",
+          "size": 118891,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_newyear_2020/logo/logo-2.png",
+          "sha256": "4468a4dde767fab32470ce989a123f9351d9fbb8ca1864746051fab112199faa",
+          "size": 118188,
+          "width": 574,
+          "height": 288
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_newyear_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5b5129e1405cad341faf523848134af7",
+      "catalogFileSize": 1447879,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_newyear_2020/screen/character.png",
+          "sha256": "72c3bf639b98457bbba35f96892d608d22ec00c7779aea7a131ae16a2bd2c530",
+          "size": 1266269,
+          "width": 1341,
+          "height": 1055
+        },
+        {
+          "path": "event/event_newyear_2020/screen/bg.png",
+          "sha256": "f40c971107107615580d95dc3851307c25fb834e8a523f9825b72c127833c1ec",
+          "size": 3099023,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_newyear_2020/screen/bg-2.png",
+          "sha256": "f40c971107107615580d95dc3851307c25fb834e8a523f9825b72c127833c1ec",
+          "size": 3099023,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_newyear_2020/screen/character-2.png",
+          "sha256": "cec8dc2e63e806cbb98933e843c920cd7c63bac7aac2601468eba7b6164d63a8",
+          "size": 1292213,
+          "width": 1700,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_newyear_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "420c61f50f453787254e0553323d67fa",
+      "catalogFileSize": 96182,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_newyear_2020/slide/deck/event_04.png",
+          "sha256": "a7948a976d29658e0c92f74b60358f663f320276d7f911254e69a51c1bc1abf8",
+          "size": 281594,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_newyear_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4b8b3c27625aee379e92577a1f27d999",
+      "catalogFileSize": 479686,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_newyear_2020/slide/top/event_01.png",
+          "sha256": "3c7f9fc76a2d791eeff203abdf60a98359ced5d726e8afd374ad2046bbcd16a6",
+          "size": 499498,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_newyear_2020/slide/top/event_03.png",
+          "sha256": "3644bc749d69e7406d2d1f0b7da319cd467aac29d2a0022f659621e5bfb878d1",
+          "size": 256304,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_newyear_2020/slide/top/event_02.png",
+          "sha256": "760d7912014fac711ce17e8192865656c4dd1ba6ffe015ad0a550d6a3fd3250a",
+          "size": 492632,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_newyear_2020/slide/top/event_04.png",
+          "sha256": "a7948a976d29658e0c92f74b60358f663f320276d7f911254e69a51c1bc1abf8",
+          "size": 281594,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nijiiro_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f9b4a54d406f0f2a1b9404e062538b93",
+      "catalogFileSize": 620475,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_nijiiro_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4ced6dd857ef7d59f789353dab55014b",
+      "catalogFileSize": 11132,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventBadge_2.png",
+          "sha256": "678fcf6d6d7149c8e9d2dcbb539c0049603b9b36174c92a2c7edee3e9b634ebc",
+          "size": 3500,
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventPoint_2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventPoint_1.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "a81377c10eab151e606812f39c47a9b1e264d1f6980a3df73a6ca48c8debf994",
+          "size": 3559,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventBadge_1.png",
+          "sha256": "b15cf3c393ad61c9cc4eb5862781c0e6f49ae07db89cad7175da72148cc439da",
+          "size": 7938,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_nijiiro_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "aec14a50226d69caa9660f30deac2dd1b1a4c41cb14e52cd46277fb56b050467",
+          "size": 7873,
+          "width": 80,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nijiiro_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2d77344d5e1ee48e2eadce382c317737",
+      "catalogFileSize": 52733,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nijiiro_2020/logo/logo.png",
+          "sha256": "980d615860611c3d1093ec6f06256b30b9ccec778fb51b81a9f3c56082c9b9cf",
+          "size": 161560,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_nijiiro_2020/logo/logo-2.png",
+          "sha256": "d899ef3ae2492ed29662f4acc9557d1b7a3b2b5ea03c03612ad9f01aaa29ef1a",
+          "size": 161553,
+          "width": 598,
+          "height": 298
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nijiiro_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "366d7e944f712b714fd5341d55e77b55",
+      "catalogFileSize": 1453841,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nijiiro_2020/screen/bg.png",
+          "sha256": "f744bec868059ad2183123055cddc4cea88021b299109f2d65c332de4de08dc1",
+          "size": 2233209,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_nijiiro_2020/screen/character.png",
+          "sha256": "beee1be2444e59bd180fa8b274ba9409c7661b6ea28db59592e41873e4a44168",
+          "size": 1085246,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_nijiiro_2020/screen/banner.png",
+          "sha256": "45bfa6bdeaf88d14eaeaade48cfa00914d66ee9e966566d3704cf2b8fe65fec8",
+          "size": 131737,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_nijiiro_2020/screen/character-2.png",
+          "sha256": "de983a4feb957022596a2b44ab19d35ffbd8fe5af1f9f9e3ae79e4b51a7e4760",
+          "size": 1067725,
+          "width": 1366,
+          "height": 1028
+        },
+        {
+          "path": "event/event_nijiiro_2020/screen/banner-2.png",
+          "sha256": "45bfa6bdeaf88d14eaeaade48cfa00914d66ee9e966566d3704cf2b8fe65fec8",
+          "size": 131737,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_nijiiro_2020/screen/bg-2.png",
+          "sha256": "f744bec868059ad2183123055cddc4cea88021b299109f2d65c332de4de08dc1",
+          "size": 2233209,
+          "width": 2048,
+          "height": 1261
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nijiiro_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f564f06471b9f872b865660d41e0ec74",
+      "catalogFileSize": 93270,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nijiiro_2020/slide/deck/event_04.png",
+          "sha256": "062765fcb1673a7befc45a5b58431c85654a264e2f12ffa053535212bb122d76",
+          "size": 281262,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_nijiiro_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2b5992ac58b35b4ed1c61265f65d5906",
+      "catalogFileSize": 484485,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_nijiiro_2020/slide/top/event_04.png",
+          "sha256": "062765fcb1673a7befc45a5b58431c85654a264e2f12ffa053535212bb122d76",
+          "size": 281262,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_nijiiro_2020/slide/top/event_03.png",
+          "sha256": "65ba97c4d358f98901b8d2a88ecc82ba5ae6a6b11a8f758bb56cb24040badc26",
+          "size": 255993,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_nijiiro_2020/slide/top/event_01.png",
+          "sha256": "fdbc729af5e56e4f45b0673c6f414a69dcee1503fc680aa8ec063e4c85198e81",
+          "size": 553489,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_nijiiro_2020/slide/top/event_02.png",
+          "sha256": "0d4bd23834a34f9466e6a332b9b48e0e0bc409293f5fb86318b7eedc4d1d859b",
+          "size": 495453,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_potato_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e08832855968a4428e9d1b2ffd5fcbb5",
+      "catalogFileSize": 651884,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_potato_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f047ae5c86eb8448df1f4ee30b2f5bf6",
+      "catalogFileSize": 11237,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_potato_2020/icon/icon_eventBadge_1.png",
+          "sha256": "b99a3a75d410d754d4542825091a19f3d167f7d102b7c75c8f9b898394a0ab49",
+          "size": 7456,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_potato_2020/icon/icon_eventPoint_1.png",
+          "sha256": "d2bada84bc92899bd398f005a47ccb0cbf99889e6c18d80b6181e07c49b556b2",
+          "size": 8606,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_potato_2020/icon/icon_eventPoint_2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_potato_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "211b2110b5c30f15ffaefd6ae09391e6f9b04d4584f0434c02262f2adbb70bb8",
+          "size": 7455,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_potato_2020/icon/icon_eventBadge_2.png",
+          "sha256": "adfc00b9b59eb308295b5ec28dcac1c30026263969eea7f44759152ac0d241cc",
+          "size": 3445,
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "event/event_potato_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "f61152f19b9a84de5d4ad3439ede161e56348e9523673a40e1df73628da7c60e",
+          "size": 8616,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_potato_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_potato_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "9f2ef1f497133bddacd12dfb3bb9d8f4f6070bc1d542f7b7e687494da8db8e98",
+          "size": 3480,
+          "width": 46,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_potato_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b4988a4dcd527327803f66be9d172ded",
+      "catalogFileSize": 55142,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_potato_2020/logo/logo.png",
+          "sha256": "3058fd850d3203ce30e7f0a381d015f9425a04fac9053d6d8f6674c7f0764479",
+          "size": 176458,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_potato_2020/logo/logo-2.png",
+          "sha256": "8b597cd1259817d04e9580b40dea9ed5dcccbc0aed728f3f9f831ea6019e3b13",
+          "size": 176500,
+          "width": 594,
+          "height": 298
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_potato_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c52cb476b08eecc83661e406456df82e",
+      "catalogFileSize": 1337704,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_potato_2020/screen/bg.png",
+          "sha256": "df13ea20b5d005005224405e506c474bcc854a684a815b0794243bb4c0e19262",
+          "size": 2728686,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_potato_2020/screen/character.png",
+          "sha256": "38101fddd8220850556e09a4d5d3a19deb14b450ef74abb4ce266f0f4599cb50",
+          "size": 724193,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_potato_2020/screen/banner.png",
+          "sha256": "54ddd3541934558f6c0a2c39bdd2bc1ec89f19ff590b0465661c14a499b643cf",
+          "size": 133276,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_potato_2020/screen/character-2.png",
+          "sha256": "ab021023b2f351941c75810bc3812323d6bdf7e7a6c4c0d634c82469c1864c8b",
+          "size": 668428,
+          "width": 816,
+          "height": 1070
+        },
+        {
+          "path": "event/event_potato_2020/screen/bg-2.png",
+          "sha256": "df13ea20b5d005005224405e506c474bcc854a684a815b0794243bb4c0e19262",
+          "size": 2728686,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_potato_2020/screen/banner-2.png",
+          "sha256": "54ddd3541934558f6c0a2c39bdd2bc1ec89f19ff590b0465661c14a499b643cf",
+          "size": 133276,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_potato_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b1388c14bcce12fedec2ec7eee3c09fb",
+      "catalogFileSize": 89101,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_potato_2020/slide/deck/event_04.png",
+          "sha256": "215e20d6d9452dd59b32f48ea0ce73a77a0849e7b1b4ec9cec1963101584d9f0",
+          "size": 264420,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_potato_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dcdf39def3a303c74fd9f23dcc2f59cd",
+      "catalogFileSize": 476674,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_potato_2020/slide/top/event_04.png",
+          "sha256": "215e20d6d9452dd59b32f48ea0ce73a77a0849e7b1b4ec9cec1963101584d9f0",
+          "size": 264420,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_potato_2020/slide/top/event_02.png",
+          "sha256": "73e793cdaf7e55a1550961d137d3a40407eed083357e3efd861876c22f4a71e9",
+          "size": 471779,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_potato_2020/slide/top/event_01.png",
+          "sha256": "f8a4f913cb20d4eb839706fdbaff951e582371a27ee178d22bc2258177029095",
+          "size": 504708,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_potato_2020/slide/top/event_03.png",
+          "sha256": "5e0a7268f319b1ef7ac84244da079d908e72b8413049834be1ecd0fc478d27e5",
+          "size": 254534,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_restart_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2932c5a83241f630c5e8bd76673b5de3",
+      "catalogFileSize": 598417,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_restart_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "270e5403be5f4be8d05c9856b90e65e2",
+      "catalogFileSize": 11166,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_restart_2020/icon/icon_eventBadge_1.png",
+          "sha256": "b15cf3c393ad61c9cc4eb5862781c0e6f49ae07db89cad7175da72148cc439da",
+          "size": 7938,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_restart_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "aec14a50226d69caa9660f30deac2dd1b1a4c41cb14e52cd46277fb56b050467",
+          "size": 7873,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_restart_2020/icon/icon_eventPoint_2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_restart_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_restart_2020/icon/icon_eventPoint_1.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_restart_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_restart_2020/icon/icon_eventBadge_2.png",
+          "sha256": "a81377c10eab151e606812f39c47a9b1e264d1f6980a3df73a6ca48c8debf994",
+          "size": 3559,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_restart_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "678fcf6d6d7149c8e9d2dcbb539c0049603b9b36174c92a2c7edee3e9b634ebc",
+          "size": 3500,
+          "width": 48,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_restart_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "079b51fe1c1f63c51c81ddedbd49c806",
+      "catalogFileSize": 48424,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_restart_2020/logo/logo.png",
+          "sha256": "98d8f83b585e5bbf4d99d20e7546a9534c1951d3c0d88aa5a15f28f08d913b4b",
+          "size": 128857,
+          "width": 600,
+          "height": 300
+        },
+        {
+          "path": "event/event_restart_2020/logo/logo-2.png",
+          "sha256": "006bb761c6af2d1f5a1a0c0cf43f0cbf7e7542b96819d81cf3c4e12a8d88094b",
+          "size": 129089,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_restart_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0efa13412ebc9a7295ea5ab26ecf5249",
+      "catalogFileSize": 1498085,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_restart_2020/screen/bg.png",
+          "sha256": "87bfa1ef412a1f1fe16d6447d6a9ce0d3bafe5bfeadb91424250626063ef27e3",
+          "size": 2957410,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_restart_2020/screen/character.png",
+          "sha256": "4f522db71f9cd2397eaf781ee693c8af65078667da1e90aaf2055ed0b6d769c2",
+          "size": 1122931,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_restart_2020/screen/bg-2.png",
+          "sha256": "87bfa1ef412a1f1fe16d6447d6a9ce0d3bafe5bfeadb91424250626063ef27e3",
+          "size": 2957410,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_restart_2020/screen/banner.png",
+          "sha256": "a722b5eb9bde073ec15b3966591ed7f6fc9b7431c1d8b9d3dd381823f28d0a7a",
+          "size": 127656,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_restart_2020/screen/banner-2.png",
+          "sha256": "a722b5eb9bde073ec15b3966591ed7f6fc9b7431c1d8b9d3dd381823f28d0a7a",
+          "size": 127656,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_restart_2020/screen/character-2.png",
+          "sha256": "69a86b510be3edaa34a64d8c787107b0e219aefda4c097d41d790203ffeb6583",
+          "size": 1091250,
+          "width": 1265,
+          "height": 1068
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_restart_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4c9b90cce49ccaa9ec87c1f596448e08",
+      "catalogFileSize": 89771,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_restart_2020/slide/deck/event_04.png",
+          "sha256": "0b91e33119618363129494aef2a27c9aea4bb9d89eaf9d0ef872dbf3d27764a8",
+          "size": 264399,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_restart_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "61f7f97a458de537773e65a5391beb09",
+      "catalogFileSize": 478825,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_restart_2020/slide/top/event_03.png",
+          "sha256": "65ba97c4d358f98901b8d2a88ecc82ba5ae6a6b11a8f758bb56cb24040badc26",
+          "size": 255993,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_restart_2020/slide/top/event_04.png",
+          "sha256": "0b91e33119618363129494aef2a27c9aea4bb9d89eaf9d0ef872dbf3d27764a8",
+          "size": 264399,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_restart_2020/slide/top/event_01.png",
+          "sha256": "797be4b7d46f1ae72465991e72177167c1a2666a6b061acfe1d7c6045c92831e",
+          "size": 583428,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_restart_2020/slide/top/event_02.png",
+          "sha256": "aa8ab92dc3a024a7ad4fb1fa0e9a5a715a76b405b5ec149844dae508c6733af7",
+          "size": 509170,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sportsfestival_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7eeb22aa3c0e8425a312d40aa75e0aaa",
+      "catalogFileSize": 494295,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_sportsfestival_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "70d58d6b25bd141244c604a162b880f0",
+      "catalogFileSize": 11181,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventBadge_2.png",
+          "sha256": "14ff77c4fc9b7ecdc2ca56970845a88556a709b25653f5be048736cc411d7b3d",
+          "size": 3598,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventBadge_1.png",
+          "sha256": "57ec1d034bf0c36e27eedd340515a47c861c1202f64f69f839cbccd30799ec50",
+          "size": 7652,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventPoint_2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "ab0549f2ec4f0a50324bac1786d53dd08aeb0a170c88777e5c790fe3123e39d9",
+          "size": 7664,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventPoint_1.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_sportsfestival_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "68559f1e638e7b9e2d4406e0248ded8686998a7e8a259d8ad06066badc894127",
+          "size": 3573,
+          "width": 48,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sportsfestival_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ae47933919f5d5648557bf939e53e07d",
+      "catalogFileSize": 38563,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sportsfestival_2020/logo/logo.png",
+          "sha256": "08edd7f02c00d33119c7499adccb260d5c7371e410510c87d460d7f331b36811",
+          "size": 91379,
+          "width": 521,
+          "height": 295
+        },
+        {
+          "path": "event/event_sportsfestival_2020/logo/logo-2.png",
+          "sha256": "15a8a26809e7123e30148c232b39314aad6898133bc25c4dc32622f2d28550de",
+          "size": 92518,
+          "width": 600,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sportsfestival_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fe31397149b73106addd17b47b86ec6a",
+      "catalogFileSize": 1339491,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sportsfestival_2020/screen/bg.png",
+          "sha256": "1d40f8ad3841eb385722d1d66cc4ae7088d055c89e40f0a0465d2c10489ef508",
+          "size": 2883758,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_sportsfestival_2020/screen/bg-2.png",
+          "sha256": "1d40f8ad3841eb385722d1d66cc4ae7088d055c89e40f0a0465d2c10489ef508",
+          "size": 2883758,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_sportsfestival_2020/screen/character.png",
+          "sha256": "ecdcf18048abab87a5ffbd894203f94fdee702c88d2242676f38f296cee49fc6",
+          "size": 877690,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_sportsfestival_2020/screen/character-2.png",
+          "sha256": "9ca672e88da54859b699b0f57f862a4a1b6599785ba103e72e2830d8268d2f48",
+          "size": 830881,
+          "width": 892,
+          "height": 1069
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sportsfestival_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9a4f03d1e003ff8a07af83daadf0fb87",
+      "catalogFileSize": 90393,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sportsfestival_2020/slide/deck/event_04.png",
+          "sha256": "88b056831639dcdd79d791d2a10730c61e40b689e91a077fe4e2ab4d98116c00",
+          "size": 271256,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_sportsfestival_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "986305ffd8dff5e3a57f2061ee7fa875",
+      "catalogFileSize": 478651,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_sportsfestival_2020/slide/top/event_04.png",
+          "sha256": "88b056831639dcdd79d791d2a10730c61e40b689e91a077fe4e2ab4d98116c00",
+          "size": 271256,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_sportsfestival_2020/slide/top/event_02.png",
+          "sha256": "387580c765a675c642ddb3dc4b6a1acabbc97aa7721324759d9532360d2a8296",
+          "size": 489725,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_sportsfestival_2020/slide/top/event_01.png",
+          "sha256": "c526d080ce08990acc8b239ec2c4e46fac98fb759fbe1d663b956b46851547f2",
+          "size": 542575,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_sportsfestival_2020/slide/top/event_03.png",
+          "sha256": "899871a1bd60c21b43461414268b270f2fd60f04a682391e7765a4031cf218e9",
+          "size": 256952,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_stella_2020/bgm",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "349a34c07874b84d4b4470dd9f234f5b",
+      "catalogFileSize": 470214,
+      "status": "ready",
+      "outputs": []
+    },
+    {
+      "bundleName": "event/event_stella_2020/icon",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "35705102969f91004525f40473281461",
+      "catalogFileSize": 11160,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_stella_2020/icon/icon_eventPoint_2.png",
+          "sha256": "27bf4e7594649046641c358224b5757e1a5ae371cc5e7610b1feb93fbcb9b520",
+          "size": 3763,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_stella_2020/icon/icon_eventBadge_2.png",
+          "sha256": "4227ee40917ba8532de219de480f8415e9ad5d8ab604dabfe3c9030e0ed5e3f9",
+          "size": 3598,
+          "width": 46,
+          "height": 44
+        },
+        {
+          "path": "event/event_stella_2020/icon/icon_eventBadge_1.png",
+          "sha256": "92362b7357b28001aa09340fdea6dde792629572ab405007db93fb94188903a3",
+          "size": 7768,
+          "width": 73,
+          "height": 72
+        },
+        {
+          "path": "event/event_stella_2020/icon/icon_eventPoint_2-2.png",
+          "sha256": "c3f10c89e1f2be1d4c6df48af0472993616cf81884289b70170a56f0ac6375bf",
+          "size": 3754,
+          "width": 46,
+          "height": 46
+        },
+        {
+          "path": "event/event_stella_2020/icon/icon_eventBadge_2-2.png",
+          "sha256": "fd3d224daf951bb91b7d9c2afc695218ac291a591b9f7c536ba7103c83549be2",
+          "size": 3554,
+          "width": 48,
+          "height": 44
+        },
+        {
+          "path": "event/event_stella_2020/icon/icon_eventPoint_1.png",
+          "sha256": "f137299ceb33afa23f82bb966245803e27c29a6717409c77aed851bee40b4232",
+          "size": 8513,
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "event/event_stella_2020/icon/icon_eventBadge_1-2.png",
+          "sha256": "979d7374a3ab6d270b9aba0064e97ef24490e6a23284a04deaa929e32c0d9af1",
+          "size": 7781,
+          "width": 80,
+          "height": 72
+        },
+        {
+          "path": "event/event_stella_2020/icon/icon_eventPoint_1-2.png",
+          "sha256": "77a3dedebc5f641e4c175691e2d0fcc0570fed1b1ab61d70bd17f8b5f9c86541",
+          "size": 8504,
+          "width": 78,
+          "height": 78
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_stella_2020/logo",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b274b499c83b2e5f98df634d9b253f9d",
+      "catalogFileSize": 49017,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_stella_2020/logo/logo.png",
+          "sha256": "37b1e0a119ae73e4cfa5a59cb26880a026f0756caf2202c4e2db4ca378bf2c65",
+          "size": 116511,
+          "width": 545,
+          "height": 269
+        },
+        {
+          "path": "event/event_stella_2020/logo/logo-2.png",
+          "sha256": "a4786bd4c837223f753cb71dc98455c98f96a5bd1a075cf88d26b43ca4652408",
+          "size": 120300,
+          "width": 600,
+          "height": 301
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_stella_2020/screen",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "059ff1bc31942e0618cdc76c87b7e0dd",
+      "catalogFileSize": 1315541,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_stella_2020/screen/bg.png",
+          "sha256": "9a7ee305e2011d81d2a61383ec4cac21937f81188eeec76536e8d7edd1c0360c",
+          "size": 2357419,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_stella_2020/screen/bg-2.png",
+          "sha256": "9a7ee305e2011d81d2a61383ec4cac21937f81188eeec76536e8d7edd1c0360c",
+          "size": 2357419,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "event/event_stella_2020/screen/character.png",
+          "sha256": "2b68d4d54d00bf737a877bbbded646f725f3e0c601a81330367a7c61eb2e35b3",
+          "size": 718029,
+          "width": 1700,
+          "height": 1080
+        },
+        {
+          "path": "event/event_stella_2020/screen/character-2.png",
+          "sha256": "fc6a153fd590e4eb3ec124159ee9737736f2b6b1f319072ecaf96246379db104",
+          "size": 701701,
+          "width": 1066,
+          "height": 1073
+        },
+        {
+          "path": "event/event_stella_2020/screen/banner.png",
+          "sha256": "d81d85ad3e91389e089a05f75c874879ab5b1cfaf77bd15dd99b413022b848ce",
+          "size": 131205,
+          "width": 570,
+          "height": 198
+        },
+        {
+          "path": "event/event_stella_2020/screen/banner-2.png",
+          "sha256": "d81d85ad3e91389e089a05f75c874879ab5b1cfaf77bd15dd99b413022b848ce",
+          "size": 131205,
+          "width": 570,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_stella_2020/slide/deck",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e9ea0b7ba3ee5e3fcfa80a008c506e14",
+      "catalogFileSize": 90203,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_stella_2020/slide/deck/event_04.png",
+          "sha256": "7dd2c3ec2343c301e43e57bf2f84f601119adb5b0347f374381998a9acb2d6d7",
+          "size": 264411,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    },
+    {
+      "bundleName": "event/event_stella_2020/slide/top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e2d3c70808ed0ee21d407249685783c2",
+      "catalogFileSize": 474397,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "event/event_stella_2020/slide/top/event_02.png",
+          "sha256": "58090ab780d0b96b1ff8075ec99a9ece30626b59e7507e91d21d9f8351109883",
+          "size": 466930,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_stella_2020/slide/top/event_01.png",
+          "sha256": "cc5ea48316ded242f4498b6b8b6ce9e16b8965bdb828a76661332f8913662c81",
+          "size": 480312,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_stella_2020/slide/top/event_04.png",
+          "sha256": "a8bc7fe42f095a2802faaa56e4a1b3baef8b1e59e74d84404c3aca4f7f61232f",
+          "size": 264394,
+          "width": 1224,
+          "height": 744
+        },
+        {
+          "path": "event/event_stella_2020/slide/top/event_03.png",
+          "sha256": "114ff403a8798511f8fd1f3705b5574443caa235d78c5eabcc6f21b796355ed2",
+          "size": 257367,
+          "width": 1224,
+          "height": 744
+        }
+      ]
+    }
+  ]
+}

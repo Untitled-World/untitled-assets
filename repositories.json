@@ -1300,7 +1300,25 @@
       "bundles": 1215,
       "status": "ready",
       "parent": "untitled-event",
-      "coverage": "partial"
+      "coverage": "partial",
+      "children": [
+        {
+          "name": "untitled-event-2020",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-event-2020/",
+          "covers": [
+            {"match": "prefix", "value": "event/event_culturalfestival_2020"},
+            {"match": "prefix", "value": "event/event_forward_2020"},
+            {"match": "prefix", "value": "event/event_jackpod_2020"},
+            {"match": "prefix", "value": "event/event_newyear_2020"},
+            {"match": "prefix", "value": "event/event_nijiiro_2020"},
+            {"match": "prefix", "value": "event/event_potato_2020"},
+            {"match": "prefix", "value": "event/event_restart_2020"},
+            {"match": "prefix", "value": "event/event_sportsfestival_2020"},
+            {"match": "prefix", "value": "event/event_stella_2020"}
+          ]
+        }
+      ]
     },
     {
       "prefix": "live2d",
