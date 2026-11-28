@@ -1492,10 +1492,24 @@
       }
     },
     {
+      "id": "mysekai-camera",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/camera"
+      }
+    },
+    {
       "id": "mysekai-character",
       "match": {
         "type": "prefix",
         "value": "mysekai/character"
+      }
+    },
+    {
+      "id": "mysekai-character-settings",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/character_settings"
       }
     },
     {
@@ -1513,10 +1527,45 @@
       }
     },
     {
+      "id": "mysekai-layout-guide",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/layout_guide"
+      }
+    },
+    {
+      "id": "mysekai-layout-navigation",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/layout_navigation"
+      }
+    },
+    {
       "id": "mysekai-music-record-soundtrack",
       "match": {
         "type": "prefix",
         "value": "mysekai/music_record_soundtrack"
+      }
+    },
+    {
+      "id": "mysekai-mysekai-house-transition",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/mysekai_house_transition"
+      }
+    },
+    {
+      "id": "mysekai-mysekai-mission",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/mysekai_mission"
+      }
+    },
+    {
+      "id": "mysekai-mysekai-rank-up",
+      "match": {
+        "type": "prefix",
+        "value": "mysekai/mysekai_rank_up"
       }
     },
     {

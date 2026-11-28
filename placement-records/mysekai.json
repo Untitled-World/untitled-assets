@@ -3,11 +3,89 @@
   "parent": "untitled-mysekai",
   "kind": "mysekai",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T21:10:55+09:00",
+  "updatedAt": "2026-11-29T06:08:35+09:00",
   "repository": "Untitled-World/untitled-mysekai",
-  "publicationCommit": "ed1cd9a851a10077239cc24492c9c1e59b67418b",
+  "publicationCommit": "daaf6e29294aa75270e951c104d9c4dae3701d38",
   "extractor": "UnityPy 1.25.4",
   "records": [
+    {
+      "bundleName": "mysekai/camera",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2e1116e3c158cf516d0cae1d29712ff9",
+      "catalogFileSize": 10329,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/camera/MonoBehaviour.json",
+          "sha256": "834dfc2f453a0f097ce73bead9dbe922d07f0f3bd4ff86573b8524a75c87d192",
+          "size": 303
+        },
+        {
+          "path": "mysekai/camera/MonoBehaviour-2.json",
+          "sha256": "17cc9e56d9fd84439aefa28db6ab094df1d04a5a3def2da81c5fbf4084cd8716",
+          "size": 425
+        },
+        {
+          "path": "mysekai/camera/FieldCameraSetting.json",
+          "sha256": "8a94bbd9409e12b49cedfacddfab84fb8d695dbfb0d9534e5915e5f1cc91d089",
+          "size": 467
+        },
+        {
+          "path": "mysekai/camera/MonoBehaviour-3.json",
+          "sha256": "6e6cacff33035a8a80878596a49288bcfe6940d6f2a585fa4c830b4723a0646e",
+          "size": 703
+        },
+        {
+          "path": "mysekai/camera/MonoBehaviour-4.json",
+          "sha256": "f96e8919169e0e9a80703d63fa055e030d9c551b4aec8cb5884c6df7b05a166b",
+          "size": 352
+        },
+        {
+          "path": "mysekai/camera/CameraParam.json",
+          "sha256": "065cfebb80f413175f3d9c150e94bc9414cccfab66418e202f7c77e871fc16f6",
+          "size": 7084
+        },
+        {
+          "path": "mysekai/camera/MonoBehaviour-5.json",
+          "sha256": "091b1bc1048e013bf9f35eae7719521536dc5752119fd5ae73dd8f8572f6393e",
+          "size": 194
+        },
+        {
+          "path": "mysekai/camera/MonoBehaviour-6.json",
+          "sha256": "4bb07d4f93c41d38db184016bbfe2ea7ffe5b326b24acd3a2095d1c3bba91444",
+          "size": 1212
+        },
+        {
+          "path": "mysekai/camera/MonoBehaviour-7.json",
+          "sha256": "53b058d9cd6527de66c41520a5895e8dbd1786197991fd31920c9a52156f739b",
+          "size": 543
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/character_settings",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8b1a1d901989ef7084ce7c5e581b9edb",
+      "catalogFileSize": 4295,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/character_settings/NPCAvatarLipSyncData.json",
+          "sha256": "0a576c817498b5ec7cabd070a90c23c963359981ea274147883f36fd1eaa6aca",
+          "size": 7288
+        },
+        {
+          "path": "mysekai/character_settings/NPCAvatarEyeData.json",
+          "sha256": "675aeb46100ff9f79421e6eb0fc5be7221e24c863f7afa9bae2b4cfddb9f1ded",
+          "size": 17524
+        },
+        {
+          "path": "mysekai/character_settings/NPCAvatarDefaultFacialData.json",
+          "sha256": "7e609e83c052349d85afd32596b27515555d3e5c1e2b94fe262315d1e2024cb3",
+          "size": 6397
+        }
+      ]
+    },
     {
       "bundleName": "mysekai/icon/action_icon/btn_selectchange_h80_wh",
       "sourceAssetVersion": "7.1.0.95",
@@ -1679,6 +1757,154 @@
           "size": 1938,
           "width": 64,
           "height": 64
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/layout_guide",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8612d3d2a1c9998359b24a587148a4da",
+      "catalogFileSize": 2522,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/layout_guide/TutorialHousingGuideData.json",
+          "sha256": "8dea6baf110e3559793150a4b519dbb70defbc67813ac6fd1832d9875bc73ccd",
+          "size": 10405
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/layout_navigation",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "df8c1643ac58f8992cad3a1855416c12",
+      "catalogFileSize": 2363,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/layout_navigation/TutorialHousingNavigationData.json",
+          "sha256": "e7ee7f0d0ec290300bb443e4b89aec66a9644b93e23fc783721b9b9d1e1f34d0",
+          "size": 3420
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/mysekai_house_transition",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "426b4155a2694fd52376bca71b8763d1",
+      "catalogFileSize": 41250,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/mysekai_house_transition/MonoBehaviour.json",
+          "sha256": "60530c515dd7f18ba6b666f07e918a435cfe4be66f9896e61427ed8b21c5af32",
+          "size": 686
+        },
+        {
+          "path": "mysekai/mysekai_house_transition/SiteWipeCircle.png",
+          "sha256": "c0f3364b9ac838b8ac627655c625c62c2173f86e99ffbd8d84dca49e65298ad8",
+          "size": 1123,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "path": "mysekai/mysekai_house_transition/MonoBehaviour-2.json",
+          "sha256": "d753617676ce93d7a409f1552293e47fd4c533b65cd816502eb8c95fb8741c9b",
+          "size": 362
+        },
+        {
+          "path": "mysekai/mysekai_house_transition/MonoBehaviour-3.json",
+          "sha256": "0a98b1125fe11a5851f7a2a98d73abd2dea0c1294a9d7689485f02e2b99eef18",
+          "size": 264
+        },
+        {
+          "path": "mysekai/mysekai_house_transition/MonoBehaviour-4.json",
+          "sha256": "dfe40d13116590825631f938f09d15cc2bddbb05f671dfa7c7360833fd6b3eea",
+          "size": 702
+        },
+        {
+          "path": "mysekai/mysekai_house_transition/SiteWipeCircle-2.png",
+          "sha256": "32625cb76ea6daf941ab32287bcf43aa177ed9e0056e2b48ee011c7026332861",
+          "size": 1193,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "path": "mysekai/mysekai_house_transition/MonoBehaviour-5.json",
+          "sha256": "5009c6b060e7cd7565eb33d2a1ed14f2fcdf81eddb42a1d657399be9fabcd16a",
+          "size": 1144
+        },
+        {
+          "path": "mysekai/mysekai_house_transition/bg_black.png",
+          "sha256": "c3287f791a17a3287d1b20d3a2ec1d15d9e8a61b417aad01c625f5c838ed1050",
+          "size": 170,
+          "width": 32,
+          "height": 32
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/mysekai_mission",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7b94a5063b927fb33a45de4882416964",
+      "catalogFileSize": 20574,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/mysekai_mission/icon_complete_mission.png",
+          "sha256": "c3be41899e277c888da5359b7194e0147bee69664e72525f8267b04b7c48c5f1",
+          "size": 10076,
+          "width": 328,
+          "height": 143
+        },
+        {
+          "path": "mysekai/mysekai_mission/balloon_tutorial_mission.png",
+          "sha256": "1c68019e652a3f221839f452cd4bacfc560bf8551cfb42c5e4d6100ac1131141",
+          "size": 43603,
+          "width": 960,
+          "height": 152
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/mysekai_rank_up",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ae8aa151bb2929e74a1a091abaa44c4",
+      "catalogFileSize": 72079,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/mysekai_rank_up/tex_mysekai_rank_up_pt.png",
+          "sha256": "312931c2ede547f6c66f6685bcc773fee9be0b4b4a3bcff8d7df93650de9406c",
+          "size": 40118,
+          "width": 509,
+          "height": 484
+        },
+        {
+          "path": "mysekai/mysekai_rank_up/tex_mysekai_rank_up.png",
+          "sha256": "c16be6cb88126f487d17dff7e7dd2c8ee22e91b5eda10f48d3f0443ee7652bd6",
+          "size": 33939,
+          "width": 876,
+          "height": 96
+        },
+        {
+          "path": "mysekai/mysekai_rank_up/tex_mysekai_rank_up-2.png",
+          "sha256": "c16be6cb88126f487d17dff7e7dd2c8ee22e91b5eda10f48d3f0443ee7652bd6",
+          "size": 33939,
+          "width": 876,
+          "height": 96
+        },
+        {
+          "path": "mysekai/mysekai_rank_up/MonoBehaviour.json",
+          "sha256": "5b08d20876ba17b9c457fca1da9958283bb70b19f0d377d6c150cb9c82a2b559",
+          "size": 1482
+        },
+        {
+          "path": "mysekai/mysekai_rank_up/tex_mysekai_rank_up_pt-2.png",
+          "sha256": "da31756cdba1eb9a7c8da685c07ca394ea84022aa763f518e0262f22c4cc394a",
+          "size": 38843,
+          "width": 512,
+          "height": 512
         }
       ]
     },
