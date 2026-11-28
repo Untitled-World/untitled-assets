@@ -397,13 +397,26 @@
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_099"},
             {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_release_100"}
           ]
+        },
+        {
+          "name": "untitled-mysekai-talk-series-001-010",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-mysekai-talk-series-001-010/",
+          "covers": [
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_001"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_002"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_003"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_004"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_005"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_010"}
+          ]
         }
       ]
     },
     {
       "prefix": "sound",
       "bundles": 9264,
-      "status": "planned",
+      "status": "partial",
       "parent": "untitled-sound",
       "coverage": "partial",
       "children": [
@@ -774,8 +787,8 @@
         },
         {
           "name": "untitled-character-member-cutout-res017",
-          "status": "planned",
-          "url": null,
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-character-member-cutout-res017/",
           "covers": [
             {"match": "prefix", "value": "character/member_cutout/res017"}
           ]
@@ -1616,6 +1629,49 @@
             {"match": "prefix", "value": "event/event_wl_2nd_street_2025"},
             {"match": "prefix", "value": "event/event_wl_2nd_themepark_2025"},
             {"match": "prefix", "value": "event/event_yourshine_2025"}
+          ]
+        },
+        {
+          "name": "untitled-event-2026",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-event-2026/",
+          "covers": [
+            {"match": "prefix", "value": "event/event_addcolor_2026"},
+            {"match": "prefix", "value": "event/event_afterfire_2026"},
+            {"match": "prefix", "value": "event/event_allout_2026"},
+            {"match": "prefix", "value": "event/event_cheerfutest3_2026"},
+            {"match": "prefix", "value": "event/event_direction_2026"},
+            {"match": "prefix", "value": "event/event_drive_2026"},
+            {"match": "prefix", "value": "event/event_edge_2026"},
+            {"match": "prefix", "value": "event/event_frontlines_2026"},
+            {"match": "prefix", "value": "event/event_horizons_2026"},
+            {"match": "prefix", "value": "event/event_knock_2026"},
+            {"match": "prefix", "value": "event/event_limits_2026"},
+            {"match": "prefix", "value": "event/event_memories_lon_2026"},
+            {"match": "prefix", "value": "event/event_memories_mmj_2026"},
+            {"match": "prefix", "value": "event/event_memories_vbs_2026"},
+            {"match": "prefix", "value": "event/event_memories_wds_2026"},
+            {"match": "prefix", "value": "event/event_monster_2026"},
+            {"match": "prefix", "value": "event/event_nightmare_2026"},
+            {"match": "prefix", "value": "event/event_ofprayer_2026"},
+            {"match": "prefix", "value": "event/event_orbit_2026"},
+            {"match": "prefix", "value": "event/event_ourways_2026"},
+            {"match": "prefix", "value": "event/event_partytime_2026"},
+            {"match": "prefix", "value": "event/event_path_2026"},
+            {"match": "prefix", "value": "event/event_princess_2026"},
+            {"match": "prefix", "value": "event/event_revenge_2026"},
+            {"match": "prefix", "value": "event/event_searing_2026"},
+            {"match": "prefix", "value": "event/event_show_2026"},
+            {"match": "prefix", "value": "event/event_someday_2026"},
+            {"match": "prefix", "value": "event/event_staysolid_2026"},
+            {"match": "prefix", "value": "event/event_tracingmemories_2026"},
+            {"match": "prefix", "value": "event/event_wavering_2026"},
+            {"match": "prefix", "value": "event/event_wl_3rd_finale_2026"},
+            {"match": "prefix", "value": "event/event_wl_3rd_part1_2026"},
+            {"match": "prefix", "value": "event/event_wl_3rd_part2_2026"},
+            {"match": "prefix", "value": "event/event_wl_3rd_part3_2026"},
+            {"match": "prefix", "value": "event/event_wl_3rd_part4_2026"},
+            {"match": "prefix", "value": "event/event_wl_3rd_part5_2026"}
           ]
         }
       ]
