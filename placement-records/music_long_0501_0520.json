@@ -1,0 +1,952 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-music-long-0501-0520",
+  "kind": "music_long",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T19:39:01.502503+09:00",
+  "repository": "Untitled-World/untitled-music-long-0501-0520",
+  "publicationCommit": "d289f3f391fcacc7a89b497f3afb0cf5c05c007e",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "music/long/an_0506_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4782137ed4950db523986c391dc8a9d9",
+      "catalogFileSize": 2247152,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0506_01/SoundBundleBuildData.json",
+          "sha256": "609f403c15e6b64162d55853caffabec6de8a49a8cc91fc1abbb0c24c21ca1a8",
+          "size": 382
+        },
+        {
+          "path": "music/long/an_0506_01/an_0506_01.wav",
+          "sha256": "3ff1eb7dbd501bff8f5e8e63fd6da4abc2afd57231b71bf00f31a517eb1c028e",
+          "size": 26926984,
+          "sourceName": "an_0506_01; an_0506_01_SCREEN; an_0506_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0506_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "752cd537441859adf7c9c73081f89c98",
+      "catalogFileSize": 2247172,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0506_02/an_0506_02.wav",
+          "sha256": "e2728749be38d6028b476cbc8304aff6b623949e258d8c98c6a21540a8cb6419",
+          "size": 26926984,
+          "sourceName": "an_0506_02; an_0506_02_SCREEN; an_0506_02_VR"
+        },
+        {
+          "path": "music/long/an_0506_02/SoundBundleBuildData.json",
+          "sha256": "938f05a515758a9731e21271d31d2194d959a88e73e7ed25ca5a1d9620d6aeb9",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0506_03",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "655ecf6880fbfd073245192b111383c1",
+      "catalogFileSize": 2266345,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0506_03/an_0506_03.wav",
+          "sha256": "00d1065cad40421fe08c34ec725ea63d9be39e379c94392542fb5cd5d9a0b11e",
+          "size": 27158844,
+          "sourceName": "an_0506_03; an_0506_03_SCREEN; an_0506_03_VR"
+        },
+        {
+          "path": "music/long/an_0506_03/SoundBundleBuildData.json",
+          "sha256": "d9481737ead1362bb00261b6dcf50db7b4f9efe0ecd644920cfd9ac3735a838e",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0506_04",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6ba98ff05660db49e4a5a4ec27ebdaa6",
+      "catalogFileSize": 2266323,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0506_04/SoundBundleBuildData.json",
+          "sha256": "b542fcdd6195de0a74276727bbba09d191cd84963f2555028dec3ca6900e5c5b",
+          "size": 382
+        },
+        {
+          "path": "music/long/an_0506_04/an_0506_04.wav",
+          "sha256": "a80dc5d39db661ec85234c77c18e51de6650012608ee36abdcf351b1fa70445e",
+          "size": 27158844,
+          "sourceName": "an_0506_04; an_0506_04_SCREEN; an_0506_04_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0507_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cf56cd09a27746a5007201a269c04bb6",
+      "catalogFileSize": 1860950,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0507_01/an_0507_01.wav",
+          "sha256": "780df714ea0c8cf0c43763c16bd2b5bc081ae71d8fbd7f8348b2a478a720099d",
+          "size": 22444328,
+          "sourceName": "an_0507_01; an_0507_01_SCREEN; an_0507_01_VR"
+        },
+        {
+          "path": "music/long/an_0507_01/SoundBundleBuildData.json",
+          "sha256": "206a631cc718e44d098b926221a1d6b7506cca61073349db35f79ac0b6529aab",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0507_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ca63b98500717e9f04e61ce8eaa585f4",
+      "catalogFileSize": 1860920,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0507_02/an_0507_02.wav",
+          "sha256": "1bc2628e7bff89a30e48d3c80172c4ae65e848bd9859dcfbd3732856092f4862",
+          "size": 22444328,
+          "sourceName": "an_0507_02; an_0507_02_SCREEN; an_0507_02_VR"
+        },
+        {
+          "path": "music/long/an_0507_02/SoundBundleBuildData.json",
+          "sha256": "95b825ad0f7ca3b2f009d1120890ba88eacca67eb993731ca8c970f81ca18af2",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0508_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d49fdcdc3f1f1313eb26964385720e8a",
+      "catalogFileSize": 1825438,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0508_01/SoundBundleBuildData.json",
+          "sha256": "342f660f2d3db5c91cf744170502db77eabd594cd5b9a206c6289a4c96cb6f98",
+          "size": 382
+        },
+        {
+          "path": "music/long/an_0508_01/an_0508_01.wav",
+          "sha256": "e2a80cfe2c96820692c4c5347224428e9e337c5735a19cd65505bab48f235c2f",
+          "size": 22130468,
+          "sourceName": "an_0508_01; an_0508_01_SCREEN; an_0508_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0508_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "028f2c19bbb8f5ab1c688d80eeef6450",
+      "catalogFileSize": 1825410,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0508_02/an_0508_02.wav",
+          "sha256": "b71cf08bc1beb62cfa4f614443abd9feaa9c95ffa901289655f66367516e3721",
+          "size": 22201072,
+          "sourceName": "an_0508_02; an_0508_02_SCREEN; an_0508_02_VR"
+        },
+        {
+          "path": "music/long/an_0508_02/SoundBundleBuildData.json",
+          "sha256": "2320a0ad2fc4b179738977d5a31ad063dcbcb0bd68b7c0aa037e3794a90a171f",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0509_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1d82bdebf26ff6172923dc94dfe2a445",
+      "catalogFileSize": 1911519,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0509_01/SoundBundleBuildData.json",
+          "sha256": "6004e70dac60e0ee1d8ed9d85b2d3f6a2808abb3da347d76e2bf66f86a028e1f",
+          "size": 382
+        },
+        {
+          "path": "music/long/an_0509_01/an_0509_01.wav",
+          "sha256": "ed67b1b7ade9dd3c9f419ddf1757e7a6fa379911b71c4b30f0f083c5aabadd7b",
+          "size": 23106684,
+          "sourceName": "an_0509_01; an_0509_01_SCREEN; an_0509_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0509_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "02006275e6d09e460babdae55cb77c54",
+      "catalogFileSize": 1910903,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0509_02/an_0509_02.wav",
+          "sha256": "2e4f61dd96c417a6c913b466d6cdcb237ba155348900014d9e4549ea2e7b3cc5",
+          "size": 23106684,
+          "sourceName": "an_0509_02; an_0509_02_SCREEN; an_0509_02_VR"
+        },
+        {
+          "path": "music/long/an_0509_02/SoundBundleBuildData.json",
+          "sha256": "d22b51db79c0d1f7f8ae2e489092176763cbaefba735ffcc9430514dd55a05b4",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0510_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "252abd18b2421e038ad628bab6237900",
+      "catalogFileSize": 1947529,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0510_01/an_0510_01.wav",
+          "sha256": "d952b0ef59000b8b48438ac74593431cee7b990e5fe567131ddf8226a9b404f0",
+          "size": 23447308,
+          "sourceName": "an_0510_01; an_0510_01_SCREEN; an_0510_01_VR"
+        },
+        {
+          "path": "music/long/an_0510_01/SoundBundleBuildData.json",
+          "sha256": "94977b02b4e36be0cb6adce84a9b411ced9aa4a1072158508be861d6ba0f4dfe",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0510_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "80c8c95070ac2183922696c3ce05868b",
+      "catalogFileSize": 1947776,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0510_02/an_0510_02.wav",
+          "sha256": "7e20d0757ba04111f8d41d509800fce7189d1e4c8212dd78be356279997c028e",
+          "size": 23690564,
+          "sourceName": "an_0510_02; an_0510_02_SCREEN; an_0510_02_VR"
+        },
+        {
+          "path": "music/long/an_0510_02/SoundBundleBuildData.json",
+          "sha256": "a3ddd0b02c6602f70dd3e466f2f3474f100ed013098c652b495fbf3928e539de",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0511_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "efa29eb8069c9fa58e740e0b7021cc52",
+      "catalogFileSize": 1867264,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0511_01/SoundBundleBuildData.json",
+          "sha256": "2a0ca49ba09900ff94c086d5cfa1e914fe78bd9385b261d2e0f71fa524d5ea73",
+          "size": 382
+        },
+        {
+          "path": "music/long/an_0511_01/an_0511_01.wav",
+          "sha256": "cca0a8803a6c1c50eea1d04e1fcf12cfc6e251c3f30049feed2c1393f42095b6",
+          "size": 22603944,
+          "sourceName": "an_0511_01; an_0511_01_SCREEN; an_0511_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0511_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "27d5f175db6462c562126fbd7774c6ea",
+      "catalogFileSize": 1867352,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0511_02/an_0511_02.wav",
+          "sha256": "d0f475d1e76882d50445a8a19b9296ecd586538235073f388e847266865c3f2e",
+          "size": 22660388,
+          "sourceName": "an_0511_02; an_0511_02_SCREEN; an_0511_02_VR"
+        },
+        {
+          "path": "music/long/an_0511_02/SoundBundleBuildData.json",
+          "sha256": "e4c43c55a4e73fb9a4ce77f85973d0bb05867b26fd82a4917d055ed71663b9fa",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0513_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1000c5c193617546c2650432aa1f95a9",
+      "catalogFileSize": 2097604,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0513_01/an_0513_01.wav",
+          "sha256": "b2ea722ac3e9d70f00cda2be2ed3605d28e3a59c80b3e88550dba01cc7a337ba",
+          "size": 25579088,
+          "sourceName": "an_0513_01; an_0513_01_SCREEN; an_0513_01_VR"
+        },
+        {
+          "path": "music/long/an_0513_01/SoundBundleBuildData.json",
+          "sha256": "c1a390adc89397ad11637fea5b92f1795929af457fbd1097f547f570ce56a33d",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0513_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c668c4ee6ac9f4994f7e0ff74ef733d9",
+      "catalogFileSize": 2097626,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0513_02/SoundBundleBuildData.json",
+          "sha256": "64d6ed3afa848c9e623556f36957fec208fe46a6300fdf0193db1ee1939d2ea4",
+          "size": 382
+        },
+        {
+          "path": "music/long/an_0513_02/an_0513_02.wav",
+          "sha256": "24e42ce91a63f25271cecae3d0767193230503dd0556ebcdc8269607fb66270e",
+          "size": 25579088,
+          "sourceName": "an_0513_02; an_0513_02_SCREEN; an_0513_02_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0520_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a153bf1f15ceedb83c16b534b6dfec2",
+      "catalogFileSize": 1899399,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0520_01/an_0520_01.wav",
+          "sha256": "b3e628bca6bb1c095657bd07af58faf157c2fa0151220069c5bf2643bee76c72",
+          "size": 23115096,
+          "sourceName": "an_0520_01; an_0520_01_SCREEN; an_0520_01_VR"
+        },
+        {
+          "path": "music/long/an_0520_01/SoundBundleBuildData.json",
+          "sha256": "d364c5aa1f895514359f0f4726264f9b398946101a1913bf9aea382e76a58c0f",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/an_0520_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "50a2ac2e4cd9b85ba59c46a69c1f70c9",
+      "catalogFileSize": 1899174,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/an_0520_02/an_0520_02.wav",
+          "sha256": "a2c963d80b6b35e2aee2db82b8f2f3453ae701dcc9e2b4db5e081c17bcc8e81f",
+          "size": 23115096,
+          "sourceName": "an_0520_02; an_0520_02_SCREEN; an_0520_02_VR"
+        },
+        {
+          "path": "music/long/an_0520_02/SoundBundleBuildData.json",
+          "sha256": "d887ae7f85bbe5284f2da36d0cdbbe6772b0ccd319b655ff98d363bc7bcec57a",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/in_0503_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8b130b53b8f0cf8b0d15af428f6cfd29",
+      "catalogFileSize": 1818736,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/in_0503_01/SoundBundleBuildData.json",
+          "sha256": "b9222ea8416161083298c8046ba0ed2ce8a83629f93adad4ee05347283e540c4",
+          "size": 382
+        },
+        {
+          "path": "music/long/in_0503_01/in_0503_01.wav",
+          "sha256": "357c4f40650c60846c5cb1b90c7c0374a2d8ccedd96dcf9431a133ad4a175359",
+          "size": 23285888,
+          "sourceName": "in_0503_01; in_0503_01_SCREEN; in_0503_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0501_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8f75cda35fc55890f81d8442586193a4",
+      "catalogFileSize": 2274164,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0501_01/se_0501_01.wav",
+          "sha256": "1b9fac239ee82b85bfa6f3ea97795c0f1ffd79876953f3f2726a417b6b2ae156",
+          "size": 27343812,
+          "sourceName": "se_0501_01; se_0501_01_SCREEN; se_0501_01_VR"
+        },
+        {
+          "path": "music/long/se_0501_01/SoundBundleBuildData.json",
+          "sha256": "fc0b354231a6ce767eb6014495b27e6829ddb29060f069be1d1b4fa343f31a07",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0505_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "28e882823e626f21c7d9e116503148d7",
+      "catalogFileSize": 1958035,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0505_01/se_0505_01.wav",
+          "sha256": "ba84f12aaa8087c62b455040ca4fc5a05c9c3378c083d039d149e2e687754737",
+          "size": 23461736,
+          "sourceName": "se_0505_01; se_0505_01_SCREEN; se_0505_01_VR"
+        },
+        {
+          "path": "music/long/se_0505_01/SoundBundleBuildData.json",
+          "sha256": "0d3af256fd18e0827981bbc8d59bae192944549074bf1dc56b9f534971230701",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0506_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "08e70c47d2e424c9f5864d4f7a2cf995",
+      "catalogFileSize": 2247271,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0506_01/se_0506_01.wav",
+          "sha256": "860647d043706ecac61e58edd9d79395ef19d4c573bacff0776a27199e8da941",
+          "size": 26926984,
+          "sourceName": "se_0506_01; se_0506_01_SCREEN; se_0506_01_VR"
+        },
+        {
+          "path": "music/long/se_0506_01/SoundBundleBuildData.json",
+          "sha256": "1dddad3c1fbe3208bfc55102e38b07a89128880a5f1859089be57c857c95bb43",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0507_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "898727e0004e347ec2c9a3d5366091a7",
+      "catalogFileSize": 1860921,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0507_01/se_0507_01.wav",
+          "sha256": "fff06401c367d26c131a65ddf1a69c12a0966f16c415b82d532f7c40a272754c",
+          "size": 22404608,
+          "sourceName": "se_0507_01; se_0507_01_SCREEN; se_0507_01_VR"
+        },
+        {
+          "path": "music/long/se_0507_01/SoundBundleBuildData.json",
+          "sha256": "c7dbbb2e7dacff8bc805b0a2e53e7e017b3f973a61a28ed514ed80fbc982d690",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0508_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2723f393c9e633337b6d8a4125d5ddf4",
+      "catalogFileSize": 1825505,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0508_01/se_0508_01.wav",
+          "sha256": "624f575a1d0b6642ed6fc8fd0ac7b3df3f5a4ed03f27a01477cdd391449b99ee",
+          "size": 22124148,
+          "sourceName": "se_0508_01; se_0508_01_SCREEN; se_0508_01_VR"
+        },
+        {
+          "path": "music/long/se_0508_01/SoundBundleBuildData.json",
+          "sha256": "d5366e879df507c193fe8182b87b2bd429489c960e76d720dee7da2449b37cf0",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0509_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c76880271037204111deae3d1df2eb51",
+      "catalogFileSize": 1910995,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0509_01/SoundBundleBuildData.json",
+          "sha256": "4d871db1222389ae3a014b377640034da25bdb0a4ac9d7485f93ec1432fd0457",
+          "size": 382
+        },
+        {
+          "path": "music/long/se_0509_01/se_0509_01.wav",
+          "sha256": "1a7a227ba79b536467e5aa2104e7dbfa63d67c59e5264e17ddc9fa96d39cd693",
+          "size": 23106680,
+          "sourceName": "se_0509_01; se_0509_01_SCREEN; se_0509_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0510_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e4930788d813ae6682a20d9ac73bcd87",
+      "catalogFileSize": 1947700,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0510_01/SoundBundleBuildData.json",
+          "sha256": "40ff1abdb3bfc198dff6898dd4d6a1b90d56ae57040ff7bf17001c8756bf1335",
+          "size": 382
+        },
+        {
+          "path": "music/long/se_0510_01/se_0510_01.wav",
+          "sha256": "ab9e6ef95acb8f2745528c4a5534e2ea7d446ae3ee08472c88507f8941a4e222",
+          "size": 23447308,
+          "sourceName": "se_0510_01; se_0510_01_SCREEN; se_0510_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0511_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e781d4c7e04328b3ced7b5fd3b06878a",
+      "catalogFileSize": 1867219,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0511_01/se_0511_01.wav",
+          "sha256": "d3d40f24f2dcceb836af9d77257e1c52dab224b6402316b2cd86b504c6c0e349",
+          "size": 22411300,
+          "sourceName": "se_0511_01; se_0511_01_SCREEN; se_0511_01_VR"
+        },
+        {
+          "path": "music/long/se_0511_01/SoundBundleBuildData.json",
+          "sha256": "e94b186fe0a0280fee8df08a1e4dad8034a11628f25078e66dbac1e431bf314e",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0513_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5896c9efd753a4d5b56538dcddb54a37",
+      "catalogFileSize": 2097804,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0513_01/se_0513_01.wav",
+          "sha256": "28196f149b65298dc752247784d0eba7cf696d611d5e0f83c33e6bb97aea6765",
+          "size": 25398116,
+          "sourceName": "se_0513_01; se_0513_01_SCREEN; se_0513_01_VR"
+        },
+        {
+          "path": "music/long/se_0513_01/SoundBundleBuildData.json",
+          "sha256": "35c377cbe76689ced5ff5bbc13a0b3d219dd08bc46434e9f7c22f2fc82ab84f0",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/se_0520_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "73db35920452fc6bebce34c032a69965",
+      "catalogFileSize": 1899229,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/se_0520_01/SoundBundleBuildData.json",
+          "sha256": "23297e8af522d1d18c2d6742a3a1fea37a183dfad230462301c6cdc202bde261",
+          "size": 382
+        },
+        {
+          "path": "music/long/se_0520_01/se_0520_01.wav",
+          "sha256": "1a38996845cc619b469df6e74281f085df10bccc71786b934060c74ea75853f0",
+          "size": 23063068,
+          "sourceName": "se_0520_01; se_0520_01_SCREEN; se_0520_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0501_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8875461f714d3a8db19587bf204f8089",
+      "catalogFileSize": 2169657,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0501_01/SoundBundleBuildData.json",
+          "sha256": "dff71964157f662cebfdb9b7af0385f84fce7b9d0c91aecd74da08c67a1921cb",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0501_01/vs_0501_01.wav",
+          "sha256": "8fe65e0afe052a92eb97f3b2d8e85223fb5e3b9c3156e78b8a0335a79f4853f7",
+          "size": 27389428,
+          "sourceName": "vs_0501_01; vs_0501_01_SCREEN; vs_0501_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0502_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "35142b43e8472083abf1572d7fed08df",
+      "catalogFileSize": 2121178,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0502_01/vs_0502_01.wav",
+          "sha256": "363f9a3acfb75a688e571f39b5c3e0dd7a52ce88c51a07d713a22cd23dbb61fc",
+          "size": 27328464,
+          "sourceName": "vs_0502_01; vs_0502_01_SCREEN; vs_0502_01_VR"
+        },
+        {
+          "path": "music/long/vs_0502_01/SoundBundleBuildData.json",
+          "sha256": "2cb081d3bcebaad4469451834023c99aa3f5e453141fcddf10788b2070bc3965",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0504_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e406200d2f19a40322e5fda0948ece73",
+      "catalogFileSize": 1771002,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0504_01/vs_0504_01.wav",
+          "sha256": "7947b9d8e212faa41f6d96ab8d788c9badbfc30160a284aa9ec6258c5df34718",
+          "size": 23019072,
+          "sourceName": "vs_0504_01; vs_0504_01_SCREEN; vs_0504_01_VR"
+        },
+        {
+          "path": "music/long/vs_0504_01/SoundBundleBuildData.json",
+          "sha256": "90468bdd993f9e3ad6f77faac98b8d8f7ffc99d75a3a0df58887b5c9f1352315",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0505_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "993af52bf3ad7e022a77e849a03c51f4",
+      "catalogFileSize": 1958047,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0505_01/SoundBundleBuildData.json",
+          "sha256": "45966c4e816227c69304dc9f9f47bc055f524c1d290a47a7cfda47a3299729c3",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0505_01/vs_0505_01.wav",
+          "sha256": "abcee7e4a1473174e73d58de3f6b4bc0f3275caf882cce44082787284c23b98f",
+          "size": 23461736,
+          "sourceName": "vs_0505_01; vs_0505_01_SCREEN; vs_0505_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0506_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1ddd1e4746fa5317cf634b2ce8e6b33f",
+      "catalogFileSize": 2247201,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0506_01/SoundBundleBuildData.json",
+          "sha256": "8d1fa7e5beb72e911d1d6fed8b8aa43e991dbee32efce012390641d92599aa73",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0506_01/vs_0506_01.wav",
+          "sha256": "9215953ca044a89c30ebc85dbd5d47d0354138c7230767097f2eb43c230b94ea",
+          "size": 26926984,
+          "sourceName": "vs_0506_01; vs_0506_01_SCREEN; vs_0506_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0507_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0345c93fb25f869ba82a7dfeaf2caa34",
+      "catalogFileSize": 1860870,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0507_01/vs_0507_01.wav",
+          "sha256": "2848dde268d683329b7e62fd07e27ef11f3f814a8e95968f07f22bf2a6d8d162",
+          "size": 22577480,
+          "sourceName": "vs_0507_01; vs_0507_01_SCREEN; vs_0507_01_VR"
+        },
+        {
+          "path": "music/long/vs_0507_01/SoundBundleBuildData.json",
+          "sha256": "bb9f4cfb0b5efd07bafb108101fe25aa0432ba3072e2f340350341ae5aad783a",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0508_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c9c2c26a980a05f66064f19c01ccf525",
+      "catalogFileSize": 1825461,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0508_01/SoundBundleBuildData.json",
+          "sha256": "ff714401f506cf0b6684a5df7fea23b2e9cfd82a843d1b24d246b31abbc2b304",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0508_01/vs_0508_01.wav",
+          "sha256": "54f307acf7ff076a569344a65cd964c56055ec3dffa221df22c07de6a971b40d",
+          "size": 22124148,
+          "sourceName": "vs_0508_01; vs_0508_01_SCREEN; vs_0508_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0509_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e32fdd46640607cf050ab624f6023d33",
+      "catalogFileSize": 1911244,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0509_01/vs_0509_01.wav",
+          "sha256": "2dfc47cacb37a0c09801133b2305c8970c358ebe4156a05237258979b3ab9a26",
+          "size": 23103152,
+          "sourceName": "vs_0509_01; vs_0509_01_SCREEN; vs_0509_01_VR"
+        },
+        {
+          "path": "music/long/vs_0509_01/SoundBundleBuildData.json",
+          "sha256": "21b977d145570ad214d5a17fa43d7ba592481bea296aef81cb195c8a640b2dfa",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0510_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "459c4464f9aff33dfd9ae868875affca",
+      "catalogFileSize": 1947678,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0510_01/vs_0510_01.wav",
+          "sha256": "112a7b037cc8cde2a04536289953d2e520ee70112e68e176c8b58c70f6a16c7b",
+          "size": 23447308,
+          "sourceName": "vs_0510_01; vs_0510_01_SCREEN; vs_0510_01_VR"
+        },
+        {
+          "path": "music/long/vs_0510_01/SoundBundleBuildData.json",
+          "sha256": "bfefff8a6687821d19ef8e978675724f8709487d11a0116964e07e95a7a4c288",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0511_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5a9e0cb7ff3b82e80a74f4306cbb41b3",
+      "catalogFileSize": 1867153,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0511_01/SoundBundleBuildData.json",
+          "sha256": "2b777193f9294d3da41e290b8293c2643d98449033030e6b16d668460d9a442a",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0511_01/vs_0511_01.wav",
+          "sha256": "b83d2114731a0eb55c62eba9df90f6f8098538c08ab2bf5349a94d25d1b0d525",
+          "size": 22406372,
+          "sourceName": "vs_0511_01; vs_0511_01_SCREEN; vs_0511_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0512_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "51feae34053af89cf913bc0d79244532",
+      "catalogFileSize": 1973016,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0512_01/vs_0512_01.wav",
+          "sha256": "767721cde7b9957bf88894648e190c283d771f81e81ae3e736084c4587f8be88",
+          "size": 25394412,
+          "sourceName": "vs_0512_01; vs_0512_01_SCREEN; vs_0512_01_VR"
+        },
+        {
+          "path": "music/long/vs_0512_01/SoundBundleBuildData.json",
+          "sha256": "44b68f583642cd6cb6ec9a72e82ad92c7c1be21c92769dd3b50c8408bb468054",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0513_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3c6921ad2ce6cf4b1d2e2d9a2d837f7b",
+      "catalogFileSize": 2098093,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0513_01/vs_0513_01.wav",
+          "sha256": "2dc52bb9b002d9f1de348bcb6f5b0e8154b409eb6657b7345545160fed75ef19",
+          "size": 25398116,
+          "sourceName": "vs_0513_01; vs_0513_01_SCREEN; vs_0513_01_VR"
+        },
+        {
+          "path": "music/long/vs_0513_01/SoundBundleBuildData.json",
+          "sha256": "c4d76716dbb26a46801ceaec10c4c391e80afba061dba14ab89c82be9a1eff1b",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0515_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ab105ca7533757bfea73e9a5c64770e7",
+      "catalogFileSize": 1744627,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0515_01/SoundBundleBuildData.json",
+          "sha256": "69da180e4d3fe3b451ec59535b1230fa67989c021ffa4aa3177afb640adde20b",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0515_01/vs_0515_01.wav",
+          "sha256": "8528c8270858d826194afeb453027570ec7f30866c1347c67fcf2521349b980e",
+          "size": 22932044,
+          "sourceName": "vs_0515_01; vs_0515_01_SCREEN; vs_0515_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0516_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6235aecc42f4cefa06196a7e40a70a77",
+      "catalogFileSize": 1762858,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0516_01/vs_0516_01.wav",
+          "sha256": "ea5ce3a469613e9f27bcd93cccebe0277f0665ab6fd228e0989f4dada23ab608",
+          "size": 23106680,
+          "sourceName": "vs_0516_01; vs_0516_01_SCREEN; vs_0516_01_VR"
+        },
+        {
+          "path": "music/long/vs_0516_01/SoundBundleBuildData.json",
+          "sha256": "64d05183b9bb3867c83b4542da68887c58951145a8439b1244e0ca700b1973ce",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0517_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6a50fdd672beb4f4788aba993258d01a",
+      "catalogFileSize": 2047126,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0517_01/SoundBundleBuildData.json",
+          "sha256": "89910e9a8e50502eceaa5e8171ab78aa7c6358239574368ef067796124598fe3",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0517_01/vs_0517_01.wav",
+          "sha256": "c23405a763fb6c192e35fee4dc038addc9db395b0245cf225be36d38e73b0cf5",
+          "size": 26131580,
+          "sourceName": "vs_0517_01; vs_0517_01_SCREEN; vs_0517_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0518_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4aeaaada2ed30aaa42f0aa41f57eb32a",
+      "catalogFileSize": 2054400,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0518_01/SoundBundleBuildData.json",
+          "sha256": "17c6fd080529738a3a57f2c945c7b4c81d827590ec604426557a220fb692ecf4",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0518_01/vs_0518_01.wav",
+          "sha256": "9c2fb1c1b9e060a3705f8fca2181652ebdb10b208bfc100d34f004b9d95caf0e",
+          "size": 24699572,
+          "sourceName": "vs_0518_01; vs_0518_01_SCREEN; vs_0518_01_VR"
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0519_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "382ce7f6ebe90337624a7682b03edb5e",
+      "catalogFileSize": 1783833,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0519_01/vs_0519_01.wav",
+          "sha256": "5922c817d0af03b420949cb2e9210ccdbc03de44b70b9a43720beeb837ed6780",
+          "size": 23113736,
+          "sourceName": "vs_0519_01; vs_0519_01_SCREEN; vs_0519_01_VR"
+        },
+        {
+          "path": "music/long/vs_0519_01/SoundBundleBuildData.json",
+          "sha256": "574a1a6a58974f15c421015e0d2cd27a0e5e9a2e1701f6fb62d0950274b16c01",
+          "size": 382
+        }
+      ]
+    },
+    {
+      "bundleName": "music/long/vs_0520_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4d1f6c507000d1438ffeed78a8f57b09",
+      "catalogFileSize": 1899410,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "music/long/vs_0520_01/SoundBundleBuildData.json",
+          "sha256": "ce65d767ba784c9688a7be2d6823d825dbe796dacac4efc1782088a0fc99699e",
+          "size": 382
+        },
+        {
+          "path": "music/long/vs_0520_01/vs_0520_01.wav",
+          "sha256": "a517553c7f3ca2fe8d5439f1884c92d8492ff0538ab579ca0f17895d13bbeb75",
+          "size": 23118104,
+          "sourceName": "vs_0520_01; vs_0520_01_SCREEN; vs_0520_01_VR"
+        }
+      ]
+    }
+  ]
+}
