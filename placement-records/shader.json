@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-shader",
+  "kind": "shader",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T16:10:22.990723+09:00",
+  "repository": "Untitled-World/untitled-shader",
+  "publicationCommit": "8c6b27ab8660633735ef3e82269d3b4b5d9c6de8",
+  "extractor": null,
+  "records": [
+    {
+      "bundleName": "shader/common",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4447951d3b3099a821041d885bd54667",
+      "catalogFileSize": 26555,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/shader/common",
+          "sha256": "93560c75d87a0e0ead0e3704ed5e19c70c4fa8108e3204febc2f511196852f31",
+          "size": 26555
+        }
+      ]
+    },
+    {
+      "bundleName": "shader/extend_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "37ef69ec2284ade461219487ba5795de",
+      "catalogFileSize": 52155,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/shader/extend_live",
+          "sha256": "606c0866fb2476fd9ba411aaced46a4f1c2d511824c0bb2eee707a1dd4ce8072",
+          "size": 52155
+        }
+      ]
+    },
+    {
+      "bundleName": "shader/live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8de2d7f3b3f20b623597b0a29de26b64",
+      "catalogFileSize": 1071475,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/shader/live",
+          "sha256": "0b587efb423b320df83ab1be23d3a4b6d4db40a11b88c6f98f5f33291d347672",
+          "size": 1071472
+        }
+      ]
+    },
+    {
+      "bundleName": "shader/particles",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fe1c02f5aa14dc12ea2593b290f0bd9a",
+      "catalogFileSize": 28778,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/shader/particles",
+          "sha256": "03f6b84433b7d7d937df9a3e845bb6121d1f0e39341b9e54e09eeda97999a21f",
+          "size": 28778
+        }
+      ]
+    },
+    {
+      "bundleName": "shader/rp_common",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e91eecf1bb968777f5686a94816e9ee4",
+      "catalogFileSize": 416704,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/shader/rp_common",
+          "sha256": "dcd10ce159c7882611d8a2bf6bc454a51ee7d698f6752f9ca40da9238c2da130",
+          "size": 416706
+        }
+      ]
+    },
+    {
+      "bundleName": "shader/sandbox",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e01ff81468c79a5d71a3f75414ae96c5",
+      "catalogFileSize": 183612,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/shader/sandbox",
+          "sha256": "3650d9108d84672f4daaa29dd8914348887d91224b6731a29bd866358c7191ff",
+          "size": 183610
+        }
+      ]
+    },
+    {
+      "bundleName": "shader/unlit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ba955e40ef938b83620154e3df11f023",
+      "catalogFileSize": 28351,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/shader/unlit",
+          "sha256": "079ebb4f11bb2e931da54e3308ec6acb6d5b05c922fc2f5805c76065907c6272",
+          "size": 28352
+        }
+      ]
+    }
+  ]
+}
