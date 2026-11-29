@@ -84,8 +84,8 @@
     },
     {
       "name": "untitled-music",
-      "status": "planned",
-      "url": null
+      "status": "ready",
+      "url": "https://untitled-world.github.io/untitled-music/"
     },
     {
       "name": "untitled-apk-assets",
@@ -794,16 +794,16 @@
         },
         {
           "name": "untitled-character-member-res008",
-          "status": "planned",
-          "url": null,
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-character-member-res008/",
           "covers": [
             {"match": "prefix", "value": "character/member/res008"}
           ]
         },
         {
           "name": "untitled-character-member-res009",
-          "status": "planned",
-          "url": null,
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-character-member-res009/",
           "covers": [
             {"match": "prefix", "value": "character/member/res009"}
           ]
@@ -1581,9 +1581,9 @@
     {
       "prefix": "music",
       "bundles": 5223,
-      "status": "partial",
+      "status": "ready",
       "parent": "untitled-music",
-      "coverage": "partial",
+      "coverage": "full",
       "children": [
         {
           "name": "untitled-jacket",
