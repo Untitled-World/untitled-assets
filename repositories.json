@@ -708,17 +708,9 @@
       "coverage": "partial",
       "children": [
         {
-          "name": "untitled-bgm",
-          "status": "planned",
-          "url": null,
-          "covers": [
-            {"match": "contains", "value": "bgm"}
-          ]
-        },
-        {
           "name": "untitled-sound-area-bgm",
-          "status": "planned",
-          "url": null,
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-area-bgm/",
           "covers": [
             {"match": "prefix", "value": "sound/area_bgm/"}
           ]
@@ -745,6 +737,30 @@
           "url": null,
           "covers": [
             {"match": "prefix", "value": "sound/virtual_live/"}
+          ]
+        },
+        {
+          "name": "untitled-sound-system-live2d-001-013",
+          "status": "planned",
+          "url": null,
+          "covers": [
+            {"match": "prefix", "value": "sound/system_live2d/"}
+          ]
+        },
+        {
+          "name": "untitled-sound-system-live2d-014-026",
+          "status": "planned",
+          "url": null,
+          "covers": [
+            {"match": "prefix", "value": "sound/system_live2d/"}
+          ]
+        },
+        {
+          "name": "untitled-sound-system-live2d-theme-2024-2026",
+          "status": "planned",
+          "url": null,
+          "covers": [
+            {"match": "prefix", "value": "sound/system_live2d/"}
           ]
         }
       ]
@@ -930,8 +946,8 @@
         },
         {
           "name": "untitled-character-member-res021",
-          "status": "planned",
-          "url": null,
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-character-member-res021/",
           "covers": [
             {"match": "prefix", "value": "character/member/res021"}
           ]
