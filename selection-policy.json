@@ -21252,6 +21252,13 @@
         "type": "prefix",
         "value": "music/long/vs_0300"
       }
+    },
+    {
+      "id": "music-score",
+      "match": {
+        "type": "prefix",
+        "value": "music/music_score"
+      }
     }
   ]
 }
