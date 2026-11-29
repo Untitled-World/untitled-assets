@@ -1,0 +1,1330 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-sound",
+  "kind": "sound_menu",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-30T01:39:28.917103+09:00",
+  "repository": "Untitled-World/untitled-sound-menu",
+  "publicationCommit": "eb98918c5a00fd09708f0315e0bdfc3c6298ea44",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "sound/menu/menu_bgm/bgm_rank_matching",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7e8dc0c66f297ab324771b6436e2d09b",
+      "catalogFileSize": 535610,
+      "downloadedBytes": 535610,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/bgm_rank_matching",
+        "sha256": "af98c6b3ca7c6d93f34992b003d77ebef69dfafebefd4bb5a6c565d0826103c6",
+        "size": 535610
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/bgm_rank_matching/SoundBundleBuildData.json",
+          "sha256": "72582b1225d9539e0a7a597895158533512127dbf9d9cf96b9451ec756cbc42f",
+          "size": 396
+        },
+        {
+          "path": "sound/menu/menu_bgm/bgm_rank_matching/BGM_RANK_MATCHING.wav",
+          "sha256": "77f637742672408ed551adf2702d319a4ee26bec7b88c9dfcffccf907dd3b2f8",
+          "size": 6369836
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/bgm_rank_top",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5868c2786fbb0ff5fad1347672a3d906",
+      "catalogFileSize": 890094,
+      "downloadedBytes": 890094,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/bgm_rank_top",
+        "sha256": "0cc94960e0546db863248c33de679e084a7b3a222e24ec7f1e8d8f0f1eb45193",
+        "size": 890094
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/bgm_rank_top/BGM_RANK_TOP.wav",
+          "sha256": "a50c113ea5809bfb4892bf5065e35f7cfc788c62ac83be4f218720f6e474919e",
+          "size": 10627160
+        },
+        {
+          "path": "sound/menu/menu_bgm/bgm_rank_top/SoundBundleBuildData.json",
+          "sha256": "e65c1d98e5f2057d5ef74191e9dea22e18d6c3783ca98f4f56a074df6a672dd2",
+          "size": 386
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/bgm_score_maker",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8b3c8f38ebdfdd6e412b178ebf8bd26d",
+      "catalogFileSize": 912092,
+      "downloadedBytes": 912092,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/bgm_score_maker",
+        "sha256": "c64b25320febcac4607608672ec5037e881dcccf30c94cc675b50d638ba19f6d",
+        "size": 912092
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/bgm_score_maker/SoundBundleBuildData.json",
+          "sha256": "c3012ff3638f62c19fecb16eb5aa83d4bca7a0d21e05dc98b175d351a294067a",
+          "size": 392
+        },
+        {
+          "path": "sound/menu/menu_bgm/bgm_score_maker/BGM_SCORE_MAKER.wav",
+          "sha256": "8d47777b09c01a00bf33bb8376358439bd1a2e3409bd76497f6794091d413bdd",
+          "size": 11072544
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/custom_profile",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f5c8f0250f695caff8582cb7ad728200",
+      "catalogFileSize": 3352105,
+      "downloadedBytes": 3352105,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/custom_profile",
+        "sha256": "82e0e1e98beff951eeae9fb0c4e52b44401d5125e83cafebbfb0f3525cdfe793",
+        "size": 3352105
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/custom_profile/BGM_CUSTOM.wav",
+          "sha256": "5908af3f11b0da3ba88b1d7ad1963fb0372c477676830a04954233e34bc37c06",
+          "size": 40207916
+        },
+        {
+          "path": "sound/menu/menu_bgm/custom_profile/SoundBundleBuildData.json",
+          "sha256": "dedd21313c5035a1a85b10e634263609c98d1c6a383a8a3673450bc9ac7e4cb1",
+          "size": 382
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/gacha",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "00fbdcb84248abef2d3596839704d58c",
+      "catalogFileSize": 1838083,
+      "downloadedBytes": 1838083,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/gacha",
+        "sha256": "9f11b9fd35483cf542e7fba1921ae8b221587630b5324a33f18d7a31879fb6e0",
+        "size": 1838083
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/gacha/SoundBundleBuildData.json",
+          "sha256": "e1ed3a2325b30ebc4687cbf4d4dfcc182f755dc8d40a7170e6a052fb62d269ba",
+          "size": 380
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha/BGM_GACHA.wav",
+          "sha256": "3da295144de3bba93ba37b5fc984dac34451d8c5c83cdc09c0100f6d0cf16185",
+          "size": 10718016
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha/BGM_GACHA-2.wav",
+          "sha256": "13dfac09786f30578d8e75714eb0bf57b77f29fed6c9e485109ed58276ddae47",
+          "size": 11280364
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/gacha_2nd",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b57b23c01c3dd4cf31b79ff3c0ab6cc9",
+      "catalogFileSize": 1790958,
+      "downloadedBytes": 1790958,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/gacha_2nd",
+        "sha256": "8449288cfa0a7d16969b104c7861236d695c2ca061f992883a07ca51b199fa97",
+        "size": 1790958
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/gacha_2nd/BGM_GACHA_2ND_ANV.wav",
+          "sha256": "5f5a2e4fa300ca2835d03884d4a9a3ccadfde3feb0d02b9def66fe64413405b9",
+          "size": 10718016
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha_2nd/BGM_GACHA_2ND_ANV-2.wav",
+          "sha256": "9943a755d9a02245971fb89573dcdf0e59339025d968e88cb2ede0f47ab8d788",
+          "size": 10718016
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha_2nd/SoundBundleBuildData.json",
+          "sha256": "8abfa9a4f298c0f6394d0f90d9b147621fae22783bba2921f84d3955d1100b2d",
+          "size": 396
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/gacha_3rd",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ff3c0254922454c1056a2acc363e9749",
+      "catalogFileSize": 1687531,
+      "downloadedBytes": 1687531,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/gacha_3rd",
+        "sha256": "864890874df572d5afdec85483d003d6f13df685287b64d1ef115d641925c30d",
+        "size": 1687531
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/gacha_3rd/BGM_GACHA_SCENE_3RD_ANV.wav",
+          "sha256": "4620196fd64d1705e8a6809b1c56d89783e0547458c64e80c0e4f8cd8e37cfec",
+          "size": 6729116
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha_3rd/BGM_GACHA_SCENE_3RD_ANV-2.wav",
+          "sha256": "5efc7964d888d8d543803ac2327620e62207635681f814b25b9ce98368099022",
+          "size": 6727944
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha_3rd/BGM_GACHA_SCENE_3RD_ANV-3.wav",
+          "sha256": "41da3326b280f2d3dcf603bad28d06e414efdf07cc506ac875a9804a81356f71",
+          "size": 6727944
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha_3rd/SoundBundleBuildData.json",
+          "sha256": "b4d40a7872fd09a81ce07ccc18dde2553bef508ec7ba7f1cb278e3bb27dc49d0",
+          "size": 408
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/gacha_scene",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9fd565868e9c7a2a130d67ab9d45d1da",
+      "catalogFileSize": 1548129,
+      "downloadedBytes": 1548129,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/gacha_scene",
+        "sha256": "d3793dd8edebc495439f6e9c981c67cf3488265ea37d507f9109b9b1a5a80e95",
+        "size": 1548129
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/gacha_scene/BGM_GACHA1.wav",
+          "sha256": "3b17c021ddd731f0d364d022e480173ca0651a1e50011db4edb019ec951d7046",
+          "size": 7944396
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha_scene/BGM_GACHA2.wav",
+          "sha256": "fd4c37c3693deaa7a696777b89e6d398becb80b8ccb703275daedc34fb31b7a3",
+          "size": 10584220
+        },
+        {
+          "path": "sound/menu/menu_bgm/gacha_scene/SoundBundleBuildData.json",
+          "sha256": "f3ae7893f7c32655626782e1e69914f6d8235c14ae21a5b401a073b7d4acae16",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/live_result",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "539c3848f6cf56977e0b6aa32a6b0e14",
+      "catalogFileSize": 734417,
+      "downloadedBytes": 734417,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/live_result",
+        "sha256": "f966c41c0d7b3f58cdb5034f7e9609325f70bbe0b20a55b5ae9c44e9133dad00",
+        "size": 734417
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/live_result/SoundBundleBuildData.json",
+          "sha256": "235bc5220eed3545faedcb9eaf36f214256661fa03a282441bbf6aa80e1730a5",
+          "size": 392
+        },
+        {
+          "path": "sound/menu/menu_bgm/live_result/BGM_LIVE_RESULT_2.wav",
+          "sha256": "43f2a77e700d2002534a507fda2d767453728a51bf600fe3ba6aed353fe54d62",
+          "size": 8757952
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/login_bonus",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "48b162bf47fa43e63a2a36b1e01c4c96",
+      "catalogFileSize": 568283,
+      "downloadedBytes": 568283,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/login_bonus",
+        "sha256": "48978be443032da1f7c86a4f41fb3f80ea853a38703e6b61c71a697cfaefed81",
+        "size": 568283
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/login_bonus/SoundBundleBuildData.json",
+          "sha256": "85ab3fd37a9cd562a1b3c7f22f20ed3b66a902ac87290513dc8925a63609ee93",
+          "size": 392
+        },
+        {
+          "path": "sound/menu/menu_bgm/login_bonus/BGM_LOGIN_BONUS.wav",
+          "sha256": "6562f9cb844b5352c380ff9b529aba64d7260145fa3feb71b0cdcb15bf41ea43",
+          "size": 6780284
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/multi_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3f9b018a3e2efbd4692a0da77a06479b",
+      "catalogFileSize": 897581,
+      "downloadedBytes": 897581,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/multi_live",
+        "sha256": "193dc37fcbb6cce45b1b524c03169110b4366614a3a6db9f8a76b244d139274b",
+        "size": 897581
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/multi_live/BGM_MULTI_LIVE.wav",
+          "sha256": "6fc9dbbcb5a4cfe0a3b1741278794566f017da93a041ed364d570334532fb9d9",
+          "size": 10753036
+        },
+        {
+          "path": "sound/menu/menu_bgm/multi_live/SoundBundleBuildData.json",
+          "sha256": "64c2293a42800b6d28955a4f273123e0ac83fb1c93be357b4a89c210a1a28761",
+          "size": 390
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/rank_live",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4cfa584799fd7f1d770102d56c065f34",
+      "catalogFileSize": 1365220,
+      "downloadedBytes": 1365220,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/rank_live",
+        "sha256": "6634045fa6d198947b5d16138295e18e3e9ae3b235e288c6cb65145530e0de7d",
+        "size": 1365220
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/rank_live/SoundBundleBuildData.json",
+          "sha256": "1ceea60f09731da4aa50f4937be49f7bfbb5c68dc6b0a7eac2e72ec16e126335",
+          "size": 550
+        },
+        {
+          "path": "sound/menu/menu_bgm/rank_live/BGM_RANK_TOP.wav",
+          "sha256": "a50c113ea5809bfb4892bf5065e35f7cfc788c62ac83be4f218720f6e474919e",
+          "size": 10627160
+        },
+        {
+          "path": "sound/menu/menu_bgm/rank_live/BGM_RANK_MATCHING.wav",
+          "sha256": "15286c6e410f68db0ec6f67953bd6d84cdaceef3877868a2e9d1a9f60c88d659",
+          "size": 5735896
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_bgm/virtual_live_lobby",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b5e0b5b84958c296b4724f34d0878da9",
+      "catalogFileSize": 927255,
+      "downloadedBytes": 927255,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_bgm/virtual_live_lobby",
+        "sha256": "eb59d83503dac4f4d7f1b73221f565a536111b6ba177428797482071c783638c",
+        "size": 927255
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_bgm/virtual_live_lobby/SoundBundleBuildData.json",
+          "sha256": "9a6299c5e3db3ae731aeba386bdaddcb01f88ec0f3000a3990b424e18c729bc1",
+          "size": 406
+        },
+        {
+          "path": "sound/menu/menu_bgm/virtual_live_lobby/BGM_VIRTUAL_LIVE_LOBBY.wav",
+          "sha256": "ca6efe6ada21d07a32f507325d3341116f84664c62254f9a90967e15a78f8475",
+          "size": 11076136
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/menu/menu_common",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ccc606168b91dd6f3073c9842e1db69d",
+      "catalogFileSize": 6093923,
+      "downloadedBytes": 6093923,
+      "bundleFile": {
+        "path": "bundles/sound/menu/menu_common",
+        "sha256": "ff4d57b866be9836e0079540d3093e088594ec1146a03f99aa48c382048f26e5",
+        "size": 6093923
+      },
+      "outputs": [
+        {
+          "path": "sound/menu/menu_common/SoundBundleBuildData.json",
+          "sha256": "9716b27f68ca3084f4a4a5d05a7d4004e9d51cf538433db68ebfce105fe6a390",
+          "size": 382
+        },
+        {
+          "path": "sound/menu/menu_common/LOGIN_BONUS_TRANSITION.wav",
+          "sha256": "8f6891e5fe9e48fcfa913c45c7a59a137826904116a2b439421e43d169fa054d",
+          "size": 150780
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_EXP_A.wav",
+          "sha256": "7ace5a8366bcf86a03fb8bdf274011b3af9b291bf0f9e0e520f506231d343e5f",
+          "size": 484280
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_EXP_B.wav",
+          "sha256": "b1a0033a8fe9fd5f0e17ca754c53230b9be917ba30325381d1324130c5f22ccc",
+          "size": 233704
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_EXP_C.wav",
+          "sha256": "f5388028842639814d1bcaf0f27c3cc1e3b4759c8d69d0b090ebad40bcabef98",
+          "size": 259948
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_PLACE.wav",
+          "sha256": "1bb0deb129fe3b684ccccc86aa974ea23175284054c9b1ca726ab6af8406d5cc",
+          "size": 289316
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA.wav",
+          "sha256": "ce72fc918a0d1facb71c29d1d21d9f25b8249ff3936ec284f19679bb349fd9eb",
+          "size": 470416
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_LEONEED.wav",
+          "sha256": "127c2511da6c6547491fb275b9e0d151a445339eb39be9e30c822249dafba48d",
+          "size": 1440396
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_MOREMORE.wav",
+          "sha256": "cdc7cc7115b47c84f15bcb0e9860988254b754e95f5db7b92af47b54588ef166",
+          "size": 733708
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_NIGHTCODE.wav",
+          "sha256": "37bd181ea0c533bc18be8089a7035ee0b4fb11dca9b36ad4def518fb601414ac",
+          "size": 1020284
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_VIVIDBAD.wav",
+          "sha256": "0e63dce7b4cf0cff9658e786b2d594d3b7671679f69ecb79c6e4ad12b5084deb",
+          "size": 1154380
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_WONDERLANDS.wav",
+          "sha256": "9f951be56e96ff72f648ace500f497bc9c6355877f1f2321aa0ac6657e0b479e",
+          "size": 1137644
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_TOUCH.wav",
+          "sha256": "a7bd06a7fec18e897be0d8fe6ba19f29a422cfaca0a4f4ad20e691dcb6cfabd1",
+          "size": 42960
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_TRANSITION.wav",
+          "sha256": "39d0684d9a234da00053cbb2ff8401362a946c7b94b7c61dc56a3051ad28a3a2",
+          "size": 202316
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_TRANSITION_REAL.wav",
+          "sha256": "69049214b13228ff73f04b5193fd3e4daa6178894084f3231d437c778702ae29",
+          "size": 237708
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_TRANSITION.wav",
+          "sha256": "986647e50d269bad9131b3039f0c5f699ba42d68365022b1165a2f364f13f010",
+          "size": 227636
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_BOX_APPEAR.wav",
+          "sha256": "c32084a4887a9b736afca8090161c346be0b5102ff412269f015fd5bc711f065",
+          "size": 38556
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_BOX_OPEN.wav",
+          "sha256": "dcbc53951f1aecbdc7bac9889b5ca31791ae83ec1aaaecb0802ee3fd7692f26a",
+          "size": 205700
+        },
+        {
+          "path": "sound/menu/menu_common/SE_BUY.wav",
+          "sha256": "4f4e17a492ab15a9b03a0b7d2aa6fa0874e9f0171f11cbc2327c47326cafc4d9",
+          "size": 349920
+        },
+        {
+          "path": "sound/menu/menu_common/SE_CHALLENGE_UNLOCK.wav",
+          "sha256": "48c770b58598ba3d359a983d82a718bf9c96b05aba38aac057cdba4732440d17",
+          "size": 352008
+        },
+        {
+          "path": "sound/menu/menu_common/SE_CHARA_EXP_GET.wav",
+          "sha256": "84e09d3a22ce08843eb6789b3bc3f66f10024afd3777f1db4fab2372b294bbbc",
+          "size": 346136
+        },
+        {
+          "path": "sound/menu/menu_common/SE_COMMON_STAMP.wav",
+          "sha256": "ca13cdddc1469915e30a54c232c137835e556f6cf6cc15c776350c23012206f3",
+          "size": 38704
+        },
+        {
+          "path": "sound/menu/menu_common/SE_COUNTUP.wav",
+          "sha256": "da8470c1374b89b7a42e1687a3a01cc4547053b45d98805d41106403d98d814d",
+          "size": 376132
+        },
+        {
+          "path": "sound/menu/menu_common/SE_COUNT_DOWN.wav",
+          "sha256": "183672950ecdad9c04f9b505999556e4ac19ad7dc8c3b25e6fafa27ff5af98d2",
+          "size": 75500
+        },
+        {
+          "path": "sound/menu/menu_common/SE_LIVE_COUNT_DOWN.wav",
+          "sha256": "3b7af8d08f5319088f594ce2f48638bad139a4b2ab52bc3d6566f335941ce268",
+          "size": 32496
+        },
+        {
+          "path": "sound/menu/menu_common/SE_GAUGE_UP.wav",
+          "sha256": "a3a2091c0353ce50134bb6b4d84e40611cc6594af32f6f3badc3df6192e7d22c",
+          "size": 135792
+        },
+        {
+          "path": "sound/menu/menu_common/SE_LIVE_BONUS_EFFECT.wav",
+          "sha256": "7d669ebff84cad884376f56906381f3ea12dee311c2b4080089aca4e3e0f0547",
+          "size": 435164
+        },
+        {
+          "path": "sound/menu/menu_common/SE_LOGIN_STAMP.wav",
+          "sha256": "ee459ef7967f2c9986adf567cc6d31e3437f7217960cc75ec16d1d794701e556",
+          "size": 163840
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MASTER_RANK_RESULT_EFFECT.wav",
+          "sha256": "8ce38b596303564c38c2b40e6d68420efb8caa02723a02599a63957d5bf21e48",
+          "size": 635084
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MULTILIVE_MEMBER_DECIDE.wav",
+          "sha256": "c4f49c2e311bf27a8576fc93cf2cb71d0470c46c699b82027383fc0900471fb7",
+          "size": 577344
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MUSIC_SCROLL.wav",
+          "sha256": "19a3f0ea239e03913b56d49b7c4c61877afb5982bd5d9bf2d79f4c7b1fb02861",
+          "size": 18404
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MUSIC_SHUFFLE.wav",
+          "sha256": "317ebbbd12d213277e6dc4b91cf40a9b1f6a73dbabd10fe37472631d1fccba00",
+          "size": 632264
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MUSIC_SHUFFLE_RESULT.wav",
+          "sha256": "fbc29705478caf03f794ad0e19632a6bf8721cd3fe1c316f6a0f9e3a9312af1d",
+          "size": 374636
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MUSIC_SHUFFLE_SELECT.wav",
+          "sha256": "49955fe18c68119d6899b384825df2df7203aab880c2ab2df51f28c0654b05c6",
+          "size": 133596
+        },
+        {
+          "path": "sound/menu/menu_common/SE_OPEN_PLAYLIST.wav",
+          "sha256": "1123b36206053b0ec6581b50f08f8c497728c283b9fade0418e655afefc6271b",
+          "size": 476324,
+          "sourceName": "SE_OPEN_PLAYLIST; SE_SCORE_LOADING"
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PHOTO.wav",
+          "sha256": "e72cde9345e39b8ee556438735321e04ba3e7a4da9ec4cddf5a88929f3430e1e",
+          "size": 151164
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_ACHIEVEMENT.wav",
+          "sha256": "d4b38dcde4d9b780a9db99fe4d3d5334cfeb2231ee6ac4cb52a4b578c8217dc2",
+          "size": 170916
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_COMBO_COUNT_UP.wav",
+          "sha256": "90522cf8042e2597533c3d06561afb9e95aae42d4735624398ce181ba8856304",
+          "size": 175972
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_MVP.wav",
+          "sha256": "07599479058289e68ec7fae4651b5a54f6c96833b6403cc68d19db14072c1cce",
+          "size": 541004
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_RANK_HAPPY.wav",
+          "sha256": "b4cd28d4d09bb034363357c751ad08e4257b9ce1fc22145c7c379bbea41fafb0",
+          "size": 683992
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_RANK_SAD.wav",
+          "sha256": "9b30f90fa912762e8ca6e0a40cb531afee142c1660ae305167e3ccb1baebe760",
+          "size": 276404
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_RECORD.wav",
+          "sha256": "bbd85e44845a9bb2cfee1542c0c96ae2e8420f8570270f248c515883cde9c56f",
+          "size": 210416
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_SCORE_GAUGE_UP.wav",
+          "sha256": "2d681af35da7186fc71da36287b556187d6c78a889bf1a41e6ebd8220e46869c",
+          "size": 65770
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_SUPERSTAR.wav",
+          "sha256": "9c1bd2c467714e9a41306e6abc85b0e8fc2f208013760f822702dad5297ef392",
+          "size": 1758164
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SKILLUP_RESULT_EFFECT.wav",
+          "sha256": "ff0f0183abcb653e171545316eee925ef39b7a258fcb8e6ac31a4a6e42519422",
+          "size": 599804
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SP_TRAINING_RESULT_EFFECT.wav",
+          "sha256": "fbe168d7334e787b7f7c0774159449f73af33876b58cc1eead68be18ea928265",
+          "size": 377008
+        },
+        {
+          "path": "sound/menu/menu_common/SE_STAMP.wav",
+          "sha256": "7777c354ccc0517a282d737a76ab92251de76f448b06a49019996b93ae76cef8",
+          "size": 217604
+        },
+        {
+          "path": "sound/menu/menu_common/SE_STAMP_ITEMGET.wav",
+          "sha256": "49d311cf840383a07df145089ebcc2d5a1d586cd90068a935bc5442ad7e4aaab",
+          "size": 359312
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SUBWINDOW_CLOSE.wav",
+          "sha256": "7ff72e89e5805167031630baa9e85a0358f6c729ab1b5dd731eb6603751a2aa8",
+          "size": 26788
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SUBWINDOW_OPEN.wav",
+          "sha256": "5665b9c1d13e84b0bf915483d580a80fcc4816bbaad343707df8f9a20cefe3b3",
+          "size": 26788
+        },
+        {
+          "path": "sound/menu/menu_common/SE_TRAINING_AFTER.wav",
+          "sha256": "677dbaeb61c7aab6a5eb7e21282de38a6c46b4b3442b972a4b8eff32d7784fe8",
+          "size": 1322496
+        },
+        {
+          "path": "sound/menu/menu_common/SE_TRAINING_EFFECT.wav",
+          "sha256": "c2f9c144fc502c4fd9a0a16b04868cb80464a7129ffc06ac1fcc4faf6ac4b367",
+          "size": 349896
+        },
+        {
+          "path": "sound/menu/menu_common/SE_TRAINING_PREPARE.wav",
+          "sha256": "f97fffb8c14b34cad616bf80363e02173c09bbd11e0e59e185196bb7d4771c6a",
+          "size": 1152524
+        },
+        {
+          "path": "sound/menu/menu_common/SE_TRAINING_RESULT.wav",
+          "sha256": "c87c7ee848e08d05bf2342b8eb8c49967285db22d10bd468b18fae85f4819ebd",
+          "size": 118916
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_BLANK.wav",
+          "sha256": "bf22ab9e8388d71410c8c1a96e1cabc40816991c8c5b60e8b7c04db0ece0e1a9",
+          "size": 168920
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_CHOICES_DECIDE.wav",
+          "sha256": "b40c21f6626d1074ee7665c89011c49294cb2f734a50cb5fb41f99b33010f6b5",
+          "size": 260864
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_CHOICES_OPEN.wav",
+          "sha256": "5d7a376d1366ab32fc275a04b47745da4f2a0e03bd21cc68a3b0144b6dfe1f9f",
+          "size": 242384
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_COLLECTION_10SHOTS.wav",
+          "sha256": "5ef0cd2c3701d8f19a3a8a9966d4b65511572708fbf2cbaf4807d35fe14eeaf8",
+          "size": 803952
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_COLLECTION_10SHOTS_SKIP.wav",
+          "sha256": "86d7bed3a74209f8355ac5be508f4f51ba9076dee7d023b99fdafb509bef1b26",
+          "size": 646844
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_COLLECTION_BOX.wav",
+          "sha256": "bf0ab88d270b84b2262635a0f1d42b702fb74ee2f68fee43bd2fe2b34b4bd5af",
+          "size": 1305404
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_COLLECTION_SINGLE.wav",
+          "sha256": "c98b4f75099d666d7edc456b30882d91cd1e8982b523e6e3682bdbd79337e739",
+          "size": 498764
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_COSTUME_RESULT.wav",
+          "sha256": "eee7aada042e4d7eba23ed0899d0cae0e6766a6c831a9286cdf43c0c55c152d0",
+          "size": 289020
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_DIALOG_OPEN_SIDE.wav",
+          "sha256": "c2ca429f5b9ef4b9029012bfb7a611a2d127af57ee6ad4c0e6ad0298a0fcee95",
+          "size": 52116
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_GAUGE_SLIDER_DOWN.wav",
+          "sha256": "f93118dfee5e56dbff6c21077e375b51a469d8786f4b9738731c057b1d016368",
+          "size": 26900
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_NOTES_SHRINK.wav",
+          "sha256": "0807f7f10697a70285bf4243103221eea05c620455888e53d992c76a5156c37f",
+          "size": 24596
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_NOTES_EXTEND.wav",
+          "sha256": "10a7c6475edef0106d246be2ad9547f1e16c65302715494d006dfc97afbb61b9",
+          "size": 19756
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_GAUGE_SLIDER_UP.wav",
+          "sha256": "fb66418e43a19b777ee80726197e5fd0ee1c4c99b4976808ca5de6f7698c1f37",
+          "size": 19756
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_LAYER_ADD.wav",
+          "sha256": "693818b4337b686f3681c524ac743b8dffc111739e29df881f991f46d05095f2",
+          "size": 38556
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_NOTES_SET.wav",
+          "sha256": "0e8fb881f51f9851e8fdb8e01dc429b79acd49569d4407452960438e97899878",
+          "size": 27460
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_LAYER_DELETE.wav",
+          "sha256": "99c331e6fd8964e7a2f66fe6ba059113d1fec6f4ce18f02059ee68b296d0e592",
+          "size": 107768
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_BONUS.wav",
+          "sha256": "6782778c18f8b83261362e7169f9ae842b9c22202f657a8324b03cecb1e91583",
+          "size": 283480
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_DECIDED_01.wav",
+          "sha256": "33ec3b2363feb361de165dcc0cae1318fc20687b1ab7036e0ecc3bfdfa11740d",
+          "size": 643456
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_DECIDED_02.wav",
+          "sha256": "7dfb2e84872eeb10772162c89bd207daf8e87fa14429c970b40b98ac8ce6655b",
+          "size": 674332
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_DECIDED_03.wav",
+          "sha256": "e39e42251cdb26dda0561ad9d5012b26e57b33499d2f3fcae8af96b6b59a06c1",
+          "size": 664316
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RECORD_DRAW.wav",
+          "sha256": "892815c7acf7bfbcbd8f52a26a2575f5e21607a4600df2373c8f9f20fdebb1b7",
+          "size": 871704
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RECORD_DRAW_SKIP.wav",
+          "sha256": "3769bee64f894fc03aed8a231f61fed87904b8af4bb4dc9acabe99f02d2ddbb5",
+          "size": 357548
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RECORD_FINAL.wav",
+          "sha256": "3f311d06406e9b339bd8983012f319354b2b0b835909d9f4baf751e636a1309c",
+          "size": 1324848
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RECORD_FINAL_SKIP.wav",
+          "sha256": "867d515f29b9aa82e1916062675f86e5a6a122e11d06133cef7c60ecf2a701fd",
+          "size": 499844
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RECORD_WIN.wav",
+          "sha256": "0e820ecbb5ce1c53a86eacd4fd533ed369a9a738ed6a8ad809359397bc95e6bf",
+          "size": 975768
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RECORD_WIN_SKIP.wav",
+          "sha256": "624b4f3913e1a72379a698c1ff079076047dceec38fd422b12d8bde0a35c5502",
+          "size": 605496
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_DRAW.wav",
+          "sha256": "b8c5c921adb9769dd2b2cbe7b56c49eabea32233d44b7885309c3eb99290878b",
+          "size": 462128
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_GAGEUP.wav",
+          "sha256": "f46dd1be16753c01eec97d154175e7b489fc98e97d2f75eed22b076ee1b9fe05",
+          "size": 684440
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_LOSE.wav",
+          "sha256": "ed2c9e6d0af58c6f05706eb197b24501b1f720ca726f4333ee9c517f4e75ef93",
+          "size": 241492
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_MEMBERS.wav",
+          "sha256": "f2df9f2e4ffe1edf938bcbacb44c81e3dc5291f1e32d93335cb217a04bb2a0f0",
+          "size": 74720
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_POINT.wav",
+          "sha256": "faf1770a026f398af57175b0c99d9fccdec4da52726211455a6df2574e27ea35",
+          "size": 267404
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_WIN.wav",
+          "sha256": "a2d1870c10e6b6e52b2750446bae45f55ee7aaffe29526b4c36a4755dccf578c",
+          "size": 640272
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_SPECIAL_01.wav",
+          "sha256": "f8a7b06d5f82eec5177d5b46e383ee7acf12205760a1b6f9f97391e558899e2e",
+          "size": 316604
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_SPECIAL_02.wav",
+          "sha256": "df8301b2fece1fae7a16ed9a93e0aca5cb66a874e5f4282307aca31c1db2c67c",
+          "size": 451584
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_START.wav",
+          "sha256": "57ab02f61984b63491aafb54276d1e1bde6f8482d5e500f5da0974e18df04c64",
+          "size": 676700
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_TEAMNAME.wav",
+          "sha256": "9f257aec9ec0d05775c88d57567797f57eb5f1e03600bfec140bd20d9f74d635",
+          "size": 141608
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MOVE_REAL.wav",
+          "sha256": "3d7af324ef77c946f27dc09db0df0950be0889a6230cb8d26a0ab739c881baa0",
+          "size": 119080
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_CLASSPOINT_DOWN.wav",
+          "sha256": "fcc114a636daddfed8a2a287630b16b1ec78f61891cf9274af9c8f8dfe653a5d",
+          "size": 264372
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_CLASSPOINT_UP.wav",
+          "sha256": "a43ff667520b40cbdbe78e69c9d9841a5f131f0fac3bd0c34db90653bb95f1da",
+          "size": 252884
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_CLASS_DOWN.wav",
+          "sha256": "ae058c880c761aa6d910507060dab67e02c7b9ee9f0f1490f4389f68620c8e5b",
+          "size": 169988
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_CLASS_UP.wav",
+          "sha256": "68be0620278e71c6ee049e737dad3cf5f60cbbf3b4302573c85c885f562b338c",
+          "size": 403684
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_GAUGE_DOWN.wav",
+          "sha256": "d3caa1dbf0cad45811f988b7b756acf96ac9037a5c57bb0f43a3249994316964",
+          "size": 70608
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_GAUGE_MAX.wav",
+          "sha256": "8709a012cf845224d08d545f70b635834fb22b9d2c2121997c572e9df861fa41",
+          "size": 226320
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_MATCHING_BUTTON.wav",
+          "sha256": "e6f0d576b5f005402dcc8e26489b9669d7aa0262154f3063131032b28bbb6217",
+          "size": 376976
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_MATCHUP.wav",
+          "sha256": "2b2c53ec84a69ed42fb92a38695ca4696208fceb609e06f50f062f1f7533d6d4",
+          "size": 560384
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RANK_DOWN.wav",
+          "sha256": "8cb931553e32ca186ad9f70b8f13f5d14f103e97e6f71f99a1f058e9e62df0d4",
+          "size": 394444
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RANK_UP.wav",
+          "sha256": "f06658de99a171deaf07f92915aa75c6de66414cd22773c09f4f5a2a285f9d0f",
+          "size": 651920
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_COUNT_START.wav",
+          "sha256": "a78def48ad37c8910daf15e6a7a68a1dc58f3b929ef68620a4f4e75ad1816745",
+          "size": 799724
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_COUNT_STOP.wav",
+          "sha256": "0c58001f4153cad1bede4de0d3ca8b27aeb4c29165acc00845e188f0f2bed7a1",
+          "size": 98700
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_DETAIL.wav",
+          "sha256": "019b30482bdebc9ae9e4be959a60bdbb665a474d66a8536f893f02d57973198f",
+          "size": 182328
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_START_01.wav",
+          "sha256": "51c81e09f96138f815a1ed7dcc4654a4f3acba4d96fd38a971d9e0fe91b57003",
+          "size": 308592
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_START_02.wav",
+          "sha256": "32dfc57335bbd616366f359d7582bc8530e33bb0b88df8be307c46e2c0c729ab",
+          "size": 335204
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_STARTRANK.wav",
+          "sha256": "44913d2884f954b82fbd1ee71e141dbd342457da316479bdf8a1c77cd6481440",
+          "size": 604388
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RECOVERY.wav",
+          "sha256": "49537bb724c5e47a2ff341a0fa9c79326283ded38e2e586c4ee44351e24c0922",
+          "size": 360264
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_STAMP_CARD_ADD.wav",
+          "sha256": "f492ae75bc1ac9ee6a40247aac27c347ed42647983176f391fba5ece59b2dc24",
+          "size": 399884
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_STAMP_COMPLETE.wav",
+          "sha256": "001f3d50c0b292ff3c4e7dcaf6099b37e742f1c9bb655fff9e805cebb289f86b",
+          "size": 823200
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_STAMP_PRAISE.wav",
+          "sha256": "e3013a9d2f93b96c32e7f2a1bfabb6c5f7bca438f2ebb4a5459b2d4e8068fa37",
+          "size": 737660
+        },
+        {
+          "path": "sound/menu/menu_common/SE_VOLCHANGE_SE_INGAME.wav",
+          "sha256": "78c2ef5469674e4e1c1c7242727a2a3e0cff74f6db49b25a8ef5e1e31ec85e44",
+          "size": 63136
+        },
+        {
+          "path": "sound/menu/menu_common/SE_VOLCHANGE_SE_UI.wav",
+          "sha256": "a7bd06a7fec18e897be0d8fe6ba19f29a422cfaca0a4f4ad20e691dcb6cfabd1",
+          "size": 42960
+        },
+        {
+          "path": "sound/menu/menu_common/SE_VOLCHANGE_VOX_INGAME.wav",
+          "sha256": "76e80d1e9ffb988968e4be538f014af6da6863cb0fe3c6c5935548d31e43d924",
+          "size": 136748
+        },
+        {
+          "path": "sound/menu/menu_common/SE_VOLCHANGE_VOX_SCENARIO.wav",
+          "sha256": "8281d631cb51ff15a4dc46facbdf368eda6c20e05803757f95c1591bf6b898e3",
+          "size": 81944
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_NOTES_DELETE.wav",
+          "sha256": "be36679f2910573e48bec01d5dc5647042a5af6fb5f66d8a8782b2d69f8c287b",
+          "size": 36764
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_NOTES_EXTEND-2.wav",
+          "sha256": "919f5fc9ddc8cbe16fd1c97a064dadf6c85e55de7f3fd24a3313338ab0dcf32d",
+          "size": 6952,
+          "sourceName": "SE_SCORE_NOTES_EXTEND; SE_SCORE_NOTES_SHRINK"
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_NOTES_MOVE.wav",
+          "sha256": "9d3618862eb1b3191a2141d026221104f4058205f3e51b83b746ce4da3400acd",
+          "size": 6952
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_GOOD.wav",
+          "sha256": "afe854239d1e1cfe7fef3dbc909237053519f60d6c9d021c46ab16585bab022a",
+          "size": 289384
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_FAVO.wav",
+          "sha256": "5c2d08ff86e8d3818798f4b6c59b01ab206ceb9bcd471aff59f572e90f25ffe5",
+          "size": 286664
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_WARNING.wav",
+          "sha256": "851e8a4940f1e5b90568dfcdb19a10985c93bb73f9fad8b57c24914d51bd4848",
+          "size": 107032
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_TRANSITION-2.wav",
+          "sha256": "d0351e3457129e766354344ead6762c8be0440c0ae001a88f6c405689f5c86f6",
+          "size": 113336
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_NOTES_CHOICE.wav",
+          "sha256": "576599366d73ee0802ad9d0e920d5ad266305616a9aa44335135f5f68ca376d0",
+          "size": 24152
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_BASE_CHANGE.wav",
+          "sha256": "94518e80ee93ca853e3418467ca136fdb6e06de0e7f536b3ae92fededa3ff787",
+          "size": 218084
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_LOADING.wav",
+          "sha256": "64910e2ab4a47f1f6140130d4472ce4a25b1f007d08d304e8e9753892182c1a6",
+          "size": 154660
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_POSTING.wav",
+          "sha256": "ddfe333744eb25e946a3231c51f9fe3bf29acc2fab434557c991ca53d5dfde06",
+          "size": 538424
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SCORE_SWITCHING.wav",
+          "sha256": "7cc1f55510e1c5a79c47ba4729480f7bb92d26c617615f59aa98907ee6089d4e",
+          "size": 218084
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_CRYSTAL.wav",
+          "sha256": "96ab07e9f8526bc07a6fbbf6f996a2bdf46c6e3b26f1d59f0aa1c2931e445a7c",
+          "size": 446772
+        },
+        {
+          "path": "sound/menu/menu_common/SE_CANCEL_old2.wav",
+          "sha256": "b2076e6ee7adc0bc6977848a3dd9a540430a32f59386b4713bdc2966728b42e4",
+          "size": 50184
+        },
+        {
+          "path": "sound/menu/menu_common/SE_DECIDE1_old2.wav",
+          "sha256": "0bf2d0a6da07bfceeed17bb0a2174e6fa6a0756db28f760ee78f3319b8ef7ba9",
+          "size": 55516
+        },
+        {
+          "path": "sound/menu/menu_common/SE_DECIDE1_MUSIC.wav",
+          "sha256": "0fee11b2d3ebe1ecb7c07e025b617e394f1397cfce599a952062b53dca5e9cef",
+          "size": 106256
+        },
+        {
+          "path": "sound/menu/menu_common/SE_DECIDE2.wav",
+          "sha256": "b0e73419fed8af7c518b707bfef8ce21d95fbc28234affd82c347329606c8657",
+          "size": 146404
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_TRANSITION_SEKAI.wav",
+          "sha256": "26a26ae2a25bac3538c60c6afb82fadb8191c6ae2315669d1e2a6902742a682e",
+          "size": 1346564
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_TRANSITION_MEMORY.wav",
+          "sha256": "8ea3fb1c8112c41dafb5366b7f67646245ec367f922c6f8e7f8de94ece68c43d",
+          "size": 1364364
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_BOX_OPEN_2.wav",
+          "sha256": "e50698319f8f2388c2bd230df9aa4b3d66fdb704f6118264db206df322f3c615",
+          "size": 150720
+        },
+        {
+          "path": "sound/menu/menu_common/SE_CHANGE_COSTUME.wav",
+          "sha256": "044a3c80148526d5d8df2d20337145dbe249320a8210a43653f87b09f8250da6",
+          "size": 49752
+        },
+        {
+          "path": "sound/menu/menu_common/SE_GAUGE_UP_2.wav",
+          "sha256": "9e051d251262b26f93f31aa38f02f36e1f9f9f735d4bc29b7bd3f343b2df86db",
+          "size": 458600
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_0.wav",
+          "sha256": "d15c213f35f4f2db491369d320cefa36c1befe59fa66bb22c37fb02534d860ee",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_1.wav",
+          "sha256": "d03b57be9536cda0abbad1c078edc67a325f019c969a582243caf302f37aaf5b",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_2.wav",
+          "sha256": "e62c7a68015b4ffe7115aa75eb28da62c6456d5dcc232325f3e5b374fd52a562",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_3.wav",
+          "sha256": "caf67d9c28b5c8515c0e83964a8df3e7b1cffcca316c650c7b51274fbec3ef41",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_4.wav",
+          "sha256": "d6106210127fb16042972ad98840972e58bc352701e2fee58878a04e35e5cc92",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_5.wav",
+          "sha256": "29d9c6728bcf147d31a149508024685926ac4b2d5e0d0c80f4b46fb1b3047c71",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_6.wav",
+          "sha256": "c0ea0e5b27b3b17581926497d692259f80a044e8240815b1b380a0cbf94266c8",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_7.wav",
+          "sha256": "2b7ad9871181c03630c3ee1631bd1d0c1af3e337bad82b4c25197d11089f3e46",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_8.wav",
+          "sha256": "84db27d29a2db1af6b25749eee18f457b61906c6350fac42438a445fb4149210",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_9.wav",
+          "sha256": "870f01783bfebee2acffe7044237217df6ec42a4b73189470c3af73831abc291",
+          "size": 10740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_ID_NUMBER_BACK.wav",
+          "sha256": "c709c724c976a7231102d2784893480214b700f52e3f9469cca1e4aecb64832b",
+          "size": 6304
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MASTER_RANK_RESULT_EFFECT2.wav",
+          "sha256": "2802af0440b3318c5baafca2c0fe4fd783d492cf5e14fb3c2ef2c252562e4ac5",
+          "size": 674140
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MUSIC_DECIDE.wav",
+          "sha256": "171fc4e72b02eb06e5562a60afcb36cf06b2647c42bdfad3531f5395f8d24ac5",
+          "size": 907396
+        },
+        {
+          "path": "sound/menu/menu_common/SE_MUSIC_TRANSITION.wav",
+          "sha256": "f9760e9ee3ae7342482b17de719970694844ca25adfdee52f7b08c4418cffbf4",
+          "size": 1035268
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PHONE_APPEAR.wav",
+          "sha256": "0e1c27126074421d599d58f25dc454eb19447c37bd53715d336232bae7937baf",
+          "size": 56224
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RANKUP.wav",
+          "sha256": "bd2b766d38fdfac0bb94b828333c6affdfc29538fdca1f1118fc8e7d3a1c744e",
+          "size": 560768
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RANK_EXP.wav",
+          "sha256": "6b83a9a8b9fa041f1f34bd3bf5c231ad4cdd36fa47bdbdf522dde86149c05b7e",
+          "size": 217604
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_RANK.wav",
+          "sha256": "921b0e201c62fcc70a518cd60b3dbd495894b821d127dd876ca49ea0a399661e",
+          "size": 437056
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_RANK_FAILED.wav",
+          "sha256": "6d10d1501baa44c5878636b559f3644d78c0e22fee372ca67329f121e5f07207",
+          "size": 310992
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_TRANSITION_1.wav",
+          "sha256": "9dcd8d54c0180d74d5cb5f8a8dde40c0c029308d4b7c40d4224ebfa99948bb98",
+          "size": 414176
+        },
+        {
+          "path": "sound/menu/menu_common/SE_RESULT_TRANSITION_2.wav",
+          "sha256": "315111651390ee3942ad39a48e25cb6b8bd6b5f3dd1df91b4cc808cba2eb3106",
+          "size": 316472
+        },
+        {
+          "path": "sound/menu/menu_common/SE_REWARD_DIALOG_OPEN.wav",
+          "sha256": "40c6eedddee00fbbb54e2533ef1ad32877676d8225ebf29984e4e43b56a23500",
+          "size": 467740
+        },
+        {
+          "path": "sound/menu/menu_common/SE_SP_TRAINING_RESULT_EFFECT2.wav",
+          "sha256": "d62b612a9b754d2ede6f096a833d6d8123e70c1022a240d85058fb851905d80a",
+          "size": 543440
+        },
+        {
+          "path": "sound/menu/menu_common/SE_STORY_RELEASE.wav",
+          "sha256": "5dd0180873a2c6c48b0c062d8cde74297ad01264ccc3677881c233777928acc2",
+          "size": 394004
+        },
+        {
+          "path": "sound/menu/menu_common/SE_TRAINING_AFTER_2.wav",
+          "sha256": "b8b83eb76981b26d3d213113dcf833749d150514b6792962d48ce62fc46f6c05",
+          "size": 1439316
+        },
+        {
+          "path": "sound/menu/menu_common/SE_TRAINING_RESULT_2.wav",
+          "sha256": "b063370d6a2399fafdccde96945865be4d4175b91eeb9d841898e402f4ae9100",
+          "size": 423404
+        },
+        {
+          "path": "sound/menu/menu_common/SE_GAUGE_COUNT.wav",
+          "sha256": "df7d79224de14e22a1e3fa3c1e4af5cb9a4bccf7909424eaa94cfbfd009b5c6b",
+          "size": 8864
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_CHEERFUL_RESULT_FINAL_1.wav",
+          "sha256": "0a10f6ba23b740956683f93894ccf48321afffd9aeaa3af7d9cf4ad3704df0a9",
+          "size": 1234844
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_CHEERFUL_RESULT_FINAL_2.wav",
+          "sha256": "fce0380a22c8d18c1c19c0796ec2a6c36f9c74171080e34379f3a1a6e3409c04",
+          "size": 946724
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_CHEERFUL_RESULT_INTERIM_1.wav",
+          "sha256": "203dc719c64511fe17cccc03bb0ba1c28319dbfadd65e8eaa4220b89ba0e7398",
+          "size": 817364
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_CHEERFUL_RESULT_INTERIM_2.wav",
+          "sha256": "9b47ae871360558bd97076d66c202ed87040b35b5bbb0c7fb75172f673f5aac6",
+          "size": 552764
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_DRAW2.wav",
+          "sha256": "b766ec72bd6fb8730ea05ae6fb25743e8323b775b04c2f06683975b90f1d1fc5",
+          "size": 517484,
+          "sourceName": "SE_UI_MATCH_RESULT_DRAW2; SE_UI_MATCH_RESULT_DRAW_2"
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_GAGEUP_2.wav",
+          "sha256": "4f6eca60a96d0c7a63a9e762e4475125242861d56617c8b1d003b15e5e6cce9b",
+          "size": 123524
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_LOSE_2.wav",
+          "sha256": "692bba5e53a4e07e14ab7d1a504845ed9972053a4fb605135f847c2d53d3d43c",
+          "size": 517484
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_MATCH_RESULT_WIN_2.wav",
+          "sha256": "a3a9a7f7ff1cc1563464eaa45333230b716fc67a9409982f104851192df838be",
+          "size": 529244
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_CLASS_APPEAR.wav",
+          "sha256": "57aae8a3bcd04f1107efdf4229ada20df2d668da33dc89f56f2bad3e107ef7f4",
+          "size": 411644
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_DETAIL_01.wav",
+          "sha256": "6fa1765eac8b6185aaeb9508754ec7fa296ee86ac94e3ad2ce48113757be38e0",
+          "size": 316468
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_DETAIL_02.wav",
+          "sha256": "856f36a6a0637cc03c7acc9ae50536cec199090347cacc3d2f04578db2f2b6e5",
+          "size": 435164
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_RANK_RESULT_START.wav",
+          "sha256": "9c19f7adf5e4825146df2d02d452c3f314db1904ef610e370dde46b7f8bcb3d2",
+          "size": 313152
+        },
+        {
+          "path": "sound/menu/menu_common/SE_UI_SCROLL.wav",
+          "sha256": "5f99b1801654399dc9965cefd3971e9856d8ad90c08b2599f7839cc11b36acc5",
+          "size": 283680
+        },
+        {
+          "path": "sound/menu/menu_common/SE_BUY_2.wav",
+          "sha256": "b5fb821214a8849f1c777881d545dba550f617a8930fef02be2f1dc214b2e695",
+          "size": 562320
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_02.wav",
+          "sha256": "8078e215dc6042f2f5d6ea701c5bdbd834753c720a48dbf6b59a93858cd638d9",
+          "size": 790880
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_02-2.wav",
+          "sha256": "8ad4e7056c2eaecf6524db1c87493e2f8e43ae204d4f0c7b79f4991d1926c168",
+          "size": 451748
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_VS.wav",
+          "sha256": "97c9c0afd04d4af4f813c04d1c1fe796c06d4de73d37eb53e15f5eb6bfcd7f8f",
+          "size": 882044
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_VS-2.wav",
+          "sha256": "d9684c3b4bfdc572ae46c1da09ee650af53b6bac0a5481218da7456225fe47d9",
+          "size": 882044
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_VS-3.wav",
+          "sha256": "1beb35cc6ad22f03c8293bfc8bbe20ecba7e4c7f12e066a43abd59035a318a70",
+          "size": 882044
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_VS-4.wav",
+          "sha256": "62eda5377f6593229d275afc2f30222a05f8af80c833e8b68182aaf0dd5efb02",
+          "size": 882044
+        },
+        {
+          "path": "sound/menu/menu_common/SE_PLA_VS-5.wav",
+          "sha256": "d5754241eca4a5f1f6f69b1340affcb09078b638984a8a2a4202407fcd5e0651",
+          "size": 882044
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_SELECT_CLOSE.wav",
+          "sha256": "071a464059c8bc279032e32e95cfd8310cf1ae7307e2dcdd7345dc3a7b869cd9",
+          "size": 135284
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_SELECT_OPEN.wav",
+          "sha256": "1184c71089fb3434645eac6706c5397e21bcd78723c562640f9e30b6e8e604ac",
+          "size": 109720
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_SEKAI_FLASH.wav",
+          "sha256": "abdb370886be315d253e37a9df580a17a90973d4eb1dc215bdc2b008a2cffa38",
+          "size": 912828
+        },
+        {
+          "path": "sound/menu/menu_common/SE_AREA_SELECT_UNLOCK.wav",
+          "sha256": "eea7e7a90d19db804d6fd6de2fbbbd3d533ac182db829fe460206015b0b087a2",
+          "size": 538064
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
