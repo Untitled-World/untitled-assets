@@ -3,9 +3,9 @@
   "parent": "untitled-event-2020",
   "kind": "event",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-29T04:41:47.068263+09:00",
+  "updatedAt": "2026-11-29T13:03:58.117397+00:00",
   "repository": "Untitled-World/untitled-event-2020",
-  "publicationCommit": "36c560747dd5b96d6df527516f29b638c1e9ee5f",
+  "publicationCommit": "f9f67e363180b895d9a8e2b39159297ea36b7eaa",
   "extractor": "UnityPy 1.25.4",
   "records": [
     {
@@ -14,7 +14,18 @@
       "catalogHash": "55fbaef79db45f41d938f7f5965c64b1",
       "catalogFileSize": 921227,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_culturalfestival_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "3d9f90afa77ee69d1afb254030ccf51a8dc13fbb34702ef68d20abaf432c74e1",
+          "size": 424
+        },
+        {
+          "path": "event/event_culturalfestival_2020/bgm/event_culturalfestival_2020_top.wav",
+          "sha256": "1682008d53e164473ba2f4fe3efe30adb4f1658fb88cc0739e7483c9436acbb8",
+          "size": 11007020
+        }
+      ]
     },
     {
       "bundleName": "event/event_culturalfestival_2020/icon",
@@ -200,7 +211,18 @@
       "catalogHash": "c0f317771ed95719b6f2bc11af123a23",
       "catalogFileSize": 582688,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_forward_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "b41b2e422215cc85e50745bcf382842f7c62b379fb241ecb5263853d58efa31a",
+          "size": 406
+        },
+        {
+          "path": "event/event_forward_2020/bgm/event_forward_2020_top.wav",
+          "sha256": "c92b51fceb8d36e614b688e91f29852b7839e4d208405d109b03fd4bf79822e4",
+          "size": 6956788
+        }
+      ]
     },
     {
       "bundleName": "event/event_forward_2020/icon",
@@ -400,7 +422,18 @@
       "catalogHash": "4e5c4b321951e8602e2dd8feb20a1726",
       "catalogFileSize": 715268,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_jackpod_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "bf1ffa0f1df9bed6f868e8c9e058b8b5415d44503ad71aba4ef76268e9202b87",
+          "size": 406
+        },
+        {
+          "path": "event/event_jackpod_2020/bgm/event_jackpod_2020_top.wav",
+          "sha256": "4665ed1b41b46f49cea471321b894f764028dd5f48157c26db6e0ba0038ff592",
+          "size": 8545332
+        }
+      ]
     },
     {
       "bundleName": "event/event_jackpod_2020/icon",
@@ -600,7 +633,18 @@
       "catalogHash": "ae9e7fa298c3b9b4c69764a3d6307585",
       "catalogFileSize": 1422693,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_newyear_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "484edc33a80cd1b79acad6a03589c86a7cbd5f8656db6613b41cf6a6cbd2bdbf",
+          "size": 406
+        },
+        {
+          "path": "event/event_newyear_2020/bgm/event_newyear_2020_top.wav",
+          "sha256": "b9c6c6a761529193ec49a1f39bded4140ec3aeae6b735d5726793d864d833612",
+          "size": 17051096
+        }
+      ]
     },
     {
       "bundleName": "event/event_newyear_2020/icon",
@@ -786,7 +830,18 @@
       "catalogHash": "f9b4a54d406f0f2a1b9404e062538b93",
       "catalogFileSize": 620475,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_nijiiro_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "97284f94dc818be6c1a6184b54937d9c396d1f0718fa61eca2a520580ebb1141",
+          "size": 406
+        },
+        {
+          "path": "event/event_nijiiro_2020/bgm/event_nijiiro_2020_top.wav",
+          "sha256": "3b4ab7c30850079400931839d18a59280ca23e7a79f0016f369627803dd09155",
+          "size": 7387676
+        }
+      ]
     },
     {
       "bundleName": "event/event_nijiiro_2020/icon",
@@ -986,7 +1041,18 @@
       "catalogHash": "e08832855968a4428e9d1b2ffd5fcbb5",
       "catalogFileSize": 651884,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_potato_2020/bgm/event_potato_2020_top.wav",
+          "sha256": "b7f95d633fdc53d09bc3e0ab1c87ce1cba258aef513be1c778baa07802a0b0ff",
+          "size": 7772932
+        },
+        {
+          "path": "event/event_potato_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "b8401fd7b8fdf79dea64ecfcb84f12b8edf21d5942434f611fbae6865e6bc0b6",
+          "size": 404
+        }
+      ]
     },
     {
       "bundleName": "event/event_potato_2020/icon",
@@ -1186,7 +1252,18 @@
       "catalogHash": "2932c5a83241f630c5e8bd76673b5de3",
       "catalogFileSize": 598417,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_restart_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "66dfed738a638589d8452593e15905973e661146d9967c1ce87c34966926b8ea",
+          "size": 406
+        },
+        {
+          "path": "event/event_restart_2020/bgm/event_restart_2020_top.wav",
+          "sha256": "c95671f89a8b213410d286823e4b7ef2731ace363d8ee3b069fdf65d1197a46e",
+          "size": 7127220
+        }
+      ]
     },
     {
       "bundleName": "event/event_restart_2020/icon",
@@ -1386,7 +1463,18 @@
       "catalogHash": "7eeb22aa3c0e8425a312d40aa75e0aaa",
       "catalogFileSize": 494295,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_sportsfestival_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "891b55f3d21df16a6d5b90fe2b33cb8ae8def2e0e3cd5897188313609ecb4e8d",
+          "size": 420
+        },
+        {
+          "path": "event/event_sportsfestival_2020/bgm/event_sportsfestival_2020_top.wav",
+          "sha256": "c171cedabe55699065c4f50d317fb4099e3aa6a3d686f3569b6007732aff511c",
+          "size": 5877220
+        }
+      ]
     },
     {
       "bundleName": "event/event_sportsfestival_2020/icon",
@@ -1572,7 +1660,18 @@
       "catalogHash": "349a34c07874b84d4b4470dd9f234f5b",
       "catalogFileSize": 470214,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_stella_2020/bgm/SoundBundleBuildData.json",
+          "sha256": "a3f9407f84e479d415586f3f3a37cbba2735ac3b8291dbb0bed293019cd9941a",
+          "size": 404
+        },
+        {
+          "path": "event/event_stella_2020/bgm/event_stella_2020_top.wav",
+          "sha256": "a5ef023c8a33b9ed17de3bf9b7f687191efd10da360ca2a277ebef4f480cee47",
+          "size": 5587540
+        }
+      ]
     },
     {
       "bundleName": "event/event_stella_2020/icon",

@@ -3,9 +3,9 @@
   "parent": "untitled-event-2021",
   "kind": "event",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-29T04:44:12.829425+09:00",
+  "updatedAt": "2026-11-29T13:03:58.183618+00:00",
   "repository": "Untitled-World/untitled-event-2021",
-  "publicationCommit": "cc70edbb3bc305679502621cfd985541196e3315",
+  "publicationCommit": "9bce367fe145bf475a7e3e0087a4f1b825f3f26e",
   "extractor": "UnityPy 1.25.4",
   "records": [
     {
@@ -14,7 +14,18 @@
       "catalogHash": "266dcef63b07151b8ef9b475059b48fb",
       "catalogFileSize": 461706,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_angelclover_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "240602f1caf8a7a23cf276d14e25d79c92f328f162f64f731b1391e7cbfdc169",
+          "size": 414
+        },
+        {
+          "path": "event/event_angelclover_2021/bgm/event_angelclover_2021_top.wav",
+          "sha256": "69fb99d49cb6a1f3468a405f4376a10a38733c1cdfef5f941afeb7e98628ff19",
+          "size": 5481144
+        }
+      ]
     },
     {
       "bundleName": "event/event_angelclover_2021/icon",
@@ -214,7 +225,18 @@
       "catalogHash": "35394c31927a2411afe1221bc8334d4d",
       "catalogFileSize": 645467,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_ashiato_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "34befd58326309cb94fd74c08661a9c76c93719398fc2ff401fa8ce98163dc58",
+          "size": 406
+        },
+        {
+          "path": "event/event_ashiato_2021/bgm/event_ashiato_2021_top.wav",
+          "sha256": "b9110473df95d911889bd605b2b37ff639f9c9b9475bb68f12b5bc1bad8fa696",
+          "size": 7697964
+        }
+      ]
     },
     {
       "bundleName": "event/event_ashiato_2021/logo",
@@ -351,7 +373,18 @@
       "catalogHash": "c99c8dbfcb9178c6bc7c69882d43791c",
       "catalogFileSize": 875036,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_awakening_2021/bgm/event_awakening_2021_top.wav",
+          "sha256": "8e5ddf3ed5fb321030c37043f570646bea3a9ada8d3bc10884277d2def851ec2",
+          "size": 10506792
+        },
+        {
+          "path": "event/event_awakening_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "f76fe42996b8db3e48efadde835e8a59cc01a4bd1281c0f2d5e8466cdbe35331",
+          "size": 410
+        }
+      ]
     },
     {
       "bundleName": "event/event_awakening_2021/icon",
@@ -551,7 +584,18 @@
       "catalogHash": "cab441da04e598feadca2c7b7bdb2326",
       "catalogFileSize": 630676,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_besideyou_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "337f0208e2c1c88d43a7fb086cda8350cbf297882eed1a7fee942f850be622d4",
+          "size": 410
+        },
+        {
+          "path": "event/event_besideyou_2021/bgm/event_besideyou_2021_top.wav",
+          "sha256": "8d4467cf0b35d2bccefa28a8e1e10fd9337daeff354080f9468a1c7234e17e70",
+          "size": 7598856
+        }
+      ]
     },
     {
       "bundleName": "event/event_besideyou_2021/logo",
@@ -686,7 +730,18 @@
       "catalogHash": "d65194cee2a524f312c691834c955a73",
       "catalogFileSize": 978244,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_breaktime_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "6b809833c4989449a9ba3ce287ff952cdbaa1f9f2c4106fc90e77884676d4aa3",
+          "size": 410
+        },
+        {
+          "path": "event/event_breaktime_2021/bgm/event_breaktime_2021_top.wav",
+          "sha256": "e9cfa15ba77b6c472cca8a964c2432752f38afc7643c96c66cdfc2778f9f1ec5",
+          "size": 11689616
+        }
+      ]
     },
     {
       "bundleName": "event/event_breaktime_2021/icon",
@@ -886,7 +941,18 @@
       "catalogHash": "b25c9604d2ad5f91fca14e5e0554c0d2",
       "catalogFileSize": 1679327,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_bridal_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "63fa19e6cfc5dc6cfe41a36ea31b8fe223e9f521a346b4c5bab8ad77bdc3eb88",
+          "size": 404
+        },
+        {
+          "path": "event/event_bridal_2021/bgm/event_bridal_2021_top.wav",
+          "sha256": "cad39a507c679cd2040f74ad55d31f47d7378739d924784829c46d2d37abd96e",
+          "size": 20109356
+        }
+      ]
     },
     {
       "bundleName": "event/event_bridal_2021/icon",
@@ -1088,7 +1154,18 @@
       "catalogHash": "ee14408de71b2e32cd186c1a3e2180b4",
       "catalogFileSize": 1382656,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_buddy_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "995789b430b10255872cf81575650bda70e1e3719ead14272bdcfb133745c34d",
+          "size": 402
+        },
+        {
+          "path": "event/event_buddy_2021/bgm/event_buddy_2021_top.wav",
+          "sha256": "c0e06fbff76cc616f56611e13a8ec39865a76188db0d5ddab9b173893cb33374",
+          "size": 16556588
+        }
+      ]
     },
     {
       "bundleName": "event/event_buddy_2021/logo",
@@ -1223,7 +1300,18 @@
       "catalogHash": "30b9c64ea01e7bb550d3e7421495523e",
       "catalogFileSize": 820322,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_camp_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "159c339b5fb74a0257e6b0328b0e25f2af76f1038425bed3dde1d3b6bfa08865",
+          "size": 400
+        },
+        {
+          "path": "event/event_camp_2021/bgm/event_camp_2021_top.wav",
+          "sha256": "498176e07d05518e5543d8093426d343473964917e79653b57eae6f64ea9b7d8",
+          "size": 9816000
+        }
+      ]
     },
     {
       "bundleName": "event/event_camp_2021/logo",
@@ -1358,7 +1446,18 @@
       "catalogHash": "e5adb56aa685f58d285bea9e2b3692b0",
       "catalogFileSize": 832018,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_carnation_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "9e1f7a8b9720d0e671f1e72195aacf91fc85d0d31ede58dc485b10fe838fd3dc",
+          "size": 410
+        },
+        {
+          "path": "event/event_carnation_2021/bgm/event_carnation_2021_top.wav",
+          "sha256": "52a53f3c19afeb0f017ba0c3eb63207c92a1130dbc09576d15ad51fe394684b0",
+          "size": 9942060
+        }
+      ]
     },
     {
       "bundleName": "event/event_carnation_2021/icon",
@@ -1558,7 +1657,18 @@
       "catalogHash": "44cb1eb4d702abb10312e433f9468d8e",
       "catalogFileSize": 377954,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_color_2021/bgm/event_color_2021_top.wav",
+          "sha256": "8d9eaff4cfbcd75c2ff6f45daab6613cf00c0dd1bd84f6263da98bf0c350cc6f",
+          "size": 4474488
+        },
+        {
+          "path": "event/event_color_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "e8873681ea51b077c5763b944b88949730486e2b74ffc5e493608048fddef5db",
+          "size": 402
+        }
+      ]
     },
     {
       "bundleName": "event/event_color_2021/icon",
@@ -1758,7 +1868,18 @@
       "catalogHash": "41b60775856920d742336798f46da294",
       "catalogFileSize": 921296,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_culturalfestival_2021/bgm/event_culturalfestival_2020_top.wav",
+          "sha256": "1682008d53e164473ba2f4fe3efe30adb4f1658fb88cc0739e7483c9436acbb8",
+          "size": 11007020
+        },
+        {
+          "path": "event/event_culturalfestival_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "3d9f90afa77ee69d1afb254030ccf51a8dc13fbb34702ef68d20abaf432c74e1",
+          "size": 424
+        }
+      ]
     },
     {
       "bundleName": "event/event_culturalfestival_2021/icon",
@@ -1944,7 +2065,18 @@
       "catalogHash": "db2e8f9837a811e1d824f5011b091aea",
       "catalogFileSize": 675226,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_dream_2021/bgm/event_dream_2021_top.wav",
+          "sha256": "e13e0cec97ea858cd644e85c991cb819698348af39f5842c7358af3f9209d0d3",
+          "size": 8050220
+        },
+        {
+          "path": "event/event_dream_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "729d19f50e07dfaef84049a19c13a21bdbbcf7ef7587c1b89cddc966287f5ee2",
+          "size": 402
+        }
+      ]
     },
     {
       "bundleName": "event/event_dream_2021/icon",
@@ -2144,7 +2276,18 @@
       "catalogHash": "9c1d59556867d66ab7178b4af182bfb1",
       "catalogFileSize": 718057,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_everyday_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "dcada3a314d9d1198a1a12100bf15de60981cf924e5f3482bd65e5d9bf53fd36",
+          "size": 408
+        },
+        {
+          "path": "event/event_everyday_2021/bgm/event_everyday_2021_top.wav",
+          "sha256": "312680f95626f585a2ae1473742df6fd2a8cac66cefc8f4d0cf07e72b952d122",
+          "size": 8574156
+        }
+      ]
     },
     {
       "bundleName": "event/event_everyday_2021/icon",
@@ -2316,7 +2459,18 @@
       "catalogHash": "91a84c6dcadcad1f60d597c70ebf958f",
       "catalogFileSize": 1403160,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_future_2021/bgm/event_future_2021_top.wav",
+          "sha256": "ead1d1e0049d70cf08a15a0a012a767ddfeec1f2922655c1ca039d9f810e8875",
+          "size": 16794156
+        },
+        {
+          "path": "event/event_future_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "7feb3ed44ad398e453e6f414347c486bb1aa7e6d36fb871e704a9d4ed9c56604",
+          "size": 404
+        }
+      ]
     },
     {
       "bundleName": "event/event_future_2021/icon",
@@ -2516,7 +2670,18 @@
       "catalogHash": "7c5daf167c97a9318ea4dfcdf58dfbcb",
       "catalogFileSize": 364151,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_hareomatsu_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "b1be03aaa7ed41e4b1140a8aee2f84a9f143f76e6ecc2ff2ab0685dc6564ccdb",
+          "size": 412
+        },
+        {
+          "path": "event/event_hareomatsu_2021/bgm/event_hareomatsu_2021_top.wav",
+          "sha256": "4f75d9def8eab9dcae2779e5e0441b7c77c1830d957d3efdc1b26219ddc06f1a",
+          "size": 4309380
+        }
+      ]
     },
     {
       "bundleName": "event/event_hareomatsu_2021/icon",
@@ -2716,7 +2881,18 @@
       "catalogHash": "22e1baec0d416a725e1d3d3cd52636dc",
       "catalogFileSize": 831765,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_hinamatsuri_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "97b6056a0a79eed285c1b3c5e4c210d356da84abb86e3f7c30b7dd168f283c63",
+          "size": 414
+        },
+        {
+          "path": "event/event_hinamatsuri_2021/bgm/event_hinamatsuri_2021_top.wav",
+          "sha256": "913466a15e8c7ee96d2ac1afcb7a2bffa128e67731428f2b1abab123d5b78a8b",
+          "size": 9961924
+        }
+      ]
     },
     {
       "bundleName": "event/event_hinamatsuri_2021/icon",
@@ -2916,7 +3092,18 @@
       "catalogHash": "ff771e3ab3ca324e2a64ff8ab4bcedae",
       "catalogFileSize": 539880,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_infinitelygray_2021/bgm/event_infinitelygray_2021_top.wav",
+          "sha256": "4b28d0d569cdc189e5f058389e2f3931d192fa9cb368b961a954a7d5a9b95e07",
+          "size": 6470396
+        },
+        {
+          "path": "event/event_infinitelygray_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "d35995b5b4fa6b2c91ad2776a40e3f2178799acdce1a9e1dbcf55b4e5a9b870d",
+          "size": 420
+        }
+      ]
     },
     {
       "bundleName": "event/event_infinitelygray_2021/icon",
@@ -3116,7 +3303,18 @@
       "catalogHash": "b81cd57b24b2ae2dc6d14bf15e1a3fae",
       "catalogFileSize": 749746,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_makingxmas_2021/bgm/event_makingxmas_2021_top.wav",
+          "sha256": "69a5c5603d5affa159bd5c4c4b01e5404c255897d8a22076ee6c2ccff294e19e",
+          "size": 8944228
+        },
+        {
+          "path": "event/event_makingxmas_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "0b370547b83463fcfe93635d997f3d63a742ccd483eef156177d92f40267bcff",
+          "size": 412
+        }
+      ]
     },
     {
       "bundleName": "event/event_makingxmas_2021/logo",
@@ -3251,7 +3449,18 @@
       "catalogHash": "3688405be474f32a040675350125da09",
       "catalogFileSize": 1258585,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_melody_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "d61cbcbf53205041c7153612dd8946ec66f58454928e20759603119812a7237f",
+          "size": 404
+        },
+        {
+          "path": "event/event_melody_2021/bgm/event_melody_2021_top.wav",
+          "sha256": "1dc069c427588f3049c37ceab1a7f01f1c41b4b0fe0aceb45aeaae5aa9396342",
+          "size": 15077932
+        }
+      ]
     },
     {
       "bundleName": "event/event_melody_2021/logo",
@@ -3402,7 +3611,18 @@
       "catalogHash": "913ef659d713058a23b51f6cd347c653",
       "catalogFileSize": 1145694,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_mermaid_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "5f3e53a2e09d002528480e2b9153537feeb80710975b6fcdc5f40bd5ba280d97",
+          "size": 406
+        },
+        {
+          "path": "event/event_mermaid_2021/bgm/event_mermaid_2021_top.wav",
+          "sha256": "c1516b70858299795d5554a92a8a09f51f7bbb0cec6e5ff234a23cf625d122cb",
+          "size": 13697580
+        }
+      ]
     },
     {
       "bundleName": "event/event_mermaid_2021/icon",
@@ -3574,7 +3794,18 @@
       "catalogHash": "3a8cc20220b33e8255eb1b21ea1980c4",
       "catalogFileSize": 1265207,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_mirage_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "189dce66b6c96f589d37fd3a0cb18f58b82b200ad07d0830a1c4b8923335bdfe",
+          "size": 404
+        },
+        {
+          "path": "event/event_mirage_2021/bgm/event_mirage_2021_top.wav",
+          "sha256": "8d42c2e5021e938cfa9fa862ddec2c7706718aa76296e3f38eeb31a1d843197b",
+          "size": 15137324
+        }
+      ]
     },
     {
       "bundleName": "event/event_mirage_2021/icon",
@@ -3746,7 +3977,18 @@
       "catalogHash": "ddc7c3a1a8692cc0d9f46d7333e6bf40",
       "catalogFileSize": 1063894,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_moonrabbit_2021/bgm/event_moonrabbit_2021_top.wav",
+          "sha256": "5e17907932daff31c4d0516bcbf4051399121f434e676371cf5666c60b981cb0",
+          "size": 12719148
+        },
+        {
+          "path": "event/event_moonrabbit_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "170dfaef4228f2fddf477c4ef491657e0982d6fd15f8f8ffcaa7f68810115398",
+          "size": 412
+        }
+      ]
     },
     {
       "bundleName": "event/event_moonrabbit_2021/icon",
@@ -3948,7 +4190,18 @@
       "catalogHash": "aa398877be713bd4b2c59d0aa9ed20ca",
       "catalogFileSize": 1014896,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_natsumatsuri_2021/bgm/event_natsumatsuri_2021_top.wav",
+          "sha256": "62565c3f040737c81fdb7d79c53a92061073a83b227091e110bf0751cdc89393",
+          "size": 12140076
+        },
+        {
+          "path": "event/event_natsumatsuri_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "45c374a8d8dd5062c87f5dc11b92bf9d3f5d11d4b14522a515c191558d554692",
+          "size": 416
+        }
+      ]
     },
     {
       "bundleName": "event/event_natsumatsuri_2021/icon",
@@ -4120,7 +4373,18 @@
       "catalogHash": "b9ce48b05a36eecca903b6520009629d",
       "catalogFileSize": 634624,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_nocturne_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "87b9f3951cbde2cb5448afd2cca108209679ee5e638280536d706ffc62019edb",
+          "size": 408
+        },
+        {
+          "path": "event/event_nocturne_2021/bgm/event_nocturne_2021_top.wav",
+          "sha256": "7e600e5a94c1d40059ff7aa5ae7170256f05b7d3d759530bd342a764813cec69",
+          "size": 7561252
+        }
+      ]
     },
     {
       "bundleName": "event/event_nocturne_2021/icon",
@@ -4320,7 +4584,18 @@
       "catalogHash": "dee0580f66f5489d4aca906a41b6f955",
       "catalogFileSize": 818076,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_ohanami_2021/bgm/event_ohanami_2021_top.wav",
+          "sha256": "f9412c984d1a42507e6e2800c9e415bdb8bdf40baaf3b6712c506058da6cec76",
+          "size": 9763104
+        },
+        {
+          "path": "event/event_ohanami_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "ad284b8bb24d12d12fa24e0ebaaf3335740724f82968e2bb463cab34cfa710eb",
+          "size": 406
+        }
+      ]
     },
     {
       "bundleName": "event/event_ohanami_2021/icon",
@@ -4536,7 +4811,18 @@
       "catalogHash": "60d98f3c1ce70881111d0b4965909909",
       "catalogFileSize": 733308,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_parade_2021/bgm/event_parade_2021_top.wav",
+          "sha256": "2f7c946304d5baea14ddec80a52343356c06d150d942779f9b27f70bd360663e",
+          "size": 8746660
+        },
+        {
+          "path": "event/event_parade_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "9a974724df428b0d12a67600bc883a69afd524bd1f0b85e539e4a018d1d92fb9",
+          "size": 404
+        }
+      ]
     },
     {
       "bundleName": "event/event_parade_2021/icon",
@@ -4722,7 +5008,18 @@
       "catalogHash": "f878eaad74d6c8dc1e5631feae30667c",
       "catalogFileSize": 932469,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_picnic_2021/bgm/event_picnic_2021_top.wav",
+          "sha256": "5b793737cdcec1462e3ad7581b0272f4777325d0572adac3c45bb427a136fce1",
+          "size": 11144080
+        },
+        {
+          "path": "event/event_picnic_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "dc5e8d86d17294e8fdd74d23fa95c4a237ca9e4f0e9cbc7b41380f2a2da359d0",
+          "size": 404
+        }
+      ]
     },
     {
       "bundleName": "event/event_picnic_2021/icon",
@@ -4922,7 +5219,18 @@
       "catalogHash": "c0f49cc22ff5d58b51294cb3c460297b",
       "catalogFileSize": 809915,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_resonate_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "24e094fb94a86d3736446980006bdc7aac5b7a78c1874cf8e474730002f1b5f8",
+          "size": 408
+        },
+        {
+          "path": "event/event_resonate_2021/bgm/event_resonate_2021_top.wav",
+          "sha256": "6d11d3d394b445218eb2a8def485220301ab35e637819b18928065c350fc8ade",
+          "size": 9679228
+        }
+      ]
     },
     {
       "bundleName": "event/event_resonate_2021/icon",
@@ -5122,7 +5430,18 @@
       "catalogHash": "0fe62f7a114f6b350fb9370816d0fc8e",
       "catalogFileSize": 1111451,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_revival_2021/bgm/event_revival_2021_top.wav",
+          "sha256": "b7a195c5f2d8a8da636e6c54d5acb481776514b5b75ae7b0cd33262fb02d9dbe",
+          "size": 13284496
+        },
+        {
+          "path": "event/event_revival_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "c31e0f81d4530a2049769b6dd1db5ddfeb116c3ebcf5bed71c05fb482f8ffcef",
+          "size": 406
+        }
+      ]
     },
     {
       "bundleName": "event/event_revival_2021/logo",
@@ -5257,7 +5576,18 @@
       "catalogHash": "be2a2555b3e5a6849a3f07f050277dc1",
       "catalogFileSize": 1171998,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_scramble_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "5ef57fe7c4c6b065af60f8c2a314f88df203f92faa3aa6a9e48e391c5535abda",
+          "size": 408
+        },
+        {
+          "path": "event/event_scramble_2021/bgm/event_scramble_2021_top.wav",
+          "sha256": "b2c39cfebbb3221c197a720a8288789d7d46e2fc46386893cb5e15082de96ef4",
+          "size": 14012460
+        }
+      ]
     },
     {
       "bundleName": "event/event_scramble_2021/logo",
@@ -5394,7 +5724,18 @@
       "catalogHash": "0d77d467c000f9cdce80af2cf8794ab3",
       "catalogFileSize": 386127,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_secret_2021/bgm/event_secret_2021_top.wav",
+          "sha256": "906c96bf792369379b784fb75e4f4374514a11ed478e87d6787f91e908448eb6",
+          "size": 4582444
+        },
+        {
+          "path": "event/event_secret_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "e4e3fcab95df1ec78df9ab3ed3e9324979fc6dbadcdfb2a7fbdd3cfd571c41e6",
+          "size": 404
+        }
+      ]
     },
     {
       "bundleName": "event/event_secret_2021/icon",
@@ -5594,7 +5935,18 @@
       "catalogHash": "5ae2b04f1c358a06cf1450a685022b80",
       "catalogFileSize": 654391,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_stage_2021/bgm/event_stage_2021_top.wav",
+          "sha256": "4985df8de299cdac8dae03579f8f7385624cffeb7a19e456e96528a8b73c243b",
+          "size": 7799468
+        },
+        {
+          "path": "event/event_stage_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "84bfe2bc2ed866808271400d019180918919b411ef26cadd3c91ce4aef9dd11c",
+          "size": 402
+        }
+      ]
     },
     {
       "bundleName": "event/event_stage_2021/logo",
@@ -5729,7 +6081,18 @@
       "catalogHash": "e0389d58f75a69f1a65882649e51b4b5",
       "catalogFileSize": 687493,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_stray_2021/bgm/event_stray_2021_top.wav",
+          "sha256": "74243d1a4f94a05f1c6c06ec76dabf1c3b81d5926f80e07817d37cf4fb87fec2",
+          "size": 8195824
+        },
+        {
+          "path": "event/event_stray_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "dedc517cd75387428aad06d67c5253faea1af263edab2ba3fda9e76daee0609c",
+          "size": 402
+        }
+      ]
     },
     {
       "bundleName": "event/event_stray_2021/icon",
@@ -5931,7 +6294,18 @@
       "catalogHash": "5b7d5eb17138d2e94553264f49a8c157",
       "catalogFileSize": 817202,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_summer_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "cc3644cc2eeeb6e78152f360441b0b1f8cbf7146b33ade7f4c20b96e20e4267d",
+          "size": 404
+        },
+        {
+          "path": "event/event_summer_2021/bgm/event_summer_2021_top.wav",
+          "sha256": "d19016090324c140c6979e90989154a7fbd52d474b3132d39e30fe02313413c2",
+          "size": 9793124
+        }
+      ]
     },
     {
       "bundleName": "event/event_summer_2021/icon",
@@ -6133,7 +6507,23 @@
       "catalogHash": "c8760b6a778914cf842d3b05edaf9a44",
       "catalogFileSize": 1797459,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_unnamed_2021/bgm/event_unnamed_2021_top.wav",
+          "sha256": "9228b24f55240f4ee83b5b60590dcf66113c02372804d5c037c990167568ce18",
+          "size": 10745052
+        },
+        {
+          "path": "event/event_unnamed_2021/bgm/event_unnamed_2021.wav",
+          "sha256": "9228b24f55240f4ee83b5b60590dcf66113c02372804d5c037c990167568ce18",
+          "size": 10745052
+        },
+        {
+          "path": "event/event_unnamed_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "5eb8b4941944f3d8797d5c060bf82b73a57322b1b21dd7550d3b15e3d331785c",
+          "size": 572
+        }
+      ]
     },
     {
       "bundleName": "event/event_unnamed_2021/icon",
@@ -6335,7 +6725,18 @@
       "catalogHash": "c4d98eed25fbfbbdc9b85216ef285c14",
       "catalogFileSize": 557255,
       "status": "ready",
-      "outputs": []
+      "outputs": [
+        {
+          "path": "event/event_wonders_2021/bgm/SoundBundleBuildData.json",
+          "sha256": "c6c0f11e2a1cea79c563530f3e46bdd501c535bceef9406e672f9e697132376b",
+          "size": 406
+        },
+        {
+          "path": "event/event_wonders_2021/bgm/event_wonders_2021_top.wav",
+          "sha256": "460e47151c07b570b28fc52f87624f7f8f5a94049f3c773033f64c827736041b",
+          "size": 6662672
+        }
+      ]
     },
     {
       "bundleName": "event/event_wonders_2021/icon",
