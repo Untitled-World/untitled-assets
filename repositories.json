@@ -279,8 +279,8 @@
     },
     {
       "name": "untitled-sound",
-      "status": "planned",
-      "url": null
+      "status": "partial",
+      "url": "https://untitled-world.github.io/untitled-sound/"
     },
     {
       "name": "untitled-scenario",
@@ -713,6 +713,38 @@
           "url": null,
           "covers": [
             {"match": "contains", "value": "bgm"}
+          ]
+        },
+        {
+          "name": "untitled-sound-area-bgm",
+          "status": "planned",
+          "url": null,
+          "covers": [
+            {"match": "prefix", "value": "sound/area_bgm/"}
+          ]
+        },
+        {
+          "name": "untitled-sound-menu",
+          "status": "planned",
+          "url": null,
+          "covers": [
+            {"match": "prefix", "value": "sound/menu/"}
+          ]
+        },
+        {
+          "name": "untitled-sound-system",
+          "status": "planned",
+          "url": null,
+          "covers": [
+            {"match": "prefix", "value": "sound/system/"}
+          ]
+        },
+        {
+          "name": "untitled-sound-virtual-live",
+          "status": "planned",
+          "url": null,
+          "covers": [
+            {"match": "prefix", "value": "sound/virtual_live/"}
           ]
         }
       ]

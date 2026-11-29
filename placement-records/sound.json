@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-sound",
+  "kind": "sound",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-30T01:09:13.411243+09:00",
+  "repository": "Untitled-World/untitled-sound",
+  "publicationCommit": "7e5a89a621af56edbfaa282cc029dea98c92bd1d",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "sound/tutorial_scenario/voice/cheerful_carnival_tutorial",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1e1985e66725741dbf23f133c04e3aad",
+      "catalogFileSize": 27577,
+      "downloadedBytes": 27577,
+      "bundleFile": {
+        "path": "bundles/sound/tutorial_scenario/voice/cheerful_carnival_tutorial",
+        "sha256": "89c509d1cfd521e81549dae1cb944e45a39dfff2fe7a1e69620e09d1a6f4f8b9",
+        "size": 27577
+      },
+      "outputs": [
+        {
+          "path": "sound/tutorial_scenario/voice/cheerful_carnival_tutorial/SoundBundleBuildData.json",
+          "sha256": "404d74a0b0f6e7e71bef93cdd2c5b9532a643541b2f084238fd1e11d0c349c2c",
+          "size": 414
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/cheerful_carnival_tutorial/partvoice_01_021_piapro.wav",
+          "sha256": "79a353416cc5745a66bb99683f8daaff492a7e193caec2b10527da2444ce11da",
+          "size": 20398
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/cheerful_carnival_tutorial/partvoice_02_021_piapro.wav",
+          "sha256": "11b4dcd47eee1166036f3be4ef1690cca7ea191a609bd3ebe9bf8fe3758d52ca",
+          "size": 43010
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/cheerful_carnival_tutorial/partvoice_04_021_piapro.wav",
+          "sha256": "f2e1e51c4c7f0f927f2fd5c2f27deb06f3e2294447fff42f407f45a9731e4691",
+          "size": 55106
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/cheerful_carnival_tutorial/partvoice_20_021_piapro.wav",
+          "sha256": "f8ff48bfbbe72b84dc8f15140ead8d3cabdae0b04624879abbfca1d86d477047",
+          "size": 43916
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/cheerful_carnival_tutorial/partvoice_24_021_piapro.wav",
+          "sha256": "a7a21d8d3da3348261203212c86d9c67602e46468a99421607844adaec14a024",
+          "size": 65962
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/tutorial_scenario/voice/op_00",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "02bf93346a56575acd1ecaf2027a9c66",
+      "catalogFileSize": 751339,
+      "downloadedBytes": 751339,
+      "bundleFile": {
+        "path": "bundles/sound/tutorial_scenario/voice/op_00",
+        "sha256": "24486765691fc879470003926b49ede1ab5f125fe3456ec9393924de810a133a",
+        "size": 751339
+      },
+      "outputs": [
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_01_21_piapro.wav",
+          "sha256": "5a296ffde428fffd5ad478ca26b0b5dae5867a3f10deae9fecd9003a8e2f60af",
+          "size": 431186
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_02_21_piapro.wav",
+          "sha256": "0e3c024d2dac763b48d65595c4648603ac93e70d524794786f9618f8fc4b669e",
+          "size": 342484
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_03_21_piapro.wav",
+          "sha256": "c88de930e23a18344369d8699a397028c3ce0cd120aba3404e8f3158731d52c4",
+          "size": 152418
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_04_21_piapro.wav",
+          "sha256": "9b2e187b4940c0a6ef052c17bdaf8d38a149c74d557d9da959e8c68f425382f9",
+          "size": 328358
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_05_21_piapro.wav",
+          "sha256": "edbad30207e0f6db3cf0d42c430b8b81a464b42709eeedfccf157a114799eda8",
+          "size": 466102
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_06_21_piapro.wav",
+          "sha256": "e9d74ea5754d585d01ee37c80d801868f4bd440327e13add437098c795c14435",
+          "size": 207154
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_07_21_piapro.wav",
+          "sha256": "8f1d04c6bf7a27c212a43112e86f1bfbc1351c93e88c4ed85563a77a164328d1",
+          "size": 534306
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_08_21_piapro.wav",
+          "sha256": "91b9bbe65f3326c5fad64168aee61133fcb0726561e9dd234d229fdaea6fb535",
+          "size": 921452
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_09_21_piapro.wav",
+          "sha256": "a7b39397584b21eec7f71f9f387adee38dface8443a04a4bf735cf376ea559b1",
+          "size": 491996
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_10_21_piapro.wav",
+          "sha256": "26b47d5ad0e55b0a690c34cdbaae81540dea47470e574443bdae3c0cfb659188",
+          "size": 846830
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_11_21_piapro.wav",
+          "sha256": "bb68b5d49d3d9b3151decd74b9c7cf41c216094bc8155151aac3f292a6ed0635",
+          "size": 245898
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_12_21_piapro.wav",
+          "sha256": "0ff0cc23cfc26e4108eb89f7d23eb7820286d5c75fb31c7ad5df9180a263b269",
+          "size": 649764
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_13_21_piapro.wav",
+          "sha256": "d2bd37f151b136c01b0e0622a5514e3fd31944ce544d925e104552575056e49a",
+          "size": 198230
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_14_21_piapro.wav",
+          "sha256": "d602bf00a051842c161ae4f1761579e8639223b1b1cc33e4d1478e28ffe682b5",
+          "size": 524680
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_15_21_piapro.wav",
+          "sha256": "6e2097a43302eecd49ebbc1b2c944502a29b4929242df680a0ca45d3b5d22357",
+          "size": 268692
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_16_21_piapro.wav",
+          "sha256": "8d8a0d56e3e354e4309cc9a3cd5958626376e08c287edf47336b2810e9b54177",
+          "size": 314406
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_17_21_piapro.wav",
+          "sha256": "74a465fa35bfa8ef6eea70a323967bd829cf272510011a6c0fbb75a20f9e4ef2",
+          "size": 501146
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/voice_op_common0_18_21_piapro.wav",
+          "sha256": "f7c73b5c66b2ffd3daa0340cc4d5f8d860399106f3e89fef8fdd965beeed2ce5",
+          "size": 262122
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_00/SoundBundleBuildData.json",
+          "sha256": "31cef39591fde9f04391400d205c3fa96f44256f39258167c3dfd35dc893bcc4",
+          "size": 372
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/tutorial_scenario/voice/op_01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bbdcf48688b9e91d7f672987a709398b",
+      "catalogFileSize": 208685,
+      "downloadedBytes": 208685,
+      "bundleFile": {
+        "path": "bundles/sound/tutorial_scenario/voice/op_01",
+        "sha256": "0c61458870e55fe6500e82339b9e3efe2a8cff926e5cd37b49bc6d69bb1973cc",
+        "size": 208685
+      },
+      "outputs": [
+        {
+          "path": "sound/tutorial_scenario/voice/op_01/SoundBundleBuildData.json",
+          "sha256": "4572567df0f5cce0d4f6f7fb5b27095fdef1521eccf426e34aca2777d46382db",
+          "size": 372
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_01/voice_op_common0_19_21_piapro.wav",
+          "sha256": "7eafbd628b3cda14c13fca306f536e8c29b309eae46080e9fb2e3447a531415b",
+          "size": 273496
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_01/voice_op_common0_20_21_piapro.wav",
+          "sha256": "f786b65ef6c82ae5edd7dee37ff964827f3818095755c965f635c54ebe819682",
+          "size": 708192
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_01/voice_op_common0_21_21_piapro.wav",
+          "sha256": "1aabe64cdaf892d43072ec97288183ee4421f6e22748a42b5bfc0f6f0114f931",
+          "size": 598382
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_01/voice_op_common0_22_21_piapro.wav",
+          "sha256": "b6761fd3b7b54351ef0e73f4587e06f4c2822b56855d909314bbbfed0c496fee",
+          "size": 407296
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_01/voice_op_common0_23_21_piapro.wav",
+          "sha256": "673c0c737e6e2d589b96d679079f6897a04ab8b55fbbd9aea1ff76984ce46497",
+          "size": 111330
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/tutorial_scenario/voice/op_02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d5f0d99220e1330a4dfcd65b69a8383e",
+      "catalogFileSize": 201727,
+      "downloadedBytes": 201727,
+      "bundleFile": {
+        "path": "bundles/sound/tutorial_scenario/voice/op_02",
+        "sha256": "b7d87319dd98e2b3732920b9b9d9e988df6df67e85eff2b820a8f1f35310c0d5",
+        "size": 201727
+      },
+      "outputs": [
+        {
+          "path": "sound/tutorial_scenario/voice/op_02/SoundBundleBuildData.json",
+          "sha256": "ef378f75423df556ad7eda5cbc10194af7db69c782940f3c6506c67c7f415d30",
+          "size": 372
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_02/voice_op_common0_24_21_piapro.wav",
+          "sha256": "acdef9722f0bca0d1da05b5029f941519f58ddad0e735f41ff3a7eb5244fb482",
+          "size": 219230
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_02/voice_op_common0_25_21_piapro.wav",
+          "sha256": "fd0caa2c0fc48826fb8d7374cc9cd8301c137ed5cc90c10670e07ecabb881d5a",
+          "size": 502562
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_02/voice_op_common0_26_21_piapro.wav",
+          "sha256": "4ace50acbea887dab3111042c07283a8ac89f659bc45875488cc686a9beaad2e",
+          "size": 500574
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_02/voice_op_common0_27_21_piapro.wav",
+          "sha256": "269dca0278dabd2c855f1cde106a788b8686ff57d3268e5c0802619b93212202",
+          "size": 266678
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_02/voice_op_common0_28_21_piapro.wav",
+          "sha256": "0d51652a23f0265c5603973f801304c5ce051877bb1a3248b8efd54990ae4210",
+          "size": 233674
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/op_02/voice_op_common0_29_21_piapro.wav",
+          "sha256": "45506d96e1512b4b90efe48f95876b9ddf17fa3fe4eabce586bb575514fb08cc",
+          "size": 313436
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/tutorial_scenario/voice/virtual_live_tutorial",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cd9a8719c1512011ef538f12439fbafe",
+      "catalogFileSize": 469451,
+      "downloadedBytes": 469451,
+      "bundleFile": {
+        "path": "bundles/sound/tutorial_scenario/voice/virtual_live_tutorial",
+        "sha256": "c8c6463e2a7cc4cac46363941ffe847b53e8aa1ae2cd9604fed92b562cc2a8b7",
+        "size": 469451
+      },
+      "outputs": [
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/SoundBundleBuildData.json",
+          "sha256": "96663249dca3ade29496c211901470082f2e5c77b7bed706bb7ecd33b81a1651",
+          "size": 404
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/partvoice_01_021_piapro.wav",
+          "sha256": "2a7c70ac101fcf82126947571ab2c203d1f9dc732c78383bb12f58f07c819776",
+          "size": 20398
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_01_21_piapro.wav",
+          "sha256": "3710f851b2692139975da7c43c8a54fab6dc1ffe948f734fafe960ec3f611184",
+          "size": 130678
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_02_21_piapro.wav",
+          "sha256": "1011a84e74694b1dfaff9463a137be61f26af1929342a46f041b1578413e9b99",
+          "size": 450318
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_03_21_piapro.wav",
+          "sha256": "9c9d1fc1ac6715412f735f407721eab946fc6b14cbb1c00fab61707f37ed3fb2",
+          "size": 130038
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_04_21_piapro.wav",
+          "sha256": "412bef90c6c668c21a81f088c151dfdea5e6a24339b14ca036ec47c6d934ef97",
+          "size": 434760
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_05_21_piapro.wav",
+          "sha256": "add4d72e85ca3d8d1895123a5c5edb3f08079f1550354ec6f518ba99ac57fbac",
+          "size": 537482
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_06_21_piapro.wav",
+          "sha256": "e1269e0bdbc341a268efd6c273354b334623d74ced865e29692d7dfda4e9ca5b",
+          "size": 133156
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_07_21_piapro.wav",
+          "sha256": "5a3619e329ba40efb7caade63e352b10e895d9bdbe3f83d12e734f64575b83f8",
+          "size": 528400
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_08_21_piapro.wav",
+          "sha256": "e592d21f5b16119d803c4a821c756f20e77ebec9acbfd7f4548ac2ee2f99fd86",
+          "size": 568988
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_09_21_piapro.wav",
+          "sha256": "02cbea037f7fb798b1f15668cb7e661f849a0e321cf386c30cb52be020d4401c",
+          "size": 497752
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_10_21_piapro.wav",
+          "sha256": "32eaed7c09537653d0b81d397366dfd7adbee75518d1cc799f99bb7fb39c746c",
+          "size": 689930
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_11_21_piapro.wav",
+          "sha256": "daed57e1aaa31a200e59089a9b26f100ba695dacf1b0a548491ff774c6ad6678",
+          "size": 500700
+        },
+        {
+          "path": "sound/tutorial_scenario/voice/virtual_live_tutorial/live_tutorial_12_21_piapro.wav",
+          "sha256": "d6678c8749a71dba8ea3008bca860ad014e821378cea21476fbf0104e0095ddb",
+          "size": 160334
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/tutorial",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4e946ce827d438cd6ed57368d91a6eab",
+      "catalogFileSize": 2071606,
+      "downloadedBytes": 2071606,
+      "bundleFile": {
+        "path": "bundles/sound/tutorial",
+        "sha256": "11a12db4488273f3d8649892132b497feaec3217a0f45023ae8df13039690a0e",
+        "size": 2071606
+      },
+      "outputs": [
+        {
+          "path": "sound/tutorial/BGM_TUTORIAL.wav",
+          "sha256": "0dcfec6caa6124f1fd93b6e8d692359d120147b09c329c39bb7924e046666d06",
+          "size": 22645188
+        },
+        {
+          "path": "sound/tutorial/SE_TUTORIAL_CHOICE.wav",
+          "sha256": "f44061fc068a01b21d33752f0209effee9df2b39255c06c5d9677ffa11b8cc1e",
+          "size": 594288
+        },
+        {
+          "path": "sound/tutorial/SE_TUTORIAL_CHOICE_END.wav",
+          "sha256": "a34b9a3af22b3048eb1b9312a02f1a41d6ffbc7a248ce44214ba70ca23a29555",
+          "size": 929804
+        },
+        {
+          "path": "sound/tutorial/SE_TUTORIAL_WHITE_OUT.wav",
+          "sha256": "7f8887014352bd9eb9910f99fe2c259984df713a5308b8628d2229b066f1f4e5",
+          "size": 672164
+        },
+        {
+          "path": "sound/tutorial/SoundBundleBuildData.json",
+          "sha256": "6338c20bc9c60af6cee037b48b1ac64ad9ea6fdb2e1ae3448ac332b933ce50e8",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/cheerful_carnival/bgm/matching",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7d65430a02906dfa1468609a55cb24f5",
+      "catalogFileSize": 477199,
+      "downloadedBytes": 477199,
+      "bundleFile": {
+        "path": "bundles/sound/cheerful_carnival/bgm/matching",
+        "sha256": "048a93b7cdf5f061436db4b690a43b8cb2c4a428f4ce1393bfcdf65e940064b4",
+        "size": 477199
+      },
+      "outputs": [
+        {
+          "path": "sound/cheerful_carnival/bgm/matching/BGM_MATCH.wav",
+          "sha256": "15286c6e410f68db0ec6f67953bd6d84cdaceef3877868a2e9d1a9f60c88d659",
+          "size": 5735896
+        },
+        {
+          "path": "sound/cheerful_carnival/bgm/matching/SoundBundleBuildData.json",
+          "sha256": "018c6be1811db9de69d03e680cfc77aa816d925bd163a96988301a57a8a52424",
+          "size": 380
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
