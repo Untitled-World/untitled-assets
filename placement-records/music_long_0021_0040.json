@@ -16,9 +16,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0021_01/0021_01; 0021_01_SCREEN.wav",
+          "path": "music/long/0021_01/0021_01.wav",
           "sha256": "66efafc10b2322d00a978eeda168cc0f85ad0e0173aa54da16219119db38286d",
-          "size": 23060736
+          "size": 23060736,
+          "sourceName": "0021_01; 0021_01_SCREEN"
         },
         {
           "path": "music/long/0021_01/SoundBundleBuildData.json",
@@ -40,9 +41,10 @@
           "size": 376
         },
         {
-          "path": "music/long/0021_02/0021_02; 0021_02_SCREEN; 0021_02_VR.wav",
+          "path": "music/long/0021_02/0021_02.wav",
           "sha256": "3886b1590cf9e3e5e8c29b04f96e8b8702ac31226fbfb7c002f03987040ada67",
-          "size": 23060732
+          "size": 23060732,
+          "sourceName": "0021_02; 0021_02_SCREEN; 0021_02_VR"
         }
       ]
     },
@@ -54,9 +56,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0022_01/0022_01; 0022_01_SCREEN; 0022_01_VR.wav",
+          "path": "music/long/0022_01/0022_01.wav",
           "sha256": "7f4b43e586d97b8e8bf95af6387908e63ca0b9e4a30bf647393bf68b24dd4810",
-          "size": 19180828
+          "size": 19180828,
+          "sourceName": "0022_01; 0022_01_SCREEN; 0022_01_VR"
         },
         {
           "path": "music/long/0022_01/SoundBundleBuildData.json",
@@ -73,9 +76,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0022_02/0022_02; 0022_02_SCREEN; 0022_02_VR.wav",
+          "path": "music/long/0022_02/0022_02.wav",
           "sha256": "efdbbcbd097a7e08a195f4d68ab0e6535023fa5bfe06af5ce60509326eab4f9e",
-          "size": 19180828
+          "size": 19180828,
+          "sourceName": "0022_02; 0022_02_SCREEN; 0022_02_VR"
         },
         {
           "path": "music/long/0022_02/SoundBundleBuildData.json",
@@ -92,9 +96,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0026_01/0026_01; 0026_01_VR.wav",
+          "path": "music/long/0026_01/0026_01.wav",
           "sha256": "025c0d4811be109f63aac7198db606daad171a6d98c7df0f2d36de45c3fff719",
-          "size": 18698796
+          "size": 18698796,
+          "sourceName": "0026_01; 0026_01_VR"
         },
         {
           "path": "music/long/0026_01/SoundBundleBuildData.json",
@@ -111,9 +116,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0026_02/0026_02; 0026_02_VR.wav",
+          "path": "music/long/0026_02/0026_02.wav",
           "sha256": "3b43e1a4b09d8d346bfdbcf59f852aeed8ed6ea5d0ebc4dddc6d0ef4e24d8961",
-          "size": 18698796
+          "size": 18698796,
+          "sourceName": "0026_02; 0026_02_VR"
         },
         {
           "path": "music/long/0026_02/SoundBundleBuildData.json",
@@ -135,9 +141,10 @@
           "size": 376
         },
         {
-          "path": "music/long/0027_01/0027_01; 0027_01_SCREEN.wav",
+          "path": "music/long/0027_01/0027_01.wav",
           "sha256": "ef4474741a9c59d628172c45e967fd527f996b95b6a6445c149990d8f78523d3",
-          "size": 24985620
+          "size": 24985620,
+          "sourceName": "0027_01; 0027_01_SCREEN"
         }
       ]
     },
@@ -154,9 +161,10 @@
           "size": 376
         },
         {
-          "path": "music/long/0027_02/0027_02; 0027_02_SCREEN; 0027_02_VR.wav",
+          "path": "music/long/0027_02/0027_02.wav",
           "sha256": "8022fc89855bb8676c32b9bcd95aeea7854c88be24b3323ef241d876225742ea",
-          "size": 24985620
+          "size": 24985620,
+          "sourceName": "0027_02; 0027_02_SCREEN; 0027_02_VR"
         }
       ]
     },
@@ -187,9 +195,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0028_02/0028_02; 0028_02_VR.wav",
+          "path": "music/long/0028_02/0028_02.wav",
           "sha256": "1bf84f127357c7999614601c7460518034199a37bbd6edbf0ba44940638b86c4",
-          "size": 23817232
+          "size": 23817232,
+          "sourceName": "0028_02; 0028_02_VR"
         },
         {
           "path": "music/long/0028_02/SoundBundleBuildData.json",
@@ -211,9 +220,10 @@
           "size": 376
         },
         {
-          "path": "music/long/0036_01/0036_01; 0036_01_SCREEN; 0036_01_VR.wav",
+          "path": "music/long/0036_01/0036_01.wav",
           "sha256": "15cc6728a380c25a0157ac26fde49a38b58979fbbad93066a37daaa3aa9351e3",
-          "size": 27482984
+          "size": 27482984,
+          "sourceName": "0036_01; 0036_01_SCREEN; 0036_01_VR"
         }
       ]
     },
@@ -225,9 +235,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0036_02/0036_02; 0036_02_SCREEN; 0036_02_VR.wav",
+          "path": "music/long/0036_02/0036_02.wav",
           "sha256": "c5060ebe46f9a2c4f63b46d94048d6c7f700947f9d75956289b37d88fc569ebe",
-          "size": 27482864
+          "size": 27482864,
+          "sourceName": "0036_02; 0036_02_SCREEN; 0036_02_VR"
         },
         {
           "path": "music/long/0036_02/SoundBundleBuildData.json",
@@ -249,9 +260,10 @@
           "size": 376
         },
         {
-          "path": "music/long/0038_01/0038_01; 0038_01_VR.wav",
+          "path": "music/long/0038_01/0038_01.wav",
           "sha256": "752b4072428b0e4f5bc7c09a6402d62e48db1f678e5ad70b946d8947bc27902b",
-          "size": 19162072
+          "size": 19162072,
+          "sourceName": "0038_01; 0038_01_VR"
         }
       ]
     },
@@ -263,9 +275,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/0038_02/0038_02; 0038_02_VR.wav",
+          "path": "music/long/0038_02/0038_02.wav",
           "sha256": "9e12e5a4ee46c1bea12daadd0a2c5eec5cae6ab09b47012609a0279adf7b6e66",
-          "size": 19162068
+          "size": 19162068,
+          "sourceName": "0038_02; 0038_02_VR"
         },
         {
           "path": "music/long/0038_02/SoundBundleBuildData.json",
@@ -287,9 +300,10 @@
           "size": 382
         },
         {
-          "path": "music/long/an_0021_01/an_0021_01; an_0021_01_SCREEN; an_0021_01_VR.wav",
+          "path": "music/long/an_0021_01/an_0021_01.wav",
           "sha256": "96c418aa0b2916266d257843561085538a04597e81429b17e824254b136c96ce",
-          "size": 23060732
+          "size": 23060732,
+          "sourceName": "an_0021_01; an_0021_01_SCREEN; an_0021_01_VR"
         }
       ]
     },
@@ -306,9 +320,10 @@
           "size": 382
         },
         {
-          "path": "music/long/an_0022_01/an_0022_01; an_0022_01_SCREEN; an_0022_01_VR.wav",
+          "path": "music/long/an_0022_01/an_0022_01.wav",
           "sha256": "2e8b887e76f2cf1245ec2035d2b189b44afc1ac5d3c23aed8e9e4e05ab72b58e",
-          "size": 19180828
+          "size": 19180828,
+          "sourceName": "an_0022_01; an_0022_01_SCREEN; an_0022_01_VR"
         }
       ]
     },
@@ -325,9 +340,10 @@
           "size": 382
         },
         {
-          "path": "music/long/an_0022_02/an_0022_02; an_0022_02_SCREEN; an_0022_02_VR.wav",
+          "path": "music/long/an_0022_02/an_0022_02.wav",
           "sha256": "d30e60396895f92548e1125eba8e79e8040dd5b609269a13fe74ccba4d3b7c05",
-          "size": 19180828
+          "size": 19180828,
+          "sourceName": "an_0022_02; an_0022_02_SCREEN; an_0022_02_VR"
         }
       ]
     },
@@ -339,9 +355,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/an_0022_03/an_0022_03; an_0022_03_VR.wav",
+          "path": "music/long/an_0022_03/an_0022_03.wav",
           "sha256": "fae4c7d135b13d585a8c8bf4f8535a6661e56d30a85ea8c85133029069908b73",
-          "size": 19180828
+          "size": 19180828,
+          "sourceName": "an_0022_03; an_0022_03_VR"
         },
         {
           "path": "music/long/an_0022_03/SoundBundleBuildData.json",
@@ -363,9 +380,10 @@
           "size": 382
         },
         {
-          "path": "music/long/an_0027_01/an_0027_01; an_0027_01_VR.wav",
+          "path": "music/long/an_0027_01/an_0027_01.wav",
           "sha256": "301811540f04d36683d9ba8fec289ca4d06da7ed51395fa7bf8faccfc7aff596",
-          "size": 24985620
+          "size": 24985620,
+          "sourceName": "an_0027_01; an_0027_01_VR"
         }
       ]
     },
@@ -382,9 +400,10 @@
           "size": 382
         },
         {
-          "path": "music/long/an_0027_02/an_0027_02; an_0027_02_VR.wav",
+          "path": "music/long/an_0027_02/an_0027_02.wav",
           "sha256": "c8dca1204ea008bc230e6ea05f2e5df1af5bd98a8842655e3e0346910b915f40",
-          "size": 24985620
+          "size": 24985620,
+          "sourceName": "an_0027_02; an_0027_02_VR"
         }
       ]
     },
@@ -396,9 +415,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/an_0028_01/an_0028_01; an_0028_01_VR.wav",
+          "path": "music/long/an_0028_01/an_0028_01.wav",
           "sha256": "581411b136580649efdfed0b43ff507bb0e6ee5b433bc8d5e4bd7ae31cf8b21e",
-          "size": 23817144
+          "size": 23817144,
+          "sourceName": "an_0028_01; an_0028_01_VR"
         },
         {
           "path": "music/long/an_0028_01/SoundBundleBuildData.json",
@@ -415,9 +435,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/an_0038_01/an_0038_01; an_0038_01_VR.wav",
+          "path": "music/long/an_0038_01/an_0038_01.wav",
           "sha256": "ffe545f0b6f82a1c091d0da78d65d05d57f4037eec35481b359fb3cf7584410d",
-          "size": 19162068
+          "size": 19162068,
+          "sourceName": "an_0038_01; an_0038_01_VR"
         },
         {
           "path": "music/long/an_0038_01/SoundBundleBuildData.json",
@@ -434,9 +455,10 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "music/long/an_0038_02/an_0038_02; an_0038_02_VR.wav",
+          "path": "music/long/an_0038_02/an_0038_02.wav",
           "sha256": "3c92d7c9337f8e26d416d785cffd35f84b9a0f357f36bd760ac058f38ff9c921",
-          "size": 19162068
+          "size": 19162068,
+          "sourceName": "an_0038_02; an_0038_02_VR"
         },
         {
           "path": "music/long/an_0038_02/SoundBundleBuildData.json",
