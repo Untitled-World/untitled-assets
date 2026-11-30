@@ -3,9 +3,9 @@
   "parent": "untitled-sound",
   "kind": "sound_system_live2d",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-30T09:58:43.138760+09:00",
+  "updatedAt": "2026-12-01T05:25:58.268460+09:00",
   "repository": "Untitled-World/untitled-sound-system-live2d-001-013",
-  "publicationCommit": "37e7926cbf21140bb31ed5e33b221c79cce41834",
+  "publicationCommit": "c5988b2b1bc117aa15bf8bfef3b5084275bfb9eb",
   "extractor": "UnityPy 1.25.4",
   "records": [
     {
@@ -7670,15 +7670,745 @@
           "path": "sound/system_live2d/voice/voicepack_7/SoundBundleBuildData.json",
           "sha256": "88996627a3183d5f98922c2a1938dc814e9eba9559c5bb9b0a825e76d7279221",
           "size": 384
-        }
-      ],
-      "skippedObjects": [
+        },
         {
-          "type": "TextAsset",
-          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/work/untitled-assets/sound-system_live2d-placement/acb-q6x_09g_/out134.wav'"
+          "path": "sound/system_live2d/voice/voicepack_7/system_3rdaniv_007.wav",
+          "sha256": "d1bbabb521c914638da0a37fe153b7fe9b63ad0df1723443f9fe13f042ebe526",
+          "size": 755332
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_011_add2023_007.wav",
+          "sha256": "9e5b5efe36378710550c919a98bd5a97ebcb94c59d7cf70d76344eee3caba12a",
+          "size": 627196
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_021_add2023_007.wav",
+          "sha256": "fb1d1d84a264552e673ebd3cbf400ea5c70e6bd2cd36d7a981a1ee92dc9b5035",
+          "size": 530118
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_021_add2024_007.wav",
+          "sha256": "466cdc7d2f1934d93e95e35930444e72a4686a495d0f5d70f3a917d4709f1471",
+          "size": 648824
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_021_add_007.wav",
+          "sha256": "67c341d7716a9444697c845ec992d533d2b8cf5c0de078e48758b2c2c2c81909",
+          "size": 553026
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_022_add2022_007.wav",
+          "sha256": "1aa0f690f2eec200abc0563b426ac4476b60e44e62962390ed80735869e6f12c",
+          "size": 561918
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_022_add2023_007.wav",
+          "sha256": "ea56170d01f928def238311d961affad9ee283833d0762ecb46c324ddbcf7a95",
+          "size": 580702
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_022_add_007.wav",
+          "sha256": "27ef3b651f487efaa791ef029139708e4eedecfd699ed50aa4695d8cd7d11c9c",
+          "size": 527304
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_023_add2022_007.wav",
+          "sha256": "aaa1cbc85fc6bf78fc9228a6f9969061a3f478e1f68288740c21fb28e0f0ff66",
+          "size": 624162
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_023_add2023_007.wav",
+          "sha256": "5f3d7df09e402b3a6e54f65d764aff1955b319e102d697396bc037ad05243e7c",
+          "size": 567616
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_023_add_007.wav",
+          "sha256": "9c261ff51690d22e7ec35c157aa17b6a25455372c922087797a534132743c375",
+          "size": 511546
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_024_add2023_007.wav",
+          "sha256": "c5cd8e15b4757df2613d45926ea4c946c647a79a390bd0f21c41f9ad004aa54f",
+          "size": 579972
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_024_add2024_007.wav",
+          "sha256": "dbf19289dde8b581630385b9b88600d174716da2b70f8ba719282f5be948fb07",
+          "size": 596282
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_025_add2023_007.wav",
+          "sha256": "789457fbae5c1fdbf64ec432ca6b6f1aaf98903ce46a3fe01bfeb0f39867902b",
+          "size": 569802
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_025_add_007.wav",
+          "sha256": "c9b70ad3448d8c1f96957e95321dd572b43340400ce1a8fa0e3993a5389839b7",
+          "size": 508064
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_026_add2023_007.wav",
+          "sha256": "b6a1edac649f2edbbe53409371ed74d19dcb7da06121d1f0fcb3e0b3705641d3",
+          "size": 464170
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_026_add2024_007.wav",
+          "sha256": "6524fc851effa601fea07347d5396585422c3aab375da7f1179ac7c5ef813d4e",
+          "size": 634460
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_anniversary_026_add_007.wav",
+          "sha256": "a3d53d5981bfaf034eb96915e986ee7f39afb3be6173e1aea70e0366a0ba8444",
+          "size": 549362
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_001.wav",
+          "sha256": "8c1331bee5d51ff8e38801da57293fe562ffc8d07a510624f24d9dcb6af5201a",
+          "size": 528186
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_002.wav",
+          "sha256": "fa445cf6e78e8b252ebfaa8257d71d3bb31a52ac58d5b389743a983e73277541",
+          "size": 662662
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_003.wav",
+          "sha256": "f75c42b15cd1acaeb939e334eb3755f651f28b2938974808ce87d05c2931df97",
+          "size": 485732
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_004.wav",
+          "sha256": "a60ec9a4de4353b517786438ce9390d98e5713cb11c1dd513ad96ef6b18549d3",
+          "size": 822714
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_005.wav",
+          "sha256": "97eb01039d74f8481b51440f588ca4dbb059ca92cfd2f9ec18cdfe14e75af4d5",
+          "size": 641022
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_006.wav",
+          "sha256": "d74590183631848d1a874cd8261911e2a986d0c993721f3a59ebe33e7d155b94",
+          "size": 642786
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_007.wav",
+          "sha256": "d6a4f7a738eb88945ba809490c9e0756a17eb1ae0578a5395b34f64bdda8fa38",
+          "size": 651748
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_autumn_007_008.wav",
+          "sha256": "990a81cb7bc33cae60a4d6f56b9417d6babd951375de85964ceceef2cfdb74f6",
+          "size": 644296
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_001_add2024_007.wav",
+          "sha256": "69c9f8cc8221c98557f6a68ce175e30fb8a0960279f3c0fe26968656b59c350c",
+          "size": 633094
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_002_add2022_007.wav",
+          "sha256": "fa9d97917a5b592a2e499caa0a05a8340fe6ef035c5c7e8efafefb71088b3341",
+          "size": 606796
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_002_add2023_007.wav",
+          "sha256": "2b0f841f9319941ba6e1866d09d70ef6fc8e3f83132b2f166f5444c23bbe888e",
+          "size": 580798
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_002_add2024_007.wav",
+          "sha256": "c32bd3f6d89d920ff2937f5769c528897454258cccf0a4d5b69875e03d3a7c96",
+          "size": 583226
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_004_add2023_007.wav",
+          "sha256": "25208ccd698d44795b0e0566362c5e554c015a993cbc26843ecf7b63af00912d",
+          "size": 601814
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_004_add2024_007.wav",
+          "sha256": "a161e114f710377c4bf3428c0299d7a9bfbeb11170e5d82c48caf36d1811fbb7",
+          "size": 518700
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_004_add_007.wav",
+          "sha256": "c66ea083300be3346943ee6875ecdc11412a827d387741f905b4e11fe140efc6",
+          "size": 603400
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_005_add2023_007.wav",
+          "sha256": "793f04ee9dffc5995ac1ae03dc8078a30866dc4d95a8614aed0058044964e4fd",
+          "size": 731670
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_005_add2024_007.wav",
+          "sha256": "25ebe0417d7673571d4e341b6ac994e3190c4551358d444c31daabef487810ca",
+          "size": 748970
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_005_add_007.wav",
+          "sha256": "bd672d628d9fe5dd9b1724c38684f34b3f2a63302eee2f05321c2d773e8d27d1",
+          "size": 534712
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_006_add2023_007.wav",
+          "sha256": "4e5aa4c1b714d737680a282af51854c6ba006061cca6b201b5b09f2558413dc7",
+          "size": 704502
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_006_add_007.wav",
+          "sha256": "7d3f6e833edcd0fdd7e094bb8d397d4cc2559ea759e907230eb68ec1a232a117",
+          "size": 592738
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_006add2022_007.wav",
+          "sha256": "b495ce103f5eb2e2002619faf53e3e4e93abd66260f81226806d9b7b1e42d60c",
+          "size": 552600
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_006add2024_007.wav",
+          "sha256": "ec01a9ccd98fe9df5c02dd0626a69e2e633e772b8cef085d270bb61244f72292",
+          "size": 787580
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_001.wav",
+          "sha256": "50c9cf9cf0047159161fa7c31d3cca02390c0f3214b42918cc444d963016799d",
+          "size": 410880
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_002.wav",
+          "sha256": "0c10697c954cb890212e6e5fb3e9c35d9522a05f4805f7d77779a430007d5b7b",
+          "size": 511604
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_003.wav",
+          "sha256": "ec0af4c0116416a162504de77890555101b6a36c31b23068199270cbb683dbdc",
+          "size": 663720
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_004.wav",
+          "sha256": "d17f7dde6549b7a0454eb59696743e8e2d076eaabc7e2099c2c3bdec45e35345",
+          "size": 701882
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_005.wav",
+          "sha256": "c87a43912fe36c61453539dc8926688a411bd44f2be2d5d1357a99c1d315b474",
+          "size": 487894
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_add2023_007.wav",
+          "sha256": "a0d6f7d04e393041ccefc3ef5536a3b252b6d95a9c50efc4d7b8a49f5cb5e87f",
+          "size": 586966
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_add2024_007.wav",
+          "sha256": "9a981e16e172e9f3094992b883119f7709f1c9e13fa7ff65ab68c2911eb1e557",
+          "size": 508600
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_007_add_007.wav",
+          "sha256": "bba156f4feedc0f17c28dccd583a5cb1fbdc806f2d8506993516566da78a8966",
+          "size": 711610
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_008_add2022_007.wav",
+          "sha256": "c88f46458135f6c82ee94a2a510193600c5be6b45ac72ffbca1d533ff815c151",
+          "size": 678410
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_008_add2023_007.wav",
+          "sha256": "ba3c5ba4a1534e02c5212d4ad18e6d5e93d60cc785c937a13277a2564106623c",
+          "size": 580484
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_008_add_007.wav",
+          "sha256": "d8d0db84b4b839aeac3b55e941af4e9547887c12ef0ce78848813468b05abb02",
+          "size": 656076
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_009_add2023_007.wav",
+          "sha256": "6f2e8fdadb1a492ebc574f9ecf4aa433f9710400d4a07aa9ca66aee4a58d68ae",
+          "size": 563046
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_009_add2024_007.wav",
+          "sha256": "53ee6505bb4259c1b9fc856af5433b88ad4421b3b1e8d6320b09146fca423e62",
+          "size": 682956
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_010_add2022_007.wav",
+          "sha256": "44d776544ddbcf24bab0d469290c2d9ed1002fe177fb38849d64b00bde9903f5",
+          "size": 520306
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_010_add2023_007.wav",
+          "sha256": "e04522d20bdbb73caa83b5983142270b478304ef22153f8b06a6896a7839f06d",
+          "size": 543906
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_010_add2024_007.wav",
+          "sha256": "60d83de610cbfa3b0f6e2cf033732b6f4ebe7619197bd7dc7fd2ab2aba724cb9",
+          "size": 566930
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_011_add2022_007.wav",
+          "sha256": "5e3b1607463a50b1f3d2e5afeb05a6960df7b786c463cf10b9244bf565f9b6b9",
+          "size": 570662
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_011_add_007.wav",
+          "sha256": "4a7c40c420c8dd2392e29b960f4dede4e7b6a23330dea8cead159f5853529e04",
+          "size": 594702
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_012_add2024_007.wav",
+          "sha256": "7bb700c81fcd1c58e215ae26ca8d2bb0300811d19da888a7a24371e6d04e68e0",
+          "size": 642558
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_013_add2024_007.wav",
+          "sha256": "59de2fdb626b424939fd4188beb475e2b91ce6593a2b33f1f3049f8545ecfbfa",
+          "size": 655258
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_014_add2022_007.wav",
+          "sha256": "d785d1f8fb96c1873ba7716e419b8ae3946650325fa80e4ed23e217be6839934",
+          "size": 645962
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_014_add2023_007.wav",
+          "sha256": "ac9548c8ae0293bf7d6bd7b80621ba42cb83f1322de01a4ab2217eed4c2abbcb",
+          "size": 561852
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_014_add2024_007.wav",
+          "sha256": "1bf962b64741e1c1bcfd7b44b17f82d981369e372e9c3fc01e6e557b089b6d25",
+          "size": 629098
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_015_add2024_007.wav",
+          "sha256": "49986852079fb57a844cf0e5b8bbc82f8e9ae3f19b9749901ae6d2f69260cedd",
+          "size": 676238
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_016_add2024_007.wav",
+          "sha256": "af85a79d5cb850a3049d7fd4e86731fbbf183bfc7d4fb50a18b7bee8ac2239e7",
+          "size": 710030
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_018_add2024_007.wav",
+          "sha256": "bd45d2ee2c076d17e9a415b7e799ccbd14476dd4aec112082c1a60a20eab0d73",
+          "size": 622250
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_019_add2023_007.wav",
+          "sha256": "2d8d7e29ca0be007198b6a4735b94749c6debc44d837f48c837e45aa3036a8d6",
+          "size": 671626
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_019_add2024_007.wav",
+          "sha256": "275ca90c72ea1e2ebc5f9f962efc73f263a953f61bc377054eeb811c3c1427b0",
+          "size": 678246
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_019_add_007.wav",
+          "sha256": "2776106b006b03fc9d180f90237945567179e7f298f0e8a943bde211065b8f08",
+          "size": 547296
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_020_add2022_007.wav",
+          "sha256": "605335a5ad09687ff2fd0db9b9a1ff8c4bb25ece35f35907243058dd686a7f74",
+          "size": 702190
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_020_add2023_007.wav",
+          "sha256": "c6c391f77519c5146e5506f4c46fb6f57dab1c1430e89c2c1a4d08bb554b4038",
+          "size": 583070
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_020_add2024_007.wav",
+          "sha256": "e8b246565aea47eb37a9ab52893f9fb57c757679aaefb2f5a6f70bdb65a2db09",
+          "size": 675100
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_020_add_007.wav",
+          "sha256": "2a75ef2ec2e7b671a555035a6106a3f9e87b4e6d2ac406afcbbe7df16fd30767",
+          "size": 444634
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_024_add_007.wav",
+          "sha256": "c1d9da9e966f489c642a6c3057b18d1f2e44b36ed31d56fd07d2e1235318c82e",
+          "size": 566146
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_birthday_025_add_007.wav",
+          "sha256": "6cefa3622038d3870232b25216e586e06980c21a6ed7517b134eb03f5790c12c",
+          "size": 632960
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_001_add2023_007.wav",
+          "sha256": "f3d8b4095311fc376d48a6b8c08b89e23367c859ad2143dc582de884846d225f",
+          "size": 585136
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_001_add2024_007.wav",
+          "sha256": "52f55f7e436e45c68e6baa1c3779abca27a36cd3a0456ecf7336f69826043c5e",
+          "size": 636844
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_002_add2023_007.wav",
+          "sha256": "ef0a25e0c58e70c5f59d5823103c82b2471380e32defa1fc3fe1cea7a12ba6bf",
+          "size": 795698
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_002_add2024_007.wav",
+          "sha256": "8403ab19d397b47b22d9b08a411c9a72bd9603a8da8db1d4adcf586a213e3c12",
+          "size": 515470
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_003_add2023_007.wav",
+          "sha256": "8ad631e3591e167a3a22b782a05c05199c486afed35a7913e9a503efd69634ab",
+          "size": 623062
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_003_add2024_007.wav",
+          "sha256": "b15b0618bc686aecfdb1d3e468f214e1cd40af330e7e25b796e30de242f4798f",
+          "size": 527786
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_004_add2023_007.wav",
+          "sha256": "a1912cde6931551173b4803e5ce436cb812b540f5919f0c530c430c2da50cb7f",
+          "size": 624526
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_004_add2024_007.wav",
+          "sha256": "4c984e9da2850610ce8b36842a83d4bf3697ed16f725022498da310844ee01fe",
+          "size": 644542
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_005_add2023_007.wav",
+          "sha256": "9a8eef200f9c7bd94a500e4612b73b0eeca743988eca395d92c9de58bc1a65e1",
+          "size": 513320
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_005_add2024_007.wav",
+          "sha256": "6b5b3d55c02d788e95822e21f84fa702d12107523beda50e92573dba9d6517f5",
+          "size": 669306
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_006_add2023_007.wav",
+          "sha256": "b4c6bcb1e9c3f05fcb950790f3fdd65f53021aece9adaedeb0d36183854da4d7",
+          "size": 640750
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_006_add2024_007.wav",
+          "sha256": "ab9bec7bf1d4be77ecda20971d8154e5d57bc4a83dc614801db65b761a51ca8f",
+          "size": 576506
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_001.wav",
+          "sha256": "490e4098434dfd0c1e720d163ce8856276b80c860366eb3aef6ca1de7375e8c3",
+          "size": 660340
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_001_002.wav",
+          "sha256": "d920181c2dc7cdd3ac605d375ed89e62db974198d840fcaca7ddd66023e2c52c",
+          "size": 543062
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_002.wav",
+          "sha256": "ae1f490627c72b5f8de32dac47b032c239f7d1714e6f3e79ba1bf462454568b8",
+          "size": 587222
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_002_002.wav",
+          "sha256": "da11d9d7922f90949c5464e64c4bdf5a993035780b63f82d374177cd91700131",
+          "size": 643432
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_003.wav",
+          "sha256": "8379303465deed19a88b489387a021f1553079d0e5338a5b2f81a0c43f162415",
+          "size": 477762
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_003_002.wav",
+          "sha256": "c33411246e70a1da4586ba3cbb46a70043dfeafe8fb318e2097ecca93bf8713e",
+          "size": 537258
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_004.wav",
+          "sha256": "6bb92250127d59645da359037b2797813c14b2c6de507d910c120008edad719f",
+          "size": 617738
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_004_002.wav",
+          "sha256": "661a5a3980e3d5bd76cb63095fa355619784ae7b2fc9287dd784a5725a9e8f41",
+          "size": 760474
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_005.wav",
+          "sha256": "b074e83176790c0c2e9b6a46cf5cba207a2e8a8fd99909773e672cdd72442260",
+          "size": 547856
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_005_002.wav",
+          "sha256": "3d650ec48744645defbf42fbec312af1e4a16550cf4437a1a0ac41d2846d03a1",
+          "size": 462150
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_006.wav",
+          "sha256": "f580fecaad1f5b23945505025b3114f744e24d7bad072bbea4c0fc9c3a01db0a",
+          "size": 503608
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_006_002.wav",
+          "sha256": "fb05c9e50c5fa54fab11398423c3444c442dee29f1c8374721dbff942ef98556",
+          "size": 456626
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_006_003.wav",
+          "sha256": "3e446737b4399c7e95766287b5199b872a4ab0dc580cb805f31fd514d129d30c",
+          "size": 605482
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_006_004.wav",
+          "sha256": "88ae0136be8af33b947264b66ae37ff45d3d4d6cb5c38c29df8f1cdb1d84f4d2",
+          "size": 493964
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_006_005.wav",
+          "sha256": "cc3215dd8bcb04f620f75e0f7e84543a75039cd13fe57e103f981acd1373bbf5",
+          "size": 650590
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_006_006.wav",
+          "sha256": "c097fa17ce676d260acdf65042295de13803845cd7657bd4680d7caa6f4b1502",
+          "size": 698794
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_007.wav",
+          "sha256": "7d37982b2e6a20f4716c0efc6a24e127b7030af292e6fe2af8069e2dbbbb16f0",
+          "size": 464800
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_007_002.wav",
+          "sha256": "74a949e0423c5c48228de4195d016d65ae1761327c0ea600676d6a8fa2e18337",
+          "size": 535980
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_008.wav",
+          "sha256": "b5b620b954a325ecdad9f7fd40a806b5530cbd331afa9b4315381528defb6797",
+          "size": 551354
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_008_002.wav",
+          "sha256": "322661626bb85f230f1ae2f5704a4665aa452e1fb273a5b9ebb7143de5fd0551",
+          "size": 480792
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_009.wav",
+          "sha256": "5af1c6eab1a43763f2cd0542734170cd45382b9926999705d160c911dfbc6a44",
+          "size": 572286
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_009_002.wav",
+          "sha256": "bd92bd4316dcaf95b968993d12c7afb5019470aa84607316eefeec0beeddec25",
+          "size": 443572
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_010.wav",
+          "sha256": "8ff7192c6bc97b122b2379d5d57206e7d3771a8089c6c89e5a62abe8f77a6d1f",
+          "size": 638992
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_add2022_007.wav",
+          "sha256": "088f83045cb2e86e02adf5eb34519741e7f0613252d77dc18efb89872a998026",
+          "size": 504174
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_add2023_007.wav",
+          "sha256": "bb4be7b40e7fd0adf4843822de3b0af18a8e42f462a71039ba9650d30c88dea6",
+          "size": 700902
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_007_add2024_007.wav",
+          "sha256": "b510ef84bb18cbecedcca0a3eb271e5643b1914225ae1cff4a8e378d19fec8d4",
+          "size": 609578
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_008_add2022_007.wav",
+          "sha256": "53aa3f2bc1ab61cf70f64792249a5cff86ec43f3524b152d0b28cd8f7e6b5856",
+          "size": 631854
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_008_add2023_007.wav",
+          "sha256": "c16d042815a2ee7c7f1fe3706365c4cfa8058ad18ec6dcbd5ad9466b5d948210",
+          "size": 742518
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_009_add2022_007.wav",
+          "sha256": "a3487ff6d8050a42ff9cdb0dd226c7c0ac9729df8f9cfe3a4b28e99a3f25a560",
+          "size": 614666
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_009_add2023_007.wav",
+          "sha256": "3d11ae03cda5b7b44e782d79fea397131a468ea0550499093cb660fff295750c",
+          "size": 583434
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_holiday_010_add2022_007.wav",
+          "sha256": "8fc09ef10a5078cae4d2bb03e77c9d8081aedd39660b0048e0ee077a37a1c30f",
+          "size": 657602
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_001.wav",
+          "sha256": "3c01aff6bc9d165e9fcb81e52f799c57f716b5bb37069f5522c7e38021de1cdc",
+          "size": 789846
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_002.wav",
+          "sha256": "0ae54db81580e8c9ed37d7383060e45f6d5ab24d81f5b64c79159e1b33a1d072",
+          "size": 633018
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_003.wav",
+          "sha256": "4537077be39cf7102de95b0ec45f72e41a52d3e2bc2ba0726b8a8fbde90b9e68",
+          "size": 650608
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_004.wav",
+          "sha256": "fbf263f30d4ea271a834c9ceeaa40ceedfdcceeec1288160be10352144213e0c",
+          "size": 604734
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_005.wav",
+          "sha256": "6a0fc2c360301ab29c31bd5a4dd7682dd92d7ff3746139bd1b86a06b996044ed",
+          "size": 646898
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_006.wav",
+          "sha256": "86878d47f2ecd2c25ad5726e83ab8423b23cb6dadb7e4cacc1e21f32db5024a1",
+          "size": 554402
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_007.wav",
+          "sha256": "d95135e322efedcbf99204f61e01840680115956280fafdbb665d7b3503638e0",
+          "size": 654978
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_spring_007_008.wav",
+          "sha256": "57a6197bf00c399bd025c740bfd16d5c19d596fc1d0b498bcef2164842da5d81",
+          "size": 560760
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_001.wav",
+          "sha256": "14d68942351016bb666bd38ce828ca42ee3540ff4d70970ae540bfb573cc03d9",
+          "size": 324150
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_002.wav",
+          "sha256": "dbe730cbf34219672403cd8d39f4c72acb291410bb2ec9811b338d3eb86bfd7f",
+          "size": 695414
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_003.wav",
+          "sha256": "98e5fa638999cb4af8fd0f2852fb79ac641752424f8b509f79d27f1ec3bbd402",
+          "size": 561468
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_004.wav",
+          "sha256": "1572fe491c8d72891c8410e8b284d946aa81c6c65a046a00a10f385b70f00c00",
+          "size": 732380
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_005.wav",
+          "sha256": "493fa90c5564aa492e99eee91fa8e23554f9fc514c73142acd9115da9730f7e0",
+          "size": 680102
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_006.wav",
+          "sha256": "00da079b3874dfcd76af0a9d6bdd7c4c95894049fad71b065123ec0d3374c302",
+          "size": 566730
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_007.wav",
+          "sha256": "66ef5278f6b4096bab9ddf6f4eb7ccfb82a2011dbbb0a12288e59678cc0cb215",
+          "size": 515298
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_summer_007_008.wav",
+          "sha256": "3fd87e5bed19704cebaba6a3645315850a3ef1f50e7994e56eb8a1281c13f3a4",
+          "size": 688150
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_winter_007_001.wav",
+          "sha256": "3a0751703c45b9f5707ac963fd037b36f3dafc4d031ca10ba5bb6792dd981bfc",
+          "size": 477692
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_winter_007_002.wav",
+          "sha256": "21e7d747c84f701bc17e4884f5153a9030769c1d927909f7958f4230f4896142",
+          "size": 432224
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_winter_007_003.wav",
+          "sha256": "9c01a1f67cc7d83e0ed9895cc0afb90556df02abde320e808d1fd99d796bbcd1",
+          "size": 345788
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_winter_007_004.wav",
+          "sha256": "4ff06dd53ca53c39477b1e8518768cc651fde7cef2328381cd3e793d3bdcbda5",
+          "size": 748346
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_winter_007_005.wav",
+          "sha256": "dd51526417ea8fc505e3ad8931249a3b76e1a7ec47bf7c041b0102c58c2030dc",
+          "size": 731256
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_winter_007_006.wav",
+          "sha256": "55d736f1f9bda3cb48faa91b488857a5eead0c9d62cafff220f1b429622c4132",
+          "size": 804756
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_winter_007_007.wav",
+          "sha256": "a3424b1b1f696ebd6839ac5cc5668350427a3b4a7164c6d1a18b9ef9ce0f704c",
+          "size": 653282
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_logbo_007_001.wav",
+          "sha256": "0cdaa0651f231f03a414794dbcc13b944097289cefc05c8f4519d97a2d1eb35f",
+          "size": 279228
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_logbo_007_002.wav",
+          "sha256": "75d03b5e6470e5a697b4f40c0a1ce07812c4ba2791ff8fc8fe68c9ba5525ca28",
+          "size": 415172
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_logbo_007_003.wav",
+          "sha256": "f02a15c75b7670d4f946501e3f02e324ccf323dcef09a44815df3b91dda1c10a",
+          "size": 285166
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_logbo_007_004.wav",
+          "sha256": "82e1b443fe6c6ef53c75b78187529e9b1f7ca61eae9cd0598d98216a1fa8a0a7",
+          "size": 580226
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_logbo_007_005.wav",
+          "sha256": "2b6e178f18df9a36f7050f19dc81fafef5e8cea5eb9d2171dc80786bd16be889",
+          "size": 547034
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_7/system_logbo_007_006.wav",
+          "sha256": "e468d1bdcebb70c97bc5b0ef039e18283990fa1fb3c2afc7fd1b3ac4211a2d0f",
+          "size": 611268
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "reextractNote": "2026-11-30 ACB再抽出で復旧（reextract.log）"
     },
     {
       "bundleName": "sound/system_live2d/voice/voicepack_8",
@@ -8491,15 +9221,820 @@
           "path": "sound/system_live2d/voice/voicepack_9/SoundBundleBuildData.json",
           "sha256": "bffec2dcb999bbf4cb41aec9018556b48128edf480788b8fc652cacd74a30957",
           "size": 384
-        }
-      ],
-      "skippedObjects": [
+        },
         {
-          "type": "TextAsset",
-          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/work/untitled-assets/sound-system_live2d-placement/acb-nl0xg1td/out20.wav'"
+          "path": "sound/system_live2d/voice/voicepack_9/system_3rdaniv_009.wav",
+          "sha256": "cfdb11e33aa2a3bb5008e79bb37055ce895622b3aaf9aacc08dc5db2233fc255",
+          "size": 625642
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_011_add2023_009.wav",
+          "sha256": "5423ee1e474ee186856ae24cbfae86ad8d587103b3dac29911b9d32b0fe7a6c6",
+          "size": 643192
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_021_add2023_009.wav",
+          "sha256": "6d437a50eb291683352e284fd4619160f70f80f6f5f19586965e6a0af8c4cd3e",
+          "size": 523368
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_021_add2024_009.wav",
+          "sha256": "faf513ff85ab00cad06cad106cf60d4a259f164bdd865491eeae84eb17d7d4ee",
+          "size": 615566
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_021_add_009.wav",
+          "sha256": "86fe9422c15831def679b0d45750fcd6ca4907f2c2cf791c76ea0490801a5a32",
+          "size": 573344
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_022_add2022_009.wav",
+          "sha256": "fd964200736d1bb287e139d57af9bcc4e020aea43109a1aedaa4a088ed9504de",
+          "size": 512462
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_022_add2023_009.wav",
+          "sha256": "a3dfa42baa2da14329c91f645f8ddd8917d50c5b43ecf4fa6110eccb04ba8239",
+          "size": 653592
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_022_add_009.wav",
+          "sha256": "9bd8d88b27d0ec4d7081cba5a787f7cb974b964ef18b0eef5deceb99ec8e220a",
+          "size": 434224
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_023_add2022_009.wav",
+          "sha256": "9f6c91cce4ecbd285c11a5ab50aaaf411edf43c6633b765c85544ae5568fe116",
+          "size": 720486
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_023_add2023_009.wav",
+          "sha256": "f1d8e4f956a28b0b593765eea44bb8d2d2df66f244f7cf54946376a7b8fc325c",
+          "size": 515038
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_023_add_009.wav",
+          "sha256": "939f79259e366155516604b6072c61104da6709176ab18c4fdf9e784cd80243d",
+          "size": 674422
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_024_add2023_009.wav",
+          "sha256": "67e7e1121bae38d1002957ab88ca71dc5815d120724d5dd2b19075997037241c",
+          "size": 593146
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_024_add2024_009.wav",
+          "sha256": "f412f1a9554703fb87d8b35c261c6f5787d22ef409db7d3fc9f28785e61b3180",
+          "size": 670760
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_025_add2023_009.wav",
+          "sha256": "711d102ed48e4e6947880d452626a00d8af3662e3110e84636859678653cef44",
+          "size": 725608
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_025_add_009.wav",
+          "sha256": "2a0dee28226291db8df08a09517c7470f68924d201f05f1902004b9c147173cf",
+          "size": 516392
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_026_add2023_009.wav",
+          "sha256": "45227d8677081f4d85f2d9902582fdb2b7c2f666ccb49187dd3b0f539f56a808",
+          "size": 503114
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_026_add2024_009.wav",
+          "sha256": "0672c3fa9ac089ed1a7e8355407e92643ed2ffa7099815d9bdcb692938475598",
+          "size": 498742
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_anniversary_026_add_009.wav",
+          "sha256": "8fd8ce3276d9b5fbbbd6b8786b11443757c650a56f85f3c4086175cbadd545fd",
+          "size": 1002066
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_001.wav",
+          "sha256": "3f36d29b3fd26a4b162a79ef0ce8681074d8ad232b1af4072a59316aabfa7a7d",
+          "size": 495376
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_002.wav",
+          "sha256": "981bdd482958852b090f8cd4ef615495cfd1da5904cff58483ade32dce1e4c14",
+          "size": 310744
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_003.wav",
+          "sha256": "219a1b7de3ba1bcf600dbdb26020f7cf31ca64c6ddd0746ab2d3cd12d6434b67",
+          "size": 436106
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_004.wav",
+          "sha256": "e40834cb076191c76a10c15b41ed2cb001ae7b9b37d8c9c9fc03706ba0ce6538",
+          "size": 477206
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_005.wav",
+          "sha256": "bb2b67cbc620792f186d573236c8e5e71111bed6abb9d3e6b727b758410cfe5d",
+          "size": 417466
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_006.wav",
+          "sha256": "65e9617443cbc96304323f64880bd703b0f104c1a9bfdf0c88359be331f09ae8",
+          "size": 479294
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_007.wav",
+          "sha256": "35be991136a041167404ad05a9e1211b44bb7478697069ee2d069a8995cb6693",
+          "size": 633124
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_autumn_009_008.wav",
+          "sha256": "aca1e842f707ab4e5d3de61adac10988e90053fea75533ad751c25d8dc39d213",
+          "size": 596006
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_001_add2022_009.wav",
+          "sha256": "b5e22e4a737286ecd7b6d845ae9426796247bc325a44c626b737825a7ae96581",
+          "size": 744744
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_001_add2023_009.wav",
+          "sha256": "01442f2d81d0d9efa2ad4687649e6ecd31498b9f27e5e284a8227c0c07d31d7e",
+          "size": 646686
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_001_add2024_009.wav",
+          "sha256": "746daacc3b2b1aca5246f290984b59815bb2c73f533d096399c4d9e0ce0dfeed",
+          "size": 590960
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_001_add_009.wav",
+          "sha256": "46670c6859c76d9ad2b05494aea27d75994e85830c1a8e40714b214db641e654",
+          "size": 577520
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_002_add2022_009.wav",
+          "sha256": "f13427e5a1d8bc1cb2fe8f2518b256883715ed2eb47c21bc3381e9828573ee2e",
+          "size": 716998
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_002_add2023_009.wav",
+          "sha256": "8cfed142b2fe1bd7144ecb12ae0d311cac49f16d3869157219cfb18e7b492d7f",
+          "size": 645144
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_002_add2024_009.wav",
+          "sha256": "95cee9591e03e0005a03c017e66fda0e4c35ee41a2f0fe70f86e32623b2a8cbc",
+          "size": 681882
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_003_add_009.wav",
+          "sha256": "244fec1732a3b1bfe99ae05d10abaa6ef288e24c5266cacdabcffe4f306cd2c8",
+          "size": 490576
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_003add2022_009.wav",
+          "sha256": "d85b9a9fc15fbd9c453d9fd22dc66e5a1db1b41016411bfec3e89c9409298c1e",
+          "size": 542592
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_003add2023_009.wav",
+          "sha256": "07040e83e8cf3fa57e85ecd2d563fc4145b22cb9d6881e755a14718e36adaaa9",
+          "size": 657154
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_003add2024_009.wav",
+          "sha256": "3348ac22cd5af78e805b32c7bf59a22aaace3fd6b8270acddf0382b1d859d35e",
+          "size": 607628
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_004_add2023_009.wav",
+          "sha256": "bccd1c4c81d2a91b045a8a39d31aebf781f7f9f07c6e3689e83bd23476df1a08",
+          "size": 653270
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_004_add2024_009.wav",
+          "sha256": "123f17b98e9badb5047fd5d5fde1d333c2f844bd889e24185d5aefbcf4103073",
+          "size": 558346
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_004_add_009.wav",
+          "sha256": "b41c5e0a55e9dde44ff67a077b77475b6b4ed313762367ec4259a6fbaf8fa575",
+          "size": 707760
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_005_add2023_009.wav",
+          "sha256": "5c09cc0b75e98506abe38c82b00761df124a84b0ec7a54a4301275dfcb9a2966",
+          "size": 587804
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_005_add2024_009.wav",
+          "sha256": "ab3115871cc5ec2d241ed92ccb5bbaae8fb8aaf695c55934ebc5965a62dca7ba",
+          "size": 703998
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_005_add_009.wav",
+          "sha256": "0903ffd33e420a10f529fa8b700a4be91bae455514669f02a4e25a9e679d3cd5",
+          "size": 580072
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_006_add2023_009.wav",
+          "sha256": "6fa3a1937313c6969c2a069444cecbad8efe740d3b69e107117c896c4df2c7dc",
+          "size": 593538
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_006_add_009.wav",
+          "sha256": "0e7970fd99ba38e026fb9af623ed78a41a36ec2e30f2033c9d968734da38806f",
+          "size": 546660
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_006add2022_009.wav",
+          "sha256": "6eb594b47de717522a243cd0b1c0101e7ebf99000e7037fa3b4c612b2f17e20c",
+          "size": 607154
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_006add2024_009.wav",
+          "sha256": "1f1f7350446d1119e7de7412ea233886268bf230c909af5030ac047cecb562b0",
+          "size": 466730
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_007_add2023_009.wav",
+          "sha256": "1b7f47cd3526d31034ebcd705b216e27bc6a63a4f542e068255b53cf6191555b",
+          "size": 607182
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_007_add2024_009.wav",
+          "sha256": "55fa7a5967929cc4299aaf45f84c76210385b12a7153faf1735f1b6776c0b4bf",
+          "size": 613424
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_008_add2022_009.wav",
+          "sha256": "75edb5c31151842c3d9081b401ed5544f8729e71c8094ccdceb7a38886395234",
+          "size": 699772
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_008_add2023_009.wav",
+          "sha256": "6ee76b00dca6ef50eb1fb71ba7dbc5bc1d9cd957dadb72f8962213fbd6dd856b",
+          "size": 569518
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_001.wav",
+          "sha256": "f1f53913172477abca5d72e87565e8bff8fb8fa3cf2434436a7093dfed87250c",
+          "size": 650078
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_002.wav",
+          "sha256": "5a2b17b8f86893480083db0d5f69604811a6851e37c8935001e0d1b9a53fe3b7",
+          "size": 707114
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_003.wav",
+          "sha256": "56d3d192b69bc002b5e66592c4dc671480960a31a8a281829ab15f87f1515733",
+          "size": 540300
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_004.wav",
+          "sha256": "c777b6ca93b9627927467cd45b2381181bdc320807b7fd253a78d3db9881aae1",
+          "size": 552530
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_add2023_009.wav",
+          "sha256": "24bbdf85f8192ba7316ec887a5e75e5f2892bcabb6e24dfe3eb658e7a097772c",
+          "size": 642544
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_add2023_016.wav",
+          "sha256": "d870667d5655d4d4eed00adb71c112e6151142f5792eff3d57c8d391c766119f",
+          "size": 670046
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_add2024_009.wav",
+          "sha256": "87ad7ea325b09f38a5408a8c5fbd7ec68e7bb796a95e077a92201e60bb4755bb",
+          "size": 775882
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_009_add_009.wav",
+          "sha256": "f7f7536acf557282c4dd297cde2f6b30bd1462367728a4154d4366f670b18e74",
+          "size": 576328
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_010_add2022_009.wav",
+          "sha256": "8896cb6d2a88dfb7814cc0936693ae57f50b5a5d1d226e46e608e709bc429a59",
+          "size": 700550
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_010_add2023_009.wav",
+          "sha256": "142ed4852852a439aa679cd424d569d1cc27261e30241fd8d958d373cc465d3b",
+          "size": 610880
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_010_add2024_009.wav",
+          "sha256": "3c059c678f6644ecc454ba048114e4f3fbf5428454295f6829b5813e6f5a5be7",
+          "size": 814784
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_010_add_009.wav",
+          "sha256": "9faa282be4845e2b5cf37aeaec513c45c2c0de1270367f551935f3334c394ae1",
+          "size": 786466
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_011_add2022_009.wav",
+          "sha256": "2f54fc4628d6b29e124b3424ebea7c3b84dc044b7c4dc825d0adb4bfc76ad90b",
+          "size": 582766
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_011_add_009.wav",
+          "sha256": "415e63971c126f145ec4bfff73c01406d3bcaee219a0050e1cc98c0f976dc60f",
+          "size": 637646
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_012_add2022_009.wav",
+          "sha256": "2a09604dd83f8c49a70cccab582177b3a73253794b05f1673d78ed256e72df8d",
+          "size": 553410
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_012_add2023_009.wav",
+          "sha256": "ded4091f93861d331dd62107ed079fc203d5ca03b26d11678208cb410dd2126d",
+          "size": 716890
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_012_add2024_009.wav",
+          "sha256": "0e46e2df1db94b5f966db90377a083bc8a619588442512c8e55b1259f9d57527",
+          "size": 667922
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_012_add_009.wav",
+          "sha256": "1cb0d93c99bdde09ed6c9812434c1f26b66d77d829200357c907891a6c82ead2",
+          "size": 732836
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_013_add2022_009.wav",
+          "sha256": "279b254c004e9a4cf1b120f1521ede68fea2fb04685d3a78ff0837a0b196d064",
+          "size": 516432
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_013_add2023_009.wav",
+          "sha256": "6b169243c19d73e335d89503833b355712864ee5858cca7086f14a5e2d0845b0",
+          "size": 533144
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_013_add2024_009.wav",
+          "sha256": "46313ad47ddd3dea8f7ca0cfcfb255b7a8b83c6b02178a3ecfa1f4401ebcfa44",
+          "size": 618138
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_014_add2022_009.wav",
+          "sha256": "20a8843c52de34b09ccd98fa45df0f10d4518dc7869e8e6c7d9d67a516703772",
+          "size": 720932
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_014_add2023_009.wav",
+          "sha256": "75e928d5ee38f5b25aa5e6e514116c97858c0c6e4d12dc1129a72d00d2e46f7c",
+          "size": 639980
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_014_add2024_009.wav",
+          "sha256": "73711fd688909505cbffe3a4d869feb27de9f496d18ab25c7638b10e6ed1654e",
+          "size": 519188
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_014_add_009.wav",
+          "sha256": "8fb754bde33b829739b9ec9252c26fe7b948a31f913c22270b85b81cfd40c803",
+          "size": 549146
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_015_add2022_009.wav",
+          "sha256": "3bac45f690101ec56cee14246ae2a107c2a33fb6cdaee1f9389f797f7cb8426e",
+          "size": 726796
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_015_add2023_009.wav",
+          "sha256": "9e93e6ad278f68526a681ab9405f389603ab03d38cabf4f7fad7ad7b73d1c487",
+          "size": 620472
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_015_add2024_009.wav",
+          "sha256": "9f39e6c112681e3626930b0c39b0c8cb9d786384587134fa193cf35df4ea66bd",
+          "size": 840426
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_016_add2022_009.wav",
+          "sha256": "3112d4b4a322706e198e66fd0075332df31ac372c30106c2af5e98ffb31dedf0",
+          "size": 618150
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_016_add2023_009.wav",
+          "sha256": "b35a1afda6f987e54efc9c8dbc1aa2dffffe787b777a37cdd03dc356f1f9b5ab",
+          "size": 646210
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_016_add2024_009.wav",
+          "sha256": "bc54c3ca279526ce94c4324bafdf2d7698e6b5d70f22e5c3398343f9a05ed587",
+          "size": 610034
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_019_add2023_009.wav",
+          "sha256": "d45447ea8500b0f48afd2c856970d546aa87437a5a94ba94fbf2fc8f50c6ef4b",
+          "size": 519676
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_019_add2024_009.wav",
+          "sha256": "c6fc82cc977b004c35ca4da4b878a2594e83c329844f277cea817ed05c212f2a",
+          "size": 776234
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_019_add_009.wav",
+          "sha256": "7cf945c43c42af18e324a25f795401b87e1cf8f8a1cc737538db70e4075b822d",
+          "size": 568170
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_020_add2022_009.wav",
+          "sha256": "8640af3354337b2e16b4079bd167fdfc7b97c5a466a7e930ac087a734a95ffe5",
+          "size": 568922
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_020_add2023_009.wav",
+          "sha256": "545ce62409ef23724a705f25393b31d22a13ae4a41f71557743e1c7366c12f59",
+          "size": 616732
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_020_add2024_009.wav",
+          "sha256": "480654d762b0f184e961e63dc48fbec0ef18d074619bb944f311a25365f5beb3",
+          "size": 724038
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_024_add_009.wav",
+          "sha256": "1234b2f18301fddf8af4c3d05fab031447cad35d3ddfa12f58020aca37d27b4c",
+          "size": 643252
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_birthday_025_add_009.wav",
+          "sha256": "094e5ee099df9d6f62790cd2c5d0eeb91da8534634530a0be943b05c4da5edc7",
+          "size": 574476
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_001_add2023_009.wav",
+          "sha256": "014ddd4b10fa27556e7789718d1c335b4b128cb90867496e037f0b85b3fefbde",
+          "size": 647250
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_001_add2024_009.wav",
+          "sha256": "543b16be68356045ddfa605c95e4aad85a014f8c0bb42d7ebc5c0821051a2586",
+          "size": 514558
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_002_add2023_009.wav",
+          "sha256": "0d49ac9da26c4d2fa75f895124038b2b7194ef48c49226da006d559584478a6d",
+          "size": 599686
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_002_add2024_009.wav",
+          "sha256": "c3058856544d5756b29a33e83dfb87dbfb09ae3fd424902eca13a17558136005",
+          "size": 591212
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_003_add2023_009.wav",
+          "sha256": "c8463c31a3ce553b4c6082db78d599475a118238aa4b836ffb75160a6b08324b",
+          "size": 532920
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_003_add2024_009.wav",
+          "sha256": "0d734e7d9c6a362ef091a390323e3ddf3acd3b04b40391d29b930dedbc358085",
+          "size": 578424
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_004_add2023_009.wav",
+          "sha256": "9e54f588163c649aefc504919f559fc4768d83df3f819d0b1df7de943201df1a",
+          "size": 552324
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_004_add2024_009.wav",
+          "sha256": "95bf877aace1bba71416c9b5eead691eb23b926b949b0778b458db34a71afd25",
+          "size": 589718
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_005_add2023_009.wav",
+          "sha256": "0577674f0bef2ea4cd2d56e1956a5f71041a7d1c67a379fee05252ecc146fdcc",
+          "size": 614888
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_005_add2024_009.wav",
+          "sha256": "d94bc594835d0d17946d193cccf27969ba2878de398a3f6bdbf9152bfac91d5f",
+          "size": 665086
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_006_add2023_009.wav",
+          "sha256": "3c6f093cdc3d20deb0779a893aff34bd1e970edd8f5f0a59b3c4687b99326cf3",
+          "size": 923484
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_006_add2024_009.wav",
+          "sha256": "0a8d2855556ab1d7f6e9f7a02ba9dd8bb008db83ffdba34e2099e8dc64b331ce",
+          "size": 559538
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_007_add2022_009.wav",
+          "sha256": "9474dbff49819c0472b2d30e3685550d345890f4d158320afe482ac8e441735c",
+          "size": 617082
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_007_add2023_009.wav",
+          "sha256": "ddf98f6ca152a80f368904a15f3d46195f3858ee8296b9e0f11a4d6c4b42c30a",
+          "size": 492340
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_007_add2024_009.wav",
+          "sha256": "6986ea30dc9a72c5ab7d9bab799d97daabe21bcb60f62dd229d8821d4a22e1f5",
+          "size": 679964
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_008_add2022_009.wav",
+          "sha256": "615fa71c23c1c5dca7c8fe9c3c696d6b825e60585a4a22fe63c6d537e55c01f9",
+          "size": 582148
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_008_add2023_009.wav",
+          "sha256": "bc696a4a3b33a4fa8c51f20b91999b950ee402af2b585c84b87bb43f0468283f",
+          "size": 682702
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_001.wav",
+          "sha256": "01bc5ac2d8cb8b5ea458bf7b214fdc3463a571902259e9d559ec55ef53df9230",
+          "size": 536418
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_001_002.wav",
+          "sha256": "b12058c1a155e832269bf4590f0392aaad392b25e3680c62bda9b11d47ec806d",
+          "size": 631614
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_002.wav",
+          "sha256": "768ca4c358ed152916e69c4573a625b037ec85e97859626215c2bcfbcb73b430",
+          "size": 542886
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_002_002.wav",
+          "sha256": "f10d8e04a6aff55b2afa07a7d253ada7f9608cfce3b20004cc9f7fb823b998a8",
+          "size": 603736
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_003.wav",
+          "sha256": "2d0c1104d65ab897d266b35892ece75fb2772abf05dae84aafa32d60cfc3b439",
+          "size": 559586
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_003_002.wav",
+          "sha256": "bd4909990d8d996c848a7df6efc8e11a2df9cbdba6d60210dced5ebd56af7b58",
+          "size": 483194
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_004.wav",
+          "sha256": "3c2ba7e736e7c67621e88182b32e7ca53324c211a4ebc1a067ef1859cfc8c7bb",
+          "size": 664014
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_004_002.wav",
+          "sha256": "ac06becffcfe9de5015662485abd4d57fe8b3dfcd802b523afdf09af2dfb92f8",
+          "size": 624618
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_005.wav",
+          "sha256": "254e4b41f74dc9e5bcc70b9eab8d609d2eec52bd9c03e43e14bc9559e6297fd6",
+          "size": 646492
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_005_002.wav",
+          "sha256": "948d1b336857751c4e877bf927d5fbf408254f83e166052a5559bdab18be0e47",
+          "size": 518298
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_006.wav",
+          "sha256": "9d7d36b6dec1df59db18de317e56b9592d6057219f807ef9e146b3d2c2551add",
+          "size": 616974
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_006_002.wav",
+          "sha256": "31f77af29e52db516fac3c3580c86e5cf48d0d143ceb7e0d2c7825f58e0ae3e5",
+          "size": 580562
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_006_003.wav",
+          "sha256": "cbd9a7c1758ffb11a3615b95087f854f490653f9cc437575d53c1a09df91f2b1",
+          "size": 590204
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_006_004.wav",
+          "sha256": "670ccb53ec46b8f7469d33ba129072c024862ce1d49487aa9484a4e279e926e8",
+          "size": 492798
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_006_005.wav",
+          "sha256": "27323aa5969405f7703fd1538be94af1e2791c5c3e3015603add1388b79453b2",
+          "size": 523346
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_006_006.wav",
+          "sha256": "a9339d81e4d5a782ac4bb6f6698e42a867503064466abd57a8db5c1802934704",
+          "size": 879954
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_007.wav",
+          "sha256": "d9e1112c68baef02d9a086f01c9de96bdaeced8cd0ee3608595ce2ff7652d4fa",
+          "size": 510428
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_007_002.wav",
+          "sha256": "f10a04355d09544c793d18057c73dbe5904319de5cb067de86d282c060c73ba6",
+          "size": 587094
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_008.wav",
+          "sha256": "03128cab30d18ef732dfbc05e27dc754c7aa9ba250560d5413558ef9e30793d9",
+          "size": 687770
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_008_002.wav",
+          "sha256": "78c345aaeee95e2562269045467297de6b013b5cd11ef96e8a2b6a12c408e906",
+          "size": 498256
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_009.wav",
+          "sha256": "4af49f4e224a682484036f425b8fd4aecca5b0f082900c500f49878949b68340",
+          "size": 501726
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_009_002.wav",
+          "sha256": "ec43a0ef87dbb83cbcf064de7d3b4ed5bf02e089f9ad2637c9b88499d32e5c1f",
+          "size": 661720
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_010.wav",
+          "sha256": "aa7a238fa87faf4614910b5a693ffdcd34eb702febba915aba4a7a92be59f325",
+          "size": 679242
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_add2022_009.wav",
+          "sha256": "9be39c3e3406d9618902df3353ee3995f63ee2c0744b12ffb559b4ce1dc849e5",
+          "size": 594218
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_009_add2023_009.wav",
+          "sha256": "a1b0afbe4fa2926c566a5b3227435ec769eaed6c4d2fee0bb66c3ef8cf1748fb",
+          "size": 665422
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_holiday_010_add2022_009.wav",
+          "sha256": "5edf0dc235f977273237023aec5c7c1972c5558053181e112cc2de73c0feeace",
+          "size": 620132
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_001.wav",
+          "sha256": "5a5060be2878c5cae0fec24032e5c84064247e74996a72adfc56a0da891557e7",
+          "size": 468564
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_002.wav",
+          "sha256": "7755c948d2a26fca517812ada50e6e533632960c316c59b29143ee8ae354c495",
+          "size": 434812
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_003.wav",
+          "sha256": "f184e8087e5e475e46a393349b0f5fbdeac8d1c4d4cea62279c79ab64af2b262",
+          "size": 388596
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_004.wav",
+          "sha256": "ea886a76aa2096b318f099c118a358ab0443b55dab0933aad705fec8e0631c33",
+          "size": 545358
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_005.wav",
+          "sha256": "49c7833b0f29ad7a2fe5068b2b46290d09d2bbdf69048be2a78890a3e35e270f",
+          "size": 553300
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_006.wav",
+          "sha256": "88439152af2b144d30e3c15a9bccbc7d67c6d93a41e2c97641c6160846b977d7",
+          "size": 567794
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_007.wav",
+          "sha256": "ed9be68cf9af96fd6aebace7b65eaba87e24a07bb03cb6a3431d325f6905e760",
+          "size": 657458
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_spring_009_008.wav",
+          "sha256": "5d9356f4a039ab3bb2ba6a8923c36824a7680651a61fde350bccc9e8c1f959b6",
+          "size": 570608
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_001.wav",
+          "sha256": "1339125589beb4d97d0a6f56610b5d9d615856a124b120f88acfe037afb65b97",
+          "size": 574168
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_002.wav",
+          "sha256": "891d6bc8e5e89b4166adc0803edf20120913d411a69a913d08317899057ef52b",
+          "size": 711996
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_003.wav",
+          "sha256": "7508153ec3325b0fe175d78ec04639f74c39c8402cfc9c98272dddd63f4819df",
+          "size": 663426
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_004.wav",
+          "sha256": "a8c629d15afbc02b6a60188f541d268fdb1d9b5a945f2ad905ff04c0c7ca4fd7",
+          "size": 548472
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_005.wav",
+          "sha256": "fcf24cbad43483797503fbcf4af9a0fe50dccd8a5f0e0e78add6a1518256235e",
+          "size": 663132
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_006.wav",
+          "sha256": "0503e63cfc1e49cdb4a9ebf842e406b71e9e4cf4c3d242e75cadebcf9b8dc555",
+          "size": 568110
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_007.wav",
+          "sha256": "9faa89d70b59b5646a94e607455a1f17b30be7c5f02b628e95fc8ab51a0761c9",
+          "size": 617562
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_summer_009_008.wav",
+          "sha256": "084318aa78eccf134145985ac79aa91cd874ee8b090f2861adb2e249df36b769",
+          "size": 707716
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_winter_009_001.wav",
+          "sha256": "61f37d066f271caf704de80ae5197c8f73ea17829f8607a9787b342b25b6fad9",
+          "size": 490908
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_winter_009_002.wav",
+          "sha256": "908affcadc32bc62753f26eab2d496ba96318a9ba1e0dd9828abc121742c1a0a",
+          "size": 436576
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_winter_009_003.wav",
+          "sha256": "7061f1f5f4b38a2eb18d58f0eb090dc1276f3f1f13b616adaf370709f0e96d3e",
+          "size": 522660
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_winter_009_004.wav",
+          "sha256": "f6851891216a2c89dceadbfb1bc41ff2c6589355ab045cc71e06f0b6ca277c9d",
+          "size": 662092
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_winter_009_005.wav",
+          "sha256": "028b7fda1c36c3859739ac8592a90a44cd3f6e08f67e6ebed5121649d2d40c01",
+          "size": 659706
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_winter_009_006.wav",
+          "sha256": "ac5f885d433ec688120d602911b345a3264650696a30b190a965f66633139b65",
+          "size": 589714
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_winter_009_007.wav",
+          "sha256": "3b888d7ee5a5eb2410c7d8ce4683050134094c56d7a55898d73cfa51aca93e06",
+          "size": 636472
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_logbo_009_001.wav",
+          "sha256": "ffcca6fb11567783b3f5d4dab9c3f9c6bbd3109a5e3dc823414685ffbbc5b85f",
+          "size": 537476
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_logbo_009_002.wav",
+          "sha256": "c9c80572597b284cd526353b8a812a2b00d2181361e3ebcd21bd20f52421f1d3",
+          "size": 344672
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_logbo_009_003.wav",
+          "sha256": "c8889e4236112d7276741a057b83585954291872c92d666ab2cb2675082d9796",
+          "size": 307922
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_logbo_009_004.wav",
+          "sha256": "0c1929e8de8ba96b9a37d45579bada62744daa32786b54e26efcd2fa10d32118",
+          "size": 462778
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_logbo_009_005.wav",
+          "sha256": "74cc706218a2ffd57c968128dd86ab6b8d453d75f5eeb8450853e82b636d2d1f",
+          "size": 475938
+        },
+        {
+          "path": "sound/system_live2d/voice/voicepack_9/system_logbo_009_006.wav",
+          "sha256": "e946d2fd74c40f83e2aef9c99f531f599fb5fcd460c978e1a52271e9d8662be5",
+          "size": 599186
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "reextractNote": "2026-11-30 ACB再抽出で復旧（reextract.log）"
     }
   ]
 }
