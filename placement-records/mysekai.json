@@ -3,9 +3,9 @@
   "parent": "untitled-mysekai",
   "kind": "mysekai",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-12-01T05:14:18.860140+09:00",
+  "updatedAt": "2026-12-01T05:19:05.095003+09:00",
   "repository": "Untitled-World/untitled-mysekai",
-  "publicationCommit": "ec299cc695a1c9599ca1ed62ea554ff22944ee80",
+  "publicationCommit": "4913192b99574c19340b0ad83e2bfd1bd3b8ed9a",
   "extractor": "UnityPy 1.25.4",
   "records": [
     {
@@ -135084,6 +135084,748 @@
           "path": "mysekai/some_character_communication/communication_12.lua.txt",
           "sha256": "e5d428bc6dfa037527221a68674b0f7d13bafebe30a67ec90f97ebd84221cbf1",
           "size": 4400
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cdd018c80680d75ee4acb835b1642894",
+      "catalogFileSize": 25101,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_acrylic1board1/tex_cst0002_attach_common_acrylic1board1_1.png",
+          "sha256": "de697db4eaa7cba1705210c861848e82d3101163cdd959fb5ebd0c5609ef9f4d",
+          "size": 7948
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "20a0b491a2cd3dcae414e19a6469b476",
+      "catalogFileSize": 33911,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1board1/tex_cst0002_attach_common_badge1board1_1.png",
+          "sha256": "e094ffd932b2bdbfe93e81d276cb8978cd8a06bb04cb958dc63b55b053f5a91c",
+          "size": 10098
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1stage1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c8c29baea0cdf6c8f970ba071e882328",
+      "catalogFileSize": 34220,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1stage1/tex_cst0002_attach_common_badge1stage1_1.png",
+          "sha256": "e094ffd932b2bdbfe93e81d276cb8978cd8a06bb04cb958dc63b55b053f5a91c",
+          "size": 10098
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1bef495d1b36d9c5e36357e17f964678",
+      "catalogFileSize": 35931,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_badge1stand1/tex_cst0002_attach_common_badge1stand1_1.png",
+          "sha256": "e094ffd932b2bdbfe93e81d276cb8978cd8a06bb04cb958dc63b55b053f5a91c",
+          "size": 10098
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_keyholder1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8a371fad77578df8eb1edfc10a8a3654",
+      "catalogFileSize": 50272,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_keyholder1board1/tex_cst0002_attach_common_keyholder1board1_1.png",
+          "sha256": "9f9c7ea49aa62d8286c3f08241e3f846e2310108cbab7c8a859a1ea70b171208",
+          "size": 17485
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_keyholder1stage1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "71dfa3950a630efd3a324970aed500a4",
+      "catalogFileSize": 48782,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_keyholder1stage1/tex_cst0002_attach_common_keyholder1stage1_1.png",
+          "sha256": "9f9c7ea49aa62d8286c3f08241e3f846e2310108cbab7c8a859a1ea70b171208",
+          "size": 17485
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_keyholder1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "18c5068555d8e1fb7abec64bfd762a92",
+      "catalogFileSize": 46088,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_keyholder1stand1/tex_cst0002_attach_common_keyholder1stand1_1.png",
+          "sha256": "9f9c7ea49aa62d8286c3f08241e3f846e2310108cbab7c8a859a1ea70b171208",
+          "size": 17485
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fdc498ed6b58c88995e847ae58bf5879",
+      "catalogFileSize": 24743,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_logo1stand1/tex_cst0002_attach_common_logo1stand1_1.png",
+          "sha256": "638a28e960928f463471720a8c09c22795bd2525f9320bc8196b9de1930632b9",
+          "size": 4147
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "45f70af8b9093d72a239705c613e381c",
+      "catalogFileSize": 23615,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1board1/tex_cst0002_attach_common_penlight1board1_1.png",
+          "sha256": "10e7cae61d4040b300f7f260a74fb3b674631548705154d0939acb9cdda10f4c",
+          "size": 8464
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "69c907426cf736a1c2833c3a1c24f37f",
+      "catalogFileSize": 23886,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_penlight1stand1/tex_cst0002_attach_common_penlight1stand1_1.png",
+          "sha256": "10e7cae61d4040b300f7f260a74fb3b674631548705154d0939acb9cdda10f4c",
+          "size": 8464
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "86765f33740a092e2ed264527449aa60",
+      "catalogFileSize": 41546,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1board1/tex_cst0002_attach_common_tape1board1_1.png",
+          "sha256": "e9f9584700d79804d4beeec994369588df65119d34060c0c533f3bd15f1c0d6a",
+          "size": 17821
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1board1/FixtureBundleUVOffset.json",
+          "sha256": "233683b87f8de0886fa9789d2cf4f58ed49f5be0160f63ae4910b8b54ff63af3",
+          "size": 360
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1stage1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c977c8b65ece0577a5bcc430f3cac3b0",
+      "catalogFileSize": 37738,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1stage1/tex_cst0002_attach_common_tape1stage1_1.png",
+          "sha256": "e9f9584700d79804d4beeec994369588df65119d34060c0c533f3bd15f1c0d6a",
+          "size": 17821
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1stage1/FixtureBundleUVOffset.json",
+          "sha256": "d80149e7d910845ee95e19acc45f1d787f30e38a2a421e43304477a80744ac68",
+          "size": 344
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7a3cc90365c1bcbeb736b5ba2e7a995b",
+      "catalogFileSize": 41395,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1stand1/FixtureBundleUVOffset.json",
+          "sha256": "233683b87f8de0886fa9789d2cf4f58ed49f5be0160f63ae4910b8b54ff63af3",
+          "size": 360
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_tape1stand1/tex_cst0002_attach_common_tape1stand1_1.png",
+          "sha256": "e9f9584700d79804d4beeec994369588df65119d34060c0c533f3bd15f1c0d6a",
+          "size": 17821
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0ba970e9ab4a3f7b9135ff5996326410",
+      "catalogFileSize": 44320,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1board1/tex_cst0002_attach_common_ticketholder1board1_1.png",
+          "sha256": "c4f10a34b90b078b0dbc011251c91bff6f7b2758d59d9a8d01e65ac594cb6b36",
+          "size": 5723
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "54c9c6906c890cf4f2bd367224578442",
+      "catalogFileSize": 45951,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_ticketholder1stand1/tex_cst0002_attach_common_ticketholder1stand1_1.png",
+          "sha256": "c4f10a34b90b078b0dbc011251c91bff6f7b2758d59d9a8d01e65ac594cb6b36",
+          "size": 5723
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0002_attach_towel1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8fab01d17d49da0dacd30796ee7c7d42",
+      "catalogFileSize": 37851,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0002_attach_towel1board1/tex_cst0002_attach_common_towel1board1_1.png",
+          "sha256": "c65a2211de328dceaa4bb195e9052215eb85e524894ce59ebadb62ab2d3c42ba",
+          "size": 19179
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0003_record_type1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9ade4704e938646d51af3d9219ef3145",
+      "catalogFileSize": 24516,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0003_record_type1board1/jacket_customdefault_s.png",
+          "sha256": "dc5303963186f98e99d8e556442c6f88d372f595a221e5b806e66954a1503924",
+          "size": 14824
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0003_record_type1board1/tex_cst0003_record_common_type1board1_1.png",
+          "sha256": "5570a30c259f38540b3c2ba35adff485140dccd70f3c296833c76ada4b04709c",
+          "size": 2396
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0004_title_type1board1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f05dcee1e61bb5ca862c1a48485cf98e",
+      "catalogFileSize": 31695,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0004_title_type1board1/tex_cst0004_title_type1board1_common_1.png",
+          "sha256": "9675ed6ecd507033bf458d7168f9f158f479605ca91a979de47766eeadc8a435",
+          "size": 11889
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0004_title_type1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "66c79191454083317fcf364bc89c7da0",
+      "catalogFileSize": 30804,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0004_title_type1stand1/tex_cst0004_title_type1stand1_common_1.png",
+          "sha256": "9675ed6ecd507033bf458d7168f9f158f479605ca91a979de47766eeadc8a435",
+          "size": 11889
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_cst0006_photo_type1stand1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b375632a7617c110a66a81941931b558",
+      "catalogFileSize": 36404,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0006_photo_type1stand1/tex_cst0006_photo_type1stand1_1.png",
+          "sha256": "eda38405e3f5d4c5c1c2a043d227a8bf854455743245bd6c50e70322eb480d5c",
+          "size": 7254
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_cst0006_photo_type1stand1/tex_cst0006_photo_main_type1stand1_1.png",
+          "sha256": "19d9fa3d25ad486236dcb819cbe69725650b326554176aee9966d7d21ea5f9a3",
+          "size": 15954
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1large1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8345b701268f7668a9f3e9f88c1fcf77",
+      "catalogFileSize": 145422,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1large1/tex_cst0005_canvas_common_large1board1_1.png",
+          "sha256": "c9fdaeaad8369ee62e6de4eb7dda056bdb666fac6502ba69f774d5af9219217f",
+          "size": 6503
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1large1/tex_cst0005_canvas_main_large1board1_1.png",
+          "sha256": "67d081e0d355c6a6d85b70c4891d217b9a693c8f3f8e07b85383dab276da3a11",
+          "size": 315946
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1large1/MonoBehaviour.json",
+          "sha256": "0ad04620eb22d1dd1751828d2749a34eeeee3651762c16b8bd436fb6626ae2d8",
+          "size": 459
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1medium1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e2de1b5eb18fa518942ec535a8b5879f",
+      "catalogFileSize": 85203,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1medium1/tex_cst0005_canvas_common_medium1stand1_1.png",
+          "sha256": "c9fdaeaad8369ee62e6de4eb7dda056bdb666fac6502ba69f774d5af9219217f",
+          "size": 6503
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1medium1/tex_cst0005_canvas_main_medium1stand1_1.png",
+          "sha256": "65aacb129158f7928406cd9d6257f3a1cf1f57877fa72828021b16a3725464bd",
+          "size": 157888
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1medium1/MonoBehaviour.json",
+          "sha256": "b8da41387ee2b925d47691aeef33f0eca958ec7937d2341a5281e1ae7be994b4",
+          "size": 456
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1small1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a28691dc4324e62884805a02a7a8c007",
+      "catalogFileSize": 26213,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1small1/tex_cst0005_canvas_common_small1stand1_1.png",
+          "sha256": "c9fdaeaad8369ee62e6de4eb7dda056bdb666fac6502ba69f774d5af9219217f",
+          "size": 6503
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1small1/MonoBehaviour.json",
+          "sha256": "7af626332f1c2744392d3008d36bd13d9579622c192d85ee0d2d13e04bae9f76",
+          "size": 458
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_board1small1/tex_cst0005_canvas_main_small1stand1_1.png",
+          "sha256": "37537630aac5757286d5ece2dac318baa702ea10afabe9417a989f6405ae86cb",
+          "size": 13799
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1large1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dc3bb0eeb8ce0de6d8b61578a2766488",
+      "catalogFileSize": 151142,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1large1/MonoBehaviour.json",
+          "sha256": "58c5af71aff54c117b3a8a56f05dbf3e64f0d2671601c91b649dd60cb346b6ec",
+          "size": 456
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1large1/tex_viewer_canvas_stand1large_main.png",
+          "sha256": "67d081e0d355c6a6d85b70c4891d217b9a693c8f3f8e07b85383dab276da3a11",
+          "size": 315946
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1large1/tex_cst0005_canvas_large1stand1_1.png",
+          "sha256": "af28986baefcc91b8f60fd02e2ada44cda0a050677a64cd19a8331585747c709",
+          "size": 6391
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1medium1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4687d828266270e44be5dcb87f3cb6d8",
+      "catalogFileSize": 91016,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1medium1/MonoBehaviour.json",
+          "sha256": "d44ed593c6e7834014eb40bb00da69f321b9f34c7b06fcfc3d697f1e53424890",
+          "size": 459
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1medium1/tex_cst0005_canvas_medium1stand1_1.png",
+          "sha256": "af28986baefcc91b8f60fd02e2ada44cda0a050677a64cd19a8331585747c709",
+          "size": 6391
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1medium1/tex_viewer_canvas_stand1medium_main.png",
+          "sha256": "65aacb129158f7928406cd9d6257f3a1cf1f57877fa72828021b16a3725464bd",
+          "size": 157888
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1small1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c6b4ea22c07bc145943b9657619fa4e8",
+      "catalogFileSize": 32579,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1small1/tex_cst0005_canvas_small1stand1_1.png",
+          "sha256": "af28986baefcc91b8f60fd02e2ada44cda0a050677a64cd19a8331585747c709",
+          "size": 6391
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1small1/MonoBehaviour.json",
+          "sha256": "15b93463289e84362236538dee0d69d6dc148ed2ffc3bbb969050ce267b7d072",
+          "size": 459
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_canvas_stand1small1/tex_viewer_canvas_stand1small_main.png",
+          "sha256": "c1ad86eae0e57df244bc8962d0f5f2ce7403e103f6a1722fb743280cccf6ae8c",
+          "size": 13802
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_custom_board",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "53d79f648531ebc0c12d39401052bd87",
+      "catalogFileSize": 44736,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_custom_board/tex_attach_badge1_common.png",
+          "sha256": "ece7454023447ac6fc73288f6009d20291d3a2a0ab3b0a6361a016ba0ebb4d2a",
+          "size": 12990
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_custom_board/tex_attach_badge1_main.png",
+          "sha256": "1b4c6fff28ec780088af95262a4c8f36716ddeec7bee40a7fff19e88d3c232f6",
+          "size": 38061
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_custom_stage",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "63a3290619a72e5a0af02d870ed0f6a1",
+      "catalogFileSize": 45884,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_custom_stage/tex_attach_badge1_common.png",
+          "sha256": "ece7454023447ac6fc73288f6009d20291d3a2a0ab3b0a6361a016ba0ebb4d2a",
+          "size": 12990
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_custom_stage/tex_attach_badge1_main.png",
+          "sha256": "1b4c6fff28ec780088af95262a4c8f36716ddeec7bee40a7fff19e88d3c232f6",
+          "size": 38061
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_custom_stand",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5a2a3f115b14b601f2f5fa3345cb9d24",
+      "catalogFileSize": 46646,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_custom_stand/tex_attach_badge1_main.png",
+          "sha256": "1b4c6fff28ec780088af95262a4c8f36716ddeec7bee40a7fff19e88d3c232f6",
+          "size": 38061
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_custom_stand/tex_attach_badge1_common.png",
+          "sha256": "ece7454023447ac6fc73288f6009d20291d3a2a0ab3b0a6361a016ba0ebb4d2a",
+          "size": 12990
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2efe11ab4131e38e4dfda80a69aa4470",
+      "catalogFileSize": 149620,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/tex_env0006_window_window1_3.png",
+          "sha256": "3d0a6109f8abff3adad8b78973f1eb2d22dea38e81bbfd170a02af6938543865",
+          "size": 1487
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/fixture_metadata.json",
+          "sha256": "f2b68d34ad9adf78417af914f3a0e11f39df0741f3d7720b2d7f9c6b10e590de",
+          "size": 374
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/MonoBehaviour.json",
+          "sha256": "c228cd80ac14921983da22f214286cab1f1dfec25ec8ec9b1ad37ab09d5cac0a",
+          "size": 458
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/tex_env0006_window_window1_1.png",
+          "sha256": "3d0a6109f8abff3adad8b78973f1eb2d22dea38e81bbfd170a02af6938543865",
+          "size": 1487
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/tex_env0006_window_window1_dep1_2.png",
+          "sha256": "be38ef69ea9c711ae8f9c01b3ea4a56a86a6fd539e4ffc286e49765a50f679dd",
+          "size": 84319
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/tex_env0006_window_window1_dep1_1.png",
+          "sha256": "3017e6d07be78a57d738bbe896cf897e3738c6d9174daa1a3d8703e445f9c57e",
+          "size": 84049
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/tex_env0006_window_window1_dep1_3.png",
+          "sha256": "4aa72a5711151610dcdb79116eb479384b38bd7266b683629792e485e43a6937",
+          "size": 81249
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0006_window_window1/tex_env0006_window_window1_2.png",
+          "sha256": "3d0a6109f8abff3adad8b78973f1eb2d22dea38e81bbfd170a02af6938543865",
+          "size": 1487
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_env0009_window_window1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ab48062dded6d07ad9b9fee5d0afbb5b",
+      "catalogFileSize": 76881,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0009_window_window1/tex_env0009_window_window1_1.png",
+          "sha256": "d1de254ffae17e028aac0b98661a463a6ca9cf695c6e8c9364656240cf97b57e",
+          "size": 108778
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0009_window_window1/MonoBehaviour.json",
+          "sha256": "5d91bb485e74ab757e0342204873d2b0a2d6e22f0465ba3744ba4c4cf9547d9e",
+          "size": 441
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_env0009_window_window1/fixture_metadata.json",
+          "sha256": "f2b68d34ad9adf78417af914f3a0e11f39df0741f3d7720b2d7f9c6b10e590de",
+          "size": 374
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "47e38ff6091c94165ff1b9cde01f5499",
+      "catalogFileSize": 52483,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window1/MonoBehaviour.json",
+          "sha256": "dd7f3c8201814dd8ca39161e10c7d4fafa3831f526344d41c4f2c2894624fd70",
+          "size": 440
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window1/tex_ext0033_window_window1_dep1_1.png",
+          "sha256": "8a8508254b31caaa4bc708edf9b023ce7d9ee6c4468659be4d6dfd37b42aa120",
+          "size": 14932
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window1/fixture_metadata.json",
+          "sha256": "f2b68d34ad9adf78417af914f3a0e11f39df0741f3d7720b2d7f9c6b10e590de",
+          "size": 374
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window1/tex_ext0033_window_window1_1.png",
+          "sha256": "a81f1c0360d5ab9b36f688c8b1cc2c9d8f925c84b0a0e57c8178b6016d9134b0",
+          "size": 17208
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5a827194b1e37f82097b98e989b7eefb",
+      "catalogFileSize": 53519,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window2/tex_ext0033_window_window2_dep1_1.png",
+          "sha256": "8dd24d8151f1d8a57d5c82268e87fe72afe8eb19ea9044b5a8a5df7e76e465c4",
+          "size": 18633
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window2/fixture_metadata.json",
+          "sha256": "f2b68d34ad9adf78417af914f3a0e11f39df0741f3d7720b2d7f9c6b10e590de",
+          "size": 374
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window2/tex_ext0033_window_window2_1.png",
+          "sha256": "a81f1c0360d5ab9b36f688c8b1cc2c9d8f925c84b0a0e57c8178b6016d9134b0",
+          "size": 17208
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_ext0033_window_window2/MonoBehaviour.json",
+          "sha256": "dfe0eaf7a7844714034c2fe2c96d256fa5eac99e73a51321076de6b0c9ff56d4",
+          "size": 441
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_photo_stand1small",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "29b317fed2f6da26d8f3e76fe20cd35e",
+      "catalogFileSize": 38059,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_photo_stand1small/tex_cst0006_photo_type1stand1_1.png",
+          "sha256": "eda38405e3f5d4c5c1c2a043d227a8bf854455743245bd6c50e70322eb480d5c",
+          "size": 7254
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_photo_stand1small/MonoBehaviour.json",
+          "sha256": "cde03967a26cd9746c2779d08a72b8709954ab705dc8711ba5bc0631159619f5",
+          "size": 459
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_photo_stand1small/tex_cst0006_photo_main_type1stand1_1.png",
+          "sha256": "19d9fa3d25ad486236dcb819cbe69725650b326554176aee9966d7d21ea5f9a3",
+          "size": 15954
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_title1_board",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e9cc4a36e03d09032a763c72a03c7056",
+      "catalogFileSize": 37937,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_title1_board/tex_cst0004_title_type1board1_common_1.png",
+          "sha256": "9675ed6ecd507033bf458d7168f9f158f479605ca91a979de47766eeadc8a435",
+          "size": 11889
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_title1_board/MonoBehaviour.json",
+          "sha256": "3cca5757a9013dd27f577a52e180e4b30214a37c99d2cb856a1a890da9ce4dc3",
+          "size": 458
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_title1_board/tex_cst0004_title_main_type1board1_1.png",
+          "sha256": "9453e1c60fd57723126f57fcf744177a5478c68e1f60958772ae1dc3e15cef99",
+          "size": 14285
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_title1_stand",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "513ebc74b9d9cb798045ec28bb27f9df",
+      "catalogFileSize": 37590,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_title1_stand/tex_cst0004_title_type1stand1_common_1.png",
+          "sha256": "9675ed6ecd507033bf458d7168f9f158f479605ca91a979de47766eeadc8a435",
+          "size": 11889
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_title1_stand/MonoBehaviour.json",
+          "sha256": "7eaa7efd35599fa4f7f03d65200a5d3f43b3bf3ecba72e2392dac71a1e444a65",
+          "size": 460
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_title1_stand/tex_cst0004_title_main_type1stand1_1.png",
+          "sha256": "9453e1c60fd57723126f57fcf744177a5478c68e1f60958772ae1dc3e15cef99",
+          "size": 14285
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/mdl_viewer_viewer_record1_board",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8e5cd29a5b567c991524f42bad3dbe85",
+      "catalogFileSize": 24555,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_viewer_record1_board/jacket_customdefault_s.png",
+          "sha256": "dc5303963186f98e99d8e556442c6f88d372f595a221e5b806e66954a1503924",
+          "size": 14824
+        },
+        {
+          "path": "mysekai/custom_fixture_attach/mdl_viewer_viewer_record1_board/tex_cst0003_record_common_type1board1_1.png",
+          "sha256": "5570a30c259f38540b3c2ba35adff485140dccd70f3c296833c76ada4b04709c",
+          "size": 2396
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/custom_fixture_attach/tex_cst0001_custom_bottom1mount1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0b51c9e399213c6fa7c79c81499c510c",
+      "catalogFileSize": 3068,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/custom_fixture_attach/tex_cst0001_custom_bottom1mount1/tex_cst0001_custom_collection1board1_preview_1.png",
+          "sha256": "7d4d25577aded9e43f68ee2c2333ab237bce6ca71b634146a3897aafbdb0cf6a",
+          "size": 591
         }
       ]
     }
