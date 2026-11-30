@@ -697,6 +697,14 @@
             {"match": "prefix", "value": "mysekai/sound/bgm/music0039"},
             {"match": "prefix", "value": "mysekai/sound/bgm/music0040"}
           ]
+        },
+        {
+          "name": "untitled-mysekai-fixture",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-mysekai-fixture/",
+          "covers": [
+            {"match": "prefix", "value": "mysekai/fixture"}
+          ]
         }
       ]
     },
