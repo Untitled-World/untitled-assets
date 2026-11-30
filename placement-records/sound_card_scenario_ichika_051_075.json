@@ -1,0 +1,2452 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-sound",
+  "kind": "sound_card_scenario",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-01T07:10:45.775695+09:00",
+  "repository": "Untitled-World/untitled-sound-card-scenario-ichika-051-075",
+  "publicationCommit": "1c24fb0d781986636c9340376f5b39ba8277638f",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "sound/card_scenario/voice/001051_ichika01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f011c37d0cc658c55b8752fefb9a0028",
+      "catalogFileSize": 903644,
+      "downloadedBytes": 903644,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001051_ichika01",
+        "sha256": "4e6ccceee33335471505c63cdec67dbd21aea01a08a468184aaf424c9e2544b6",
+        "size": 903644
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/SoundBundleBuildData.json",
+          "sha256": "2a58be05b82c7a348c4668d29eb7b75bdb4157883072403a49339f43dcbb0f8d",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_01_01.wav",
+          "sha256": "0d639326cef16ed002c963eb95522b40bdd66bb8d30c46146013cb19ead1d008",
+          "size": 798876
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_02_01.wav",
+          "sha256": "f60224da9ec96f34b41309c10a495195f0f90d01487fee669077abb1b61d7d4f",
+          "size": 353880
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_03_01.wav",
+          "sha256": "163a406fa59cc9f7b31f824d0aa54c5fd3c908b46f7d556113c289ece62a9aa3",
+          "size": 381666
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_04_01.wav",
+          "sha256": "dd00f1eecbe1b5c7e4eda0cde54c74ad0f5e44b732605fa12cd165260f1ac475",
+          "size": 628176
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_05_01.wav",
+          "sha256": "6c266a3762581986f06007934ab6df0aa8af8c434b90a118b8d0bf7ed8bdf3ba",
+          "size": 539398
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_06_01.wav",
+          "sha256": "ad2fb17dbe978329121e47c7bdbdbb8e9ea3f3cf774ab867b1bdfd2f252941d8",
+          "size": 493046
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_07_01.wav",
+          "sha256": "19a1f58b1798df197ac34bbb990d96fd0bf7360000f495e6c9f4cc01bca78441",
+          "size": 523194
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_08_01.wav",
+          "sha256": "497db9effd663ac28a2b260a4246ccde1b0088ad3ae50da4a12db745973103c3",
+          "size": 283100
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_09_01.wav",
+          "sha256": "60a5189e79b08ffc466e250ec4e7c2e621a27369412f6b4326d3667116192c45",
+          "size": 40948
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_10_01.wav",
+          "sha256": "2f286154ecf39fbcdfb29ee5fda5233f8e98a501168ae6663ef4418edb6e8c6c",
+          "size": 431138
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_11_01.wav",
+          "sha256": "bcf73cffadc246172efe00f2d34b95aa32e91c0580513b0c86dc27caeda60b2c",
+          "size": 482316
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_12_01.wav",
+          "sha256": "3c529df3952288aec3ab0ce143730158e3433e667462bdaed10ac4cc770eddd7",
+          "size": 354830
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_13_01.wav",
+          "sha256": "34d5d4ef776ec6833adaa19391a0820c13c9889657cc6e97b737358152260639",
+          "size": 824130
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_14_01.wav",
+          "sha256": "02c20035577ef4270db7e1726566769d0cd03dc1842052f599d337cc7178ebbc",
+          "size": 446566
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_15_01.wav",
+          "sha256": "812436a67caf6cbd46d1071116d05b8e30f7b71450ef3980165b16ad260005bb",
+          "size": 682674
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_16_01.wav",
+          "sha256": "8683046b6bec2b5623f0131b2647eb4dd8b2ad799034e32939fcb66559ba2e1b",
+          "size": 193578
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_17_01.wav",
+          "sha256": "fd475ddea0fc354e48f0f126f5bbb0c0f65f32a7294a100428b68d6cf9f5a8df",
+          "size": 423306
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_18_01.wav",
+          "sha256": "771de7a58772271db250d9a13ef8240162a5cdde760cff0ed7bf014c3b58f545",
+          "size": 107498
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_19_01.wav",
+          "sha256": "adc0534cf9e4fb380b52ef4e7b59e44ec9a2bfc5361f3afd6a6ef37ffba5bb82",
+          "size": 374460
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_20_01.wav",
+          "sha256": "c99cc37c3ea1ecbcc9cfb7934a7ae3122f1f5aede0a7607512c05b77905707e9",
+          "size": 55492
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_21_01.wav",
+          "sha256": "10008a56189873b137aeb9216186d2be77a4d289b791fbc81e30f76a4d4c6e7f",
+          "size": 348150
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_22_01.wav",
+          "sha256": "0b79a7352b85eab2a65a9f86aac808be40ccb56dddf63cd7e60f8cd8f577bac3",
+          "size": 422242
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_23_01.wav",
+          "sha256": "f68157f16c1de587894b744a7f13de13d0901f55e6d2f6a619d86fdadc5bb444",
+          "size": 119260
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_24_01.wav",
+          "sha256": "2b43fae16d354396ceecd70afb5d4aea90f42e5d2a713571fe9e2ade327810e2",
+          "size": 520708
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika01/voice_card_ev_band_25_01_2a_25_01.wav",
+          "sha256": "f938eebc7f4e69e1ca160256d42943db4c399cf883276efe496fde2e92b6da7c",
+          "size": 319950
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001051_ichika02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1458181d72ee67dc51e3ae9332d5b5e6",
+      "catalogFileSize": 1869686,
+      "downloadedBytes": 1869686,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001051_ichika02",
+        "sha256": "5a6652a991282d099afd1d11897b73eca85631a9bbe5553fa7191eaa05245a6a",
+        "size": 1869686
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/SoundBundleBuildData.json",
+          "sha256": "6731f812ca62ce5c0c1e9db7c8d646fe984cf3023c7a801213cdef0c1e5dd148",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_01_02.wav",
+          "sha256": "25b0e15f0bbc2868e560f42565c76bfd96df2d1adeeedac51bbb355e466a2b7d",
+          "size": 167612
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_02_04.wav",
+          "sha256": "42d676b510a1abf67faf6d2d9c2eff0382bc220cdc712389da1d572fe97f17a9",
+          "size": 330328
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_03_03.wav",
+          "sha256": "4f334dd8e1bdd89b512c0baca37a1935ece9f48da78a900b507b2c0560ff8b94",
+          "size": 555868
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_04_01.wav",
+          "sha256": "877f26fb69e572d0ebf5ebd18646191963e87427d8a30261948337d5b505d97d",
+          "size": 474394
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_05_02.wav",
+          "sha256": "68d0e0e97c9c582b5ea5f923a783e4259c79fdbc5c5ee4d7d381c017eff573ed",
+          "size": 198756
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_06_01.wav",
+          "sha256": "24cf37eb782440e1514d5ab597a4bbc06171c9b1f634eacbbafb781d95ee02cf",
+          "size": 30596
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_07_04.wav",
+          "sha256": "1155a215234afcc8196b67ff5b1a69eda44aa05079284401320c20b0325f843a",
+          "size": 234028
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_08_02.wav",
+          "sha256": "4b6e33432721bc347290f29a37b54289d8a44903d5f9d4ca7ab744491683eed7",
+          "size": 662672
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_09_03.wav",
+          "sha256": "de3725c46af34ffd711bf93d79b2f04f51929092e3bababc0c5b22a5a6dcb86b",
+          "size": 421912
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_10_03.wav",
+          "sha256": "1a8f718b29a785cb868ad8dc697bc895b13ec8e3c34e50e5f749a032231be093",
+          "size": 525802
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_11_01.wav",
+          "sha256": "ef6fb9b58dfed1f6946cd90a14548adfb32d052c24abe303460ef19134d07d0b",
+          "size": 350202
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_12_01.wav",
+          "sha256": "ce57471655387e719b5bee1377763a60530b09a37c08047dbb7a3695d4e60627",
+          "size": 382458
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_13_02.wav",
+          "sha256": "a1625d927d73ec668aaf42d67162fdb4512849455b475d3db0091676de9eb779",
+          "size": 392996
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_14_01.wav",
+          "sha256": "b966a94357ca1266fc505594ff025ce639708c73d36f32c632004c6949c1b3db",
+          "size": 773610
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_15_01.wav",
+          "sha256": "b35cb10833a60dda602e3736421a58a10e028b2a7986a57432d8d3dae9a7ac5b",
+          "size": 297678
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_16_04.wav",
+          "sha256": "f9d16bfed71d24d995393e2a1c75e6093ce11f88500d4566b62e2ec9f7d41288",
+          "size": 381350
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_17_03.wav",
+          "sha256": "52fcb81a18d61cf2f6ac113194e74a6a240c70bba043db34041298b8cc3ba676",
+          "size": 384032
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_18_02.wav",
+          "sha256": "e3e2a494b692077444892edb4e1b27d356518843de648ee3bcfb26358f3e4ffa",
+          "size": 409416
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_19_02.wav",
+          "sha256": "127bbd9283262345f7d65d0e6c7b0ebe894db47afb45a76b06f4b52d4c1f9680",
+          "size": 718614
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_20_01.wav",
+          "sha256": "a9358795ba3912530bbdc4b5bb3d6bf69cf0b2e9e7bfd1522c315262ceca455a",
+          "size": 301586
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_21_01.wav",
+          "sha256": "1882744a3ed9e2b239be479963e7ba2667129de1e70426c5a4838fe2a2a62c81",
+          "size": 386304
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_22_03.wav",
+          "sha256": "c64f1d561fa4971a1070d3ec8f7cc9ff5e9cf65f7f9fb2284a6af3e5df5de315",
+          "size": 177736
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_23_04.wav",
+          "sha256": "ca88276b729a8edea656cf7cc0b87d652e5a702df83e445b6f2daf4f912e01f3",
+          "size": 634848
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_24_01.wav",
+          "sha256": "61eb6b65c6717e557541f287a795f51e0e3c983b4fc759280c1458d47448ddab",
+          "size": 137948
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_25_01.wav",
+          "sha256": "1fb825df9479efb07c3b7b0c4d1a01c96235b0303aac11e5003b4d85d367c5ea",
+          "size": 505372
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_26_01.wav",
+          "sha256": "327c72b9334e3a7ac35d991e48e19861148244fb544ef25974b675d80c518cf3",
+          "size": 588026
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_27_01.wav",
+          "sha256": "cf69991653e5bbe3c36d26a480e9542e6cb7e697331501ec056d60c28dd74ed5",
+          "size": 595700
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_28_04.wav",
+          "sha256": "cb24599f4b9ebca7cd12e5b5f741b2a80556f6a9e5981a9c41af79e1ecc499f2",
+          "size": 290776
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_29_01.wav",
+          "sha256": "84a0cf5244844b453e808bd079a66ea215d7f58e80238f30da269fe7f69112e6",
+          "size": 465248
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_30_02.wav",
+          "sha256": "15c9b84f20ad7394702866b7b371f1670b1adcfc4d0b249f9a91e2dbcb40922d",
+          "size": 118644
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_31_01.wav",
+          "sha256": "1be67435e8208ba2b2031211e3a9ed44ef3e18942542d672eb8f2330cea678b7",
+          "size": 500100
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_32_01.wav",
+          "sha256": "5ab0c536f7b9afc2b69ba602feb768b3d9158738b150cad8603f514e5a8cd312",
+          "size": 746258
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_33_02.wav",
+          "sha256": "b7dbbd4435e510cce94786816e1b4a71b87d939be82a4160254a49e45d5784c8",
+          "size": 322290
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_34_03.wav",
+          "sha256": "753c8efb8edeb268a8587b94bd88a2f2aa55a4b76465baba878950b32f4dc1cc",
+          "size": 201622
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_35_01.wav",
+          "sha256": "fce56666d4bb3ce67b5a3537bd278306ad50d70019f17dc5feb7c19bad0582fe",
+          "size": 643760
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_36_04.wav",
+          "sha256": "0ac04e1ac42be77a39d682da82d1d2ce0b84abde1776dd8344723e0a122eff8d",
+          "size": 83036
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_37_01.wav",
+          "sha256": "e9c9cef72908a4f8f801646dc502f88b832694649920b43423820f012554b342",
+          "size": 545420
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_38_02.wav",
+          "sha256": "4d91c122dbaa761ad91857a7e592d072bbd82eed91b9eb11337be4595748ffcd",
+          "size": 260396
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_39_03.wav",
+          "sha256": "5a35068378d9c25b857c37b951b40826e29dc3014a9446495cef76ded7462859",
+          "size": 474704
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_40_04.wav",
+          "sha256": "3b43ce8bf41c067fd2270a7eff1c05bb69aeb9b1a399e5c3e4f77d4cb0d1dfd7",
+          "size": 483288
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_41_01.wav",
+          "sha256": "33c082ce00e895415da702a2f8d3b2c7f1f41352d5f082ef8710e25681806ce6",
+          "size": 473388
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_42_03.wav",
+          "sha256": "0228d71462c1e9b55344bd912fd09958a976e7ab58327a288f58046d0fa8e363",
+          "size": 739222
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_43_01.wav",
+          "sha256": "54a3c857f60fb973c277edb22eb8e25df3652613d6d7e8d5adf03a6a00b69599",
+          "size": 88840
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_44_03.wav",
+          "sha256": "9c14e22ddd2d2846ddc7bc57cb21b0dd26314c491f57e01dbc7e833b40a16eea",
+          "size": 525440
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_45_02.wav",
+          "sha256": "a317d289c36987b3981c79dfc408b650e71f253aeb9f1d897054b4be1c61e44d",
+          "size": 296500
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_46_01.wav",
+          "sha256": "fb18a15a534e833412530fe9ffc33e4c412766f5b7351a6130d1f1d12898d944",
+          "size": 219612
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_47_04.wav",
+          "sha256": "df5bc3c668f84e849d39c4f4b814cbf13145167d37f39dd1b21ce16579d28702",
+          "size": 365268
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_48_01.wav",
+          "sha256": "71969b31cf14703df4bbd6e620e8dec26c219d4b11186510ae5d6ccc4da98c1a",
+          "size": 164178
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_49_04.wav",
+          "sha256": "f71e3e564e4b64e0d27f7d2bd6f0251e36aa34719c6f937ea81401384a6fa6d1",
+          "size": 545976
+        },
+        {
+          "path": "sound/card_scenario/voice/001051_ichika02/voice_card_ev_band_25_01_2b_50_01.wav",
+          "sha256": "fe452e762f62d64969372cf726fdccfa10ec7607e20c2ad69f4dee4aec0c8212",
+          "size": 258572
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001052_ichika01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cdeef0f363bd4bca20bf64b519bbdbc9",
+      "catalogFileSize": 771799,
+      "downloadedBytes": 771799,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001052_ichika01",
+        "sha256": "4c88e38214478e44f73ec138aa0c1b4ad547abaf4c2a53c980c3c43e9a03dfae",
+        "size": 771799
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/SoundBundleBuildData.json",
+          "sha256": "a9162f7a98c4b2f987a1ec74ad132e4a29b96b625589f2ebf1a267769962bbba",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_01_01.wav",
+          "sha256": "26bdfa6b5e83f373ed39e3a36d02ae0b663ee49f1cfab79c4e91b540c3c80636",
+          "size": 187144
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_02_01.wav",
+          "sha256": "72d05c36ada9432ce6325c267404b316968779668a97405131559cd6a266c8d9",
+          "size": 690822
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_03_01.wav",
+          "sha256": "539aa45a532d87a3328c41591d9bb6e6eecdb012e7c2bb7abdd17cc690cf461b",
+          "size": 469434
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_04_01.wav",
+          "sha256": "90f09f6905da0eb4765d79541dd5e7ced531960fdda90d830d649993965484e8",
+          "size": 643142
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_05_01.wav",
+          "sha256": "99ec047995d32174a2463a82217be80c848c575ac20473aee883b82de79ae733",
+          "size": 644384
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_06_01.wav",
+          "sha256": "955161a2d0a2074f5c54e1c6972e5b537e64dad1d0a56c0ccefe20658e2bc24e",
+          "size": 442806
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_07_01.wav",
+          "sha256": "eb495367ceca794ed9bc2475e52bf6d9bca23ea715a23e46233382e87a6a4622",
+          "size": 246750
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_08_01.wav",
+          "sha256": "2ed78900e12b0992042d46119b2ed4930ee2f128e91cde946a2cac8c5650e532",
+          "size": 246950
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_09_01.wav",
+          "sha256": "5f50377fc06c8eef75ab41ac2ecd9f3b671a091f880fdee6555e9502d94f64c7",
+          "size": 519746
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_10_01.wav",
+          "sha256": "b53adccca9082b9d8442873c7d352fe65c64236f3fb8fc9a17a78cc0e97ee02d",
+          "size": 417930
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_11_01.wav",
+          "sha256": "abfdda73ffa470843ce3f1ad52626b422d837fb952c28785020b628b501d06c7",
+          "size": 349780
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_12_01.wav",
+          "sha256": "130c9260115ef5cc50671d3da1492d72ea7f3b2fe75f73bd691aee841817dd31",
+          "size": 486294
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_13_01.wav",
+          "sha256": "de021b483bb73321c90746eb4fd5d3076eab0329cc1ae9af141cf8289166bdb7",
+          "size": 704248
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_15_01.wav",
+          "sha256": "e9475943047732940fee6ace6731484ac69f973efe6eef9afba02d2c6de842a6",
+          "size": 119012
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_16_01.wav",
+          "sha256": "63a930928d7e059ac83181b9277d27baf172813539cdddb6c06a38b87d7c528f",
+          "size": 565040
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_17_01.wav",
+          "sha256": "ae0b10cb6e0d67cb5cc8df5c8c3dca1e6d7f229a03dd07979d970e6c2adee940",
+          "size": 80080
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_18_01.wav",
+          "sha256": "c55a81437bf342a580ba060eacedd9ec6d40d390d3162de79e55efaf8ca7212a",
+          "size": 89826
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_19_01.wav",
+          "sha256": "ea48505fef2719ac9b855120459d70f8122b8cc301a90679f44969949d1f6ea1",
+          "size": 331418
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_20_01.wav",
+          "sha256": "2e5affcf13d8670cd553e0e4ebb39d0c3c0e692449e201a1b7dfca86c1aeb7fd",
+          "size": 287648
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_21_01.wav",
+          "sha256": "ebd51f8e258fa551d0cdbf78124db9cde4eba62be9e80d06013b49d82200b537",
+          "size": 264556
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika01/voice_card_ev_band_26_01_4a_22_01.wav",
+          "sha256": "869150ec79305cebc0215e4389581cbea0cd5b644f05d649688dfa6a6d57feb4",
+          "size": 385860
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001052_ichika02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2b14b1679e3bc04304cc3ca2090ede6e",
+      "catalogFileSize": 1204314,
+      "downloadedBytes": 1204314,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001052_ichika02",
+        "sha256": "e8d2fbb3c4385e4ce8c6ab1dd3d5e0afb7defcfbd58a4796b29ab2d5343e73ac",
+        "size": 1204314
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/SoundBundleBuildData.json",
+          "sha256": "0a74208379ae683bf2b5fa723b49231ff8a2ddbc9ac399ed89ffed70201bc31e",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_01_01.wav",
+          "sha256": "bb3a4dc54a618b6aa0a1931c49a85d2170746b8ada40b0970216b683d9eda597",
+          "size": 331860
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_02_01.wav",
+          "sha256": "45b4c47bbfc764164493879363bf38cea4042372c846bfd97159e0960439288f",
+          "size": 263356
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_03_01.wav",
+          "sha256": "f88e77d92fbd9b0340007bb260f175ab49655a2a0d2e347d68374b9f407a1496",
+          "size": 341548
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_04_01.wav",
+          "sha256": "d3219118534adff0b7a924fb2b333ee8949351a93cc4e195969d00a98b9a6e15",
+          "size": 650246
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_05_01.wav",
+          "sha256": "8b2993d5522e70ca5124eee7712a8ca5f003376899065af8e288f8d6d92f5bec",
+          "size": 340060
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_06_01.wav",
+          "sha256": "258b5661843a7c4f04b15b61615646d848a4624858ccfdedc4625ad57fb04f5f",
+          "size": 88972
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_07_01.wav",
+          "sha256": "0c2bec1243b6d64782e40683da95691f94a4afe798c6bf28c5aa64dd5348b65c",
+          "size": 320830
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_08_01.wav",
+          "sha256": "6d6cbd103ff9bcc4c3f6fdd5d20a4a6578132af3c691d06ebccbb1272b5f26a2",
+          "size": 247958
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_09_01.wav",
+          "sha256": "ec6412d7e64f5381a9542e9d7e941defdcb17693f1e150ab2526e408d72ae9e6",
+          "size": 93534
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_10_01.wav",
+          "sha256": "7298c7078881646909c1a63d95aabb2ff37db7e0eacd3c72e9a80aa449b300b1",
+          "size": 576604
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_11_01.wav",
+          "sha256": "107cbe37a07bc2f935b4e189f2a918af63f2b91627dfbad19a7436ce2c2d6a9f",
+          "size": 602764
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_12_01.wav",
+          "sha256": "43481cb6dab3f18a7d549089c2d06daf6770d2d860a2861a7961a18c5aa9118b",
+          "size": 706164
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_13_01.wav",
+          "sha256": "e4f3aa633f8b1ead27ea018c05deb89b955cfabe6a00798d6a1cb30e829645bc",
+          "size": 189754
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_14_01.wav",
+          "sha256": "a84447b5a29e1ce5ca89bb9c19bfc794c5567912dd96af005884a9603be703fb",
+          "size": 359802
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_15_01.wav",
+          "sha256": "78a6952840a878e364a8a1b19cdadce3f6c886f3d327af7c336ce30ec027b504",
+          "size": 503604
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_16_02.wav",
+          "sha256": "00d0d4c54aee1d8f32740768baf196c4c2ce3e2363fbc449fc6a04b2ff127ecb",
+          "size": 282526
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_17_01.wav",
+          "sha256": "7a52d56182c57472203ec0f9a64df8a159e80b68bae02e02c9d6fe46c0ffc9f5",
+          "size": 231606
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_18_01.wav",
+          "sha256": "9d794539b2a657ff02782bbf7dcd18db7fb889a12f03741f9b39bd656f38bb8d",
+          "size": 276220
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_19_03.wav",
+          "sha256": "1b988e1e991aebdb6c38742287853e48efcfbb372d8f143da94c0ff2ff439ad6",
+          "size": 541434
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_20_04.wav",
+          "sha256": "f9d36467ee80582c7db24de469782f7e50f6d7db18334fd1879c89d20696c6c4",
+          "size": 110094
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_21_02.wav",
+          "sha256": "ca287cb8c85be517798ab0ba6690225c10e4bd13e37ced0efe212716c9436a79",
+          "size": 195546
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_22_02.wav",
+          "sha256": "21f7ecf1c1141b841f62d2379b151ffe16be4db906107ef041f97abd81b07f42",
+          "size": 361166
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_23_04.wav",
+          "sha256": "a9cec494365186209b3c06fe0c9d42ccc4d63054844133a02047750125813f0e",
+          "size": 155070
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_24_04.wav",
+          "sha256": "13612f477cdb906aaa6ee79cd33c387b4cd5f48e68f69bc71af30ab3857b2528",
+          "size": 421752
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_25_03.wav",
+          "sha256": "b451a884d84131e08ad3102e4ba32e17d3ca8765fd68dd3ca961aeca123b9f4c",
+          "size": 281858
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_26_01.wav",
+          "sha256": "1a1b6ddb8dfe5beebd93a9da6566eb257fc77f08959d4d28e49272232a643cb4",
+          "size": 396840
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_27_01.wav",
+          "sha256": "e3e2a204f79fc595562328fe4fa89cf2cd9e13370e40a023de90c6400805e975",
+          "size": 495364
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_28_01.wav",
+          "sha256": "ef31ef359d311734a3a9025fac4ecbbcf47a86dbc5ff0c46bfa85405aeb6f8ac",
+          "size": 55498
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_29_02.wav",
+          "sha256": "12bcb4d4b844209a6913df5535a586053cd593f5fc55a5a1e2c329bedbf86496",
+          "size": 121100
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_30_03.wav",
+          "sha256": "2b62f2824abbe9efffb61337f84c2ee1a2c2ac0e14b1338f34c006dc77036b8b",
+          "size": 201724
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_31_04.wav",
+          "sha256": "f556fe3388bf5046b2e800a39d21cbb3b85b1c90a916cb5fd3a07be9227da8c6",
+          "size": 156684
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_32_01.wav",
+          "sha256": "eb8125ca22cfc6ef9f8291de1b3314f749efca778604465f7e20b79a696d0f1a",
+          "size": 269706
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_33_01.wav",
+          "sha256": "49d01b3af6a8bd89bb01588180dfb8c9deda46432dd3deaf71ecbcb3f41e2f27",
+          "size": 174928
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_34_01.wav",
+          "sha256": "44b2de144368c18327a2ffae8721c17a910eb10e65a25ed4e1e6797fe40d7407",
+          "size": 366874
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_35_01.wav",
+          "sha256": "64602e40aefe7b2fe6fd227dc10b9200a25476ec9c5e39a833e84a0dcdc89685",
+          "size": 264952
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_36_03.wav",
+          "sha256": "36752ef5eca53e1f1dcbf731b7ac1d77e2e683956e0578c4d984a6472f73d4ba",
+          "size": 189388
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_37_03.wav",
+          "sha256": "43a31694ff1a76a4f9045958b8d3136c6f1e6b3305f48e4e7046fa6ba5be9f53",
+          "size": 260122
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_38_02.wav",
+          "sha256": "21cbf639843ad87819996bb04ed2274e3fecdc7072b4c805b39c9b0c05561611",
+          "size": 226154
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_39_04.wav",
+          "sha256": "f0e0e75d6da46687d7d460f112e29127202f0326ec9ec4aac70b203550fc157a",
+          "size": 244256
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_40_01.wav",
+          "sha256": "f89040ca704c6cc5c96b28c7391da15013cc350f295d2e0a9a30a43a4bdce475",
+          "size": 183562
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_41_01.wav",
+          "sha256": "a6f4a6bc0c458f704caec5a7983b906666a6bddb9e4f85c27f4c43105a360d8d",
+          "size": 289284
+        },
+        {
+          "path": "sound/card_scenario/voice/001052_ichika02/voice_card_ev_band_26_01_4b_42_01.wav",
+          "sha256": "ca8176e0834a5c3c474fbcf3e212a2e461f331b4c3aadb0beba8f0c256f43231",
+          "size": 356168
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001053_ichika01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "afa230cc6ffccec72b0aa667c0784596",
+      "catalogFileSize": 1507118,
+      "downloadedBytes": 1507118,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001053_ichika01",
+        "sha256": "0348efcc0a3a60d252f1480886378b0ea596017b01d9b32af1bd09b350de2f52",
+        "size": 1507118
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/SoundBundleBuildData.json",
+          "sha256": "b320ebce13689692927094e605898efd3bef26457868f5c68449b8659028a8f3",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_01_01.wav",
+          "sha256": "35b7a15e50985c78982fd28e93554d036a14edb268a2e6c21c628e11535dae8e",
+          "size": 352790
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_02_01.wav",
+          "sha256": "544e076c721010c328452b6b22b2a3b1c6e03ae7bd22d9df5c3a5c5483bfc882",
+          "size": 517780
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_03_01.wav",
+          "sha256": "beb99b69e7d9e3cf9797408d4339705313e43dff1ac787e27f51bc904d04f022",
+          "size": 55354
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_04_01.wav",
+          "sha256": "447fc4d1861c5a594bb1cbd77e38769306104b7b7820fc01f1fb00286eb5f169",
+          "size": 306516
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_05_01.wav",
+          "sha256": "74cc9bff00ca4c71871aee392c81255b66da898850a3aa1f81a74e8896fe8a25",
+          "size": 235064
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_06_01.wav",
+          "sha256": "1ef6335e6ab7e95017d7ba45b95d70fa1b5d7a2107cce5e2299e302ccffda088",
+          "size": 278436
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_07_01.wav",
+          "sha256": "938d689523f8c45b1c0baf8ae7ab13140311041e58bdd6fd5b9d028de140e44a",
+          "size": 654486
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_08_01.wav",
+          "sha256": "a3a472c4a957fd3bb6ccfe5e74f7f365100f183e33219d997f851683d62e9a7c",
+          "size": 184984
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_09_01.wav",
+          "sha256": "cf9822256b4423f60625ec2556012b3ff37fd95e55c4878e28a9aebf8cb16c5c",
+          "size": 409682
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_10_01.wav",
+          "sha256": "c7cad0b6494c00a681fa9e732afc461a6faebaf385c70a8d391c4c7cfb1b7f84",
+          "size": 665114
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_11_01.wav",
+          "sha256": "92194df18071cb354f51079e4db26a57a2302b5032ce6a816a83f169b8d35538",
+          "size": 300434
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_12_01.wav",
+          "sha256": "f2a500bcc32aa7e843cd1a8d60b1cad9c8ee3ba26851d0d094f9a4c1a9d8d94a",
+          "size": 467546
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_13_01.wav",
+          "sha256": "912ce916f101439d13a6d92330ce69d8a722e79e8d45a8f4dfea5681d616f517",
+          "size": 45028
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_14_01.wav",
+          "sha256": "5684ce0b0d187ebf8f000b1f1b4998821761666cc8f3741e249f2bc72da4ee3e",
+          "size": 220424
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_15_01.wav",
+          "sha256": "cc4fbd99926cf11a92eb8e44c587c7da78361ea414d7315f5389379271f13e58",
+          "size": 186496
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_16_01.wav",
+          "sha256": "94a3b3b008eb0dea149322f6b0c216b7b5ef860b7017e46330ff22b0886fad7d",
+          "size": 863192
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_17_01.wav",
+          "sha256": "d80290aea6eecbe02fa6828d5d461e2a794c211ebf100076756d199080c7aa72",
+          "size": 156786
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_18_01.wav",
+          "sha256": "eea7b4a1a3a325c48504d20607697ed30261ea86897cca60d2b6fdeb7cb18c57",
+          "size": 77186
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_19_01.wav",
+          "sha256": "064a2c736f8bec9258a502529ba760ebe732278a054b6d5f7341c808ccd36e92",
+          "size": 754548
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_20_01.wav",
+          "sha256": "6ad9605c7365bb87e5e862840520fec5512c3cd06d91d6c7169f6853ddb58896",
+          "size": 53950
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_21_01.wav",
+          "sha256": "6d1b0d18f8547dabbf57f703265c1d789d88bb0d9a27a99fd9c23580a1828753",
+          "size": 341660
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_22_01.wav",
+          "sha256": "def128f03c57f8098316e4a55a4c34aaf35a689f7b584ad32cd80dfc33faf575",
+          "size": 168402
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_23_04.wav",
+          "sha256": "1a7875fbb68db8c6af83bafc3c5e0cecec2fdd6caf61d8db9ecd5c0b52ff5b73",
+          "size": 362930
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_24_02.wav",
+          "sha256": "701adecb521448bae6326a52dbf3bdeb2dda9822d0b82d2fd3ffb118aca52d82",
+          "size": 107538
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_25_03.wav",
+          "sha256": "75ef00884f540d69f1ce584605ddbb2d969c9b59394a3bc5daabb2eea65634fc",
+          "size": 204384
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_26_01.wav",
+          "sha256": "12d8c4b7ff2270a43f6e7d6d45a35c04ddb922fe36689c322721ed70d1571513",
+          "size": 219322
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_27_02.wav",
+          "sha256": "f4d0f80b8eab94e3ebdea323c64bb6605b2cf7e8ced51ae31834f801bd4187b3",
+          "size": 252358
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_28_02.wav",
+          "sha256": "b7565ab0497734acedb1cc7a70b9604cb36fa806a2ea05dcc34886d54ebbb179",
+          "size": 425072
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_29_01.wav",
+          "sha256": "942d6b33231544a54b89f4dcd8f20b5fbe2a2fde597f5d33952506c1a6d29485",
+          "size": 249494
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_30_02.wav",
+          "sha256": "74298243904cf7c3fcf8c290d854f3d417be19a41b8881376bb270c63e865099",
+          "size": 506664
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_31_03.wav",
+          "sha256": "e2ff0c4ca0891eb9f04cabb3da7c85abe4642b9db884cbd6a54915336a6dca7b",
+          "size": 398344
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_32_04.wav",
+          "sha256": "83660f32fa3ff39278b9d770fa2e3f784a2a82b8d64c2d67a8b95de3ff49fd64",
+          "size": 277700
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_33_01.wav",
+          "sha256": "5ab6dabee3548a5230369f4c37e9dbdd541a4e36bde1ce2f3ee2572fd3b95f5f",
+          "size": 369414
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_34_90.wav",
+          "sha256": "89dd2c8d7271b9e4bda3410e7771669f576554f8ee57705c63138608a4a8421d",
+          "size": 291432
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_35_01.wav",
+          "sha256": "13e2f220cabd15cbdbecd8ae954561a0f2e496181e42f699352c4a781b692077",
+          "size": 490348
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_36_02.wav",
+          "sha256": "612a639826dfc0e347c9a4d7f6bdb505c06162d27c0a12200ccae0908bcff458",
+          "size": 404546
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_37_04.wav",
+          "sha256": "978b663a5f08cc5e14603e1890dd02aa68095db81cb26e63ea56f3ea87e92237",
+          "size": 451276
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_38_02.wav",
+          "sha256": "6130ecb89b588fb613410a7b4203777265e7f84238187551a8afa948f4086fe0",
+          "size": 581910
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_39_04.wav",
+          "sha256": "244ab5f3caba87264918889bf98e5abc6b4a188a6cadfd777e60e96e6b307c7e",
+          "size": 151216
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_40_01.wav",
+          "sha256": "0acbcc9b4336635677d06c15982c6b8406f6b0d83f82e47f0624c4011e64f3bf",
+          "size": 112274
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_41_02.wav",
+          "sha256": "358d1700df8da1bca2248861750df2f8b4546696c5ec13bdb7f4e3048536685f",
+          "size": 617530
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_42_04.wav",
+          "sha256": "d1d755708e834678df0862398bd4adc2395066fd8ee2e055e27eeab2f22966ce",
+          "size": 86984
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_43_01.wav",
+          "sha256": "e3669f9391950752de1d40e52101628c434da0c6890a5ab188b780a87b6f4ad8",
+          "size": 604002
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_44_02.wav",
+          "sha256": "c4a72b98e79b1497b47e745c0f1017bba30b962158feb9ee7ea54eb0df014f27",
+          "size": 374578
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_45_03.wav",
+          "sha256": "c783c3af55116cc17b8385965eaef132717271e55d52155fdd93319389703d21",
+          "size": 271538
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_46_01.wav",
+          "sha256": "6580b18e515a606607b297c85fd082614fa3f68e1a7ab125df4c63d28910f66d",
+          "size": 274972
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_47_02.wav",
+          "sha256": "c5512062875d671499df09c00d91079bc1fd316aa23ba66c25a39364a5cd3924",
+          "size": 187366
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_48_02.wav",
+          "sha256": "e2e09ce0adc9bb41153c2025c083e4b49426c11e4a4a66c63ccd9a2454531ca7",
+          "size": 206398
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika01/voice_card_bd_202608_01_4a_49_01.wav",
+          "sha256": "1620a972508e26ee90469fa3afbe71c9076da5f18373839fe7beece14ced5596",
+          "size": 81814
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001053_ichika02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "df3820378b49a00fb4c7c93ba41fafa7",
+      "catalogFileSize": 2990837,
+      "downloadedBytes": 2990837,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001053_ichika02",
+        "sha256": "83ef1784871b80f646882388634d4d199e62d9719feb5c0d2660b4a2c037995c",
+        "size": 2990837
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/SoundBundleBuildData.json",
+          "sha256": "83304916757149597481d91c3ab9069515ed0b444dbca1951ab0cf4c32fa3401",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_01_02.wav",
+          "sha256": "191ec1b82477da6bbbfcbd67f2b5a81a621fcae9a64210ccd6cc248f1c0ad7b5",
+          "size": 367918
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_02_01.wav",
+          "sha256": "82f2bc7ed875c0cdb11853a57e659bec12e43b8e536c58b7d65cc8eb7034a8e8",
+          "size": 400236
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_03_04.wav",
+          "sha256": "ca68df7faddda7f18b16bb47cc8c7049d3241d26e53bad46c289042ca8d33882",
+          "size": 221698
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_04_03.wav",
+          "sha256": "d1a03c229c04433b2a973d70f50662ffa50c26acf8e2a8014a24a1ebed9ae88d",
+          "size": 389492
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_05_01.wav",
+          "sha256": "f4b73e22c6ffda9f8ec9b3a0493f1976badb97d2d8eedc7c5b828f3d52dce291",
+          "size": 698086
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_06_01.wav",
+          "sha256": "833d0c495756f94ca23d4702afe4bfa4d624125cc5745f26cbbddff9f619d0c4",
+          "size": 80946
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_07_02.wav",
+          "sha256": "4b82846b9c2d712efb8365266108f3420ff2fc1abaa778c36cd06c639e8ea73a",
+          "size": 597400
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_08_01.wav",
+          "sha256": "feba10a930ad875a2ae4d4f9fd3d13952ff8a00be26e8bc470c7178e88a12252",
+          "size": 52328
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_09_03.wav",
+          "sha256": "183b36e07c32aa676f0c17b7ad621240a674a4455e1263a3745426baa8ea54d7",
+          "size": 101006
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_10_01.wav",
+          "sha256": "c8598b51fe75d01faca7b4e6cadd65501e03541f823cad8e3005e4e58b3128bd",
+          "size": 265956
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_11_02.wav",
+          "sha256": "55ad1a205861dcdd82e8671212782191d173802c0998910114ae25cbde8ddcbe",
+          "size": 366532
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_12_04.wav",
+          "sha256": "8080180b9dcc4a46e9318d617b182f165f1be5028823ede5e1c7b7a73a4a7321",
+          "size": 338966
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_13_01.wav",
+          "sha256": "6f9ad455d825f8a1dda94ff059090b8757679bcfde905257fd17abc87e459a58",
+          "size": 143876
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_14_01.wav",
+          "sha256": "a8076583c0a2e3e1964b5f014b2110f9d8b41bb11c68aee4ca2d8bdb8ff2d233",
+          "size": 561488
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_15_02.wav",
+          "sha256": "c17991b85089d4199a6f7e3ace0e47d0ca15f5c2bcad712d9c8766ac00e6ce56",
+          "size": 630236
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_16_01.wav",
+          "sha256": "5cf64e7fb15607c2f6addb10a3437af88ee0c7c75a4bc5c27dc06d7ddb1b2a74",
+          "size": 183620
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_17_03.wav",
+          "sha256": "019f7bf9fb0ae7b454466d2eb926929b1606e1d82fe3aa442e7ba2babd203c19",
+          "size": 388316
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_18_04.wav",
+          "sha256": "9d9cc19739387ae81e0c8eabf74530ccf03b7867b40c4d42e09d730359766bb5",
+          "size": 297476
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_19_01.wav",
+          "sha256": "471b492c8f2a6ffbd324977d33ac5843f4469e97fe139dd2652ba9abb76c5096",
+          "size": 412022
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_20_01.wav",
+          "sha256": "55158ede4687b91cead2a828182f5bab5fa523bf749da454ebce8b74ed719c0c",
+          "size": 262316
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_21_01.wav",
+          "sha256": "444d205d281a9f76e436f2505358e648d73d0d20035da994a988b295832807fc",
+          "size": 93520
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_22_90.wav",
+          "sha256": "30b2651eac75dc4bde9d185de9c3e001e58ae6a79f93b1f65c488193bcade0db",
+          "size": 166560
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_23_01.wav",
+          "sha256": "946b6148624d2a9a8d7613c4a95c7cc41d370bf8c834383d39e84204461f494d",
+          "size": 781432
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_24_02.wav",
+          "sha256": "ea758ef5d07171ed5c737dc82decf792ca6a7b170cc0640c39eca0caf1b2993c",
+          "size": 292712
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_25_03.wav",
+          "sha256": "1ed7eb5da70e17e8e45a149da3223c92838f6346f33b48281884ed606fad52e4",
+          "size": 409324
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_26_04.wav",
+          "sha256": "b027326da85756ff62cf57cfa6ba0f62cdf8520032fa1e6219c0aaab10f02082",
+          "size": 210576
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_27_01.wav",
+          "sha256": "fe80b471ba1d5d086b28d6263532247a0cf720df667d117d837e6ce68e8ba1c9",
+          "size": 389144
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_28_02.wav",
+          "sha256": "8d4285e314e7b37f1d1bcdb3dd86af6f3278c6bdf67723a546a62ffae231e3da",
+          "size": 482406
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_29_02.wav",
+          "sha256": "ed42a4c470ea51850767d02c2a6d1a086e976b13ef3a6dcf2e770e0f99eeb2f2",
+          "size": 608578
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_30_03.wav",
+          "sha256": "404ffb15482b32f5487b5c4144b1527c9ed70178c0486505d65d449a071feaef",
+          "size": 701198
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_31_04.wav",
+          "sha256": "b7ad1b4865341d1cc145a115a9a74543ced15aabec9d055046548951ac53bb90",
+          "size": 179206
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_32_01.wav",
+          "sha256": "f203dabdfad20ab184228b6275d817741cc8bca014e8e229e827c6cd5fdf81bb",
+          "size": 441594
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_33_04.wav",
+          "sha256": "a557448b3d30df30f68732c5d56ce79c85b48a41ed626d8fed9bdcb2c04eee81",
+          "size": 386136
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_34_01.wav",
+          "sha256": "a6d7ffde64a89cf87bb4390c0c10880715c784f0f74f730400ef4ce9cef8a218",
+          "size": 724142
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_35_02.wav",
+          "sha256": "791bc7bfac6a80705b6e9d5ae42283acb305d389a65c457beb1d4c35d88c50bb",
+          "size": 489268
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_36_01.wav",
+          "sha256": "bb72e7ef683cf14cc624101d92d344d48be47ccdf769093fd9f060ce47089a29",
+          "size": 914726
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_37_04.wav",
+          "sha256": "2896844e7b4921973d1fd90b3a5ccabafc0e9561bad4da1df9d2ae9f33b3ef29",
+          "size": 206584
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_38_03.wav",
+          "sha256": "f35345c6e92fef705405a1430c928bd927a6509dd1f6d83e7ede8fe81e09c122",
+          "size": 476062
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_39_02.wav",
+          "sha256": "d151d4978ef4ee6ebe5392b8233d20a5c67e332a0b1565a44203ff35a3bc52cb",
+          "size": 501258
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_40_01.wav",
+          "sha256": "ac077156f787fe181cdc66363a622d7d1324b37f54d51ce201976905078e56ae",
+          "size": 565298
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_41_04.wav",
+          "sha256": "f7acdcb70d8e81526a1d6bd1b89bd053c77c8f247894637421fb7680c27f2830",
+          "size": 546624
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_42_02.wav",
+          "sha256": "a13c69141c38dd230e94c4df890f43dc3c5dc883b7996bf7a39b928a64a0d63a",
+          "size": 505898
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_43_04.wav",
+          "sha256": "b7e41b3029879f68d48e430e29e54699e85e8759a83b37166c8b9ff279dc8910",
+          "size": 166656
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_44_01.wav",
+          "sha256": "abe20a68bc219152729fadff2f77621f35e93e22d435e9f54423ad215dab634a",
+          "size": 272010
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_45_02.wav",
+          "sha256": "fcdb807f904d8a169d50d1238df4153cac8bf7cac3b5191702ee31c42ced2f9b",
+          "size": 478510
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_46_01.wav",
+          "sha256": "d611df5808faaacc83da71d8f6ec91eb9898eabfd209cef0e2749ca7dcf101dd",
+          "size": 464778
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_47_01.wav",
+          "sha256": "df8efa50f2b8c2d2e4d0fa0e13502d0a8d45d63b9f5f5d2013f98b2f2efdcf63",
+          "size": 354768
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_48_04.wav",
+          "sha256": "27db255fed075601a19316d3ee34b9fb68d09755f113cc5695def2cd2557c78d",
+          "size": 390480
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_49_03.wav",
+          "sha256": "cbadde0fdcdaacfc575b33296910f4f06d5f65b1efc3419e8935a5a6ded57600",
+          "size": 383794
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_50_01.wav",
+          "sha256": "108b6ef755376a0e2da2a75741bd13a52b57c92057ce08ee329d2b97442e841e",
+          "size": 123936
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_51_01.wav",
+          "sha256": "2aab96373e268cc78be3acf954296dac05ed8cb415a2eec42c8fad1d02cc5210",
+          "size": 665994
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_52_03.wav",
+          "sha256": "952166f20157e833b0355274efa0d5a760a479b47fe7d031574c043ec66e426f",
+          "size": 372346
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_53_02.wav",
+          "sha256": "1788afa1f3a28bef2e6e21bf8d1c8dcec2677b3d957882f1a601dfcdf7e17680",
+          "size": 414338
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_54_04.wav",
+          "sha256": "0932892c5e831274d4a6c34b0e06d68b417fd7514141282c6e66e26389bedf8c",
+          "size": 78360
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_55_02.wav",
+          "sha256": "737305e882c6ccca44eeb7e08162f0ddc50e3e08c78ab8dfe4fa80560923120f",
+          "size": 230642
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_56_02.wav",
+          "sha256": "2a23cbc2c28f8ffd171dd3e54e8833599c341dfa296e07666d86855c0a1caaf4",
+          "size": 502512
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_57_03.wav",
+          "sha256": "3c6368e759d126b7a078fc2a7c4700c215ecc21b6adb7d0b098982e534363a57",
+          "size": 305914
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_58_02.wav",
+          "sha256": "48fb3680e59d7a2d5ab8049eca313a0bdd4b627e2f27811424e8ef46b24d0088",
+          "size": 349782
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_59_01.wav",
+          "sha256": "ee493a34f840bcd7f0400624934b04250034b252915534ccf26a608e6a9da9ec",
+          "size": 232530
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_60_03.wav",
+          "sha256": "2d770ce372503791ed7f7cfe11f667b630822ba4098bbca837aca8563e675cff",
+          "size": 235774
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_61_02.wav",
+          "sha256": "3f0262803bac99ce7d32254f23580c2c9b929fe617afffa0f8f5e7cf8910a6db",
+          "size": 242184
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_62_04.wav",
+          "sha256": "5637630072f25a32aeb7557664f750fdfb1cbc2ca207c1268d97834c321dc3f1",
+          "size": 111458
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_63_01.wav",
+          "sha256": "5b6cddf5b981a95df60135d503f752b71d6a4324ce0a9cbe0a6cdff4b2b0de61",
+          "size": 155450
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_64_01.wav",
+          "sha256": "f1e0528c4375ad69e3f94e6cc65de7b698fab46ce5bc871110d93d90453ba002",
+          "size": 384920
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_65_01.wav",
+          "sha256": "68c03c7ed47da5a4d57d9822dabbb0d54f007632f05a94cb8166754529711179",
+          "size": 68048
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_66_01.wav",
+          "sha256": "7c9745aee145b62a036792bfe6dfb33df977f4dedf2e54027a4d115ff9cd8772",
+          "size": 310562
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_67_01.wav",
+          "sha256": "3d25cc735a06b9b6e9ae4083453f71165a68318eadf326547649652e4af6601f",
+          "size": 587794
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_68_01.wav",
+          "sha256": "0920bb8c73c7b0a0e3efcb88bcb9634711cda3df9d4f75c8c417e4d0f66051b4",
+          "size": 50000
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_69_01.wav",
+          "sha256": "3b51c09dbaf64659aadbdf5908e709595992ff6c9e4d6040835604351e862b5e",
+          "size": 509362
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_70_01.wav",
+          "sha256": "f276aef32e7909e86b659f6b686bacb64bf1ab7e72612a7fe1c9bd0548f1972f",
+          "size": 118958
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_71_01.wav",
+          "sha256": "8d6e27d8b1467f193e845755c06087120d40ef05ca4387b740efac88bba6daed",
+          "size": 423132
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_72_01.wav",
+          "sha256": "322f731778714fd8e299d345c97ae71503b76f33497eaddf163e1f6993f98207",
+          "size": 394792
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_73_01.wav",
+          "sha256": "a03e60121628da6014f3bd141a18ba024cb3bc950ec2a777c614f9c3aedb878b",
+          "size": 328256
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_74_01.wav",
+          "sha256": "598822eed4c921fed5de9eb8e05edfcf75abe05420d7fc73d2cd40d0ade39bef",
+          "size": 339578
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_75_01.wav",
+          "sha256": "3321206f3a7e942c9a3cc9b551b580856a1eb7d22be1dd387851b1febb38ec01",
+          "size": 278138
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_76_01.wav",
+          "sha256": "50fe68c8f3fefbcd5ebffeb329644aa6bbdf9231b3c18f2874223ab52c945e6f",
+          "size": 324338
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_77_01.wav",
+          "sha256": "1aa4a1bd238df1d99ccbd7fa05762933a5728c511357cd15ff32a17933c58fe0",
+          "size": 423840
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_78_01.wav",
+          "sha256": "1d811627cc1a1a4998610856fa123f45b78cea215b2632364f9218390ddf5e81",
+          "size": 640774
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_79_01.wav",
+          "sha256": "0d5be8663fb3e2cffce60c4c83ef32f76f5e9bc42f3eadc785d80662e146b6f5",
+          "size": 533922
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_80_01.wav",
+          "sha256": "b9ad19dfef3f6d9057497f8a39da4bc4a4d1f934fd6f421448f2a80690ebea90",
+          "size": 384616
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_81_01.wav",
+          "sha256": "8bf4d6c038c28b41a302130c89ec1a6801e23e3fee5bc4ecfae42d346f22ecf4",
+          "size": 502856
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_82_01.wav",
+          "sha256": "8ab5f3af19383df18d576179d1525b890cde0b8d25f86f065134641298b8047a",
+          "size": 500138
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_83_01.wav",
+          "sha256": "87a97de95a0ed6f6195d66e02addd24e9f7058012afa661f6b124eee86c42fbc",
+          "size": 646846
+        },
+        {
+          "path": "sound/card_scenario/voice/001053_ichika02/voice_card_bd_202608_01_4b_84_01.wav",
+          "sha256": "b69319358b5a6ed84e8425cb7c2e6aa2a134635923a66d89e9f04607fe9cf708",
+          "size": 180590
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001055_ichika01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "940102d369f4809b26febe28f8bc6592",
+      "catalogFileSize": 1856962,
+      "downloadedBytes": 1856962,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001055_ichika01",
+        "sha256": "54d492194c70cad6db0a994ffc4f1a89f2d156890d589373d176436c3e860887",
+        "size": 1856962
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/SoundBundleBuildData.json",
+          "sha256": "45cf864a9e741d93dce58daadee9497de92db672e3ca7b7c9476092f4015bd1c",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_01_09.wav",
+          "sha256": "e7e886f2369475a46bc4d91fc9ae20e1b9b66e7647036b5ce8742b6878492264",
+          "size": 399088
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_02_01.wav",
+          "sha256": "46bde3d08cd61719b3813f4fca0ccd8bca46b67e602c1876f1934b72f4a7747c",
+          "size": 736998
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_03_01.wav",
+          "sha256": "1335c480afac2d88170e98367afa11593f2de76c5dff5019f2dbc109865fd1e8",
+          "size": 470828
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_04_09.wav",
+          "sha256": "8433ac8f2cc6989932f418a390b4df51bf9a2b5e63005f0293157edacab6d171",
+          "size": 425034
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_05_09.wav",
+          "sha256": "1579ec3f563396798fd0fac75ee875eaa14c4e5345ba1aedf72871ec8541dfb5",
+          "size": 330570
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_06_01.wav",
+          "sha256": "a339b5ff71a749db5c1bae9bcd4f4c6d4e34706c322048d7e0a361dc07b3cf4d",
+          "size": 377856
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_07_09.wav",
+          "sha256": "c19a9ec3718b43f937f79ffaf1dd2b76640d31f2f9882c1c1f4c1d153620a82d",
+          "size": 64232
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_08_09.wav",
+          "sha256": "9df23d232bbf981580586d3199c458f049fc665880d90e47cde94f59054d8e08",
+          "size": 224446
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_09_01.wav",
+          "sha256": "9013fd1a5988cf36081c82d38933b292ea33e6b9d4b8308555df5a0d83f31aed",
+          "size": 67202
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_10_09.wav",
+          "sha256": "035ab2c57d033056a95c5317e2533cb1695df9fc44d14c2288f5c4fa60001cfe",
+          "size": 277694
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_11_01.wav",
+          "sha256": "0cea675f2200f4c448920d885f7a140f411cee850f6832d4ad49563be0f1a961",
+          "size": 429282
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_12_01.wav",
+          "sha256": "778de646a716a78c2c5382a5f82183e389028a3a7adf650bea82d97d36863aa6",
+          "size": 220150
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_13_01.wav",
+          "sha256": "5714ba3aaaa7652eda3fd6968044bb453f8c8f22e59cbdfee8469dc0a188590c",
+          "size": 516560
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_14_09.wav",
+          "sha256": "0846d3e8717a0b7c921b75019e49d08b624875a36b7a7426a9228205e4826db3",
+          "size": 338380
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_15_01.wav",
+          "sha256": "64b0169eca0f261254a63f1db133f8d715078afe68e52d680118cd531a0c4128",
+          "size": 686868
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_16_01.wav",
+          "sha256": "d08f823b1627e4edc99804c8b40c8ec07b8f50d383fe0ded0a7175159bc385ce",
+          "size": 367178
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_17_09.wav",
+          "sha256": "8a7c508d3f44a24b6417cb2e9d26a9851e296fddfb7a4efc91cac025960b7f8d",
+          "size": 248074
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_18_09.wav",
+          "sha256": "1726bddfce9477372c15dbb1ac53f0bd89c1c04ba3435630ca6a7b733285ffb3",
+          "size": 244776
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_19_01.wav",
+          "sha256": "5f603cf47008ad651c48ba346c57ed58ed04b747d47cc61f559f86619b4011e6",
+          "size": 612642
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_20_9999.wav",
+          "sha256": "046118e53213b940356a2eee88714dc679fbcb0aca75da3dd560fae8ac836ce1",
+          "size": 269696
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_21_01.wav",
+          "sha256": "fa756596618cbd5f63d51c34c9002acb7759ac0baff4d3f7d4c7309a51fb6f6c",
+          "size": 191092
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_22_9999.wav",
+          "sha256": "87834a12e344dda259f131765f1128c83eb5eae631489cce98a550b2f6a8fafc",
+          "size": 647328
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_23_01.wav",
+          "sha256": "9562f6fcbbc0bf955fd22b9a978b53402807f8739ff9982f6809883f4a6888fe",
+          "size": 87334
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_24_9999.wav",
+          "sha256": "82089dc5e5a0e0a1fe2790ece3b5272a2558b26291cbc678343dec7f1957ef45",
+          "size": 187858
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_25_01.wav",
+          "sha256": "61ae8dc9c5bb2dcc5159434bc20961511a2e1de3e61052bcbd7de9d83c59fb98",
+          "size": 202332
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_26_09.wav",
+          "sha256": "4e6cf408fb722fd56d32af39d3310090d7f9b0044fe8ab7a57ec606e35bd88ee",
+          "size": 431472
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_27_01.wav",
+          "sha256": "424f9ca1668eb66d8e51ea5e3103405a597441d2e2e670e7ff7710efdab9dda8",
+          "size": 481058
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_28_01.wav",
+          "sha256": "3da00f3fc1a59c87927bb4f77260ca23edda7fb640fd6032a87c51bff9405827",
+          "size": 110054
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_29_09.wav",
+          "sha256": "8530462be9c611fc71a6b2885c31db49a6a18d304481d8c9be86369cc4f4a220",
+          "size": 711554
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_30_01.wav",
+          "sha256": "ecdb1310cee465d2c773a2bdeae2b515b9f86bff3a5207faca93cd6838a45659",
+          "size": 652962
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_31_01.wav",
+          "sha256": "4caf247cce08030d4be13e00f73bfdf7edc6722c893469fb9247dbd0725dbb28",
+          "size": 391824
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_32_09.wav",
+          "sha256": "34639d929dc2f8533960b150a16204695b36eb10ceedde8d3ce16c4942b24789",
+          "size": 422150
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_33_01.wav",
+          "sha256": "cb9024735e8bdd6eb5225e2dbab5a7b6244bf096da0f447e9fa7cd97ca74b62b",
+          "size": 224022
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_34_01.wav",
+          "sha256": "2e8027962c82edad9727224979d090d3ad239ff6a85e22b1788c9af247c1fc75",
+          "size": 421794
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_35_01.wav",
+          "sha256": "498b9f4453fef1347b645dabd417445efbdabe7fb748d5f8bb4657b90c54b5ff",
+          "size": 257000
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_36_9999.wav",
+          "sha256": "9ce32156645927bd8d63c75df55174481363684cb4cd31047ef8fb07519ecb79",
+          "size": 324514
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_37_01.wav",
+          "sha256": "d0400a9d6c420eb91c6ce90524c9ce4ae72ffa759b439e8731f62cb3e1294cd6",
+          "size": 43410
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_38_9999.wav",
+          "sha256": "dce88fa74fc47c57a9c9b0a0875e59453df785382040bc612e64ddc1d6d2fd1b",
+          "size": 295700
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_39_9999.wav",
+          "sha256": "f1d61918fc25bbe4a821b60d68ecadb38bacf64b4568a8eb420c89ce1af08a94",
+          "size": 304866
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_40_01.wav",
+          "sha256": "9a30f48fbdca54011a9cd9aa20339f2d4153fe69e7f68b1dd7e1e9892fa59e47",
+          "size": 237654
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_41_09.wav",
+          "sha256": "2cbc5588ae9d2c7fcfbfbe0e1524babd0a51a208a34a36231e9e221731bc6ccf",
+          "size": 348066
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_42_9999.wav",
+          "sha256": "12d3baa961e864c257eeb3765df1e46455ad75c99afe549226e301d419a32b48",
+          "size": 630820
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_43_01.wav",
+          "sha256": "b6edd5b566b234f0289721aadc0f09d0731449dad61972aef9e11fab88263dcb",
+          "size": 339422
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_44_01.wav",
+          "sha256": "1bc4b56bce3ac1abcdae59f580f4ad218a26a44b02afd6a45bb562ecab84cdf9",
+          "size": 413326
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_45_09.wav",
+          "sha256": "06d3b4d07cc7b38b5a547022d39c65381b205470fce27f9cbf7a4eff457c139d",
+          "size": 700478
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_46_01.wav",
+          "sha256": "03e6183cf8e9d1836a65169a0cfb1573de6fdf5eca13664c19b9902b92c11507",
+          "size": 157024
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_47_16.wav",
+          "sha256": "18681521aad9b67132d7d312aa63d98a11ddb3c47ca03c989b4cf1d05be5000f",
+          "size": 232864
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_48_01.wav",
+          "sha256": "22ee6abc17703568a88fc05efb8e77e6a368b2899258114407da39c9cd3d0c99",
+          "size": 40644
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_49_01.wav",
+          "sha256": "3a501e7ebf1e59a562f09f22a9b6572a54704d3681e8765f8f2635a79d369c3f",
+          "size": 168948
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_50_09.wav",
+          "sha256": "84a7e81337908f1342d145cb58aeb4d7d58ea354378531b954386864dd063372",
+          "size": 108360
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_51_16.wav",
+          "sha256": "b8d14808a7306cbd8b1ac75a563f19788a9341b1c6956c0967865c867211ea4e",
+          "size": 379368
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_52_16.wav",
+          "sha256": "d34e8adb968e9a378a1f23acc37ec47debc0f4c15065adcdc725d10f8aec84bc",
+          "size": 513294
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_53_01.wav",
+          "sha256": "9d7a11c2aa47a0fee972a5e49a3a7ad9eed48730612bb8d28730e6b7df5b7192",
+          "size": 143570
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_54_09.wav",
+          "sha256": "1b1a9cadfbacd8288e80d9b56b7c9f8d23cb95528194971d49abd552ad359cfe",
+          "size": 201472
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_55_16.wav",
+          "sha256": "3460d738333ee459b38b0489aad4891a5b38aba183618d517cdfbabb628dcfb7",
+          "size": 218532
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_56_16.wav",
+          "sha256": "74439e60eeeeb9aa1aa39d8e17a2bd83b5debec56c0176c047c96ba8f183c8fe",
+          "size": 439268
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika01/voice_card_ev_shuffle_65_01_3a_57_01.wav",
+          "sha256": "f916beccd7e530feeb4733f7570199c8267ed51f6f7aac544c4e4989c3b32e14",
+          "size": 99454
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001055_ichika02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bc3cc20adafe5c51839709e2989ed119",
+      "catalogFileSize": 1907000,
+      "downloadedBytes": 1907000,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001055_ichika02",
+        "sha256": "ae331a70ef5aec826c98f1a916fb5cdba148b97d32b2ff447459d58220449515",
+        "size": 1907000
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/SoundBundleBuildData.json",
+          "sha256": "0a0647af80ac02e8b4a97f698f2da3df3d18b965e059ffa507be24e60b3b6ce2",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_01_01.wav",
+          "sha256": "c9b2cce6b85c7c73702260931f20dcf879e689e7b85d52879f2246c1bb817092",
+          "size": 407396
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_02_01.wav",
+          "sha256": "3bab107be9525036aa726e7ece1961624619a61eb8891be7af5b3729b617bf8f",
+          "size": 128118
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_03_09.wav",
+          "sha256": "075073ba40fd5e420ec2a3ef1d2bd686a17e1c0924d2bde01084bec404f6e671",
+          "size": 87946
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_04_01.wav",
+          "sha256": "2aa8d502cc27ca97111f60822c3b0d8773c1f56096c319cdad7d65ba23de8c3a",
+          "size": 379578
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_05_09.wav",
+          "sha256": "58d660d5fb2b82ca8c476f7dc30d893961d25b2f2a9f18bc1e09697e25448ae2",
+          "size": 81706
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_06_01.wav",
+          "sha256": "65a15ec3deb9526e912e25499d42ff6ef7c293659a7b7f22fb0affb45e544d67",
+          "size": 203344
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_07_09.wav",
+          "sha256": "778110a4a09e1d232498053abb369db28f26d6ca8b19083bba46be0e62b3e963",
+          "size": 626044
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_08_01.wav",
+          "sha256": "dbf98b9c701efb38d74f7caea206ddf464eda62c2922a5e703631e767de7d7a5",
+          "size": 406244
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_09_09.wav",
+          "sha256": "fc132b9f8cbf5b8502d0725d68a6571efee931d1e02d550afe1665f2efd88b35",
+          "size": 270150
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_10_01.wav",
+          "sha256": "0595827e9ea3e3115820e05573d7bf0efea63d3c7950bf46932216b09f2066b3",
+          "size": 339844
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_11_16.wav",
+          "sha256": "54ddcee923db75047ac937d77850de22d92e487e1117179480b8ebe6de614f6b",
+          "size": 227754
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_12_16.wav",
+          "sha256": "79cdcb91b1e46071b8b2129b216ea6e964fe47eb357a4792d3123062cbcdf89e",
+          "size": 592898
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_13_01.wav",
+          "sha256": "4713d0680527215a9eaaf884b3954e0d4fbb6f32320c82a90ffda92073d08797",
+          "size": 369796
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_14_07.wav",
+          "sha256": "1d0b97a4660a7a127cf2691102cae62bf81f4452ff7b1f82f25bbf12313031b1",
+          "size": 628210
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_15_19.wav",
+          "sha256": "5f6cb31f5066be0aec5686359106870a344d85a5d979c5953b448a05600c4155",
+          "size": 482710
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_16_01.wav",
+          "sha256": "c69631351b071765bd84fb30453cf3a2491016e0c65bb7a317d6f2a3d7978852",
+          "size": 408018
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_17_16.wav",
+          "sha256": "6ec58d4df87087cf5f417c8eb9b14846551c27fc8daca0ef242e7872e19187de",
+          "size": 229998
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_18_19.wav",
+          "sha256": "12a94765044f94373b77042c9ca8e2552a54cf44858759a42a64f064559077cd",
+          "size": 578088
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_19_01.wav",
+          "sha256": "6643e4812e1bbc194a6e52666a4c0fef1afde2c904881d5b5e9fca478cbcb05e",
+          "size": 213322
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_20_19.wav",
+          "sha256": "e3203cdd818bd81028e966d13e61f4512196f0afa57ef8cfc738cf69e2d897db",
+          "size": 323538
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_21_01.wav",
+          "sha256": "544ab27ba7c5def7ce39ec00d972fe56bf51bdfdd1348e84705f48e060b7d5b9",
+          "size": 627998
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_22_01.wav",
+          "sha256": "3e6ef73be6ea1beadab517107e8f55730bb6436cc32621b18291c6b746538e7b",
+          "size": 724424
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_23_07.wav",
+          "sha256": "6424453b01ab1d6e612d60d30452e4e515606ffe50314f75a0efe2e910616604",
+          "size": 333034
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_24_01.wav",
+          "sha256": "831e3fdc5fb15cca958c667179fc818942a8d0a873a587d76cd9d75321914e55",
+          "size": 664298
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_25_01.wav",
+          "sha256": "d8c48a7fe861fd2e0130a998c235b673773926ce6afa9f82b3c5877fb67bb66a",
+          "size": 312102
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_26_19.wav",
+          "sha256": "c175f87fab8fee35a895e85ab49907bb136ee20636b972d869233269b86b0d00",
+          "size": 138678
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_27_01.wav",
+          "sha256": "545998e1e5398101367cdd0c54765bb2a46df7fb03948c47ea0e89c64a3e13ed",
+          "size": 47502
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_28_19.wav",
+          "sha256": "1b01e755ad8872e98feb068969713fed32fea80aa1260ac73df9ee3e283a065f",
+          "size": 282670
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_29_19.wav",
+          "sha256": "6fdc8cb9513a30512b18771f8b62c382b75bb40692a2fd5572a81e4d1d4c480f",
+          "size": 386696
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_30_19.wav",
+          "sha256": "af0957cc3a0920e1565f76caa8ed0f5c5dc40b9e717fc8359776c6489c8f7858",
+          "size": 314996
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_31_16.wav",
+          "sha256": "5f5159a32c29a07e0a14d317752169da065538b06e29b88296aa8c188284dbd7",
+          "size": 662396
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_32_16.wav",
+          "sha256": "55ec4bdb2bc45427a42b8a1dc823884e0ea2622724e683c92364d0ce54eeb89a",
+          "size": 639256
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_33_16.wav",
+          "sha256": "606240dc2caa88d8905f8e3d23881380bc14c122cf2625da352662469e51c358",
+          "size": 663994
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_34_01.wav",
+          "sha256": "82b66806865dadcde6e2efce377450bbf87d340ed4f365c4180afef822da6eba",
+          "size": 299516
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_35_19.wav",
+          "sha256": "0e7571714c542c036c09397b0acd3fe435420fe3a58e9247cba199fab076e39e",
+          "size": 163768
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_36_19.wav",
+          "sha256": "18e63b426fa3f37bc18323f8c18ae51c4f784e2bd65489adb06df09a7359cfcb",
+          "size": 431678
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_37_16.wav",
+          "sha256": "605906031767b1eb9f8923febe224452d827050f9c59de5438e68a0000cc2a79",
+          "size": 411388
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_38_16.wav",
+          "sha256": "0123ab766a8b01d53217f518f97a1f650f0f94167a964721781de577b3db558f",
+          "size": 608550
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_39_01.wav",
+          "sha256": "94adf873c77d1e0ff9b8d898671823890d347e6ab254523ac7f00b4397e6d2c6",
+          "size": 75568
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_40_01.wav",
+          "sha256": "922174458599501fff0b3b12a3dc36a30e9df7b79c08a5345e3bf9687feab4b0",
+          "size": 529708
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_41_19.wav",
+          "sha256": "590cad3468412c15142c844214718452ecc38e93b1ca627c6bf657db25f8b136",
+          "size": 261336
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_42_19.wav",
+          "sha256": "acf7f3ebadfa72e8af13963b2c97d269231bf9f76ea89dcc3a55a2461865a045",
+          "size": 496062
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_43_16.wav",
+          "sha256": "c809c0ece00dba379c06ec48a6cfdcb1be497f0b15b6f1c8b0779621016ca16d",
+          "size": 606738
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_44_07.wav",
+          "sha256": "deb805858862e095f4691cdac0f6c379909a5493582e352a19d2d4662d27a197",
+          "size": 351146
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_45_09.wav",
+          "sha256": "24b1c3e0af1d51ef0b7f135116dec04640354fa90a3a89b3965f1a74be5ce2f7",
+          "size": 577498
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_46_01.wav",
+          "sha256": "83f934d8aabe8d6218743bdcfd65dfd1d668232ae59734a037a6d547f1a888cc",
+          "size": 422964
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_47_01.wav",
+          "sha256": "4d99f190750fc9dbd51af518479ca3dbe2f3af103ca15bb6d4b399da1b70dcf2",
+          "size": 562480
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_48_01.wav",
+          "sha256": "226b8306bb554581d738e0d5b676bf90b7e1b455a1fbf6225cc2755fb7d132bd",
+          "size": 278452
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_49_07.wav",
+          "sha256": "177cde75f774d2e0c6f899f745e377cd6d14e0d6d3054d9fcf57a722f0e00a1f",
+          "size": 265316
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_50_07.wav",
+          "sha256": "b3eab0213eb3c664d39dbda6f0cdaffcd993101ab25a28271e578c024f323bdc",
+          "size": 344178
+        },
+        {
+          "path": "sound/card_scenario/voice/001055_ichika02/voice_card_ev_shuffle_65_01_3b_51_01.wav",
+          "sha256": "981ab7db65e19f1ae73ab0e50f9d31b42c1b769833174fc14219f73e60fcf79f",
+          "size": 162644
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001056_ichika01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "26b9881fde6984f2131382149fc66b6d",
+      "catalogFileSize": 898303,
+      "downloadedBytes": 898303,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001056_ichika01",
+        "sha256": "8a4c1c17cd55e219c8170c1dd11e19c2cbeb6275b02e22546bb3dd610e213ba5",
+        "size": 898303
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/SoundBundleBuildData.json",
+          "sha256": "9cf778b4d3f4b878a8bd36572f99c732a5b08e918bf4288ed620f0498aa0fc68",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_01_01.wav",
+          "sha256": "4dea90e4c334173034d85bca0e560a6713c35b506e1850016fc866ecf6b8f61c",
+          "size": 228360
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_02_01.wav",
+          "sha256": "22164c5fd96eff9ecebfbaa673450b5c01ea498208cbf0fcdf2ba69a175f2968",
+          "size": 993860
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_03_01.wav",
+          "sha256": "8d8df1a1db3a1188ad7d33179a7d15652c005bddf458378ec6e42c019dfa4edb",
+          "size": 400034
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_04_01.wav",
+          "sha256": "f5fcfb9d9859848ba34e474630b05055531fac0974535d2471dd6d0cff1b26b4",
+          "size": 455746
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_05_01.wav",
+          "sha256": "91b439627c2a496871b60b0a91a78b1cb8015528970cd2a6e0e9350b7ce6f86b",
+          "size": 354076
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_06_01.wav",
+          "sha256": "950d40a70cad57fc0dc74b12869b8861fac9c70946f0053eae05768cee345b9c",
+          "size": 199994
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_07_01.wav",
+          "sha256": "333bfe22a2de845ef920a4ef4db1bbb48c4ffdf82593476f1f485c851230706b",
+          "size": 279066
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_08_01.wav",
+          "sha256": "11cdea605ab6b0383d320a608af89e4a4d9fca84381d36d3635347da1b7b432f",
+          "size": 70180
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_09_01.wav",
+          "sha256": "98d3514c2e6af42f2871b8294f5c94213ac43ca8853d7db87a1b1c566fc83ec3",
+          "size": 499350
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_10_01.wav",
+          "sha256": "98037f21ab906178db5f6e9226b204989d56964339524687556cb258991b83dc",
+          "size": 523600
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_11_01.wav",
+          "sha256": "c1a1ad9c70ba9d376c543429ab7490ad13316197146ec52059db933c512ccc51",
+          "size": 322596
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_12_01.wav",
+          "sha256": "c3df66b786b3db42026460060a2bc9f8fbc0019300152339d6117bb24a0d4b4a",
+          "size": 385440
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_13_01.wav",
+          "sha256": "41ce66d60f1846ed7081171de395b05b1dfd6efb09d85dec2f0fdb537b55944d",
+          "size": 61784
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_14_01.wav",
+          "sha256": "1d3ec8876241c90809ac07eb1b594eb42af9563409440567a9342ff69fd8b4b0",
+          "size": 678486
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_15_01.wav",
+          "sha256": "572d249339be31617dab10c1416525301709a29722821d0347532177864695eb",
+          "size": 457574
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_16_01.wav",
+          "sha256": "5800d1de327fc33eea20085b460f930fc0d87385c8d3cdf230fe1c1d08ecb910",
+          "size": 59770
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_17_01.wav",
+          "sha256": "9dd7017d12a330b8efda1f1df92ee3d6a42a5b39386840f6b1705a48a36799d7",
+          "size": 87282
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_18_01.wav",
+          "sha256": "2226586e6d7b6beb69d0dfd1422cd4315cf8676af479fe4439d7b83801f3e573",
+          "size": 558554
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_19_01.wav",
+          "sha256": "415f69d223feb1deb4f12171002fb182031d68c98081317b98494c41bcf2aefe",
+          "size": 372030
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_20_01.wav",
+          "sha256": "f865e94571b5673b929b0818710616cb1c103c0d9796ce1d8dfcce8c13ab53c2",
+          "size": 671604
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_21_01.wav",
+          "sha256": "09a72413c225cd1d8dd63f9d87ae40b3e4f7fe6ced89d0bb6ca3365125c03fc7",
+          "size": 117724
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_22_01.wav",
+          "sha256": "4c8a986e317ed47c078a0c688947928a97b4105cd3bfdd82ff4143f0de8efc0b",
+          "size": 551840
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_23_01.wav",
+          "sha256": "088f91801fe686c2fc41c9f4b3d6f28eeb23439755d27aae303348825767090a",
+          "size": 290942
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_24_01.wav",
+          "sha256": "98172aeeeae753ef29f668090b4382cee04758224d1901817ae7c9c925ca1256",
+          "size": 239112
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_25_01.wav",
+          "sha256": "53a0fd0dfdb58b22709ee690fa0290df4f7e8753a1326d34424514bd68acf2d7",
+          "size": 363532
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika01/voice_card_ev_band_27_01_4a_26_01.wav",
+          "sha256": "748c155ca1c9ba45bfb3a0c6f259a20cc76505e46c2fd290bae251006d0728e0",
+          "size": 309480
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/card_scenario/voice/001056_ichika02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dccf4c7d9f1a38b260709b1248b3595c",
+      "catalogFileSize": 1310664,
+      "downloadedBytes": 1310664,
+      "bundleFile": {
+        "path": "bundles/sound/card_scenario/voice/001056_ichika02",
+        "sha256": "31abd90d134f2b89dcf4d57de20912ff8fea649eb6a85548c7dc59672a55ec93",
+        "size": 1310664
+      },
+      "outputs": [
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/SoundBundleBuildData.json",
+          "sha256": "a78043e52fc55bb6642996904b1951a76aceaba985e64aa56937366394c1118d",
+          "size": 392
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_01_01.wav",
+          "sha256": "b5d6d4f21a533b2d51e38a0e3ac5551206b36709f84ad1d9e1cc6acc1bdaf352",
+          "size": 397640
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_02_01.wav",
+          "sha256": "048ec7a017692c50797e6209ac42d15c48a909f7902a3ec61b3d6f1fc2cb5306",
+          "size": 450426
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_03_01.wav",
+          "sha256": "781f18b112d96d929e283ca266411632183b7eda7cce973a2660f2254b645e8a",
+          "size": 283310
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_04_02.wav",
+          "sha256": "376973878be9ea2b95ada77e062b7a41388d94400e75042b064ac43fa1dc32eb",
+          "size": 218430
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_05_02.wav",
+          "sha256": "310fdb77eafdead21f12e4ad210742061d30de0b8bd4fc87ebd00c6a33eba7d5",
+          "size": 377956
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_06_01.wav",
+          "sha256": "f952fd971ef2d613e11fdfeca940018cc13f9ea373904636786196343417453b",
+          "size": 412754
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_07_02.wav",
+          "sha256": "a9cf507624f036bf629146c80bb329e214c50773284ffd1bd0a891095f31055a",
+          "size": 341430
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_08_02.wav",
+          "sha256": "843c833c008ec4a236a3b60a7560fe7758015759c63068244a9e2e45355077af",
+          "size": 789090
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_09_01.wav",
+          "sha256": "1b090c6e8778b15e6aaea26cad38d378b7403e6012581d43defff2165b38eff0",
+          "size": 121852
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_10_02.wav",
+          "sha256": "fd4cebfb46478a787aa901eb435fc3c73ae62f6728df544595a2b3040f8409c6",
+          "size": 362952
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_11_02.wav",
+          "sha256": "66a8a5992ca358de3bd519c60b5de2827f66c90103c571ba9e429705cb16fbe3",
+          "size": 40034
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_12_02.wav",
+          "sha256": "2eac7eff9e151ca084ff8db7cdb85404be97dfe106b2a5b24aa815cad0071d84",
+          "size": 543004
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_13_02.wav",
+          "sha256": "57976eef63be99188ccdf0776554542c8df3c59935d21d87857a7aa6ce8c6da2",
+          "size": 406158
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_14_01.wav",
+          "sha256": "434ee422932ef4d0fdd1fa62306b9802648177c66a4020db93a276847c549a7f",
+          "size": 133020
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_15_01.wav",
+          "sha256": "00edd6d33d4281a047851b61867bb46a06c507c698b5313e4c7ce175b114ac9e",
+          "size": 118130
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_16_01.wav",
+          "sha256": "6b2e1ea383eaba52738c6199354400f9b4c7e46cf1bee89b7eb4a4ed89fc4dff",
+          "size": 338042
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_17_02.wav",
+          "sha256": "ebfd9a58b37f8c2c121655d8ed08c4b86fac2be19246d5acf5e70e8377dc1da7",
+          "size": 77288
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_18_01.wav",
+          "sha256": "b99f52cea0478397ac5d63fe725d51aeb269e7603e8191784c00324a00ba209f",
+          "size": 669566
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_19_02.wav",
+          "sha256": "006d710d0aa43f02df3f2612f32c3c9c7ffac1d976fbe1c8041fed1b84887835",
+          "size": 73462
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_20_01.wav",
+          "sha256": "be1414bf67dd6b0cdc0ccaa0ae0f2fb1ec5ee512103f88eade37bbd9c7cade12",
+          "size": 489452
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_21_01.wav",
+          "sha256": "070892ebdaef1585e12e1411c73941fe11a063a6a9e8599325af0dad10c59c6f",
+          "size": 525440
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_22_01.wav",
+          "sha256": "9d7cde092fbc824e48356d5327a12d1ca4b8c1de8d100ecfca701cf10527df28",
+          "size": 326622
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_23_01.wav",
+          "sha256": "539624048c14f581b7ef1158b0fdb806f2367567afa56419bcac4ae7cccd06bb",
+          "size": 591736
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_24_01.wav",
+          "sha256": "4216a2d753fe6dc760cbd1632be8a6cde2ff31964f6d5c6758dc1abb77a5bcf3",
+          "size": 357964
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_25_01.wav",
+          "sha256": "368d3ce20918fe0e69293f88e9cba8569e51ea7b668bcc0e7b6d6b6986c334a4",
+          "size": 306572
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_26_01.wav",
+          "sha256": "d0dddc54c8074f47a4a6ac0dea83aa351d00c4d166993fe32ccdae2bb8e253eb",
+          "size": 83594
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_27_01.wav",
+          "sha256": "55044ca766b329232d1d63792545df0993d48bee94df7ec6d01ee5e7b758dbb8",
+          "size": 631262
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_28_01.wav",
+          "sha256": "d541e488f3b039f339621254c90a629a1f6b993dc2a5258e1e7b468657e717a4",
+          "size": 606952
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_29_01.wav",
+          "sha256": "05015ac51ba3c7dcc1240bbfaf2e0d57e5a7c5019410be525f61e0a74e05e065",
+          "size": 253762
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_30_01.wav",
+          "sha256": "2f8af7a64a4ab1770b804730689249ee465df3e1979de409734e3de8f858cfc5",
+          "size": 301220
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_31_01.wav",
+          "sha256": "c1f26dd658deaa1b085a8a3a341b6741172d3872ec6e35b85b3510040a40bf6a",
+          "size": 479028
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_32_01.wav",
+          "sha256": "ef268424cbde1eca0c0705bd126a36967b6c6693eb48ef722e46f17216becd3a",
+          "size": 83870
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_33_01.wav",
+          "sha256": "08165a083424e84cd0de3c868155614145f5ee6aea7a9bd1122c1cfb74e6d6a0",
+          "size": 323306
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_34_01.wav",
+          "sha256": "bfd111043bae8ed666a6be9a741d439188f0cc15aafd6a3f11423b2d534b8747",
+          "size": 325292
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_card_ev_band_27_01_4b_35_01.wav",
+          "sha256": "f5befd495ecc2a3663c4cbadd6e3862273765eb96bd6646c0974df3e891154c4",
+          "size": 398584
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_20_04.wav",
+          "sha256": "59e7a258c4a92a8aac6c8853f36e3a7a91fa366ee62817232a2ff2ae19679a38",
+          "size": 345666
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_21_01.wav",
+          "sha256": "f58e066e293ae52772aa4b889c08ef9c1a288cbfda4582c879ae4502eaa40b25",
+          "size": 53818
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_22_04.wav",
+          "sha256": "bd1fe9d782ed8db25fadb3a78a97676d8256ae6abee84a93fc0be0f14bcbac9b",
+          "size": 669262
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_23_04.wav",
+          "sha256": "8b823c7e2e44473ac018b7667d7d85e362641674c0e1a942faa2eb886bfe03d5",
+          "size": 612052
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_30_03.wav",
+          "sha256": "5f13c686870cb26eb24196800c272baa74e4489a1731c05dcecba432445b9552",
+          "size": 244266
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_31_03.wav",
+          "sha256": "e04683937c710c1f18a28b361b971da8d7607076eb1cf593afc5b6bbe91f0a17",
+          "size": 207888
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_32_01.wav",
+          "sha256": "e94d50e71d65e3b212660f4ef28eda8203d147f7622af60fd3225a1892745e9f",
+          "size": 116762
+        },
+        {
+          "path": "sound/card_scenario/voice/001056_ichika02/voice_ev_band_27_08_33_01.wav",
+          "sha256": "df80c4f65a7c8c83f5d9d70ebbbe47be97026b613a0107c0873bc122e8f9cfb3",
+          "size": 72576
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
