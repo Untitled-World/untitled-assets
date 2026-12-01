@@ -2639,9 +2639,18 @@
         },
         {
           "name": "untitled-sound-actionset-rest",
-          "status": "planned",
-          "url": null,
-          "covers": []
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-actionset-rest/",
+          "covers": [
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk04"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_add_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_ev_akuno"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_ev_ensta"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_ev_sanrio"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_ev_special_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_ev_theater"}
+          ]
         }
       ]
     },
