@@ -2137,9 +2137,15 @@
         },
         {
           "name": "untitled-sound-actionset-aprilfool",
-          "status": "planned",
-          "url": null,
-          "covers": []
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-actionset-aprilfool/",
+          "covers": [
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_aprilfool2022"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_aprilfool2023"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_aprilfool2024"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_aprilfool2025"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_aprilfool2026"}
+          ]
         },
         {
           "name": "untitled-sound-actionset-monthly",
