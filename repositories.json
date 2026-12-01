@@ -2616,9 +2616,26 @@
         },
         {
           "name": "untitled-sound-actionset-wl",
-          "status": "planned",
-          "url": null,
-          "covers": []
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-actionset-wl/",
+          "covers": [
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_band_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_band_02"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_finale_03"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_idol_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_idol_02"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_night_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_night_02"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_shuffle_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_shuffle_02"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_shuffle_03"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_shuffle_04"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_shuffle_05"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_street_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_street_02"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_wonder_01"},
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk_wl_wonder_02"}
+          ]
         },
         {
           "name": "untitled-sound-actionset-rest",
