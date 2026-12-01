@@ -2121,9 +2121,11 @@
         },
         {
           "name": "untitled-sound-actionset-areatalk02",
-          "status": "planned",
-          "url": null,
-          "covers": []
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-actionset-areatalk02/",
+          "covers": [
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk02"}
+          ]
         },
         {
           "name": "untitled-sound-actionset-areatalk03",
