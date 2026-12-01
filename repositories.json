@@ -403,12 +403,12 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-mysekai-talk-series-001-010/",
           "covers": [
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_001"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_002"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_003"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_004"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_005"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_010"}
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_001kitchen"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_002sport"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_003thunder"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_004rainbow"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_005garage"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_010dreamy"}
           ]
         },
         {
@@ -416,15 +416,15 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-mysekai-talk-series-011-020/",
           "covers": [
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_011"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_012"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_013"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_014"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_016"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_017"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_018"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_019"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_020"}
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_011musichall"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_012vintage"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_013bubble"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_014space"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_016resort"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_017seacastle"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_018sekaistage"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_019romantic"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_020onsen"}
           ]
         },
         {
@@ -432,11 +432,11 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-mysekai-talk-series-021-030/",
           "covers": [
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_021"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_023"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_024"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_025"},
-            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_026"}
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_021avenew"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_023gothic"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_024sweets"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_025marche"},
+            {"match": "prefix", "value": "mysekai/talk/voice/mysekai_talk_026classroom"}
           ]
         },
         {
@@ -703,7 +703,9 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-mysekai-fixture/",
           "covers": [
-            {"match": "prefix", "value": "mysekai/fixture"}
+            {"match": "prefix", "value": "mysekai/fixture/mdl"},
+            {"match": "prefix", "value": "mysekai/fixture/tex_common"},
+            {"match": "prefix", "value": "mysekai/fixture/road_common"}
           ]
         }
       ]
@@ -776,7 +778,31 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-ichika-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/001001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001004"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001025"}
           ]
         },
         {
@@ -784,7 +810,29 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-ichika-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/001026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001050"}
           ]
         },
         {
@@ -792,7 +840,11 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-ichika-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/001051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/001056"}
           ]
         },
         {
@@ -800,7 +852,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-saki-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/002001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002025"}
           ]
         },
         {
@@ -808,7 +883,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-saki-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/002026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002050"}
           ]
         },
         {
@@ -816,7 +914,13 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-saki-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/002051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/002057"}
           ]
         },
         {
@@ -824,7 +928,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-honami-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/003001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003025"}
           ]
         },
         {
@@ -832,7 +959,28 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-honami-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/003026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003050"}
           ]
         },
         {
@@ -840,7 +988,13 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-honami-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/003051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/003057"}
           ]
         },
         {
@@ -848,7 +1002,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-shiho-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/004001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004025"}
           ]
         },
         {
@@ -856,7 +1033,29 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-shiho-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/004026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004050"}
           ]
         },
         {
@@ -864,7 +1063,14 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-shiho-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/004051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004057"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/004058"}
           ]
         },
         {
@@ -872,7 +1078,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-minori-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/005001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005025"}
           ]
         },
         {
@@ -880,7 +1109,29 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-minori-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/005026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005050"}
           ]
         },
         {
@@ -888,7 +1139,12 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-minori-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/005051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/005056"}
           ]
         },
         {
@@ -896,7 +1152,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-haruka-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/006001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006025"}
           ]
         },
         {
@@ -904,7 +1183,29 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-haruka-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/006026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006050"}
           ]
         },
         {
@@ -912,7 +1213,13 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-haruka-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/006051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/006057"}
           ]
         },
         {
@@ -920,7 +1227,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-airi-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/007001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007025"}
           ]
         },
         {
@@ -928,7 +1258,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-airi-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/007026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007050"}
           ]
         },
         {
@@ -936,7 +1289,13 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-airi-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/007051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/007057"}
           ]
         },
         {
@@ -944,7 +1303,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-shizuku-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/008001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008025"}
           ]
         },
         {
@@ -952,7 +1334,28 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-shizuku-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/008026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008050"}
           ]
         },
         {
@@ -960,7 +1363,13 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-shizuku-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/008051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/008058"}
           ]
         },
         {
@@ -968,7 +1377,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-kohane-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/009001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009025"}
           ]
         },
         {
@@ -976,7 +1408,29 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-kohane-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/009026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009050"}
           ]
         },
         {
@@ -984,7 +1438,14 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-kohane-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/009051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009057"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/009058"}
           ]
         },
         {
@@ -992,7 +1453,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-an-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/010001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010025"}
           ]
         },
         {
@@ -1000,7 +1484,28 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-an-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/010026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010050"}
           ]
         },
         {
@@ -1008,7 +1513,11 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-an-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/010051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/010056"}
           ]
         },
         {
@@ -1016,7 +1525,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-akito-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/011001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011025"}
           ]
         },
         {
@@ -1024,7 +1556,29 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-akito-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/011026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011050"}
           ]
         },
         {
@@ -1032,7 +1586,14 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-akito-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/011051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011057"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/011058"}
           ]
         },
         {
@@ -1040,7 +1601,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-touya-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/012001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012025"}
           ]
         },
         {
@@ -1048,7 +1632,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-touya-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/012026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012031"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012041"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012050"}
           ]
         },
         {
@@ -1056,7 +1663,13 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-touya-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/012051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012056"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/012057"}
           ]
         },
         {
@@ -1064,7 +1677,30 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-tsukasa-001-025/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/013001"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013002"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013003"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013005"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013006"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013007"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013008"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013009"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013010"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013011"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013012"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013013"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013014"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013015"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013016"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013017"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013018"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013019"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013020"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013021"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013022"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013023"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013024"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013025"}
           ]
         },
         {
@@ -1072,7 +1708,29 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-tsukasa-026-050/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/013026"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013027"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013028"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013029"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013030"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013032"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013033"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013034"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013035"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013036"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013037"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013038"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013039"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013040"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013042"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013043"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013044"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013045"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013046"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013047"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013048"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013049"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013050"}
           ]
         },
         {
@@ -1080,7 +1738,12 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-card-scenario-tsukasa-051-075/",
           "covers": [
-            {"match": "prefix", "value": "sound/card_scenario/"}
+            {"match": "prefix", "value": "sound/card_scenario/voice/013051"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013052"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013053"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013054"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013055"},
+            {"match": "prefix", "value": "sound/card_scenario/voice/013056"}
           ]
         }
       ]
@@ -6083,7 +6746,14 @@
           "status": "ready",
           "url": "https://untitled-world.github.io/untitled-title-screen-anniversary-3rd-bg/",
           "covers": [
-            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg"}
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg01"},
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg02"},
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg03"},
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg04"},
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg05"},
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg06"},
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg07"},
+            {"match": "prefix", "value": "title_screen/anniversary_3rd_bg_built_in"}
           ]
         },
         {
@@ -6092,6 +6762,7 @@
           "url": "https://untitled-world.github.io/untitled-title-screen-anniversary-bg/",
           "covers": [
             {"match": "prefix", "value": "title_screen/anniversary_2nd_bg"},
+            {"match": "prefix", "value": "title_screen/anniversary_2nd_bg2"},
             {"match": "prefix", "value": "title_screen/anniversary_4th_bg"},
             {"match": "prefix", "value": "title_screen/anniversary_5th_bg"},
             {"match": "prefix", "value": "title_screen/anniversary_6th_bg"}
