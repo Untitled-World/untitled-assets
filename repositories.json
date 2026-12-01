@@ -2129,9 +2129,11 @@
         },
         {
           "name": "untitled-sound-actionset-areatalk03",
-          "status": "planned",
-          "url": null,
-          "covers": []
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-actionset-areatalk03/",
+          "covers": [
+            {"match": "prefix", "value": "sound/actionset/voice/areatalk03"}
+          ]
         },
         {
           "name": "untitled-sound-actionset-aprilfool",
