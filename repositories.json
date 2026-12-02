@@ -3582,6 +3582,16 @@
             {"match": "prefix", "value": "sound/scenario/voice/story_connect_live_wonmorehappytime_01"},
             {"match": "prefix", "value": "sound/scenario/voice/voice_pack00000"}
           ]
+        },
+        {
+          "name": "untitled-sound-scenario-se",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-scenario-se/",
+          "covers": [
+            {"match": "prefix", "value": "sound/scenario/se/se"},
+            {"match": "prefix", "value": "sound/scenario/se/se_pack00001"},
+            {"match": "prefix", "value": "sound/scenario/se/se_pack00001_b"}
+          ]
         }
       ]
     },
