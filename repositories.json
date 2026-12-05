@@ -3648,6 +3648,14 @@
             {"match": "prefix", "value": "sound/scenario/voice/wl_wonder_02_10"},
             {"match": "prefix", "value": "sound/scenario/voice/wl_wonder_02_11"}
           ]
+        },
+        {
+          "name": "untitled-sound-gacha",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-sound-gacha/",
+          "covers": [
+            {"match": "prefix", "value": "sound/gacha/"}
+          ]
         }
       ]
     },
