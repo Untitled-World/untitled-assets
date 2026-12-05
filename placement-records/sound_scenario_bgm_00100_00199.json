@@ -1,0 +1,2487 @@
+{
+    "schemaVersion": 1,
+    "parent": "untitled-sound-scenario-bgm-00100-00199",
+    "kind": "sound_scenario",
+    "assetVersion": "7.1.0.95",
+    "updatedAt": "2026-12-06T00:26:04.319636+09:00",
+    "repository": "Untitled-World/untitled-sound-scenario-bgm-00100-00199",
+    "publicationCommit": "ec97c3cb5ec0eb41ba1a595b0138a8b14ee3a5e5",
+    "extractor": "UnityPy 1.25.4",
+    "records": [
+        {
+            "bundleName": "sound/scenario/bgm/bgm00100",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "c5ea8aaaaf01f43f084fd0c1344b9e20",
+            "catalogFileSize": 1167477,
+            "downloadedBytes": 1167477,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00100",
+                "sha256": "bd4c7e77c7b12db95432198bf82f326628a8fb00c003acf99776f5368798a566",
+                "size": 1167477
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00100/bgm00100.wav",
+                    "sha256": "8e83e0424d3eaf0aa683a5b9c939c09cd85fde9ffa6051b623409e794e9b97b4",
+                    "size": 13961260
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00100/SoundBundleBuildData.json",
+                    "sha256": "742ee32345534919f85d94d61368f1a78315be65d1cb3751fe7de93da2b3993e",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00101",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "d48c70a09301929b6486ea8461ca21bc",
+            "catalogFileSize": 1382705,
+            "downloadedBytes": 1382705,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00101",
+                "sha256": "c5b7c0b44986b500190f653738b83e387b369ee74f1eebc8646efb45cca0e345",
+                "size": 1382705
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00101/bgm00101.wav",
+                    "sha256": "c0e06fbff76cc616f56611e13a8ec39865a76188db0d5ddab9b173893cb33374",
+                    "size": 16556588
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00101/SoundBundleBuildData.json",
+                    "sha256": "d5114810cae9312f1c2d021e80bb450b2fffb0e2b6fe53572566aef7f9c8639a",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00102",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "8078304fbeeb5ba1ec02e56886fb72a0",
+            "catalogFileSize": 1485772,
+            "downloadedBytes": 1485772,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00102",
+                "sha256": "95d59669de6e07849703f2ee925f9a244d6811036e86f9b76350ffbc2e29f38c",
+                "size": 1485772
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00102/SoundBundleBuildData.json",
+                    "sha256": "66155df07807eb4062e2359f891e7c7f9f9a2a9e066c5425d7c4425eecd03147",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00102/bgm00102.wav",
+                    "sha256": "fddc811107b3243a0be68ea3ed6327cb0da347d47b443f0b9a1d5da73818144a",
+                    "size": 17795628
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00103",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "9c011144619d3fa7f5c19ec88b72d503",
+            "catalogFileSize": 736758,
+            "downloadedBytes": 736758,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00103",
+                "sha256": "be29148bdd5ce5a97a62b4df4f0c8c23081324d78c0110c7b99027c8224389eb",
+                "size": 736758
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00103/bgm00103.wav",
+                    "sha256": "28d98b91d5478071b6ad74594810f7afec95ecfe9f161a0944778f5715df8eb6",
+                    "size": 8824444
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00103/SoundBundleBuildData.json",
+                    "sha256": "cff4030a26f84d5293ab586fea187d9f264ed9d34b21a5194a2a052c9dc852d8",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00104",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "b61fad764ed1c9c9a0a9d9f7a15ed344",
+            "catalogFileSize": 951849,
+            "downloadedBytes": 951849,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00104",
+                "sha256": "eeeee935e473cbc4b8ea5264f5734d587a9dbe9cec6ccef1a6af78eaccbc2491",
+                "size": 951849
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00104/bgm00104.wav",
+                    "sha256": "0fc65225a4831216db570bd6b7e3df506f16fdba66d736b595e5bef7ae3bfe48",
+                    "size": 11373100
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00104/SoundBundleBuildData.json",
+                    "sha256": "42541235139fc601166c4c0916b0e1f0178cc6438b69143b19c53ea384ede198",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00105",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "1205246241f22f19aee2454663ceb194",
+            "catalogFileSize": 934586,
+            "downloadedBytes": 934586,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00105",
+                "sha256": "c76946a908f2d89918be7b5547ef3b7bb495d14754175de8006fcb9d6e977a85",
+                "size": 934586
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00105/SoundBundleBuildData.json",
+                    "sha256": "29b32839c5e87355003ba2074604ec463a6b86263804cb4e30f82cd7a475e503",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00105/bgm00105.wav",
+                    "sha256": "8efa39dd729db14e1738964a06d0980990b8327b81aeefe0e94b8ab2c6708c8e",
+                    "size": 11168752
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00106",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "eeeb4cb3b26c433cb8d429d2134d1b99",
+            "catalogFileSize": 679428,
+            "downloadedBytes": 679428,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00106",
+                "sha256": "e8f0e175ad94931682ed49ca2f346458c9c900ce93711ee674ab8f679a52bc0c",
+                "size": 679428
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00106/SoundBundleBuildData.json",
+                    "sha256": "ea9d7f31952354cde3b7e74cc8dfa6045d1fc45cafc081704f0da58baf7fc159",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00106/bgm00106.wav",
+                    "sha256": "3202ebb5e8ca50a9cd58274b19ad08631560d0971a8cd6696e23f3d23bd947bc",
+                    "size": 8100044
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00107",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "d9242b789cc7643b2351538bb4e1b9d9",
+            "catalogFileSize": 528547,
+            "downloadedBytes": 528547,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00107",
+                "sha256": "45e87013a03ea5e7f92ac33a47b641b59156840a38b2d019b48d1e2fed993668",
+                "size": 528547
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00107/SoundBundleBuildData.json",
+                    "sha256": "9403142423c7703d6d5b5b847581237649faec5dfb62c6f4faa78ac3a7d3921b",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00107/bgm00107.wav",
+                    "sha256": "4cad62b717a1917d59805ca5bd1fca0617a06b95bc91bd512161c7f55c96721e",
+                    "size": 6306668
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00108",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "e4029a870585370ec8bfbdd7f38638be",
+            "catalogFileSize": 958463,
+            "downloadedBytes": 958463,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00108",
+                "sha256": "29d861f4370e872930439e2e7f5feec86f1ae8f3cc6a0cfc110e208de2d1071d",
+                "size": 958463
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00108/bgm00108.wav",
+                    "sha256": "8e349adad8673d6f9b2aa20b42e82b3cf0044b80681a24f63e820fb5fdf8c615",
+                    "size": 11463724
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00108/SoundBundleBuildData.json",
+                    "sha256": "f88e2b0e1740600e4631f78b2e2d90418a8e4ebe90f9674db61e6cbc504c815b",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00109",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "0c1282efc2661faae8439fcf01f481c8",
+            "catalogFileSize": 1255444,
+            "downloadedBytes": 1255444,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00109",
+                "sha256": "ee5c33ce35a316658e23851c74412a1d951bd67b1df108b7c1591f1a3a64b55f",
+                "size": 1255444
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00109/SoundBundleBuildData.json",
+                    "sha256": "26b277110364145ff755cff932b59f2bcfddb15365f4c4cb31d14a20c9a18813",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00109/bgm00109.wav",
+                    "sha256": "5e56a24417d67ec833eda6aa0fdf7f30e0f393e7d13c209c134ec0357f3bc677",
+                    "size": 15042604
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00110",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "6b86565ebcb06fc32af970cc8317cca6",
+            "catalogFileSize": 618530,
+            "downloadedBytes": 618530,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00110",
+                "sha256": "151552f4e0e21255fe8ddea0f32e08d84168297b7489329a593669ddb8337e49",
+                "size": 618530
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00110/bgm00110.wav",
+                    "sha256": "21e41e4de48344c5483e28edbd5228ce847b005b116fee80750f623e3a548e20",
+                    "size": 6178604
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00110/SoundBundleBuildData.json",
+                    "sha256": "37d3e9c0a64a068a126f2cb1144d1478dc23445776cdb2b244e922f71a98daa6",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00111",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "3f9a4762a33131664386abd86a11797d",
+            "catalogFileSize": 1204659,
+            "downloadedBytes": 1204659,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00111",
+                "sha256": "30b133666fba3e94a5f4cb8bad1bc25280386dfb1ca64ebae85a15062175f445",
+                "size": 1204659
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00111/SoundBundleBuildData.json",
+                    "sha256": "1b2a299bdb78ad10a87b3e0eacb75c6258ac1624a24140d71c2bb4150702fe5d",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00111/bgm00111.wav",
+                    "sha256": "8ddaee785ac4be324ada4e82b290b9fdf2caf56cd3cff42b8d928606e7e0c661",
+                    "size": 14409260
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00112",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "43b8bb85ba56bea2f0dccb8506be175d",
+            "catalogFileSize": 1561112,
+            "downloadedBytes": 1561112,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00112",
+                "sha256": "9d32ecc25c6f6ce58d83a98b61e00732519fbf0b579838e738c54e174791186e",
+                "size": 1561112
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00112/bgm00112.wav",
+                    "sha256": "4059e3c3c8153d322a8c9a32b1ff37f167ed8f512aa3d562282f19347aab2f9c",
+                    "size": 18700844
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00112/SoundBundleBuildData.json",
+                    "sha256": "5609eae0b193788150ffce43b5b5327e08556680599c3f8299a8b2bcf9f57d09",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00113",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "f7c47cfd92384b14996172bcadabdf88",
+            "catalogFileSize": 591918,
+            "downloadedBytes": 591918,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00113",
+                "sha256": "a000057cca4bab57cc6600790db9d013418dd3264c44ab0695803d77e6552ba0",
+                "size": 591918
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00113/bgm00113.wav",
+                    "sha256": "0c5480201f7fd30884503294498288db35db11184441598fe0958916d30e2510",
+                    "size": 7057452
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00113/SoundBundleBuildData.json",
+                    "sha256": "9d185535b6e33180e96c5a3c92978c05dbed4ef7a5dc165642334acbc8cb7783",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00114",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "20d140eca0210c22ac9678c0750ea302",
+            "catalogFileSize": 592545,
+            "downloadedBytes": 592545,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00114",
+                "sha256": "c699a08c6f6b5f24cffb65d224781b5ff10f2cd894c4ed230689555ff5866679",
+                "size": 592545
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00114/SoundBundleBuildData.json",
+                    "sha256": "60ead1409d2f0073c9b9ba8d52cf510d22dc8d188d3efece1cc54cf91b5ca84d",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00114/bgm00114.wav",
+                    "sha256": "84fda4f515a8d55fb89632fadb1e09d44686f9bbfd4e84283352cb50b5335736",
+                    "size": 7057452
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00115",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "8b175951c81c504c31dabf5726fd936c",
+            "catalogFileSize": 1205053,
+            "downloadedBytes": 1205053,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00115",
+                "sha256": "3492d1b7c9be47303ab30bfdcbda7028c19d915e29fc569bd3fa84bcbe196213",
+                "size": 1205053
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00115/bgm00115.wav",
+                    "sha256": "296d6c0deef002181f9c1a95123c15e16a6f491dd03fbd1b621ce99e82751e31",
+                    "size": 14427180
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00115/SoundBundleBuildData.json",
+                    "sha256": "b6ece11cc8dc519e86859a0e42cdc3c03057b84aa6497a58c92284f9b3fe796f",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00116",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "9f543ec8dfcb412852eea0094120899d",
+            "catalogFileSize": 1076635,
+            "downloadedBytes": 1076635,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00116",
+                "sha256": "4d3b8377e683b900da6b1cf6ad83468f6ed2c2920729044e434c154233831d14",
+                "size": 1076635
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00116/bgm00116.wav",
+                    "sha256": "90ffb17228bc9ed1f6507f7a9be534f7e7574668498e23d8d97b059846cca560",
+                    "size": 12920332
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00116/SoundBundleBuildData.json",
+                    "sha256": "0b844efa8b180c11287c9446bbfe326c4931e28625a903fd985526912cd5c99c",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00117",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "1b83bf786a047c212f1baaf9a3b0c425",
+            "catalogFileSize": 1225189,
+            "downloadedBytes": 1225189,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00117",
+                "sha256": "c709f29dc5e867dd2b0ed6b88949d2884750ce6b4b386c64b8fbce3482820b98",
+                "size": 1225189
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00117/SoundBundleBuildData.json",
+                    "sha256": "02426b5d4be66747582a130cd07694c125311601449b4f74b97b8493706b82a9",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00117/bgm00117.wav",
+                    "sha256": "b7612a081098ebc87d5bded6e3b7b571247ca8e501a71c324eeb822b905c1e06",
+                    "size": 14654820
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00118",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "63d2626ef8ce4f477551f603b6916e70",
+            "catalogFileSize": 1630681,
+            "downloadedBytes": 1630681,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00118",
+                "sha256": "5bc80940168d5b47030709ef0aef2432c0c33d5791ce7dc50526a190516fd898",
+                "size": 1630681
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00118/SoundBundleBuildData.json",
+                    "sha256": "e1dfab13e591ff79101baafea158cd427951ccbca07eb2949894b9329fc168d2",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00118/bgm00118.wav",
+                    "sha256": "3eafcd767a5e1df52e4e29494957009574cedda1c0d1f2cf12e3641d03cc9a25",
+                    "size": 19524652
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00119",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "2ade4d414992f38278f6ef6fab46495e",
+            "catalogFileSize": 1072203,
+            "downloadedBytes": 1072203,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00119",
+                "sha256": "e5616fb7eabafecb4c356c7655584d06255f3b268ae424a7e9bbb35f6060b8c0",
+                "size": 1072203
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00119/SoundBundleBuildData.json",
+                    "sha256": "0b739961b8b95a678a41b1773ec86ed40b3debfae86d2c2310bcdb268ef424a5",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00119/bgm00119.wav",
+                    "sha256": "0299319765b2348708f9cdf782fcd74a07d98901cad231d2d1ada7693f29bbfa",
+                    "size": 12859112
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00120",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "afa1afaaca52fa59aef4791c35fb25f1",
+            "catalogFileSize": 809113,
+            "downloadedBytes": 809113,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00120",
+                "sha256": "dca83c1470ccfd06c189048974586c9328a73f7e34200efaf80a2593e9041bc2",
+                "size": 809113
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00120/bgm00120.wav",
+                    "sha256": "ee430fd8895f20ad6efbe735245ce4c90f3559eb4cb1bb98594da8f9d6d9da29",
+                    "size": 9676848
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00120/SoundBundleBuildData.json",
+                    "sha256": "d76e3d8c6d2dbe329fa41d7c8258a73c9ff4207e66803a4f44d7c400300c1f1c",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00121",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "514714bef4cf5fcd7833ccfe81035d76",
+            "catalogFileSize": 638651,
+            "downloadedBytes": 638651,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00121",
+                "sha256": "47718fafb8d2c1d8b84ad4948502fe6ef49f5aafa9de14d08d0c1856fe501654",
+                "size": 638651
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00121/bgm00121.wav",
+                    "sha256": "ccab9c8142c4df223386aa2b51b900d5bacd3bd42e5e338eafe6c7386febab0a",
+                    "size": 7677572
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00121/SoundBundleBuildData.json",
+                    "sha256": "6b9e4cad1453c3a80f83f0146d5d3882bcb341dd6309cd8a1aeb2e2e1211aa7f",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00122",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "1f9f2f2c7f8dac889a340e2a0bcc85a5",
+            "catalogFileSize": 1313555,
+            "downloadedBytes": 1313555,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00122",
+                "sha256": "b0de84472e7d4a7e7f229ceaa72370da061468755f7072f355932a2ed0a4bc59",
+                "size": 1313555
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00122/SoundBundleBuildData.json",
+                    "sha256": "c1538d4d5ca04f9ef51e22a26f397a1b1b0baf1d6c8d2e558f9e1b7ca7f8d73b",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00122/bgm00122.wav",
+                    "sha256": "8d9d017e21f19e56136cb38477b9ef3bc4575479bf42797bdf5416678d13b9af",
+                    "size": 15731244
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00123",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "0751ed5621e00516c144208e7cb5756a",
+            "catalogFileSize": 1290791,
+            "downloadedBytes": 1290791,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00123",
+                "sha256": "296c16b497be898cacbeb8ad52e224421aea52c7d5a89448489a53e8a935b0ef",
+                "size": 1290791
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00123/bgm00123.wav",
+                    "sha256": "f922ab619333d128eaacc454bf6f5c482a66adeca3d88653bb1f9d981a002178",
+                    "size": 15440428
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00123/SoundBundleBuildData.json",
+                    "sha256": "850ee8513fdc5b0ee73469f04d01d54c79a54283015d63cb23031f7ff48ca40d",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00124",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "53ecfbe37ee7594bd7ef61a8a939d28a",
+            "catalogFileSize": 1137547,
+            "downloadedBytes": 1137547,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00124",
+                "sha256": "04a7960d091871404cac7658fcce4365814c0bfee430ec6b5b9163876fd23993",
+                "size": 1137547
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00124/SoundBundleBuildData.json",
+                    "sha256": "fc474f88f428ea427f84b0d62152720ef301bf5bb06a5aa191dcf396db2c3efd",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00124/bgm00124.wav",
+                    "sha256": "ac87c31a90f7bf957c0507e64aa7e6d2fe64b86357272bf3515075fdf8569c74",
+                    "size": 13608044
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00125",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "7a686aec3e24d5d44cf961ae438ca9ae",
+            "catalogFileSize": 942469,
+            "downloadedBytes": 942469,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00125",
+                "sha256": "ab24034c5d557ad2c5864bda30632206d4cfe9c681ece1e45cf90535c96cdf7a",
+                "size": 942469
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00125/SoundBundleBuildData.json",
+                    "sha256": "c55defd556982179c421c5b7e92f80f6e73c0d6bc81b31267422e5325fca859a",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00125/bgm00125.wav",
+                    "sha256": "086dda094bef63c36440d789de3f8d93dc7ca76a8060712102dfa1070f3c5f48",
+                    "size": 11282476
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00126",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "87402312c60eb6cb8a188ce1507ed952",
+            "catalogFileSize": 1268648,
+            "downloadedBytes": 1268648,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00126",
+                "sha256": "77c1300bc9a876002b052ef16dd15cb8e0121ed19bcb51aa8ef6ee17d294fd4d",
+                "size": 1268648
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00126/bgm00126.wav",
+                    "sha256": "cc6b60a1c3b7746abffbd0f43a02cdc5b696320fe6af2e3490f284abf2623ae8",
+                    "size": 15564920
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00126/SoundBundleBuildData.json",
+                    "sha256": "1d2ada319ea15224a164060f85a587ec235ea780c88c35979d95eab6087e6867",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00127",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "ce2c1d48b0d7e626cd9a206e62490a32",
+            "catalogFileSize": 1268828,
+            "downloadedBytes": 1268828,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00127",
+                "sha256": "ba4a5caebb3a1179f861d600e047ffa597c8a48e0fe04a6b9dbbf63b02b5f672",
+                "size": 1268828
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00127/SoundBundleBuildData.json",
+                    "sha256": "0f5b6bf5fdf69b2178af4f4e2f8180b3437aef4bdabaabb1e99225aa33093ee0",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00127/bgm00127.wav",
+                    "sha256": "40fd9f328f44d1c6b78f570551efaeef513de8aee0e93ce23a6f063ba31eb7b5",
+                    "size": 15177260
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00128",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "060965550b0c12bb262dfd609d39ea66",
+            "catalogFileSize": 826241,
+            "downloadedBytes": 826241,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00128",
+                "sha256": "8c4d6108b2bbe8930c7d2f29fc09d457fe2adae7293152c966f822a4f261cb56",
+                "size": 826241
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00128/SoundBundleBuildData.json",
+                    "sha256": "f78f9d1ddd1e87bfe7e0ff5800b4ad4d27ede0bf27e6d18d36ccb73669b03030",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00128/bgm00128.wav",
+                    "sha256": "a8740888a334d5261004742d5491239f5af407e5a5488110ce2df3638c7c6a9c",
+                    "size": 9864236
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00129",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "292ef27125f9bb98ab19aefa4942633b",
+            "catalogFileSize": 943917,
+            "downloadedBytes": 943917,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00129",
+                "sha256": "6394d8b6540204342f53835b19b75f1e3096cfbc4f3b08ab37262dfda38fd268",
+                "size": 943917
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00129/SoundBundleBuildData.json",
+                    "sha256": "5039708b0f2c8d158203eaabe9d843334f6fe53fde9029981dbef4391c733903",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00129/bgm00129.wav",
+                    "sha256": "d43210451130a9ffe85027940ba6e776ca86b69002c81750bde746ceed4cb816",
+                    "size": 11289644
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00130",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "e2aabb48c89c8b84902e03fa635e46ce",
+            "catalogFileSize": 1970057,
+            "downloadedBytes": 1970057,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00130",
+                "sha256": "9f7238d39d2b691b706dd9596767e60e630e9996d2a264694a81cbea15f4c565",
+                "size": 1970057
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00130/bgm00130.wav",
+                    "sha256": "de36db4dd39e703550ec23013cd0a446eecd2f3c43bbe04d915089ea55d68f5c",
+                    "size": 23604780
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00130/SoundBundleBuildData.json",
+                    "sha256": "506041b63d98aef0631e696c8dd39c2f04da293895ed20e2634593c66c47a48a",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00131",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "f258d4ac38974163b7a19511555ebc98",
+            "catalogFileSize": 869252,
+            "downloadedBytes": 869252,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00131",
+                "sha256": "1c84472be744e1c7957649fdde8f02e94652dcb225644cab666be0b7c6b3ed1d",
+                "size": 869252
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00131/SoundBundleBuildData.json",
+                    "sha256": "c4f7148a59a15b1edf31eb184423afbd86b1e193a3ababcb3d8eaf50dac91b65",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00131/bgm00131.wav",
+                    "sha256": "25505bdb30edbafdcc92e5352eb44bb9262989d6a4dfca6f669c28c2c12094c4",
+                    "size": 10396928
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00132",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "542b8ae345cb70f6f176289d32f60190",
+            "catalogFileSize": 2028105,
+            "downloadedBytes": 2028105,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00132",
+                "sha256": "362d2e38341e29548d2c7433a432764dd1422e8584a47b9c66c80160f97b15ae",
+                "size": 2028105
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00132/SoundBundleBuildData.json",
+                    "sha256": "b1d6a15c6de7e0fceb6eedb0ed9647968569fb8952af4cd0ba1f5c960e13e733",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00132/bgm00132.wav",
+                    "sha256": "eb4feced1ed947e0262d93048d1de4053781ae673d7cbce65933fa3c2bc1bf8a",
+                    "size": 24317768
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00133",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "8e2d32cc99b99ad41c6086d48cdc9ca8",
+            "catalogFileSize": 455279,
+            "downloadedBytes": 455279,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00133",
+                "sha256": "3dee5ecc5d3f2406efbd0fc704d3ee2a453812fd17c8bb26883de7a4b3e9d9c1",
+                "size": 455279
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00133/bgm00133.wav",
+                    "sha256": "60bb5252f778aee816de80b1b03b8cc5a608e9dae852c0299dec74eccccdf10f",
+                    "size": 5426012
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00133/SoundBundleBuildData.json",
+                    "sha256": "41de0aa59619a651a6bee2a8e40ab1bf9b6c6113d4f6facaa876c111a79a1d19",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00134",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "cf6e41365fc6fb1dffb4439a91266028",
+            "catalogFileSize": 476479,
+            "downloadedBytes": 476479,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00134",
+                "sha256": "d7d0cbd51c7d24c365d312bc5e181a260ae9e5582f057fa8e702f7da82377da7",
+                "size": 476479
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00134/bgm00134.wav",
+                    "sha256": "aad2ca9c6362e5af284439ff9eb45387d9c79998a1f1722a947f106116c4e5e9",
+                    "size": 5680296
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00134/SoundBundleBuildData.json",
+                    "sha256": "1d72a37f0a4e8e94757cd782e1bca0d475d77494be1e6a1cf81fc2ee68dbe896",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00135",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "4e4fe1ff246fcba9f125260761973e44",
+            "catalogFileSize": 2000817,
+            "downloadedBytes": 2000817,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00135",
+                "sha256": "7f7bd6a6ff451f1b5fff6a71ae26efceaec6115cd9238e16b89d722bc100a026",
+                "size": 2000817
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00135/bgm00135.wav",
+                    "sha256": "fa7021fd64fb082a457f7b6319e6c1ceb37af79a45a3d8fd06dc69f760532090",
+                    "size": 23977272
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00135/SoundBundleBuildData.json",
+                    "sha256": "98e2efea48095624031a965063d58d1f390d5806175957294b9d62dfa0ec0987",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00136",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "107416756bd7e950a87ef44fcbb86c11",
+            "catalogFileSize": 1050176,
+            "downloadedBytes": 1050176,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00136",
+                "sha256": "d9eb35d3bf9b17f13903f24e73668d6630ba37447de8f4f0bc0425cd4263b262",
+                "size": 1050176
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00136/bgm00136.wav",
+                    "sha256": "5771932b2505fe9c81df608ff71dceb4a4bb7e4b72c5896ee0a7ecef96d3dd23",
+                    "size": 12552748
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00136/SoundBundleBuildData.json",
+                    "sha256": "6cabe6cedbcdc4c67264835366530bf06493b0bd8c366c9dcb2de6147725b2a7",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00137",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "383463c71d9818fc742f9f1ec0791d6b",
+            "catalogFileSize": 1642187,
+            "downloadedBytes": 1642187,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00137",
+                "sha256": "94ca2f9f057a72f5d7366340652b79ec76d0be3241054a083208e8ffa36693d2",
+                "size": 1642187
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00137/SoundBundleBuildData.json",
+                    "sha256": "bcec761ee81c4b04ef9aada1a1cd4405d1152adfb50a386ffe02cc4d87273e65",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00137/bgm00137.wav",
+                    "sha256": "8bc4d67d03771f48d6b2765167b7fd67c069a3ca5ae02b72bf2ce03c00a95e4b",
+                    "size": 19666528
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00138",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "f461a1e3768985a946705e60de9eb4c7",
+            "catalogFileSize": 1077949,
+            "downloadedBytes": 1077949,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00138",
+                "sha256": "0ccade941cba4395a14d2168fa35af2bcb33001357e561ac459330f2c2334fb6",
+                "size": 1077949
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00138/bgm00138.wav",
+                    "sha256": "3914133650ba415b059c47bdcec9d96bcb722073d4aa60257af14795a0f1ac55",
+                    "size": 12883500
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00138/SoundBundleBuildData.json",
+                    "sha256": "2fd56fdca8913d1b58a4ed33dcafa97d4d5f8081b384c6fa9b7db535a7f07de4",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00139",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "07446c52948b9118250825c1a04e7460",
+            "catalogFileSize": 1127938,
+            "downloadedBytes": 1127938,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00139",
+                "sha256": "cba28b3ef4207993723e7bda2eff955f6606a74877a3c8cdf7f1167023edc306",
+                "size": 1127938
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00139/bgm00139.wav",
+                    "sha256": "1dd926cba6c3530437e2621e767976a2fc427d386762bf122738dc58bf73d102",
+                    "size": 13490220
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00139/SoundBundleBuildData.json",
+                    "sha256": "6d13c4bd5197417bb68c688115853ab6ed9ad2acb4da86cf79923de7766aa133",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00140",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "1b173334d52b0b2cb1920e94400b7faf",
+            "catalogFileSize": 406764,
+            "downloadedBytes": 406764,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00140",
+                "sha256": "ea62f6d05b7dced17befd50914bd8f9da9584be24787fcffb0aad76319083643",
+                "size": 406764
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00140/bgm00140.wav",
+                    "sha256": "b583ce298c3c2f732abc455c2244ae4d86fda6448bc60ea3a2733c9d327f366f",
+                    "size": 4823596
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00140/SoundBundleBuildData.json",
+                    "sha256": "ba24abc3955e1c2eb729bef006d2328456b0c473b3da66e068192089de4c41e4",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00141",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "3a21df978392c13ecdae163cacf2ceb0",
+            "catalogFileSize": 984155,
+            "downloadedBytes": 984155,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00141",
+                "sha256": "98280f9c428b986c2eb2a71cbaec7714a42f911be10487ed81d71037051e2c6f",
+                "size": 984155
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00141/bgm00141.wav",
+                    "sha256": "2d757e41c63201c6c94f3dfe7b7c03767725d141a18ff761f938142ba60b7107",
+                    "size": 11755564
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00141/SoundBundleBuildData.json",
+                    "sha256": "7df9929335857482f9a107da948b87e27a9a8af0c224f789df555b802ad8cc99",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00142",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "fc0dbd6c706174a34f1f33d50d70b83d",
+            "catalogFileSize": 906896,
+            "downloadedBytes": 906896,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00142",
+                "sha256": "499108ead914ece9f363614bfe96a665745ae19c3391bd80229bd7ab1b69fad2",
+                "size": 906896
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00142/bgm00142.wav",
+                    "sha256": "55d1096180f19105788c7c062efd3c78bbabf5ba2b3600f5d6d2bbfd26a8c435",
+                    "size": 10819244
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00142/SoundBundleBuildData.json",
+                    "sha256": "17c4f3f9a00b5237030b640ec0541432f6310194c10775d7aade73e277162b86",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00143",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "7c12947b92556c6bdd68e35a889fe6cd",
+            "catalogFileSize": 1225085,
+            "downloadedBytes": 1225085,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00143",
+                "sha256": "6f0f7437519b922fb9f2b76167174436ad3fc9bd0553751d290125f0c4a405dd",
+                "size": 1225085
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00143/bgm00143.wav",
+                    "sha256": "f78ddf47ad8655c894a90892d93466db45741072f8141d5210e972227e970b5e",
+                    "size": 14653820
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00143/SoundBundleBuildData.json",
+                    "sha256": "ca757de0cd10bd9d9bb3119c65c47365fac2b22467bedbf80c09b81b9413443a",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00144",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "668c7168f2c4676ee6d4ee0c940ceda3",
+            "catalogFileSize": 1024687,
+            "downloadedBytes": 1024687,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00144",
+                "sha256": "f4c9e2e36befdef927cd34cedc3319b9b5b970bd41d08db004ec11131ce7238b",
+                "size": 1024687
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00144/SoundBundleBuildData.json",
+                    "sha256": "12bab1e6d9baef09c397f99af4548abc0a85ca03ceead98d428b7861d5165335",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00144/bgm00144.wav",
+                    "sha256": "a476963cc0ef7eae209779c67f21e7065b233cf5ca0f5047c6b8c91df558c930",
+                    "size": 12248108
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00145",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "c2e52754c268820d6ba1af2288f519e1",
+            "catalogFileSize": 1373162,
+            "downloadedBytes": 1373162,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00145",
+                "sha256": "973859c3230166402cadd2907bbab214f36495554bcb8236f10ed219f2fae8cd",
+                "size": 1373162
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00145/SoundBundleBuildData.json",
+                    "sha256": "890635707ad6bfda9d4b5cf711d95b7ab80219f9373392e6a78de59a2da0b3d1",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00145/bgm00145.wav",
+                    "sha256": "9e879e02f06d5dfcbe87af41cc7eebaa8aece43e21ac0d3c016c2ed7bf79d393",
+                    "size": 16438828
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00146",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "df935f8ca89751e0f8414a1a1135664e",
+            "catalogFileSize": 1286595,
+            "downloadedBytes": 1286595,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00146",
+                "sha256": "b1875fb8574c0db4d2b92872e582720f682563be6493e4819c137d1dfed31060",
+                "size": 1286595
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00146/SoundBundleBuildData.json",
+                    "sha256": "6c1f2946501c2157626ecd2ba9c35e2ac4932b9ed7c005d82e00973e7dbfa367",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00146/bgm00146.wav",
+                    "sha256": "d9bb8097b14e565bf0a2de0b96889564816b9c102565cb86efaf2b8ead4b5b8c",
+                    "size": 15408432
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00147",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "5c314a637a794b0d007cc9df4a8b0be1",
+            "catalogFileSize": 1446022,
+            "downloadedBytes": 1446022,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00147",
+                "sha256": "0cb9bd89cb6f31fbeaf0ea538a61fd497243dc3c5173d213649601d4a15f4dfd",
+                "size": 1446022
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00147/SoundBundleBuildData.json",
+                    "sha256": "27613c73c1c0d6c731a97aa752fb79c761f5c5979e19d365b317c141f5a31218",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00147/bgm00147.wav",
+                    "sha256": "847f65c2c85519a6c0b92ca24c87beba77793c3c4614659aad6d2cd99ca3af5f",
+                    "size": 17350348
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00148",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "a9a6d760caf9ff2b842e06e94618b11e",
+            "catalogFileSize": 906194,
+            "downloadedBytes": 906194,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00148",
+                "sha256": "fdace82006ca65b7372de4aa59e2c02aef20ac4b493136b144fc22b4339777a9",
+                "size": 906194
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00148/bgm00148.wav",
+                    "sha256": "74f38319f13e677d257da7b8ceb90071d0dbccc826db2b6efe79f7b1b42df1d6",
+                    "size": 10820860
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00148/SoundBundleBuildData.json",
+                    "sha256": "663cd0fd7ba759f66c1293992062899941b35b7b93f1a1df75109d1950def72c",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00149",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "2b7b3ca0265328c752f12abe598b8093",
+            "catalogFileSize": 1450776,
+            "downloadedBytes": 1450776,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00149",
+                "sha256": "41d80011aa2a16ccd577ca80c74fe4f1263832fe79484b5b667c6f5cb6d255df",
+                "size": 1450776
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00149/SoundBundleBuildData.json",
+                    "sha256": "b79355aca40c313076cda3ede5cda483ae302b6dae4de3d6ad7bb102265f6dcf",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00149/bgm00149.wav",
+                    "sha256": "eb9935016f7c04fedf4030bf4b9cef812c384f197242f8a5c72cbdae17405eec",
+                    "size": 17372884
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00150",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "4090dfcbb14f883ca4dbc5db8de72999",
+            "catalogFileSize": 1020936,
+            "downloadedBytes": 1020936,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00150",
+                "sha256": "f00bb952c4a7acc78bf381b1af48ab52f57098a0e4f2f782c958a5925fff8e54",
+                "size": 1020936
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00150/SoundBundleBuildData.json",
+                    "sha256": "876058f8e434fcaacb9b1c07ee0298eb776166b36bc668a3c46afc6475879781",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00150/bgm00150.wav",
+                    "sha256": "068193d6334af76334bb2fe44f2d9b959358162cfa226d1413fb5cd81c3475b5",
+                    "size": 12203564
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00151",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "d82a80cee5056d30e5d3a6691c76e8d0",
+            "catalogFileSize": 1133170,
+            "downloadedBytes": 1133170,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00151",
+                "sha256": "acdc9bb5b47c0d9af9b86580c199b6efd57824e1644dd1737891f4200e75e9c0",
+                "size": 1133170
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00151/bgm00151.wav",
+                    "sha256": "58f5b9b15d259e3a7419398de016f16d820087994dd1836cadefc2bc809475de",
+                    "size": 13550044
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00151/SoundBundleBuildData.json",
+                    "sha256": "53a578fe9f20a166ea9c3c6908a536ec0e9610af75fd57c44bcd007eb4247549",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00152",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "b8ed4461d96f725e3497c14e13a0f2ab",
+            "catalogFileSize": 1020986,
+            "downloadedBytes": 1020986,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00152",
+                "sha256": "6fc19e949b04d13249854ce891275839016bf0bc7376837d3aabab0ebf2186d4",
+                "size": 1020986
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00152/bgm00152.wav",
+                    "sha256": "4e23fbe5af901e04caded525eecd058c3195d7219c1c8c950c29f9d515c83ff1",
+                    "size": 12201416
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00152/SoundBundleBuildData.json",
+                    "sha256": "2024dc5aa223db240da30017f7ba4d2ce8eb4785427370b4cf1fc705545da976",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00153",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "12485ac2f18194b119a60d9721854de5",
+            "catalogFileSize": 1381553,
+            "downloadedBytes": 1381553,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00153",
+                "sha256": "e308a86e6426853150f6608dc28856e723e4f18402be44ad16fe67715f576741",
+                "size": 1381553
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00153/SoundBundleBuildData.json",
+                    "sha256": "b3ed6c82b5040f82d6639f7f9f58f6960303d2ca1e2a7979251537b1bed3e0ce",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00153/bgm00153.wav",
+                    "sha256": "46abf3c8c63080bc9ef6f5bb459095ba0818eee9c66f8083df77f803cfb3a8f8",
+                    "size": 16531208
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00154",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "b878c682baeeaf99ac7b90ead9bca0d6",
+            "catalogFileSize": 1510941,
+            "downloadedBytes": 1510941,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00154",
+                "sha256": "4605c02ee12475c89935f403c620fb1e07b9a2303883c557758756335327e6e4",
+                "size": 1510941
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00154/bgm00154.wav",
+                    "sha256": "9ed3961fbeabb6f2a8875c4b506171c9f327c36465a7358f25845b0d3dda7dff",
+                    "size": 18092584
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00154/SoundBundleBuildData.json",
+                    "sha256": "4a0aa35ca99fdc5fb2b9d92c9a330d8d8c59628443bad68784a4072726df49c1",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00155",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "669303c4ab514c692a280dbbe48865b1",
+            "catalogFileSize": 850991,
+            "downloadedBytes": 850991,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00155",
+                "sha256": "533afa68a2eeeda024e92b8b0208b2cf3d168cd4eb0f14297d540d5f5519ecd2",
+                "size": 850991
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00155/bgm00155.wav",
+                    "sha256": "a2adfc0e355446a15ecdde9c3d47d52b7c0c5f6d09adb47ffc872579ef6175a9",
+                    "size": 10163308
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00155/SoundBundleBuildData.json",
+                    "sha256": "dfe3573e8ef7e2fa9f96f52acdabd556bfd7a8b3ffd9f421b1adf808422d027f",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00156",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "6c0eac7971259ea40956f0b452180205",
+            "catalogFileSize": 1664022,
+            "downloadedBytes": 1664022,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00156",
+                "sha256": "de85ee808003d15f2e791a7ca4ca9f5144dcc1e13cad473fba41a7df92054642",
+                "size": 1664022
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00156/bgm00156.wav",
+                    "sha256": "465baadc3d50f599744bf22d8fe3c5928a29d8082183fdf5b6067bafa685daf7",
+                    "size": 19992044
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00156/SoundBundleBuildData.json",
+                    "sha256": "d688cb3b9c3edb3e1610f4a0045137ceb1fe79bd8cd0cc6f82cdf4b772374d1b",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00157",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "367d8ff858f4c88bc076eca148fd0222",
+            "catalogFileSize": 1666977,
+            "downloadedBytes": 1666977,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00157",
+                "sha256": "dca35304f07a6e7080d186cc343cbdc0b3914092bfbd4fa81289fad2912a85d9",
+                "size": 1666977
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00157/bgm00157.wav",
+                    "sha256": "3130aef202f2fcb3264cb24cf89c33839f117202a65881260d6444b7f5ab531d",
+                    "size": 19968524
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00157/SoundBundleBuildData.json",
+                    "sha256": "c18da4a786f91efa54c43bee692f903110bdff95e0f47f65f49c7a9f015f15ea",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00158",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "11510fc5f101b8b982fea1422bc356de",
+            "catalogFileSize": 1648287,
+            "downloadedBytes": 1648287,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00158",
+                "sha256": "2a214f80c3c57ae3bb35a337431253cdf6f146c6cfff3c8514dc564a75dfd7fc",
+                "size": 1648287
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00158/SoundBundleBuildData.json",
+                    "sha256": "f0bfc4d9ed8fed66db63e293e62fdab2c56c311758315f8de20581f1076f2640",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00158/bgm00158.wav",
+                    "sha256": "fad477090d29647e4ae9171cdeb31930611cd2f6c274fac9a9c456e3508e7ed3",
+                    "size": 19742728
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00159",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "92afee985b658d145b4c325f7ca22963",
+            "catalogFileSize": 1109425,
+            "downloadedBytes": 1109425,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00159",
+                "sha256": "cc7ae4770eef92a0fdc416e40d28ce5b4f2403eb2c40cf3d931fb8063914ecd6",
+                "size": 1109425
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00159/SoundBundleBuildData.json",
+                    "sha256": "844da3f4a421c82d9d689f0fa1c1aad629ffb9e823aaacb9e9b1e3c35d12719d",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00159/bgm00159.wav",
+                    "sha256": "d5c782fa57e0b31c3e0d9bb2b02fc9d9e49f1e5d6e2525a6e8f7d3cac1b5f01f",
+                    "size": 13270436
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00160",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "fae1fcfcc5beddb50cde242bf60a4e99",
+            "catalogFileSize": 1032133,
+            "downloadedBytes": 1032133,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00160",
+                "sha256": "55bef4de56f0654797571a04954f3c0c5389e286dc0286ac2ed525b9ac11b923",
+                "size": 1032133
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00160/bgm00160.wav",
+                    "sha256": "43128d5ae5c6950f1a29e54a09fa41254297071cea1773df5563382eb4aa28d2",
+                    "size": 12357420
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00160/SoundBundleBuildData.json",
+                    "sha256": "57171eb6d8cc2c4d34badbd1e236c9e297d29bcc0fe117332e16cbbae8619433",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00161",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "4d1b3ab61759a30335b82e6a59165e61",
+            "catalogFileSize": 886143,
+            "downloadedBytes": 886143,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00161",
+                "sha256": "ba34754f00f282842337e0ee012b50ad5e1b65c11ae338e9b1fd8b88ba79bd58",
+                "size": 886143
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00161/SoundBundleBuildData.json",
+                    "sha256": "a2cf4de716022f693db29de5562cdbf29d3d1da2f4384402d60a2a6f34ef4d13",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00161/bgm00161.wav",
+                    "sha256": "edd472ea5d421bcbe457f87d536932723ce616c016009566dd1b2c737b8d9d2a",
+                    "size": 10584044
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00162",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "b0d797f421cd31a1b01d4d153f2afd16",
+            "catalogFileSize": 942010,
+            "downloadedBytes": 942010,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00162",
+                "sha256": "ecb5a03cf38feef6683342c0aa5edd9c766e49f423b170f7790bf17b18264cf3",
+                "size": 942010
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00162/bgm00162.wav",
+                    "sha256": "24a4f4eb1c4060596574be4b632227659f6626721cb712434ce83c39ceeb4e32",
+                    "size": 11294232
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00162/SoundBundleBuildData.json",
+                    "sha256": "2226eb5a0eed749278220fee4139285c6d301e9ffeadb5ddb8c5032fcd6fceec",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00163",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "59270aded9c148faf3c6c6bf6f46cf52",
+            "catalogFileSize": 1372499,
+            "downloadedBytes": 1372499,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00163",
+                "sha256": "7c00b3214c80ecaa77f766f2c6965f9b2fa99c6f9bc60e6cad05884cf0279b1e",
+                "size": 1372499
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00163/bgm00163.wav",
+                    "sha256": "614d87c50d1ce357719c4e30fedf28afa996573e1c5ae647a27bc7261f54379c",
+                    "size": 16435952
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00163/SoundBundleBuildData.json",
+                    "sha256": "e6185aff873badf0ed61832962549d2d38a76888ab134fd3b3e2922bf31ae647",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00164",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "f171fb0d125f81020af955cc8709b71d",
+            "catalogFileSize": 2035030,
+            "downloadedBytes": 2035030,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00164",
+                "sha256": "9050ed3d79b3cb6b7aa71173a8632000899f5b8770f95b63874ded47100b087f",
+                "size": 2035030
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00164/bgm00164.wav",
+                    "sha256": "2ef09794bcf32b40bf5dc2d3bddd1710c6b65cd2343c9147894b35ba6c9dc3d4",
+                    "size": 24387116
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00164/SoundBundleBuildData.json",
+                    "sha256": "ff90ef4215d327b40cc337f560d641ab8c766d90fb1ee485dd88b800f039f84a",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00165",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "bb4640005ffa3fc310e8cfc01e5e6ed8",
+            "catalogFileSize": 1292551,
+            "downloadedBytes": 1292551,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00165",
+                "sha256": "07df7d2acf3a849e8706633e319184567a2e70baf2e5178a59e0707b2f3bbfaa",
+                "size": 1292551
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00165/SoundBundleBuildData.json",
+                    "sha256": "e07fcebccb2f8b4d4ec92ca55ab231edb1b90a9b8d8ec775fdecc40e63a83eef",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00165/bgm00165.wav",
+                    "sha256": "75b8db76be6f042f1a6cab2700766e6982c489341a3f3be877341f0a74cee968",
+                    "size": 15472464
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00166",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "c0932df9e0c0a782e79d1ca25c415cd3",
+            "catalogFileSize": 879770,
+            "downloadedBytes": 879770,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00166",
+                "sha256": "d3ce5e524a9eed367a5c1d2bb50d597fb286bec125c691a031e8ebf3e8a00f5e",
+                "size": 879770
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00166/SoundBundleBuildData.json",
+                    "sha256": "aafd66f1ff6cfcf78c4444930ce1453808aed538eba8cd6c2577d7dbb0a73beb",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00166/bgm00166.wav",
+                    "sha256": "3b24fabbc8911113e91e5f357a1674e9ab14484b2bd83b245b0bc3539b0f2663",
+                    "size": 10508444
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00167",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "d02ae2f56cc31350c36769648bf5ccd8",
+            "catalogFileSize": 1320505,
+            "downloadedBytes": 1320505,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00167",
+                "sha256": "a3df732feed233789f3d3be200c16afaa16d7d350d0b3161932715c150908150",
+                "size": 1320505
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00167/SoundBundleBuildData.json",
+                    "sha256": "e5df0a9f58a0bcd73411736aefdf54689a9c80721498aa945cc4431f57499820",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00167/bgm00167.wav",
+                    "sha256": "fb0a9b8328f16d9033252477ad77c0548a9105e55c8caf5b7fd0b5d8b7fdb4e5",
+                    "size": 15808860
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00168",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "ed52cbc4d3011c98636dd071d6d78fdf",
+            "catalogFileSize": 1773208,
+            "downloadedBytes": 1773208,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00168",
+                "sha256": "c3e0863f1094b6692aeff3b2834e3a4c012065003d867fb538c295e135babb92",
+                "size": 1773208
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00168/SoundBundleBuildData.json",
+                    "sha256": "65c661b23ec9ef6b422fdb8f4468fccd487cfe4086e762244318d01840251c4e",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00168/bgm00168.wav",
+                    "sha256": "9cb4d3bc77a2396827f5d80a424562e6c147c2a9f8b7363034e77b44ef342fde",
+                    "size": 21239156
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00169",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "0b62903e4ab4d7765dc9fc07e18e5b85",
+            "catalogFileSize": 1855317,
+            "downloadedBytes": 1855317,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00169",
+                "sha256": "fdb0feddbfb0998d77b5ddae223ca88675dcb373985f0fe6aed8e092cd8d4e46",
+                "size": 1855317
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00169/bgm00169.wav",
+                    "sha256": "21e1d3edd5590bb84b7feae05f6275805b87c100bb831ea3f92bdb764a2740f4",
+                    "size": 22302048
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00169/SoundBundleBuildData.json",
+                    "sha256": "7ca463b0aaff866f917c71d0caac9ae50234aebf0c6d902d3c3e6ce684fafd31",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00170",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "5b82252f83dae96c204257f6fdcf6e3f",
+            "catalogFileSize": 1347601,
+            "downloadedBytes": 1347601,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00170",
+                "sha256": "9158c24fdacbff2735fe6ea52fe312dc9387ef651113b25af7e19dc0d03d27f2",
+                "size": 1347601
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00170/bgm00170.wav",
+                    "sha256": "ca4c9f1ad818d96066ea82bb7c71d388fd17bdf12b17e06352c3128d47ae88ff",
+                    "size": 16128040
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00170/SoundBundleBuildData.json",
+                    "sha256": "2b0611100ef7e0b5939be58d98c2ae5278941a33d548f16e23f17ae3a3f6434c",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00171",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "9acd58c68a34172ce310e990d366a447",
+            "catalogFileSize": 1358751,
+            "downloadedBytes": 1358751,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00171",
+                "sha256": "a31355283db50d06473155ff7bed3ae652f3222a879c53649185f6746cfe01a2",
+                "size": 1358751
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00171/SoundBundleBuildData.json",
+                    "sha256": "6b1f72696491351cdb6929d701a06b5c8f2ffca7ecaf6dee5529e1891fe64be4",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00171/bgm00171.wav",
+                    "sha256": "133709b7840c1798df6d58c2134dae9c47fb0d8008aada609d7b6238a6fa6ff8",
+                    "size": 16265720
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00172",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "a9864f3466e178bdee1bc53f2d6fd39a",
+            "catalogFileSize": 1499280,
+            "downloadedBytes": 1499280,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00172",
+                "sha256": "b7f5971178b4b1de261f2360a3c74567341625511d65bfc9480c69c131c7d351",
+                "size": 1499280
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00172/SoundBundleBuildData.json",
+                    "sha256": "d2f1dd0903c08e7f9426af2804c376a1f3413b8692e4bd99d1e5598cffadf504",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00172/bgm00172.wav",
+                    "sha256": "e76027efc6d5bd0dfe834039c2fee77103a975f9adaf59f3e66f93fda077f151",
+                    "size": 17952640
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00173",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "e5c3ecd99477ad7d44e30b45ccb1a79f",
+            "catalogFileSize": 1631617,
+            "downloadedBytes": 1631617,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00173",
+                "sha256": "6a9235ef7f30d63c076d09eaece2d35ddf6310da09d3bd89d2d2aa2899035b2a",
+                "size": 1631617
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00173/SoundBundleBuildData.json",
+                    "sha256": "05ae31ec87c56750413a481761bf185e2b0448e20d5933e874ae12d0835f2279",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00173/bgm00173.wav",
+                    "sha256": "2f8e03d20d6b803de6be2bda9c5f47895398f7002eb114544e366c1c1b1cb622",
+                    "size": 19640448
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00174",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "1a69d12df9026c1f46d9897c3b33e50f",
+            "catalogFileSize": 423694,
+            "downloadedBytes": 423694,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00174",
+                "sha256": "c53457ae4efae3207ac45978d63d7179962246047da8207b6fbf27c8265709a8",
+                "size": 423694
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00174/SoundBundleBuildData.json",
+                    "sha256": "7098d80058bd70b4500be9aeda1f24e98b2edf06eb2be93f7cd97169e40b6641",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00174/bgm00174.wav",
+                    "sha256": "0d52018eb9a9fea6bee9313036126ab02278a0fbf8897c05b1236360c1a7404f",
+                    "size": 5072836
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00175",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "3ef17c47aad4215a56f8ffd8812855c1",
+            "catalogFileSize": 1339946,
+            "downloadedBytes": 1339946,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00175",
+                "sha256": "cab708a8d1bb4ec34709e57e9787f6b0a8014eaf7662a6907aacd3f4ff95f6aa",
+                "size": 1339946
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00175/bgm00175.wav",
+                    "sha256": "52f10f701168137ee65c5c0662d41dff067f92e278b4fbb897fbac62fd02458a",
+                    "size": 16029236
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00175/SoundBundleBuildData.json",
+                    "sha256": "9e77bacb350a7a2daf558fa5d2985f4653f54255fc554c7d7450659db9fc31d2",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00176",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "7fea811238d6fbb4800a897d3a919038",
+            "catalogFileSize": 837904,
+            "downloadedBytes": 837904,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00176",
+                "sha256": "c526226a9c77899fdd059490f1a47bbd77009d79aca0aff369f4d7fd6c94c99b",
+                "size": 837904
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00176/bgm00176.wav",
+                    "sha256": "375b69a7f1b5f53a08dccba3c325a4464fb42cffc22e8be248b27923fce514d0",
+                    "size": 9998876
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00176/SoundBundleBuildData.json",
+                    "sha256": "b0b68993d3d7b671ad488d9fff49240246ae61c57a142d9f8f2a28c6a9218db3",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00177",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "096c86f68ef9b8b3cfc41386370eea00",
+            "catalogFileSize": 1414461,
+            "downloadedBytes": 1414461,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00177",
+                "sha256": "d6d26fd2335c70449b712c5c0d185f83e5d30c5ccfebc49690e58c497d121291",
+                "size": 1414461
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00177/bgm00177.wav",
+                    "sha256": "82922387dd89659de9ca587b84a1f7a8b6a32e76a87c8bb34c13786e4b490e00",
+                    "size": 16934812
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00177/SoundBundleBuildData.json",
+                    "sha256": "57dd6e66ac44b35d16b0222fa6b982d51aca07d46c3cf0c6738de59af2d5cb74",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00178",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "bafa9a21e330502fe317eaa966963841",
+            "catalogFileSize": 1226377,
+            "downloadedBytes": 1226377,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00178",
+                "sha256": "df5817244f953d0e5ec9939019d1241ae7f3b4f8f3ce6cfb8ef5cc86f3f70b44",
+                "size": 1226377
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00178/SoundBundleBuildData.json",
+                    "sha256": "311b9629216d68acc9c4a9fe219d2f26eebd8b9988306a2d4b0bc09c3141da3a",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00178/bgm00178.wav",
+                    "sha256": "37f80faf05713cd08809661046949ea3fe783c2ce4b15f0e4e354660d8b90d23",
+                    "size": 14676516
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00179",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "2ab949ecda48c6fc0121a44cffe2732f",
+            "catalogFileSize": 2107098,
+            "downloadedBytes": 2107098,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00179",
+                "sha256": "5a78c95d768ed34c13d9991499146c6e3a033fc309a9a2c8edc5edeaaccde369",
+                "size": 2107098
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00179/bgm00179.wav",
+                    "sha256": "204c1171a0379cf07853ce8dd0f28cbef5abcb33a9c3c74204e913e02ce0a926",
+                    "size": 25243588
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00179/SoundBundleBuildData.json",
+                    "sha256": "fd30eeec0d387e4b327278dd378610dbb41617345ef972f59e1184d009f9b5ca",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00180",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "7627bab7f0f434d38fa4c147d91b438d",
+            "catalogFileSize": 1741275,
+            "downloadedBytes": 1741275,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00180",
+                "sha256": "dd9d85c868041ab8dd6e387f1817ceb5b763bf928a306eef3d9e762808e781ac",
+                "size": 1741275
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00180/bgm00180.wav",
+                    "sha256": "a7e4319a074500e7ad5e3bd4c009b4b10881e6f131f8e266738b2c0b78862781",
+                    "size": 20850120
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00180/SoundBundleBuildData.json",
+                    "sha256": "9a5898b1ae2465993f55554dbab5abef6e22d3f20e3027c96ff2dfdf6c4ce7ce",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00181",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "797b7325b8e64aea017d6a55764dcce2",
+            "catalogFileSize": 2526663,
+            "downloadedBytes": 2526663,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00181",
+                "sha256": "ff09b097c2fef353e72f9c4789428a3452b51e3884216ba45639ecd2c844fe44",
+                "size": 2526663
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00181/bgm00181.wav",
+                    "sha256": "54f8c5cce9822c82bbaa53b9f5205ee3dbd9a1d09d9735f3d498269f28e778a8",
+                    "size": 30354152
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00181/SoundBundleBuildData.json",
+                    "sha256": "6cab9826afbd7c37f2cb05894f950835090f7f5efd1f18f640cbfee7c5bc6c1c",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00182",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "a4e2f468b6b878998d604d7a25d4d78d",
+            "catalogFileSize": 1788783,
+            "downloadedBytes": 1788783,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00182",
+                "sha256": "c73838d55ffa53f7baac9a53460f13bb1c2317f85077ff5e45b162d520bf6934",
+                "size": 1788783
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00182/SoundBundleBuildData.json",
+                    "sha256": "b74965112890b7802b4dbf8e4610f6e26f07a7ac91163c63e591ca89d285455d",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00182/bgm00182.wav",
+                    "sha256": "09148c5f7ca1ff28b0d505f0b9fffd6d63776676930ab16968e44d7a119fe808",
+                    "size": 21417424
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00183",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "6227b7881699d7edf59e24347f1d9878",
+            "catalogFileSize": 222322,
+            "downloadedBytes": 222322,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00183",
+                "sha256": "37f5ee39cf5a9ba47260b0f8704fba9f6db34b9350d44119a971d3842a32ba58",
+                "size": 222322
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00183/bgm00183.wav",
+                    "sha256": "c34e4807d9319fec36590a5d50f9955ddf86c716cf0e8dfe32c2d26a62043a82",
+                    "size": 2602296
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00183/SoundBundleBuildData.json",
+                    "sha256": "a2805cd6ca6ce39f78353411d9b654a38e90c4fdfefb5a7e05fac602d64c503c",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00184",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "64bc89bf5fed267471691e5770a5580d",
+            "catalogFileSize": 228088,
+            "downloadedBytes": 228088,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00184",
+                "sha256": "4a2279e4f7e953395fd048a7670a0bbc2ac065f2c959fe612051d3d791c6559f",
+                "size": 228088
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00184/bgm00184.wav",
+                    "sha256": "4289bf4d936c1287e3cb469803a2c9857cc9148e3652fe10470c30919c833350",
+                    "size": 2672856
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00184/SoundBundleBuildData.json",
+                    "sha256": "f4e483560bf7953b960006c93e550aae298370657e2bfbec48e7a635f55fa5c0",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00185",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "a6008c778ab7ccf265e13ee1a3f7f752",
+            "catalogFileSize": 949491,
+            "downloadedBytes": 949491,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00185",
+                "sha256": "fad7e73dd65cc5ee0f951fb8cc165236882c363ab3503950ee9f35a8d3c0c053",
+                "size": 949491
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00185/bgm00185.wav",
+                    "sha256": "a6336ebfe5f8c6b8180e4807fd040ecfbc8187aed03c5a65cb61a57d751e4243",
+                    "size": 11336344
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00185/SoundBundleBuildData.json",
+                    "sha256": "3797a3ba8bffad05e151a8904482407b62ded4021224abc60c3a5c50970355f0",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00186",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "20594b5b702b236360e16082400f51ed",
+            "catalogFileSize": 1316634,
+            "downloadedBytes": 1316634,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00186",
+                "sha256": "3b6aa708f79ad1b5e62bb7397d152d81e8db8186d0ee34225bfab5db123f2f05",
+                "size": 1316634
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00186/SoundBundleBuildData.json",
+                    "sha256": "f92bb9902f116af158b9a4c19ea99040898ae69aa6136809dfa3a390f21b8372",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00186/bgm00186.wav",
+                    "sha256": "2c2b5e76a82ae1210c5a80c9a5ffb7c714080bc290fde55c2231b0b6c7753b60",
+                    "size": 15752224
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00187",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "b8f3d75e3341670c506ae7f28442fae3",
+            "catalogFileSize": 460364,
+            "downloadedBytes": 460364,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00187",
+                "sha256": "9384bbd47a45fc6706c3de35f464240d47f60373715ee98a694bd43b56034a71",
+                "size": 460364
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00187/bgm00187.wav",
+                    "sha256": "b9e78495bc2e80083c5f111bf0c5cabda1a56d1abc6de114a5cfe162350fabca",
+                    "size": 5461720
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00187/SoundBundleBuildData.json",
+                    "sha256": "e9e7b6ad58ed61f0f145ad67c862c1572fc00b4286fa97adf607d9927f9fadb3",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00188",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "f3138f8f9f617b9890a7afed6f1b5595",
+            "catalogFileSize": 821638,
+            "downloadedBytes": 821638,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00188",
+                "sha256": "acdb76bfb31cb27d9c99a6ed13678383497970fbaf47c3fe0d73ca25cadb9492",
+                "size": 821638
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00188/SoundBundleBuildData.json",
+                    "sha256": "06f6f69d358f161fb9de90dfdb6d0de8c3e15cf5d548ed3fb068dbba3ae54410",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00188/bgm00188.wav",
+                    "sha256": "373fa6d526355aaf2fe8e996192738ee2c8c11899c108f44c6bbfd912d6289ce",
+                    "size": 9841728
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00189",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "fc77ec862774eac0adec4ce49cd20aa6",
+            "catalogFileSize": 1103089,
+            "downloadedBytes": 1103089,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00189",
+                "sha256": "f48f6b1e97fee2f19860a046af4f661b08e02df4ac0e5466e5ee0ab0e7985667",
+                "size": 1103089
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00189/bgm00189.wav",
+                    "sha256": "1fcd65a8eed7910bac43df42df1dae49b226fa330a2f684f0af2ca430dbdef14",
+                    "size": 13179712
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00189/SoundBundleBuildData.json",
+                    "sha256": "e40648203f8b98a69be1181639a0de2a929716643c485a1307195e8f0542567f",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00190",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "3586cc8a1d9b221fbdf75f5a93424c23",
+            "catalogFileSize": 1129944,
+            "downloadedBytes": 1129944,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00190",
+                "sha256": "26d62092985f759cf7104b7b129f2c21cd5da7c8fcbb776ecfb74414b365d5a1",
+                "size": 1129944
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00190/SoundBundleBuildData.json",
+                    "sha256": "860cf48d3818c7b65833722b71c12190718c78386ab7081a25afeb79f67b1818",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00190/bgm00190.wav",
+                    "sha256": "d961dd9f450b3aff62fb9f8af109f0c9ab160c173e8a8132b02970e1c22d1d73",
+                    "size": 13501632
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00191",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "8132a573a53b4b7d9be27dcef6dea662",
+            "catalogFileSize": 1588103,
+            "downloadedBytes": 1588103,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00191",
+                "sha256": "ed12fb86156878444bcb53723b7381e23f20184bd04c5f11ee738bcbbd22e5f5",
+                "size": 1588103
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00191/bgm00191.wav",
+                    "sha256": "08c7a53d7b5a0ffaa809ac1f75dd9036d8d8b314b386dcb38865f8a30795722f",
+                    "size": 19011044
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00191/SoundBundleBuildData.json",
+                    "sha256": "67a930dc62a4fe5807762c6e0286f55080961c275e6180b7cd52eccaf9f3f6be",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00192",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "54b3d8d02db0f6a25a74001b5db6f7dc",
+            "catalogFileSize": 1771825,
+            "downloadedBytes": 1771825,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00192",
+                "sha256": "0f4272f4c6ddbc0e5059f3f7e4f5917c4b189bc04902cd1f2375455a46dfc11c",
+                "size": 1771825
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00192/bgm00192.wav",
+                    "sha256": "da691f1cfdd4e83979773ac9876a8f2b22e0cefba9bb2cf1c74ee039ecc3e54b",
+                    "size": 21223080
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00192/SoundBundleBuildData.json",
+                    "sha256": "d51264647968247c31b04699b51af9187c61767ba36deab479cb1731a087f92a",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00193",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "9c2482c055ddba921f5e0ce8c7837085",
+            "catalogFileSize": 1572034,
+            "downloadedBytes": 1572034,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00193",
+                "sha256": "2bd140617915ecefa46335cdc11e54dc269ba661f88a0fb2193f4feda73bccec",
+                "size": 1572034
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00193/SoundBundleBuildData.json",
+                    "sha256": "33e9bec2d7c08e471a7e4e8d128a93b2332f85b4630e93107e85bfff3b24fb43",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00193/bgm00193.wav",
+                    "sha256": "bab6e963011130cf75e56e9a7884668cade785bd3751a18790a4e03b6e29bc64",
+                    "size": 18819424
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00194",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "9808cdcf94ec7fd82523b7edb1f21cdf",
+            "catalogFileSize": 1982095,
+            "downloadedBytes": 1982095,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00194",
+                "sha256": "c6fd213dbd349c5a2dbf6f73c217eca906c9e9645438610694fd2fba32f9f8bf",
+                "size": 1982095
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00194/SoundBundleBuildData.json",
+                    "sha256": "0aeb840fec74de59a84f6d84c4e1b1429c52ad9e58c7548aedd512d6366c1dff",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00194/bgm00194.wav",
+                    "sha256": "b9644bdd080e467ec6473b1efb475ff317cf54555f0b556c1f59ae124e7c1bf0",
+                    "size": 23740160
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00195",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "d5585c3e4990172e55bcdce4a1d62d9a",
+            "catalogFileSize": 1437794,
+            "downloadedBytes": 1437794,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00195",
+                "sha256": "c42fdaed030cd2a923df50299a1f819b72fda2b9bf4be233bea82e083e69d827",
+                "size": 1437794
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00195/bgm00195.wav",
+                    "sha256": "fbf5f66b8d8454c2feae68827536c1d7632a29c6e97066535739ca8168f41b35",
+                    "size": 17209868
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00195/SoundBundleBuildData.json",
+                    "sha256": "fd8e911a08669d27c9326681e7e9e2ede71f55e49bcc7c8096a018b2d5168541",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00196",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "094c99cc89f02430187a268e9660aeaa",
+            "catalogFileSize": 952835,
+            "downloadedBytes": 952835,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00196",
+                "sha256": "6c5ee6057ab10d3ed27d03444ea27b34d03dda7fe21a64e9763ce9262e004154",
+                "size": 952835
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00196/SoundBundleBuildData.json",
+                    "sha256": "4be2b658691dcd25ffd6a1aadfae2b14294b40665f1b59b2e29a8c9c65894a01",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00196/bgm00196.wav",
+                    "sha256": "9f089bac5ddf3fc8b5a2475b1a3a0ff513dd2187a0c888ea081eb6a67d5ab0e0",
+                    "size": 11379712
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00198",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "3edc800e9aa2eb70a21617f49300f27e",
+            "catalogFileSize": 1798585,
+            "downloadedBytes": 1798585,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00198",
+                "sha256": "5f76f8f3efc2c60a30068f80835d874b2655d67d50e08d0ead1424bd806c3d7c",
+                "size": 1798585
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00198/SoundBundleBuildData.json",
+                    "sha256": "b00a3088cc4a767e88046cdd1202996ccf14462b26a8d6ce8dd95401f3e04ca1",
+                    "size": 378
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00198/bgm00198.wav",
+                    "sha256": "6eee2233d28660facfeadd533c6aab372f441a544e5380669b0eca80ac9b1e80",
+                    "size": 21546468
+                }
+            ],
+            "status": "ready"
+        },
+        {
+            "bundleName": "sound/scenario/bgm/bgm00199",
+            "sourceAssetVersion": "7.1.0.95",
+            "catalogHash": "63c28e15a7ffdbbbb2662b7a79c56a7f",
+            "catalogFileSize": 1208095,
+            "downloadedBytes": 1208095,
+            "bundleFile": {
+                "path": "bundles/sound/scenario/bgm/bgm00199",
+                "sha256": "842e9a4eacf1d0a5b48d08b35982f14dba80778f666b9f684b3e08baac12ae32",
+                "size": 1208095
+            },
+            "outputs": [
+                {
+                    "path": "sound/scenario/bgm/bgm00199/bgm00199.wav",
+                    "sha256": "e8e586028d995b19fbcf57632bb21ecb02735c2967c19d8717ccbf845eef2581",
+                    "size": 14452248
+                },
+                {
+                    "path": "sound/scenario/bgm/bgm00199/SoundBundleBuildData.json",
+                    "sha256": "1e4b98f17bd2722f1d787a7daad762cace66e5ceab6b7d1a5a9961b5a58609ad",
+                    "size": 378
+                }
+            ],
+            "status": "ready"
+        }
+    ]
+}
