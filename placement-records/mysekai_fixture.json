@@ -3,9 +3,9 @@
   "parent": "untitled-mysekai-fixture",
   "kind": "mysekai_fixture",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-30T22:18:26.067658+09:00",
+  "updatedAt": "2026-12-06T00:25:13.734583+09:00",
   "repository": "Untitled-World/untitled-mysekai-fixture",
-  "publicationCommit": "7d9d376bccfb518cb208b04df1102b42ae043db4",
+  "publicationCommit": "e1c48a008203da07025b38dd7bb5c28d75a98fa9",
   "extractor": "UnityPy 1.25.4",
   "records": [
     {
@@ -15802,6 +15802,20 @@
           "path": "mysekai/fixture/mdl_env0004_house_house1/MonoBehaviour-3.json",
           "sha256": "d4e860d3d2ed58301cfa352eb43fd5f9639a5fc4ebdb9c39608e20717e1760b2",
           "size": 292
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/fixture/mdl_env0004_house_house1_add_grid",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c2612a22dec5ff9f0b925b36c354cdc8",
+      "catalogFileSize": 63153,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/mysekai/fixture/mdl_env0004_house_house1_add_grid",
+          "sha256": "9ea0076ea362eaa3d38ec022d3e2f069016cdbe703f19b5c938283a806bbe1b0",
+          "size": 63153
         }
       ]
     },
@@ -56388,6 +56402,20 @@
           "path": "mysekai/fixture/mdl_pas126_fixture_doll6small/fixture_metadata.json",
           "sha256": "f2b68d34ad9adf78417af914f3a0e11f39df0741f3d7720b2d7f9c6b10e590de",
           "size": 374
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/fixture/road_common",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e5f1e0d4be349832ae9864550bf726ed",
+      "catalogFileSize": 4588,
+      "status": "bundle-only",
+      "outputs": [
+        {
+          "path": "bundles/mysekai/fixture/road_common",
+          "sha256": "14ebc56b4fdec6cf49055091208e0be440dbe805c43446417affd2d4b8746746",
+          "size": 4588
         }
       ]
     },
