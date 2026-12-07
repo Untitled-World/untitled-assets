@@ -3,7 +3,7 @@
   "parent": "untitled-mysekai-sound-se",
   "kind": "mysekai_sound_se",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-29T06:25:24.243957+09:00",
+  "updatedAt": "2026-12-08T00:03:39+09:00",
   "repository": "Untitled-World/untitled-mysekai-sound-se",
   "publicationCommit": "37083dcf7462c40d965449c849b2eb6c13e0dd17",
   "extractor": "UnityPy 1.25.4",
@@ -582,14 +582,16 @@
           "size": 370
         },
         {
-          "path": "mysekai/sound/se/fixture/eg01/eg01_testtube_explosion; mametti_testtube_explosion.wav",
+          "path": "mysekai/sound/se/fixture/eg01/eg01_testtube_explosion.wav",
           "sha256": "3fea295c6a3ee2211e3a24f075b07a589bf1eb5cde0e57013af191dc616e13b8",
-          "size": 425620
+          "size": 425620,
+          "sourceName": "eg01_testtube_explosion; mametti_testtube_explosion"
         },
         {
-          "path": "mysekai/sound/se/fixture/eg01/eg01_testtube_sway; mametti_testtube_sway.wav",
+          "path": "mysekai/sound/se/fixture/eg01/eg01_testtube_sway.wav",
           "sha256": "7ec1314a006769553ed745c5fa26c056048fdf330c230b1aa52940fdee709b4e",
-          "size": 324400
+          "size": 324400,
+          "sourceName": "eg01_testtube_sway; mametti_testtube_sway"
         }
       ]
     },
@@ -601,19 +603,22 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_eat; kutipatti_hamburger_eat.wav",
+          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_eat.wav",
           "sha256": "04ebfd3c7fdfd71975f04e02c22d45248df5b8ce8143764394c850366411e52d",
-          "size": 43040
+          "size": 43040,
+          "sourceName": "eg02_hamburger_eat; kutipatti_hamburger_eat"
         },
         {
-          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_swallow; kutipatti_hamburger_swallow.wav",
+          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_swallow.wav",
           "sha256": "0e4e32062cc9d3a7c802b9ebf0c65245ec5af9934a7fcf8599c4271e2454f1d9",
-          "size": 70104
+          "size": 70104,
+          "sourceName": "eg02_hamburger_swallow; kutipatti_hamburger_swallow"
         },
         {
-          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_throwup; kutipatti_hamburger_throwup.wav",
+          "path": "mysekai/sound/se/fixture/eg02/eg02_hamburger_throwup.wav",
           "sha256": "2b448de39516586e7a8c8333d25c2bacc58bf6025b15e66c2b64baff6b4bc311",
-          "size": 120548
+          "size": 120548,
+          "sourceName": "eg02_hamburger_throwup; kutipatti_hamburger_throwup"
         },
         {
           "path": "mysekai/sound/se/fixture/eg02/SoundBundleBuildData.json",
@@ -635,24 +640,28 @@
           "size": 370
         },
         {
-          "path": "mysekai/sound/se/fixture/eg03/eg03_book_close; mimitti_book_close.wav",
+          "path": "mysekai/sound/se/fixture/eg03/eg03_book_close.wav",
           "sha256": "aa2505e8bff6dc1086e8f7c45c3503f1eada23d6fae3cb0af571443354cf3c10",
-          "size": 69180
+          "size": 69180,
+          "sourceName": "eg03_book_close; mimitti_book_close"
         },
         {
-          "path": "mysekai/sound/se/fixture/eg03/eg03_book_open; mimitti_book_open.wav",
+          "path": "mysekai/sound/se/fixture/eg03/eg03_book_open.wav",
           "sha256": "033f6bbf9a69a8e2854946b1e00e44478220cb77373ce81e2231a86374f13c84",
-          "size": 118312
+          "size": 118312,
+          "sourceName": "eg03_book_open; mimitti_book_open"
         },
         {
-          "path": "mysekai/sound/se/fixture/eg03/eg03_remove_glasses; mimitti_remove_glasses.wav",
+          "path": "mysekai/sound/se/fixture/eg03/eg03_remove_glasses.wav",
           "sha256": "816470af04f3fd6bd87108a96ca0e231342c64edde2625aef3b3f01c025fa882",
-          "size": 70088
+          "size": 70088,
+          "sourceName": "eg03_remove_glasses; mimitti_remove_glasses"
         },
         {
-          "path": "mysekai/sound/se/fixture/eg03/eg03_wear_glasses; mimitti_wear_glasses.wav",
+          "path": "mysekai/sound/se/fixture/eg03/eg03_wear_glasses.wav",
           "sha256": "627ef6efd7bb5a08974bcf5473f7dc96bc4208df43e1c36422acc721c0ece0ff",
-          "size": 30968
+          "size": 30968,
+          "sourceName": "eg03_wear_glasses; mimitti_wear_glasses"
         }
       ]
     },
@@ -664,14 +673,16 @@
       "status": "ready",
       "outputs": [
         {
-          "path": "mysekai/sound/se/fixture/eg04/eg04_bowtie_pinch; memetti_bowtie_pinch.wav",
+          "path": "mysekai/sound/se/fixture/eg04/eg04_bowtie_pinch.wav",
           "sha256": "371fc2890eb075ed0de51cba8cae2a637255fccdfe991c654eacb6baaeb1d9a6",
-          "size": 135372
+          "size": 135372,
+          "sourceName": "eg04_bowtie_pinch; memetti_bowtie_pinch"
         },
         {
-          "path": "mysekai/sound/se/fixture/eg04/eg04_mirror_takeout; memetti_mirror_takeout.wav",
+          "path": "mysekai/sound/se/fixture/eg04/eg04_mirror_takeout.wav",
           "sha256": "2d436a0e980bc9aa7b82ce2502dd2b922f4c3532f2308b763b3fb0ad791b6f90",
-          "size": 54032
+          "size": 54032,
+          "sourceName": "eg04_mirror_takeout; memetti_mirror_takeout"
         },
         {
           "path": "mysekai/sound/se/fixture/eg04/SoundBundleBuildData.json",
@@ -2204,9 +2215,10 @@
           "size": 1864546
         },
         {
-          "path": "mysekai/sound/se/se_mysekai/se_emo_happy; se_emo_star.wav",
+          "path": "mysekai/sound/se/se_mysekai/se_emo_happy.wav",
           "sha256": "e41285c0146f98caa7f369ab3a9be805c0da8a6f2fb8df90f36d79d84009b796",
-          "size": 137972
+          "size": 137972,
+          "sourceName": "se_emo_happy; se_emo_star"
         },
         {
           "path": "mysekai/sound/se/se_mysekai/se_emo_happy_long.wav",
@@ -3114,9 +3126,10 @@
           "size": 566572
         },
         {
-          "path": "mysekai/sound/se/se_mysekai/se_tone_bird; se_tone_nothing.wav",
+          "path": "mysekai/sound/se/se_mysekai/se_tone_bird.wav",
           "sha256": "5520024dc9b1f98b067254ac5d0147aae28b3b16064e142afe8e15c186c70606",
-          "size": 1673424
+          "size": 1673424,
+          "sourceName": "se_tone_bird; se_tone_nothing"
         },
         {
           "path": "mysekai/sound/se/se_mysekai/se_tone_glow.wav",
@@ -3444,9 +3457,10 @@
           "size": 2988
         },
         {
-          "path": "mysekai/sound/se/se_mysekai/se_put_fence; se_take_fence.wav",
+          "path": "mysekai/sound/se/se_mysekai/se_put_fence.wav",
           "sha256": "9fee442a5242e55f4121d7165cb2d711fe175678b664e5eaddddbbf524a49f63",
-          "size": 6472
+          "size": 6472,
+          "sourceName": "se_put_fence; se_take_fence"
         },
         {
           "path": "mysekai/sound/se/se_mysekai/se_record_play.wav",
@@ -3464,9 +3478,10 @@
           "size": 240012
         },
         {
-          "path": "mysekai/sound/se/se_mysekai/se_rotate_fixture; se_wall_camera_move.wav",
+          "path": "mysekai/sound/se/se_mysekai/se_rotate_fixture.wav",
           "sha256": "0816c766ac83b0e6c5bb3dd5759f484b75d337298b20943f8f71803278ecef9d",
-          "size": 34502
+          "size": 34502,
+          "sourceName": "se_rotate_fixture; se_wall_camera_move"
         },
         {
           "path": "mysekai/sound/se/se_mysekai/se_secret_shop_enter.wav",
