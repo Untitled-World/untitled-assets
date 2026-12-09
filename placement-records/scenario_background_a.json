@@ -1,0 +1,5218 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-scenario-background-a",
+  "kind": "scenario",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-09T09:35:20.985067+09:00",
+  "repository": "Untitled-World/untitled-scenario-background-a",
+  "publicationCommit": "8bac62a7bf504aadf5da501558327005cc3b60c2",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "scenario/background/bg_a000000",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f60b7de9264734d124cf0e7a35518c54",
+      "catalogFileSize": 6765,
+      "downloadedBytes": 6765,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000000",
+        "sha256": "65a52d1f229f8572497e0e277448f8221184c1b03f5ef86d45b83be65512f968",
+        "size": 6765
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000000/bg_a000000.png",
+          "sha256": "c6165abd914c8602cefc39df3556202f026b02f5c2dde0c7189e3dd434e86f0f",
+          "size": 13157,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2004f014f5ffd48346d9d2dabb23b2a5",
+      "catalogFileSize": 1101450,
+      "downloadedBytes": 1101453,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000001",
+        "sha256": "27658743b0b0eefe90176f7faf451075f4e497ae88f062c65caf235162aa3a13",
+        "size": 1101453
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000001/bg_a000001.png",
+          "sha256": "640f83dfdb70383ab474d86b87d3638f45f05cdcaf80fa3734a89a9558dd71c4",
+          "size": 3043841,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000002",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8046a10c24bcf8cda9736fa777df5a3c",
+      "catalogFileSize": 1095327,
+      "downloadedBytes": 1095502,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000002",
+        "sha256": "375916195011e03e88174876b131eeb94255862361717df47b7fa2ed72a6676c",
+        "size": 1095502
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000002/bg_a000002.png",
+          "sha256": "49ae496c7c028d5ebb59e32d08fe9fad585274a15a36bb3049627a378760fd3e",
+          "size": 3101090,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000003",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ff3f3921ddf095c0d14d55e9edde37f",
+      "catalogFileSize": 1099021,
+      "downloadedBytes": 1099104,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000003",
+        "sha256": "9b8189c19b431e15eba19f93189631c2e6a6c05ebc51bb48be078d37ce31bfe5",
+        "size": 1099104
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000003/bg_a000003.png",
+          "sha256": "a6c0590656b47a475afa1ed6c737258bfdf3596983ab275e162cdddfd04343a6",
+          "size": 3141141,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000004",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ce2def20c5afd1854e28608624fb4726",
+      "catalogFileSize": 1107456,
+      "downloadedBytes": 1107437,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000004",
+        "sha256": "65b8a3bc0dad9edcfca7f10804764814a0cf51737abc293b7cdf0c138662f108",
+        "size": 1107437
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000004/bg_a000004.png",
+          "sha256": "a84a881b9f0eecb2140fcf833b344909558f4fad430329cfebd322290a544155",
+          "size": 2918263,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000005",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cc9681c2544c99dcb1d718f81dc28b41",
+      "catalogFileSize": 1116884,
+      "downloadedBytes": 1116896,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000005",
+        "sha256": "b9d122d7b0865dbee8d15822905fd9e15a866723c917d07a4759594530df03b5",
+        "size": 1116896
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000005/bg_a000005.png",
+          "sha256": "b9b8eed90f6f5883195de05f08d5637e697ad50e8d803c678425b9466a3eb13e",
+          "size": 3219811,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000006",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d260be6c6bb7cf35cfd9e88c3bbf261c",
+      "catalogFileSize": 1088856,
+      "downloadedBytes": 1089670,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000006",
+        "sha256": "f95c0a9d7c39bf91f512fc578fbfac6c8f7cce1541dc409f4facf9a1362725af",
+        "size": 1089670
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000006/bg_a000006.png",
+          "sha256": "4006f78df22bec2e5e607137c00b48781c1f1179f1ca3388cd77199648d03fa7",
+          "size": 2645185,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000007",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e53d686e89f724184d86b6ac66314313",
+      "catalogFileSize": 1013646,
+      "downloadedBytes": 1014282,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000007",
+        "sha256": "cc40597e6954739592e53e71012ee80ca5d346c4f415ee5f9f16d4f825686f76",
+        "size": 1014282
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000007/bg_a000007.png",
+          "sha256": "81aa9103475d810f799f96d2597d73126be685f68d7b3d636f9189a8417e7591",
+          "size": 2274709,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000008",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5e686d549de735e82b87d0b0b470a6c9",
+      "catalogFileSize": 972830,
+      "downloadedBytes": 975951,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000008",
+        "sha256": "10e695daf84b08a7c9c5609fa96f1703e2ced79482a644ad8cc872e76f10158a",
+        "size": 975951
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000008/bg_a000008.png",
+          "sha256": "e81a221ac7326e9f4876b100999f8ba874f14448316773821b351b1d0494a9ef",
+          "size": 2110583,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000009",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "91b9613fb0e15c3c8331c7a1bee29d45",
+      "catalogFileSize": 1031326,
+      "downloadedBytes": 1031344,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000009",
+        "sha256": "42f893bec28770e160a97bc345a46769ff8c9c6726f3e62283d6989f672192b8",
+        "size": 1031344
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000009/bg_a000009.png",
+          "sha256": "4402336c30962d447b744aa824717cd3fdb1fa7b3cee7a01cc40f11c51fe0faf",
+          "size": 2746620,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000010",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4a45634d743aa32e0fe2b1cb97b23022",
+      "catalogFileSize": 1017597,
+      "downloadedBytes": 1019278,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000010",
+        "sha256": "f574033a51ea37ab1ab863c8d5aae36a9a16ba8cf4e1d80471ea60797fa36e80",
+        "size": 1019278
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000010/bg_a000010.png",
+          "sha256": "e25be247a414338172359ae004d04250f76762a4ad60b4061140a0803a7bd2bc",
+          "size": 2428316,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000011",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2408bf3c5954f1c9f9c30f5d3ac0aa6e",
+      "catalogFileSize": 1128538,
+      "downloadedBytes": 1128837,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000011",
+        "sha256": "0d7756096a3f2d5a52236224442b241ac45de3efc316461da64259fc6e9b9642",
+        "size": 1128837
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000011/bg_a000011.png",
+          "sha256": "23487aaba791101100c877e778b3933c5a7fb993d6459ad9981830aab7b37a7d",
+          "size": 3540727,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000012",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dd71140869a43d3415f9d7c785dd8409",
+      "catalogFileSize": 949321,
+      "downloadedBytes": 951376,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000012",
+        "sha256": "f45ab322310f588c964c1e273d8702fe708e1fc36e752bf74a885de6553d71b5",
+        "size": 951376
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000012/bg_a000012.png",
+          "sha256": "e9030046c2d4aa31a62f8998abd1ab660ea716a83aa507231f3b8516e564b81b",
+          "size": 2079355,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000013",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cd6ffebc103448f883273a52d2f92d01",
+      "catalogFileSize": 1082526,
+      "downloadedBytes": 1082771,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000013",
+        "sha256": "dd38e763ccd88458d1ed3d9aedd3d09527efe8c98a3f2799b68ff8e996a997ef",
+        "size": 1082771
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000013/bg_a000013.png",
+          "sha256": "fee07d7f14490e8faedacfdd0278955ad3320090ffde9cfb260fd17527520bbf",
+          "size": 3414100,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000014",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6ee8c170f5037b6963d779c7575645d4",
+      "catalogFileSize": 1102255,
+      "downloadedBytes": 1102593,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000014",
+        "sha256": "2a2ecdf4ef090e96da45339b58c8156abd4de6dcde9398b4ebdc3383897a55c0",
+        "size": 1102593
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000014/bg_a000014.png",
+          "sha256": "f55d45dccee12f4dd701256c279e7f5d8b7a38053be9270abfb60a296d733d47",
+          "size": 3045586,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000015",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cdb38c7201dc2a4e6d187b330c20bb8f",
+      "catalogFileSize": 936014,
+      "downloadedBytes": 937791,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000015",
+        "sha256": "70e5c30ff3e8318b60402453d5663af544ed7b2b1963b3ece15c93dde41760a2",
+        "size": 937791
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000015/bg_a000015.png",
+          "sha256": "3dc8cf113514268a66d73503a4d57e3792199cc9092bba83ce80b25d49d204d3",
+          "size": 2452606,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000016",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9f0ce54d9ff7b0f24bdb903ee403319a",
+      "catalogFileSize": 1050791,
+      "downloadedBytes": 1051067,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000016",
+        "sha256": "2bfae617737e3f2948ca28886897c2e244cd81b2a2471b467cc65ab8fe2bbadb",
+        "size": 1051067
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000016/bg_a000016.png",
+          "sha256": "c235746ed142265d9697acb5f60af84198df2b974e1db500072c6c6da5519aaa",
+          "size": 3205271,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000017",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "44ee059d8f0791068c693e8bd0d55855",
+      "catalogFileSize": 1081239,
+      "downloadedBytes": 1081602,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000017",
+        "sha256": "8a4e397a1e79a26f23f483bea9f908b833a81d9f33d62573a2a7a5c5b11fedb1",
+        "size": 1081602
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000017/bg_a000017.png",
+          "sha256": "77c9fbccca0e78de70410c42132e1b24b22944e90b37a0664ffd6bc85add6549",
+          "size": 3191293,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000018",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "26348f64d14fa44a9d3945310399f520",
+      "catalogFileSize": 1048106,
+      "downloadedBytes": 1048687,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000018",
+        "sha256": "fa1c6960988cbe4c7fe6d65419ea66c70fbbfcfe8a0cbe3efa75a212dc75c82f",
+        "size": 1048687
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000018/bg_a000018.png",
+          "sha256": "03a540fb1c7aa2dfbc759ba337554cfc08f895b48215191bcca5c4a178460e82",
+          "size": 2550726,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000019",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "606894899468470f880464f6b78cb993",
+      "catalogFileSize": 932284,
+      "downloadedBytes": 933155,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000019",
+        "sha256": "e50bcba3ce180aa348432443e3f8d32a7c774f47a04c7088b1160b36d03d5bdb",
+        "size": 933155
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000019/bg_a000019.png",
+          "sha256": "185b5c2f92de40dc164a9b47a9ce01d0c2c535bda73454a6ec5456913d3d1534",
+          "size": 1792647,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000020",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c104d07a9a82a33aedf99a35b862f1ab",
+      "catalogFileSize": 1057725,
+      "downloadedBytes": 1057727,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000020",
+        "sha256": "171f227adbd3acc1f1c9d6158b08b1391f54bdb829059ccc7b934fb5277aa450",
+        "size": 1057727
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000020/bg_a000020.png",
+          "sha256": "2004aeec43eaa9fc00f6d930036552e3f28364dfa2369a42c0307488a445174d",
+          "size": 2754929,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000021",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ba4ea0fe322eb74620c07edd2d1902f9",
+      "catalogFileSize": 1019081,
+      "downloadedBytes": 1019393,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000021",
+        "sha256": "889dd57a37422482a470bdb03f3b3bda9600034ffbf2f992ee5c0e0c07123303",
+        "size": 1019393
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000021/bg_a000021.png",
+          "sha256": "f31b831e3ce1009d5d197b1e02a8ed0d7e20a943b0642222f33daa2749a82f65",
+          "size": 2548995,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000022",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "beeb600b979afbc4c541bcd9fe6f4ad3",
+      "catalogFileSize": 1084265,
+      "downloadedBytes": 1085153,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000022",
+        "sha256": "ec9442d5f6c01c7c34216563793a7cb66e9f1a66460134c9e00e88f8a302de83",
+        "size": 1085153
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000022/bg_a000022.png",
+          "sha256": "0b9fc5f4ede103032c8a951d2c595d728027bcad1ae916c57f7c8b30fbe32173",
+          "size": 2910553,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000023",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9b670a0fb2ac88ea113173647cf2f36b",
+      "catalogFileSize": 1084471,
+      "downloadedBytes": 1085347,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000023",
+        "sha256": "1d3174b2699bde21b1d7a1ab2a5f1f818bb6b52991f89663151951c051bb607d",
+        "size": 1085347
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000023/bg_a000023.png",
+          "sha256": "30b1ceb94423899c8f6cfdea596edd087e70d6e2b64560ee40c9de3faa3b6863",
+          "size": 3070451,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000024",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1f8b5854f12a67965a624ee297776ce0",
+      "catalogFileSize": 1038625,
+      "downloadedBytes": 1038993,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000024",
+        "sha256": "db5fe55817e3cd0c50e4e3a087fe5f39e392935de4832aa1fba2df54c36e45bf",
+        "size": 1038993
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000024/bg_a000024.png",
+          "sha256": "d568c796221c439ce5816ff106cd0f54be9ca89f754c749cc40704412863cfd3",
+          "size": 2627125,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f16db8c37f9ec17b723e8c2f3245556f",
+      "catalogFileSize": 1053889,
+      "downloadedBytes": 1054552,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000025",
+        "sha256": "e8f97755403a7f0a42cd5774a7a66cfae8984f604881872fae759b64f266a3ae",
+        "size": 1054552
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000025/bg_a000025.png",
+          "sha256": "ab3148030aa6c8a400d5db981f7d205cb4155654d73838ee21f735579dc1b054",
+          "size": 2506312,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ea5bbf1587cebdea472b98ffaa18a72",
+      "catalogFileSize": 1070256,
+      "downloadedBytes": 1071066,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000026",
+        "sha256": "fda6fbe242ad437ac591019febe3f2ac007d74df86c2380c518de105e2c2fe2e",
+        "size": 1071066
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000026/bg_a000026.png",
+          "sha256": "3024902c03308c84a15ebae6f1b74c49629c719d7f3cb6f08f7e35318054c1ef",
+          "size": 2908505,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000027",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c2410bfa9847e2f065a40e154d24879b",
+      "catalogFileSize": 1095402,
+      "downloadedBytes": 1095641,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000027",
+        "sha256": "a3b71aa8ab47fe6938587b734e6a9d43d23bbfb640d76f9cbe598d32d44b0818",
+        "size": 1095641
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000027/bg_a000027.png",
+          "sha256": "ba12fe0c13698743e003973542e75f4ec15eefa7e7ea36db238386aef355b223",
+          "size": 3005326,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000028",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "45862080ab6ee71106461c4f7690148d",
+      "catalogFileSize": 902034,
+      "downloadedBytes": 904481,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000028",
+        "sha256": "51563e181cc179f0799e91ccbf822cea51985fa37fc7227c750cfdc8ac984aa3",
+        "size": 904481
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000028/bg_a000028.png",
+          "sha256": "80fddcb3a607edcc78b5ab8e498fa36a29855d12083bc8531d4c687a41a95b5f",
+          "size": 2172273,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000029",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0c5146af732bae73b8a9d2260e0c72f4",
+      "catalogFileSize": 1043747,
+      "downloadedBytes": 1044838,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000029",
+        "sha256": "f80988acf2c99781fab6454e5cb50a2360c57458b6d4a2c17c169806a052a777",
+        "size": 1044838
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000029/bg_a000029.png",
+          "sha256": "c889f131c034433b61ee519c7cc627043540190320cc8a4843401726eeffbba7",
+          "size": 2728944,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000030",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ddf1ebdfcacab86e9b1d0c87c4613d91",
+      "catalogFileSize": 1065064,
+      "downloadedBytes": 1066515,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000030",
+        "sha256": "d50e7ee28ae7d49509bc76c304bd04c9bc100ed25c32f7c279d9564c37000a6c",
+        "size": 1066515
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000030/bg_a000030.png",
+          "sha256": "ff4d75dc2e1d4dcf205b1ce35b1a81e0549130004c4e6ce35fd8d025c3218736",
+          "size": 2997184,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000031",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "82dc3f951004a8b8b0c21b38c3cb3880",
+      "catalogFileSize": 1080768,
+      "downloadedBytes": 1081578,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000031",
+        "sha256": "d5a4d38cadb46c3f025fc6af1415cdd1efb82cd7b462f3b222540abf67c93480",
+        "size": 1081578
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000031/bg_a000031.png",
+          "sha256": "1f04fb4921a47e08dd5320809886097193f8072f2846d8499677031fd672187e",
+          "size": 2881847,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000032",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7962b1dcc7c352db5d325f89fdefafeb",
+      "catalogFileSize": 2072519,
+      "downloadedBytes": 2074632,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000032",
+        "sha256": "6ccb0a4568186b574a163fba469cfa27391168c6303a9626b7ed5695ec1f4994",
+        "size": 2074632
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000032/bg_a000032.png",
+          "sha256": "bdba38ca9d79fc36daf70830804ac4a1e7327e9ecf7442f35808f814bf470571",
+          "size": 2589086,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "scenario/background/bg_a000032/bg_a000032-2.png",
+          "sha256": "d1a4f319ae3fd42b1c9d6caee399390242ac4e31619b949495b71321c65f6951",
+          "size": 2471499,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000033",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d8672c90dd0bfba37d2e6c6c9bc431d5",
+      "catalogFileSize": 1014256,
+      "downloadedBytes": 1014740,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000033",
+        "sha256": "4d0c7bd55c6905c792233c91fb0222f4975902190c30efcecd3e11c0e6802ed9",
+        "size": 1014740
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000033/bg_a000033.png",
+          "sha256": "320297e31b4dd3356091a1e98d7a0601f97bf377529987c2cf3b9294c3ea5117",
+          "size": 2486368,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000034",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "be281653c6fea313250b8303fc567049",
+      "catalogFileSize": 1018721,
+      "downloadedBytes": 1019827,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000034",
+        "sha256": "d487d2946471fd98a04ee0aabae9038531fee458f5ad19286eca6f4d79c5471f",
+        "size": 1019827
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000034/bg_a000034.png",
+          "sha256": "814754d68fea8e94637b678bafff78faa54faadd6052125477824bffcaa22adc",
+          "size": 2434656,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000035",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e544e618e5bb8cfde2da4015bae87c88",
+      "catalogFileSize": 999670,
+      "downloadedBytes": 1000938,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000035",
+        "sha256": "6f4450d25498b2ff880c37f386e7ddacd57ecd8cfeaf601a06d00bcc69dcc881",
+        "size": 1000938
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000035/bg_a000035.png",
+          "sha256": "415ba6bda9c1d009494c6a4b8f4a1afb98b828a18ea115c2e3031d9b3e167055",
+          "size": 2305443,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000036",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "02d26f5bbf584ff5a04cfc2f25f201a9",
+      "catalogFileSize": 1044006,
+      "downloadedBytes": 1045992,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000036",
+        "sha256": "b990e7a0630a6e1b3de5f4b67cba17996f20181b25d80d170c1455ce2037eef3",
+        "size": 1045992
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000036/bg_a000036.png",
+          "sha256": "a549c5ed854de66415dc75ec08026bec6427c2c6a52d4d81f044a895dc18897a",
+          "size": 2326173,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000037",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7440556fac0ecb4e0146bb369f2a9111",
+      "catalogFileSize": 1009957,
+      "downloadedBytes": 1010328,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000037",
+        "sha256": "178f3ef42534c23600fa46b9ebdc422884b5cb12a4f1e770cd650d8c24b8912a",
+        "size": 1010328
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000037/bg_a000037.png",
+          "sha256": "13711f007b7e2e4806ff7afa91ff856b0f9174a1915cabbc673bd756523b2b9c",
+          "size": 2825867,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000038",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "15e56623a1df3edc31a7d2ae9910e3cd",
+      "catalogFileSize": 1068775,
+      "downloadedBytes": 1069508,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000038",
+        "sha256": "f1a9c0738bc1e1a1ccbeb56757863acb1a67df57aad41e3732a9208ba88d0211",
+        "size": 1069508
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000038/bg_a000038.png",
+          "sha256": "53a36ff99ad716b05b769d43c91173b232dd2dc379a4c9efc6b62555bf4184fd",
+          "size": 3220192,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000039",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "160eb4432258f66cdac849669afd491b",
+      "catalogFileSize": 1035019,
+      "downloadedBytes": 1035793,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000039",
+        "sha256": "5cbd528ce835f0794b54c41a67b67daaae567b4e51d5aeb24639b8f98af58bd6",
+        "size": 1035793
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000039/bg_a000039.png",
+          "sha256": "4ec5b1cc5b7c6c6bdbc69a6f78a41765c524a8fa462f6d8553ecc4e4208ad433",
+          "size": 2345896,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000040",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0804615fac0e3bbf74120eb12fa659e9",
+      "catalogFileSize": 1085757,
+      "downloadedBytes": 1085700,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000040",
+        "sha256": "94c323dca79892c4375fd351aa33da8f0571665aba3515268042174e0f3fa9d6",
+        "size": 1085700
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000040/bg_a000040.png",
+          "sha256": "256389892698686d61efc709dae5a6c9eeca89e9eb3a7f6e46a9a8b4797cd21e",
+          "size": 3255348,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000041",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "38bd7c45ecaf7ec236768fef5eb705c6",
+      "catalogFileSize": 1016510,
+      "downloadedBytes": 1017021,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000041",
+        "sha256": "b65b6f46515e02fb901c0f5aa0dfab580e63ded1cd24fb3c8ece163ea5820718",
+        "size": 1017021
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000041/bg_a000041.png",
+          "sha256": "3f68cc2f050dc9cc1a07d2d5906ec80ebeb15b05426ac1c2213c63604b1439f5",
+          "size": 3413682,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000042",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2c25607ede17fe9aa8138c348d23bad3",
+      "catalogFileSize": 1086058,
+      "downloadedBytes": 1086072,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000042",
+        "sha256": "7d54ef8037953f4aa09a1cf9d7be6bc060bbd501158c633172911b3c1f9c4ba1",
+        "size": 1086072
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000042/bg_a000042.png",
+          "sha256": "6a4b116f27703371389489548c6d5e9ca2e9db80bc559167d943cadc5cf0806c",
+          "size": 2822248,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000043",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cc26844803228cd8837f83f37fa8b3f3",
+      "catalogFileSize": 1085435,
+      "downloadedBytes": 1086157,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000043",
+        "sha256": "9e3b5ea819d853b67d51105f6354031a4bb3c8b7e69c3fd340f2cbea0aee6f73",
+        "size": 1086157
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000043/bg_a000043.png",
+          "sha256": "3a6a79861a4757036f96dcc71840469b73376d6d44fd6a07d0ea5729937d3279",
+          "size": 2738207,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000044",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "46a44f7656110f7e0034c34ace7bf6b3",
+      "catalogFileSize": 1058777,
+      "downloadedBytes": 1059465,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000044",
+        "sha256": "496de6aa211cc1dd8f1839dc3319330b2958bbbceb0da68f5db435303c406811",
+        "size": 1059465
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000044/bg_a000044.png",
+          "sha256": "107bbd34f6ab78086bcaf2599ab7fd6ee88afd664f5450bffe869e1ae00fff0a",
+          "size": 2774691,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000045",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f2d9878cd58a84427184cd04491b1a21",
+      "catalogFileSize": 917228,
+      "downloadedBytes": 917243,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000045",
+        "sha256": "5ae5a921ddae48bd972016dc60d9e429c0bbb46407c964b4c12df9165cdbaa89",
+        "size": 917243
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000045/bg_a000045.png",
+          "sha256": "1bb39bd10e7151c75a31c1835c7b61e98e059b20148ac096b60882c91039dca7",
+          "size": 1672507,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000046",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ab19e1c5c15f12a3647f85dae34c4b39",
+      "catalogFileSize": 1045886,
+      "downloadedBytes": 1047075,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000046",
+        "sha256": "9a47f727d118d6ad1c6c3eaa81a251c8f85485ba372ab51a16f91004a0a15d77",
+        "size": 1047075
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000046/bg_a000046.png",
+          "sha256": "a233259f51da242710e0bca7468c1af19b95822f83fd949644979b33bc75ff0d",
+          "size": 2937332,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000047",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "daa824f520acdec02812350162858714",
+      "catalogFileSize": 939954,
+      "downloadedBytes": 940914,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000047",
+        "sha256": "ca663170765faeb39f4e653ad3cee4dec50596020c6072229c461bbbd3446aa9",
+        "size": 940914
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000047/bg_a000047.png",
+          "sha256": "76383ff1604e5e5135904c709291b033d9cd7eba6b2264f2b53b7f403f89a905",
+          "size": 2198687,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000048",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "52062c449f132823924524ad0fce8624",
+      "catalogFileSize": 1001013,
+      "downloadedBytes": 1001012,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000048",
+        "sha256": "9cd422313ce32dbd3e0b8700f47a8b630feb94ef89c713000ff1acb40c550cb4",
+        "size": 1001012
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000048/bg_a000048.png",
+          "sha256": "316536c1c246930fbcf8fcbccf506fbe5751405361594b296666005967a28620",
+          "size": 2064192,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000049",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "00d17468441338ff8c41c370c5936e37",
+      "catalogFileSize": 1074686,
+      "downloadedBytes": 1075388,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000049",
+        "sha256": "a9b28a1520fb685e59a14643edd28766c65a75875f3a34c76c378c614d7254c4",
+        "size": 1075388
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000049/bg_a000049.png",
+          "sha256": "be4fbf4de9cfb5af1db4b8d9236f8c5d1dc376c5349eb005c1e8186b4a14835a",
+          "size": 2877286,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000050",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5efe80471611f778c19823b796a9bc8b",
+      "catalogFileSize": 999772,
+      "downloadedBytes": 1000803,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000050",
+        "sha256": "c96d146b791e6238262a801c0f061a4a50826f837a76ad831df00fc2bde1126c",
+        "size": 1000803
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000050/bg_a000050.png",
+          "sha256": "8d8aea73d07bb1c051df0632ed9643d52c37c8143e45f8c313f3a53cceea77b2",
+          "size": 2846358,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000051",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3f0082e5327865c11ac23d646a5afbe5",
+      "catalogFileSize": 1042252,
+      "downloadedBytes": 1043864,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000051",
+        "sha256": "525992522530ab601f58fde32f2e86ee849bad4840f66f933d028cf7e76a608b",
+        "size": 1043864
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000051/bg_a000051.png",
+          "sha256": "6617725c6b5311de2408c3d7bff43a08f31d8483ba2bc8e2d10ad745aa7950bd",
+          "size": 2448037,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000052",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "45fe15a15c52119bb099c6c77f7db002",
+      "catalogFileSize": 1033338,
+      "downloadedBytes": 1035050,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000052",
+        "sha256": "36c0dbbae9ae626be919ca1a90486003823ee30c4e94451b7ba5cdedd3f750c3",
+        "size": 1035050
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000052/bg_a000052.png",
+          "sha256": "d37f901e6749798aba10f39d1c89f866aa091cfdf6fa7ee5cd4f4aeab02a3d1e",
+          "size": 2299517,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000053",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "36b9a6f06579edb606580fd5ec721217",
+      "catalogFileSize": 1038552,
+      "downloadedBytes": 1040160,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000053",
+        "sha256": "15b7b2af6237dae9b4921430c726ae7ab995b69bc190c0585bb8b3fad3ae7acd",
+        "size": 1040160
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000053/bg_a000053.png",
+          "sha256": "17b7d1c69ec9196f1eccd0ef125ff1fae0598fda6d17a6ec93e2f3307f31e4be",
+          "size": 2381672,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000054",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d6dec2fe9d9105054b6acf8830008e4d",
+      "catalogFileSize": 1023412,
+      "downloadedBytes": 1023806,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000054",
+        "sha256": "e729534ab4434c66603af852d636344d721aa4f9e7b2ee9d4c5269ddb51c0bc1",
+        "size": 1023806
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000054/bg_a000054.png",
+          "sha256": "7d394ba2010c42b12ae35b53eba5ee956f656ba8984c79721788023361241225",
+          "size": 2724186,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000055",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f32f430a612e2b79dd6c7eadf3e3e172",
+      "catalogFileSize": 1020984,
+      "downloadedBytes": 1021909,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000055",
+        "sha256": "2547a9921fe6d52668e7eaade8e19d90f636386e3af6876262cd0df2335120f0",
+        "size": 1021909
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000055/bg_a000055.png",
+          "sha256": "1a510e569b9be60dcbca93b89f18f5bdb79b6749dc91fde737f4ed2d96ac4f9c",
+          "size": 2678445,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000056",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0cbe2179ea51bfab982186231229e24b",
+      "catalogFileSize": 1053619,
+      "downloadedBytes": 1053927,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000056",
+        "sha256": "455faf862b237d7a5987cc094ad4435ab857ff9e20b060f0c42057f95f2b89c6",
+        "size": 1053927
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000056/bg_a000056.png",
+          "sha256": "bd171e57c4ea38425c2f90906559458db4435f5d1ed2f99805a258a3f13bc63e",
+          "size": 3147993,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000057",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7dad8d45a7db761ddb78291cf78705b5",
+      "catalogFileSize": 1099204,
+      "downloadedBytes": 1099244,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000057",
+        "sha256": "66b9f0aa18a59eba5de24eefb7e7c841b10225955042f149b9adc772ea19e640",
+        "size": 1099244
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000057/bg_a000057.png",
+          "sha256": "0238807d7ddafbf87264f32d2503a44554a6d7524b7e1944f82abd305651cd6e",
+          "size": 3719316,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000058",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b9e4607a01e313f8abafb6ae3ad9abd5",
+      "catalogFileSize": 1092824,
+      "downloadedBytes": 1093087,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000058",
+        "sha256": "3f15528ffff501c560ab942db2f0684d9731c8832bdc3b4fd7bd08ba79fe963f",
+        "size": 1093087
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000058/bg_a000058.png",
+          "sha256": "fb9c38cfcbf7baa1d7bff87fbd7f0768cacd0a0025ff6707e817c7f427448cbe",
+          "size": 3142663,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000059",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f164819b6814aa323adb8ee4f175dfff",
+      "catalogFileSize": 1015966,
+      "downloadedBytes": 1017126,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000059",
+        "sha256": "0d27f73724aea5fc3ed3462078f92805ab5ad640476fc943595162cc9aa88667",
+        "size": 1017126
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000059/bg_a000059.png",
+          "sha256": "c9af273c5993a85b6ac13d2c9dc3c5c2a3eab0409541945d48d0e10f5e2c1588",
+          "size": 2398022,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000060",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fc7ed6bb0edb9d9940ebaecaf445cb26",
+      "catalogFileSize": 986494,
+      "downloadedBytes": 988506,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000060",
+        "sha256": "276f5cc6cd2d8e8ba58921c7fb46b11349f166acdbde181e5045bcced374fdca",
+        "size": 988506
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000060/bg_a000060.png",
+          "sha256": "445ae96e6a05a49db1381cec177d52fa7a2da0556aef9f900a844c83bb8e3d5f",
+          "size": 2049005,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000061",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c9a2b480ae2439de2be9574772b0b0c3",
+      "catalogFileSize": 1037374,
+      "downloadedBytes": 1039647,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000061",
+        "sha256": "9503dc8e1b1825176187fad8abe644ffd6f43e08b292d9490611fee76803817d",
+        "size": 1039647
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000061/bg_a000061.png",
+          "sha256": "a27ddf02b6414411572751433764dba667f4d84d4028b606638ff9c3f6e9b3b1",
+          "size": 2062972,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000062",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c86f93f712ef3ea2523beabfa10b9787",
+      "catalogFileSize": 1049746,
+      "downloadedBytes": 1051540,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000062",
+        "sha256": "4a4d43131c3d6054d019f71d6ea06eca63079751cb46895f57aa01f7b254b952",
+        "size": 1051540
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000062/bg_a000062.png",
+          "sha256": "e49f5aba1c31c079a9d3cf36ea0596c3263478a197d5f6f73615067d2ef2e1dd",
+          "size": 2606433,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000063",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f8ab10d2ccdfafde23a1387234ccfd71",
+      "catalogFileSize": 1123429,
+      "downloadedBytes": 1123408,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000063",
+        "sha256": "fa46595515368ed769699afe758f47465e5de7d5a64ab746748209f7dcec4a54",
+        "size": 1123408
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000063/bg_a000063.png",
+          "sha256": "46a841eef4b234bd8bf98103c54f7ff5584428cebcf5075f21b74226bfb3b2de",
+          "size": 3611933,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000064",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7a0686f730a0050f959109e98bb62e4a",
+      "catalogFileSize": 1069828,
+      "downloadedBytes": 1070675,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000064",
+        "sha256": "b04369aef561a8194eecf0fc3899475fe8c5c1c33d31b8c31e1b79c92548d0ea",
+        "size": 1070675
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000064/bg_a000064.png",
+          "sha256": "687eb749d595a6efe6df544a2a97db525540952c597e892bebdd1714fb987784",
+          "size": 2747087,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000065",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "335457ac71b4a16519eedd899789962a",
+      "catalogFileSize": 1033401,
+      "downloadedBytes": 1033855,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000065",
+        "sha256": "6143af6b4e35d1e6ae035c5636ac6b3ed71be8a5715bba78eda40b61d0bb0639",
+        "size": 1033855
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000065/bg_a000065.png",
+          "sha256": "049099fa5664f59891088a7dfcbe9f2d7704b3bbd04bfa78e6516382e3ce4ba9",
+          "size": 2074035,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000066",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "acea59aff1167ef5ff787c3818c40381",
+      "catalogFileSize": 1013887,
+      "downloadedBytes": 1013877,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000066",
+        "sha256": "bfc61de713249d412a907ad314ac5c1c97431c75683553d4239a16c4e03fffad",
+        "size": 1013877
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000066/bg_a000066.png",
+          "sha256": "3c104a28cfd79e2794a6038a1bab76d497fe3b8f75fdd2a33627b7af5956236c",
+          "size": 2084946,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000067",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "007548c836fa8bf0b8cd41a6f8abb9b8",
+      "catalogFileSize": 951963,
+      "downloadedBytes": 953158,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000067",
+        "sha256": "6a779f4162dfc2c97add1352039e98800c64aeb393ab8ec455b14bcba357e6ef",
+        "size": 953158
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000067/bg_a000067.png",
+          "sha256": "d11a31a993a8ec6bf860d76a454e0f626f26ccbb7c91e863c79c0286cdd7ffa2",
+          "size": 2055065,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000068",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "632ff5fde6711172a61d70be2f306b5a",
+      "catalogFileSize": 1030351,
+      "downloadedBytes": 1031522,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000068",
+        "sha256": "4aea032cd287817a415e8b2cf8a4daa7300f8f1b0397e1e61765382af6e9cf4e",
+        "size": 1031522
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000068/bg_a000068.png",
+          "sha256": "bf3d452f332ec9e8d3e94ccfde423efd41353a771a234dc1e67c4292d8425431",
+          "size": 2274870,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000069",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "31053c36aebc0b777623d0cc106126eb",
+      "catalogFileSize": 1102440,
+      "downloadedBytes": 1102706,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000069",
+        "sha256": "61ce43537e2f1d48d422f560b7f092494758b8c6fa80fde3863676ff680fa3f9",
+        "size": 1102706
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000069/bg_a000069.png",
+          "sha256": "4db2123c32f2b918ced104c34439024677e24fef1585226c86721146671ff94a",
+          "size": 3010179,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000070",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e533a453732c40a41eed1891e634c90",
+      "catalogFileSize": 1029645,
+      "downloadedBytes": 1030075,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000070",
+        "sha256": "88460b5b351797c46501b82d3a2498633d190c75486fcc8f04766eda5ecd37f1",
+        "size": 1030075
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000070/bg_a000070.png",
+          "sha256": "aee1b931b71c55e8b4ac2e574164d3ce864e70185cd497e7e2ff826a38a70fe8",
+          "size": 2772137,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000071",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "64adb4fcb36aaadbaf1ac47e5a44a696",
+      "catalogFileSize": 1092898,
+      "downloadedBytes": 1094287,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000071",
+        "sha256": "7aac1ae33b5d17dd6b057e743aa95c350e5c239d8fe46ecd8db194d266847fad",
+        "size": 1094287
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000071/bg_a000071.png",
+          "sha256": "ebd40c58c3cc69a0b7db2087f6fcafff2cd18820a2b8d5358b7773fcafe056d9",
+          "size": 2966258,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000072",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3b48d0bd154b2fabdb7e2b759a10967b",
+      "catalogFileSize": 1096613,
+      "downloadedBytes": 1097957,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000072",
+        "sha256": "db68867a5d2cad71e1889f956c2601dc287005591b504cdd75a6b4371b3c3f43",
+        "size": 1097957
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000072/bg_a000072.png",
+          "sha256": "540cbce7ed3948b254442f3ee551ff0c6c698f4173d7fcd064bbecff163a6b89",
+          "size": 2782976,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000073",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "12cb4422729b08dbb3bc26686c6fc85f",
+      "catalogFileSize": 999497,
+      "downloadedBytes": 1000532,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000073",
+        "sha256": "8d57510f25fb46011f848e642cc1d5f60066725a799c8a4a7ed29c0701f15d82",
+        "size": 1000532
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000073/bg_a000073.png",
+          "sha256": "2ce1cf0f184c7d4d9a0e70adb0a708ea34d911fc7b1cb1d6b45fd4ecae5117d7",
+          "size": 2358985,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000074",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a49e9753274f36d7ded255db81e1982",
+      "catalogFileSize": 1093751,
+      "downloadedBytes": 1094104,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000074",
+        "sha256": "528ef6343095e3d8bc04026b76df8f571c88ca6c5dfb46892697bbef135b91cd",
+        "size": 1094104
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000074/bg_a000074.png",
+          "sha256": "f1c165470fddd97acbc7b79be528d22bb6fbb90948c30bdad963fff62a6914d9",
+          "size": 2972080,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000075",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "48a93d265eefdbf4ff0b8c34e9d486ce",
+      "catalogFileSize": 1056597,
+      "downloadedBytes": 1057504,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000075",
+        "sha256": "aeabeb6fadde6e7fa51d49b96ab8003a9596f4b75b3e736eb3dc7a9b44be3ed7",
+        "size": 1057504
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000075/bg_a000075.png",
+          "sha256": "5be47491cf328059c75f5cc95ee855ac9ac87a7f843f87a56853f97e0baed4bc",
+          "size": 2899238,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000076",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a865556a69eec1b110a307018404f5e",
+      "catalogFileSize": 1037594,
+      "downloadedBytes": 1037933,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000076",
+        "sha256": "5a800b39895428e03314b5f5c17f3044a4421f55eac8ba619bffc6c6197169ad",
+        "size": 1037933
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000076/bg_a000076.png",
+          "sha256": "97931d2e5aaf839584f1e88dac1cf05725afc4bd358b40d64492b1b0836f6d85",
+          "size": 3163475,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000077",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "aa3eecb92e3091a3843a53e2470a172a",
+      "catalogFileSize": 1056960,
+      "downloadedBytes": 1057402,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000077",
+        "sha256": "1f596dc331d13c8079adb1fb515c007e57d03c83e6925687655fdda6944b68f7",
+        "size": 1057402
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000077/bg_a000077.png",
+          "sha256": "173040481e0ff9748f723e014a0974703e276ca73dd293372d60f32b069cc112",
+          "size": 3263688,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000078",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b5290d118db1c0c2f2be4b25d92c06a5",
+      "catalogFileSize": 989308,
+      "downloadedBytes": 990805,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000078",
+        "sha256": "b30d500e487283603dd32074f04a4924037caa0ca6f8dc8f01cb2b6457d6e12e",
+        "size": 990805
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000078/bg_a000078.png",
+          "sha256": "1a843a67bc09420742a9001254a776f71ed462c2bdc8c43a7801c3913503bc6a",
+          "size": 2317457,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000079",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a4e0cb0d5f437a8169cb516fc9d6d6b5",
+      "catalogFileSize": 976500,
+      "downloadedBytes": 979140,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000079",
+        "sha256": "4b67779bc8f2ae0e27c366e5b0162a5cc104c2d97d96a8d701c1628bab3b3d73",
+        "size": 979140
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000079/bg_a000079.png",
+          "sha256": "cd00a69769ead8a8f35a22e184f158ecf43a02a076e7e0689bca818379200580",
+          "size": 2373666,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000080",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "baaedc261abbbfe6a8268ed068281ed7",
+      "catalogFileSize": 1072260,
+      "downloadedBytes": 1073098,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000080",
+        "sha256": "cc9d517ed173b13ca19c64d3d02d1522317a598e829defa95000acc69b8e0303",
+        "size": 1073098
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000080/bg_a000080.png",
+          "sha256": "ffdffd347f6a868e1ca3eb85f6e316e38bdf5f4b0421f54fac70fd2a8ecf7c56",
+          "size": 2578301,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000081",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cd0d3b552ac230e10919f8c49179a63c",
+      "catalogFileSize": 1045228,
+      "downloadedBytes": 1046169,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000081",
+        "sha256": "1b89e530350ad78e98bd8c8b9c5e2d31eebf7137c82430b61313ae421758060c",
+        "size": 1046169
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000081/bg_a000081.png",
+          "sha256": "53213eb0325976a643f365369d1e2c2a4dedb1daeda2d0889f29e6cae52a6aa9",
+          "size": 2603130,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000082",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ed9e61ad628b20476940c20e8092ef5c",
+      "catalogFileSize": 1049828,
+      "downloadedBytes": 1051767,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000082",
+        "sha256": "fda8df9160155a9b72c8b87bd17c51bf61a955210020f6e6aca79374ea60764f",
+        "size": 1051767
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000082/bg_a000082.png",
+          "sha256": "fd5f795e0df38962cd40a34efd8c8df9f0b317736aca875f1b875968217dda49",
+          "size": 2290805,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000083",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "381e555573f0257ddca4407057ccc50a",
+      "catalogFileSize": 913211,
+      "downloadedBytes": 914702,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000083",
+        "sha256": "7e208dc079db155b17344f951bb870872ff4e6e79e031b685a76a906d3e42f43",
+        "size": 914702
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000083/bg_a000083.png",
+          "sha256": "771b76d88fae02a260ec000dd0cb6e7a8722229d1b8cfcafdda2fab18c7767c6",
+          "size": 2082365,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000084",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cf313d9b27d71ca3741f8e4fb2efe020",
+      "catalogFileSize": 1061428,
+      "downloadedBytes": 1061801,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000084",
+        "sha256": "48a0d129ad918a8a24826e614bbb9310dd1752d239c3ab748d98c032e86c5d22",
+        "size": 1061801
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000084/bg_a000084.png",
+          "sha256": "eeb4329e1f1b8f5670b1226e94e5c7c2854c22d5415955463177b921af8aaa62",
+          "size": 2930081,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000085",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "06b2f38e8352c7348a6bea37eb4b26aa",
+      "catalogFileSize": 984164,
+      "downloadedBytes": 985409,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000085",
+        "sha256": "a263e7c39165a9d37b2858507c539140b4b00fd2aa8f654901a776dbb2dad1bb",
+        "size": 985409
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000085/bg_a000085.png",
+          "sha256": "d6c8510ce6b6aa3f6230c1a015452d792815c631e62905a930fe6a57ca6ae779",
+          "size": 1897914,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000086",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "daa5a43a09dbbb1a1fa1ac8baa6ea9dc",
+      "catalogFileSize": 924505,
+      "downloadedBytes": 926330,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000086",
+        "sha256": "db6059994ad318edac5bb2c2f78a58dc52f97cc831f99d6418da3ebf1c35da62",
+        "size": 926330
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000086/bg_a000086.png",
+          "sha256": "9c438083673036d671937ec826c0609d76d98780440ddc240c277d45428de1d3",
+          "size": 1726598,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000087",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8589a9e69012d7c22bcd9ba89d3db6c4",
+      "catalogFileSize": 1043901,
+      "downloadedBytes": 1046369,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000087",
+        "sha256": "32b8ccd7cc858496b6668f2a0af5e690c11b987386d1431e577e3c15a1b2fc15",
+        "size": 1046369
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000087/bg_a000087.png",
+          "sha256": "3685c0d9f2e1eb1b67993ec04081e3380dd399436d7c8b7859b78ff02367233f",
+          "size": 2403441,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000088",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e56a30f1896041a99234ae09129c119",
+      "catalogFileSize": 1069303,
+      "downloadedBytes": 1070597,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000088",
+        "sha256": "c3c6ca6fb76446256829696c5b669feba0cca517f66d1504b552eac6bfd2f4d2",
+        "size": 1070597
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000088/bg_a000088.png",
+          "sha256": "2f3ec4e95cc280fd4c7219d0fa516c5c377be3f7e24a0059b3ceb85b5a3b4e9c",
+          "size": 2546838,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000089",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "91ab7d89f1d198a3876f870b672d93ee",
+      "catalogFileSize": 1049819,
+      "downloadedBytes": 1050957,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000089",
+        "sha256": "8625a1e1beaf553d64a8beb0f09030d95ac76303795ffc0c7ed14d76295829e2",
+        "size": 1050957
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000089/bg_a000089.png",
+          "sha256": "d188d6ec982185b436b5839dfbc74ac7b81642534918fbf8e7e6f10ab84711de",
+          "size": 2433582,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000090",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "529a28f90fed70c63208cf34873950b2",
+      "catalogFileSize": 1057604,
+      "downloadedBytes": 1058751,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000090",
+        "sha256": "efbcac13bdea05e60bf96a1ebf802a6868b63149aca1929d7fb3e390ab4b5770",
+        "size": 1058751
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000090/bg_a000090.png",
+          "sha256": "deeb27bec203225b4481055f91107548627126cf463611a107cd011f4f18d522",
+          "size": 2665954,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000091",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f60c9842a2886b7ab499e0e1deab11ed",
+      "catalogFileSize": 988430,
+      "downloadedBytes": 988439,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000091",
+        "sha256": "c8f22b78bde369240fbbec2d059093c68aa17cdf48fae0823c342076b6c126ec",
+        "size": 988439
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000091/bg_a000091.png",
+          "sha256": "17da649917e84d6d2c824487c35cceffefe9f7ff7e8573f557051f44f1a3428b",
+          "size": 2222498,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000092",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "67a47be11d35772589d7ca692942fb5f",
+      "catalogFileSize": 990720,
+      "downloadedBytes": 991608,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000092",
+        "sha256": "ce5a8b966557b1723ad089c6093fe2a7abb33eb5c453043a2b3bc100dbd61844",
+        "size": 991608
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000092/bg_a000092.png",
+          "sha256": "1cae0881529a956b98d2f50999ea05306d73d7ac2fed227465ecbc0397c16856",
+          "size": 2299323,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000093",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "98a87c3ab145d7d652a673293d47b6af",
+      "catalogFileSize": 1051248,
+      "downloadedBytes": 1051841,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000093",
+        "sha256": "5f9e47144534934064ce3f1fb8812ffba3cb7fdb71394f807ac88343fab96dc7",
+        "size": 1051841
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000093/bg_a000093.png",
+          "sha256": "6163f1f0f234345483b3e7be7ce845f876c974309a81f04195a382f7521a2d32",
+          "size": 3022035,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000094",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bd1ce4ca2decc44946042595cbfba7b1",
+      "catalogFileSize": 1061904,
+      "downloadedBytes": 1062805,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000094",
+        "sha256": "ec1ae480565c6f99cb0bba05afa4ff44316af35666992f99eb2a1d2186d804a0",
+        "size": 1062805
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000094/bg_a000094.png",
+          "sha256": "a214f2db420bd42a4462dbf2799a43b897eb9fa7813445e81cd108e54ebb0274",
+          "size": 2970562,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000095",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1b6f91a2cf625097e06bc6463438f0e",
+      "catalogFileSize": 926354,
+      "downloadedBytes": 928500,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000095",
+        "sha256": "36476876d0b652a913894ee46337bc354dc2b1f03fa702f077e773197822a598",
+        "size": 928500
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000095/bg_a000095.png",
+          "sha256": "0c72020bddbc872a32570bae15c0bedaec0c84fff88a16bcd385d00e6b0e219f",
+          "size": 2059530,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000096",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "66b809022bb35779b5ee42533262fd2c",
+      "catalogFileSize": 1050113,
+      "downloadedBytes": 1051377,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000096",
+        "sha256": "ea4eeab69bd78a6afed2bc2676db20a46ca0d5945e589d846393913c7b1ea824",
+        "size": 1051377
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000096/bg_a000096.png",
+          "sha256": "c81c1c31f668fe00f3e9f46804494e4b84a3134d23aedade7dad9f97d1dff602",
+          "size": 2709391,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000097",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "531191696050432bcbddc6e16935d0af",
+      "catalogFileSize": 1067668,
+      "downloadedBytes": 1067679,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000097",
+        "sha256": "2a839640ed5fe74b1be4f8ac846d39ddcb7bab0fe7bc37c1872c44ca29b0d0a0",
+        "size": 1067679
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000097/bg_a000097.png",
+          "sha256": "4d046155df18bd8a018eca18885569beaa085dbea1bea8111c358464ed01a0a4",
+          "size": 2967669,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000098",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fd947116fc434b7a194aee843e0859c8",
+      "catalogFileSize": 1072096,
+      "downloadedBytes": 1072821,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000098",
+        "sha256": "911a77a8a1ca6a045ae7819874e4af35b2da2f6e2b557c6c06d53390013be180",
+        "size": 1072821
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000098/bg_a000098.png",
+          "sha256": "0bfdbd564c24cba10a378a2a42b856edc539ba2d25974b853724ac8c6be02e28",
+          "size": 2678219,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000099",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6a8a032420acec5dffa817ea0500c4bd",
+      "catalogFileSize": 1076580,
+      "downloadedBytes": 1076862,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000099",
+        "sha256": "39e31926e6ae5ff889cae6130110f21a92ef88b375f7eea1516e3706782ecb3d",
+        "size": 1076862
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000099/bg_a000099.png",
+          "sha256": "932570a882d9176769d4631df0553b326e901625a2c25cd3e8f85ae8ca21bc61",
+          "size": 2673551,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000101",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8f3b86dc7046606b7a70f0598391f61d",
+      "catalogFileSize": 983247,
+      "downloadedBytes": 984763,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000101",
+        "sha256": "d4140ad4eafc07c62af9f7b079fd1fc565ac4158a307f625c3e60031928858cb",
+        "size": 984763
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000101/bg_a000101.png",
+          "sha256": "76ff8cc0236dd05c3a9fb13c9d60f0309b8114f747a84cd9c8cdbc4fe26bab05",
+          "size": 2626336,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000102",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cf3bbbfc7f583d7c65791be12a6a5c49",
+      "catalogFileSize": 1040877,
+      "downloadedBytes": 1041646,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000102",
+        "sha256": "6dbeb24050cda442c6dac891d49544898525e2c787d3b55975c4f5af1733a9ce",
+        "size": 1041646
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000102/bg_a000102.png",
+          "sha256": "a98e18a4f2a836054685a253c15fb785892dca04802e57701726b67580d28ebd",
+          "size": 2488810,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000104",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d63dd911fc00927d908cf9a850689028",
+      "catalogFileSize": 1040656,
+      "downloadedBytes": 1041921,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000104",
+        "sha256": "c4d608b50d1d9a7ff3dbf605e51ccf0239c67b05bfa3e37cee3ee93db20bb5c3",
+        "size": 1041921
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000104/bg_a000104.png",
+          "sha256": "fb004a485030344776c404789958be34abb042f81ebbd9c6b15550e75736d184",
+          "size": 3019672,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000105",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "834d9b9c704cdfab47060db5061e5a69",
+      "catalogFileSize": 1029317,
+      "downloadedBytes": 1030436,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000105",
+        "sha256": "eade4d671b05d947acca5e4463a22000215c0ae0acdd1e6245751d458dd6339e",
+        "size": 1030436
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000105/bg_a000105.png",
+          "sha256": "ed696226f9b6e5964c54b4184c222d609065535996dd0b4b5c09a6f9ac67b453",
+          "size": 2953010,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000201",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ab80c05e6a50eb5b5cd8a174074bc9f9",
+      "catalogFileSize": 981340,
+      "downloadedBytes": 982083,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000201",
+        "sha256": "34eba227ed58f2055e8b684923ded803e1524c23aa0846d32034c52986353107",
+        "size": 982083
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000201/bg_a000201.png",
+          "sha256": "bd907e7160c213e780fe9e275ff90feb97e10a6c174bbc1ab20d37fa0711ad8a",
+          "size": 2283775,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000202",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "56bc44bee4af1f05568e8fda5839f813",
+      "catalogFileSize": 1039279,
+      "downloadedBytes": 1039852,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000202",
+        "sha256": "f9ff6202e23a9e1828746ec4cd3f1589679db74b302cd6d44c23cfc833df2212",
+        "size": 1039852
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000202/bg_a000202.png",
+          "sha256": "fe2efde3a0c04234e6a52736778b54610acd5b6b4b49e44c1d736a4e63a22d96",
+          "size": 2311610,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000301",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "382d8b2d86de62b76962a26882b607c5",
+      "catalogFileSize": 1027919,
+      "downloadedBytes": 1028491,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000301",
+        "sha256": "873b7f01b529709dea993b24181708d418da88ff45e1d7a0179a7b6211c22cef",
+        "size": 1028491
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000301/bg_a000301.png",
+          "sha256": "928cfe21d6a307714daf3329fc01ca3a36f0a9e039d714eaa3e3262a7ea79277",
+          "size": 2070481,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000302",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5b231d65672ecb403e80dc746dae80b2",
+      "catalogFileSize": 1043234,
+      "downloadedBytes": 1043663,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000302",
+        "sha256": "e3632f8c57b230886cebd6cd5e9e93f250be643f5942535f251fe1ae86949ff0",
+        "size": 1043663
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000302/bg_a000302.png",
+          "sha256": "d673c8c9dac46a7a75fa0bb5f322becccde0d4bb9594ed5e469225d74da12194",
+          "size": 2175530,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000304",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a4425b52bc5cbd9a6cbc62851647bb9",
+      "catalogFileSize": 994977,
+      "downloadedBytes": 995681,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000304",
+        "sha256": "1b641189baf9fef9612e8142118d24bd78b43733a5f90e18ed08ea2fbcac29e2",
+        "size": 995681
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000304/bg_a000304.png",
+          "sha256": "cff70ca7aff9fd26a8ff338747efb1bcf5cf84f8a1e527158793ffadafb95609",
+          "size": 1877728,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000305",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6ca63d2d8f5d87691b7e6f0851853701",
+      "catalogFileSize": 962117,
+      "downloadedBytes": 963726,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000305",
+        "sha256": "5f6b15f792649f0bbcccfa5edea6dc015f2bc643b04e45d0a8f297786cf20460",
+        "size": 963726
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000305/bg_a000305.png",
+          "sha256": "c749097217d32082d11039cd1eee37e0a24637bc59f320a5cfa146dcd0057fc6",
+          "size": 1755074,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000306",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7827becb406f304b9b3387de28a89b73",
+      "catalogFileSize": 997440,
+      "downloadedBytes": 997988,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000306",
+        "sha256": "77f0860c9c0cbb7d235bf5642239cccd3486a28d7a2b8e0379b4f3249c77e0e5",
+        "size": 997988
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000306/bg_a000306.png",
+          "sha256": "539da1f50c0ad1a58203b69b86d3031d554630c9b94b3de7c3bd3e3af169906b",
+          "size": 1833403,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2cc959a891c1e8d41bf58b93eff87737",
+      "catalogFileSize": 1050604,
+      "downloadedBytes": 1051688,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000401",
+        "sha256": "f496b0d8e38339eddef327599e1fc8c6dfad5081aa5a78ed6fc8c48ec19b61cb",
+        "size": 1051688
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000401/bg_a000401.png",
+          "sha256": "237521b272d28efc698c6149f52ed884fee4b320223e324849102b82584b84ee",
+          "size": 2255911,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000402",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "17158abb2b0c374867af986e71921ebe",
+      "catalogFileSize": 1067047,
+      "downloadedBytes": 1067236,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000402",
+        "sha256": "cc3b0b4c66146e9ed17d3aad6f71437588d9831c9ab3fbe34519207a5abce6ea",
+        "size": 1067236
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000402/bg_a000402.png",
+          "sha256": "4a4cf82f535bd4acfc7463312822b59e7a72708f28b0478d6d3a871f056561ca",
+          "size": 2363633,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000403",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "751a339a4273ef2cb5ed8e8cca85ab94",
+      "catalogFileSize": 884475,
+      "downloadedBytes": 885385,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000403",
+        "sha256": "17bd7236639221f4b91632163c10d7e1dbaf53e2e2c34ecc23851b299f1e83aa",
+        "size": 885385
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000403/bg_a000403.png",
+          "sha256": "62eccf2ddc48e2e6cb17ebc9d3894f03af511d3dffcad2f004c81c56a3748f37",
+          "size": 1459681,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000501",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f1d892338e13fa651eb44cb5156e5f7c",
+      "catalogFileSize": 1011758,
+      "downloadedBytes": 1013900,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000501",
+        "sha256": "cb16501eb171cb93195c8a02adadc88b1d82790e72126075a7aafd4fa78f2432",
+        "size": 1013900
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000501/bg_a000501.png",
+          "sha256": "d82d0d4ce05d3e304e796ec5a72e4c473cb5d40133112c46eee3d7e494b412c7",
+          "size": 2006826,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000502",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9a2cc05181f78b08161470f67c3cb7de",
+      "catalogFileSize": 1023158,
+      "downloadedBytes": 1024596,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000502",
+        "sha256": "806bfa21e103acd5c9e1fb1553a9beea716a7e8cb27b3ca94f9e70a1650d99f0",
+        "size": 1024596
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000502/bg_a000502.png",
+          "sha256": "97b51a2a64bde0bd16b97f967062fa67aec66aff0ba13d94f3cf47d83eef4351",
+          "size": 1966306,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000504",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3a2c7e95d895894a666f965dd8f4b5d3",
+      "catalogFileSize": 1055794,
+      "downloadedBytes": 1057324,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000504",
+        "sha256": "f684208182863f8ca6bdf3d164fac5dbc4afe7ec1f215a5885b6196907394b6b",
+        "size": 1057324
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000504/bg_a000504.png",
+          "sha256": "5a4b912d984577d070a01e2213f46bdf41b8b30e4869dd3590a0694beb022718",
+          "size": 2539397,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000505",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fc42e7db8208d4a01fe933a634f79c1a",
+      "catalogFileSize": 1067608,
+      "downloadedBytes": 1068724,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000505",
+        "sha256": "2b244d78100a2a4663a5077c3b1a8f9d138e0ba53aa06f385396c007767cf66e",
+        "size": 1068724
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000505/bg_a000505.png",
+          "sha256": "d043b712b10f21ccc51132c20ea11b0099038c4fcbbe2b243b354774569a35e0",
+          "size": 2440432,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000506",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2743a4e4bed2c7e73a4bd319e3966b18",
+      "catalogFileSize": 1046115,
+      "downloadedBytes": 1046158,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000506",
+        "sha256": "9dc84b7badf9a5495d5b09a676d59d45ebeb52ec85219bdae686885647ca2404",
+        "size": 1046158
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000506/bg_a000506.png",
+          "sha256": "74e7ea649888c3112e0a1cd28e8992d80b9aa7df5e1b8fcdde047a76eb1fac0b",
+          "size": 2553138,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000507",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "713c71258f82ffbe79f3a2ef2df49630",
+      "catalogFileSize": 1060571,
+      "downloadedBytes": 1062078,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000507",
+        "sha256": "d42699b5dca1905aa04bd692a5adbe05ad921c3ecc12f73141913247708844ea",
+        "size": 1062078
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000507/bg_a000507.png",
+          "sha256": "9cfd7cb74dcf11337834db95295aeec761cd753caaf3320c6994fd5c1d50b9e9",
+          "size": 2436606,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000601",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1a211432e16449ec7c31fa205062f0ea",
+      "catalogFileSize": 1002695,
+      "downloadedBytes": 1003421,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000601",
+        "sha256": "893086beb9ea6ab0829f61fd9ae2132b593addf3f34000088a4d3671a0e254e6",
+        "size": 1003421
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000601/bg_a000601.png",
+          "sha256": "47a48dc8099ff2d645c765610730eb350305076e4c13ed59128064513544f834",
+          "size": 1950179,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000602",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1415bbc4169605a4fa6589bd4ad6cc4f",
+      "catalogFileSize": 1020186,
+      "downloadedBytes": 1020618,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000602",
+        "sha256": "3fbfc124171846de55b4ae81aa9ce3108b957965d5baa0d61fc6f1392ae911f5",
+        "size": 1020618
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000602/bg_a000602.png",
+          "sha256": "8dad126c067124d298c567e207d8f45b93e49ce51340725d8260619506cce8c8",
+          "size": 2053519,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000603",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8335d796f68efeba1be9f69a7516ebd1",
+      "catalogFileSize": 1045647,
+      "downloadedBytes": 1046211,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000603",
+        "sha256": "aa097bcb0b4aa1ce4d3879c4bb50b4b49caae4dc1df01fd33a616331aa50eadb",
+        "size": 1046211
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000603/bg_a000603.png",
+          "sha256": "20e546a0f5429c94d82b0d795383444f6c78a261f3102e4201edce140323a98c",
+          "size": 2545149,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000604",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "10b9afdf3fd81421c952b8afb15b6fd9",
+      "catalogFileSize": 1096361,
+      "downloadedBytes": 1096819,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000604",
+        "sha256": "192280540d2c041ecd28804a24e9fd0b55086be7fa9d6a8a88ed7ce1ddba379a",
+        "size": 1096819
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000604/bg_a000604.png",
+          "sha256": "122012cf0c04f7436bd78fb28bac5dac452e2b4ce7e1848403ca075194edbf16",
+          "size": 2693019,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000701",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "43e9888f6f990512ae463a8860c1bb39",
+      "catalogFileSize": 1034053,
+      "downloadedBytes": 1034053,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000701",
+        "sha256": "506f9acdb6ae30d2792670491d0ad4f4dfca8980885ba4b866ff02f0b7fdf7cf",
+        "size": 1034053
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000701/bg_a000701.png",
+          "sha256": "c17648ca8ca3228537364f1dc118e045844b7f8df334b77b1105c45e475c18b8",
+          "size": 2899071,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000702",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "11a7d1cccc8609a1745e1fc79b440595",
+      "catalogFileSize": 1056508,
+      "downloadedBytes": 1056875,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000702",
+        "sha256": "f6a81b78a4a03e5e6f68c80178945f1b8ed4666b1e27b72b76056ebdadee07a9",
+        "size": 1056875
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000702/bg_a000702.png",
+          "sha256": "1a80e84d39df0198a6bbc986ec16a311574df0761d9edc7adfe094a1703a73cc",
+          "size": 2642668,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000801",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b335b5e1b4dfc35560502f1a6aabd363",
+      "catalogFileSize": 1041114,
+      "downloadedBytes": 1041482,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000801",
+        "sha256": "ea3c9ea731dcf9cf3615d9b4999309a70b398fca18ed4a58cd9d2ee5bc8ce2a1",
+        "size": 1041482
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000801/bg_a000801.png",
+          "sha256": "3d18a8f27e1982d44da3f23b328ce343c1368573c3fe8b2890bf4aa4f93d5c74",
+          "size": 2798501,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000802",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f10a0be13d039207b5be14f7614efa9a",
+      "catalogFileSize": 1053765,
+      "downloadedBytes": 1054198,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000802",
+        "sha256": "61abe49bb9bbeb8dc670e22f0d118be58c1e41d6f65f0ac6b33cadd213e78bda",
+        "size": 1054198
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000802/bg_a000802.png",
+          "sha256": "5cf1dbdd31541a51f96906cc56a322e50bdf1ff3f119ab1c4666101e24311a21",
+          "size": 2779704,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000803",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c48be3a28b0082842d57b8f442b8c64e",
+      "catalogFileSize": 1037187,
+      "downloadedBytes": 1037450,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000803",
+        "sha256": "781e8d6b5329883277cd80f5887dbecce962f3cfcdca6594373425913685c0f1",
+        "size": 1037450
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000803/bg_a000803.png",
+          "sha256": "44357f049345df12b3a640cf67ae2c857262970e716de5030c69cbe306a33e2a",
+          "size": 2691023,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000901",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d34cd8bec9b38de0b0cb4496835e8924",
+      "catalogFileSize": 1035172,
+      "downloadedBytes": 1035375,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000901",
+        "sha256": "2ca68a2d57ef8f0f6177942ebb73e5ad3592835ac430d699dbd65fb120b7ab96",
+        "size": 1035375
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000901/bg_a000901.png",
+          "sha256": "f88145ddba36e46f8d670345a19d08ea42095d25635df4585ef8f104092dbbc9",
+          "size": 2712642,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000902",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "68507910fc8264813e114e26110690d3",
+      "catalogFileSize": 1038281,
+      "downloadedBytes": 1038599,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000902",
+        "sha256": "0b8f80028509a8a49be2def2f2c6f31959f4ec98d6913145b6ad301cb83dbf70",
+        "size": 1038599
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000902/bg_a000902.png",
+          "sha256": "97e66651041b8158a612a01b450ab9a4cd92a0978b3f9addb5a61a2906a69b60",
+          "size": 2586942,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a000904",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2408684b83d2e96396132298f9bda620",
+      "catalogFileSize": 1033457,
+      "downloadedBytes": 1033976,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a000904",
+        "sha256": "6869327b212bfaa587aeccabb6c54104c5cc48049ba7a9f570eab30dea5a91b1",
+        "size": 1033976
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a000904/bg_a000904.png",
+          "sha256": "b088c585e09d281068b907aed435d9acc52bee0942930dd12110ac9f16ca9f98",
+          "size": 2813242,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "35c6db45a596a4518415c84f9ba5e49b",
+      "catalogFileSize": 1055308,
+      "downloadedBytes": 1056199,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001001",
+        "sha256": "daec445b2e23d438d6bb401c9275c3860c830af0b4cc460ca812e7ead22d149d",
+        "size": 1056199
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001001/bg_a001001.png",
+          "sha256": "f32f79b4602bff7dd68bb5700752097354932acb195b2b067f0705274cb98356",
+          "size": 2907235,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001002",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "381d87262477f0dc69c4ec3f5baffb27",
+      "catalogFileSize": 1087855,
+      "downloadedBytes": 1088392,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001002",
+        "sha256": "093dd6014ee5a62107f862dc1936e3723c7805bd19dd3d29b8b675dd624cb012",
+        "size": 1088392
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001002/bg_a001002.png",
+          "sha256": "b9a83b540b641cadd932b99c6a281b5713a7adae22700b90c97c255ca16342bc",
+          "size": 2930704,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001003",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6a7ad36c8e79dfeffbd6a0eff6203455",
+      "catalogFileSize": 1080680,
+      "downloadedBytes": 1081136,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001003",
+        "sha256": "21efda63aa77e6fe768d6c34134fc48494b1222d6c22efef2ccb5f6648cf8ff1",
+        "size": 1081136
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001003/bg_a001003.png",
+          "sha256": "a10bcdb991a18558509aeb3d884c6848a19bf396c88e99abe41603a75e49db52",
+          "size": 2899281,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001101",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "966f9d45377ddf66864a92f5cd481702",
+      "catalogFileSize": 999140,
+      "downloadedBytes": 1000826,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001101",
+        "sha256": "e4b5999fe9f9e62e67d0b793fc167d0c8ff5644f14ccee8128745752f1b96925",
+        "size": 1000826
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001101/bg_a001101.png",
+          "sha256": "c330b495f9aadf45c955cc2b3140bd6841ec755112fc76032bc6dd6fc8f15bc3",
+          "size": 2136383,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001201",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c06a25fa95d11ba8cfb64b6f12685681",
+      "catalogFileSize": 1027667,
+      "downloadedBytes": 1028130,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001201",
+        "sha256": "3656cfb890cb7db21888fec1fb35dcbe4e0379ccc45023a1b93cc096d66c9e27",
+        "size": 1028130
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001201/bg_a001201.png",
+          "sha256": "17e897ac9ae3365d207cccff39f1c9720d4e3ef808f77768a40e8330aa37db5e",
+          "size": 2231072,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001301",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e9d682ba47b197ac9309c3e40ae5a805",
+      "catalogFileSize": 1064175,
+      "downloadedBytes": 1064596,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001301",
+        "sha256": "0b638be321e811bf30988a2be6927f7a932e20a6766ddbfeec3c43cb95c2968c",
+        "size": 1064596
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001301/bg_a001301.png",
+          "sha256": "98f6b5b37b3ed19aac6a9d5645a5e2831cc0d71d505f2bc3a301c03c0eaffa7f",
+          "size": 2554805,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001302",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "210acbce7d0aa3feb1bbf49b2a81dd50",
+      "catalogFileSize": 1061685,
+      "downloadedBytes": 1061977,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001302",
+        "sha256": "9d39040aa660d496fbe44d7316103dedbac981944a541e9c735e17f6fd1b370f",
+        "size": 1061977
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001302/bg_a001302.png",
+          "sha256": "63c84d55d5f5aa0ee3d62dd7299f50652f468fec2879039c7faadc736aa4797d",
+          "size": 2575562,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001303",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4e95f3627aad62f57c157294bb94ea5b",
+      "catalogFileSize": 1042619,
+      "downloadedBytes": 1042635,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001303",
+        "sha256": "ff4cd9102a71d63062abd36574ba4483664166b991a68942ecc4ff41e56b0c9c",
+        "size": 1042635
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001303/bg_a001303.png",
+          "sha256": "0b8df21b252b6a8ae8e8360bc3f578160b6a43ec33481b50ec96a079f692a45e",
+          "size": 2189558,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001304",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e820cbefb3cd92b18fbf951aefca8ba6",
+      "catalogFileSize": 1064222,
+      "downloadedBytes": 1064770,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001304",
+        "sha256": "33798e4161b8308eace176004b46595938ec464e4820f1d0986d17cf0bf52978",
+        "size": 1064770
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001304/bg_a001304.png",
+          "sha256": "500869f6f5871a55ba4ef911039b7be05ec332e67f48ca14206336f894068d37",
+          "size": 2509434,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001305",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "45784d9395eccbb131868dfa6984cf31",
+      "catalogFileSize": 1034991,
+      "downloadedBytes": 1035535,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001305",
+        "sha256": "e0915c48f8b46b9433fd5aac1ce314ccb10374e36a0dc73f10adb0bad9da2dd8",
+        "size": 1035535
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001305/bg_a001305.png",
+          "sha256": "1859d1b073ead74c8c4679d837b51a9dc03b9ace78cfcd0788bd7b9d3a3b1ead",
+          "size": 2222804,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "aa5f6b5f0defde61a457846744a1c6df",
+      "catalogFileSize": 2089448,
+      "downloadedBytes": 2090012,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001401",
+        "sha256": "4a7520b760ded70ee25526c961ffae922653cf038686887a375f87ed80eae285",
+        "size": 2090012
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001401/bg_a001401.png",
+          "sha256": "44a99fa2435139829b88815616e741ed9d3060b794043332d9678216d6f5092c",
+          "size": 2322671,
+          "width": 2048,
+          "height": 1261
+        },
+        {
+          "path": "scenario/background/bg_a001401/bg_a001401-2.png",
+          "sha256": "4ae68378750df53dec7a9e605ba678963e6fa2eb19e9094137f6ae38fcd86442",
+          "size": 2285181,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001402",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "592a8b304fb448c45101c0c7c7e0e829",
+      "catalogFileSize": 1072510,
+      "downloadedBytes": 1072945,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001402",
+        "sha256": "a53605a658d7959de50c4384a44f3bea87330d204b5ec193c1894e332df4c662",
+        "size": 1072945
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001402/bg_a001402.png",
+          "sha256": "67e40fe7167bfd21caa6a0a25da820dbd10e79b87f2fa536dc8d6b6d034d9030",
+          "size": 2287442,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001501",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a42fd6083b1763a343da25f09dcc97da",
+      "catalogFileSize": 1043425,
+      "downloadedBytes": 1044347,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001501",
+        "sha256": "779a089a0049b8cfcec3581e848b39db8a8e17412ad3522f5038f5c2ee2906ac",
+        "size": 1044347
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001501/bg_a001501.png",
+          "sha256": "7b27cfeebe4daa335ff90dca5bdef2d32267bce040f78da0cc26fd3fc21abfc6",
+          "size": 2954380,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001502",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "72f28c4c2d34c02f388398c78a912044",
+      "catalogFileSize": 1051855,
+      "downloadedBytes": 1052357,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001502",
+        "sha256": "dd66561a39dc7f2fa3a262171989db243b5771687099df39353da786d943202f",
+        "size": 1052357
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001502/bg_a001502.png",
+          "sha256": "16b819bf8b347203663c4a3387c23eeaed55a9ef0430a005473ec932da98c8a7",
+          "size": 2900471,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001601",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ff08ab5fae760731efc37824d186ce22",
+      "catalogFileSize": 929387,
+      "downloadedBytes": 929364,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001601",
+        "sha256": "33541e5cd2b3e60f40e16c26fa5124ded62a8b96e751ff859397a663a9456ebd",
+        "size": 929364
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001601/bg_a001601.png",
+          "sha256": "3941a59a80d6b97a5de5bf756780ef94962eee69373c731ea5accea81bc8bf3f",
+          "size": 1526804,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001701",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1fa6a7a925c7d18a0dd150c806eda5f6",
+      "catalogFileSize": 920660,
+      "downloadedBytes": 922108,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001701",
+        "sha256": "7ae7bd208433f9220a2ce51a8863574fe3565f2af0e32bedc234f4ef37d74b9c",
+        "size": 922108
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001701/bg_a001701.png",
+          "sha256": "e996d1685a7a73c3ae1f0827e8d181a9a35aa07aecba98dcd3640ad1ed4bfc03",
+          "size": 2083288,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001801",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "85b1e44a3350b6f18ebee13e621bb0ba",
+      "catalogFileSize": 1063228,
+      "downloadedBytes": 1064274,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001801",
+        "sha256": "da8a8e7881eb21427e51e16030470a185a1657e3477bad9b56bbc0a570084c18",
+        "size": 1064274
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001801/bg_a001801.png",
+          "sha256": "38aff211f88213f0c72a0d27d9bcc5e4f90960c87d832623d08c7a067bb864c4",
+          "size": 2919326,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a001901",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "80d923e7c85e127df4907d34ced6eddf",
+      "catalogFileSize": 1026226,
+      "downloadedBytes": 1026751,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a001901",
+        "sha256": "52f5b538ea5f102d6b5da3e12f650fef16d812b4e876b924c22c5aefbb94d553",
+        "size": 1026751
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a001901/bg_a001901.png",
+          "sha256": "066dfed676b7c62d78ea1dfd91b580bf288967eb9d4621aceddf9cd822d7fb3d",
+          "size": 2889911,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002201",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9e0ab17a225839705095bb38e4341f4a",
+      "catalogFileSize": 1059844,
+      "downloadedBytes": 1060368,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002201",
+        "sha256": "1b342497c9edf68f7072fceca1184bcd2edf3c1c4288e9116a6429ea2060dc0c",
+        "size": 1060368
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002201/bg_a002201.png",
+          "sha256": "342447ceafa0f734ff55c76ea1559e1b003228fb43faab24539a7b15904a385f",
+          "size": 3300286,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002202",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9dcf612aba5ad8c1fe32be53e8ede882",
+      "catalogFileSize": 1091248,
+      "downloadedBytes": 1092028,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002202",
+        "sha256": "ec133154c4b6f979d9d6a63f7412130140e2528b75b3050b27ca338db2a321f8",
+        "size": 1092028
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002202/bg_a002202.png",
+          "sha256": "560ed24af5cf24d5e4283873cd05c3e55f32c43ed46bc958e5a19e22a511cca9",
+          "size": 3112090,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002203",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6e09e63f9f90b248b14d18988750a732",
+      "catalogFileSize": 1075035,
+      "downloadedBytes": 1075987,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002203",
+        "sha256": "6638e69f96c527d6ff5653a0808e062c3f4439290cf23afbf91d90b0ae73a15d",
+        "size": 1075987
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002203/bg_a002203.png",
+          "sha256": "047bf2dedbedfa7ee4ae2bacf3c9468371f4e755d51fbdad115f10987412102b",
+          "size": 2998353,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002204",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bf51b5ce56beb6df6a0f06e3f97c238d",
+      "catalogFileSize": 1058648,
+      "downloadedBytes": 1059308,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002204",
+        "sha256": "552edd0ce739432f6af1ed78fffcaccfdb859707f7dc736312a9550c697654d3",
+        "size": 1059308
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002204/bg_a002204.png",
+          "sha256": "d52d36e6cff3e7b2773e0cc0e8882ec858f68c18c65dcd4c77126763c9183c32",
+          "size": 2931551,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002301",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cb72b809e221f32aade555af4396ba80",
+      "catalogFileSize": 1085519,
+      "downloadedBytes": 1086068,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002301",
+        "sha256": "9fbe91ee3a5f751b9b33cc84fbdf03e3ad45651cc7f3d7718f2062aacd3d6ead",
+        "size": 1086068
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002301/bg_a002301.png",
+          "sha256": "3bb5b2e419028ba93559315aa849e59755082530ad3e9b63b002c54f7bbe59c2",
+          "size": 3058277,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002302",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "55295b15bb11767eb484f292a8ef77fa",
+      "catalogFileSize": 1078368,
+      "downloadedBytes": 1079149,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002302",
+        "sha256": "043a379fc0be8952c64f21cf4cba5ef821ec0de723e1310f74b4658d13743d0a",
+        "size": 1079149
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002302/bg_a002302.png",
+          "sha256": "21b6abb8ebe9514d021167fe95d4359f3b79f2c1d2739959298deadcbe1d477c",
+          "size": 2866133,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002303",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "65ea40eee4f183b10ac1fe3cd0ed5264",
+      "catalogFileSize": 1080020,
+      "downloadedBytes": 1080391,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002303",
+        "sha256": "3268a671d3c4cd4d8b7f42ce1ccbfe7790cf3cea429c5839d92ff3bb12303442",
+        "size": 1080391
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002303/bg_a002303.png",
+          "sha256": "4e01d2b04e81fb7c8159e729d172a55bf1c59c16ae0f9d6aac32e86eda7ace7b",
+          "size": 3021883,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002304",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8cbd2f6836b4ce49b198e044f08ca238",
+      "catalogFileSize": 1071662,
+      "downloadedBytes": 1072094,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002304",
+        "sha256": "ad55236519265a6e08c2765db8ce817dd4677bc3414e64b93ab578460abc8aa1",
+        "size": 1072094
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002304/bg_a002304.png",
+          "sha256": "60e29ba67ef4b5bc65896d1cc3dd2b64c210f9d6be828a62dac68d182c491732",
+          "size": 2968588,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002305",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4aa55152919a2488aa2dbbf77ccc0fc1",
+      "catalogFileSize": 1104631,
+      "downloadedBytes": 1104631,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002305",
+        "sha256": "9bd9546daabc9b31aea01d44023d13d8d6b86c36235ba89fafa008515dc8d32c",
+        "size": 1104631
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002305/bg_a002305.png",
+          "sha256": "c97bcd8492afa21290da40b6a37ded3e285ac7ff2f1aed63b02e2dc0a1f69c5a",
+          "size": 2931698,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b900035a8cec7fb90ce8790f64e55338",
+      "catalogFileSize": 1018536,
+      "downloadedBytes": 1019368,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002401",
+        "sha256": "c9e72b25e20b17fa2341487fc0f10faa377cc8fa70685d912c16ef659ca325b5",
+        "size": 1019368
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002401/bg_a002401.png",
+          "sha256": "25963938660ba80ff7b21383316fb3f9f26dc311433bdcdbcb521f3321f118fc",
+          "size": 2436713,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002402",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "986be5f62de7eb06b86ac5997703bef0",
+      "catalogFileSize": 1095077,
+      "downloadedBytes": 1095552,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002402",
+        "sha256": "999a59e4b2072a633b7c6cbcd4f789b4cd9bc2f56898edadf5c0bfb5b4cf19a5",
+        "size": 1095552
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002402/bg_a002402.png",
+          "sha256": "c81c43ab464f4fa7ba80a977374efc88392b3ef0359c1bfe78daa1fff88b7a07",
+          "size": 2693419,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002403",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9646c718b437027725557401d974e680",
+      "catalogFileSize": 3968559,
+      "downloadedBytes": 3967763,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002403",
+        "sha256": "6f60c63d5ac76607345c13d25ef69e519ea606ea615b97c7fad93bbf6c88245f",
+        "size": 3967763
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002403/bg_a002403.png",
+          "sha256": "2c2ab10ee5460e7c8c4e0523bfb9d00ba1818cc97470f00aa45d8ee00af81e57",
+          "size": 5100959,
+          "width": 2666,
+          "height": 1726
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002501",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "30428ae0c99b8f5455b821b691171e6d",
+      "catalogFileSize": 1076773,
+      "downloadedBytes": 1077385,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002501",
+        "sha256": "2a70f59f01d8e5b0d929e9e3426aedb7e8560a1e322696fe011d8f10461b58d5",
+        "size": 1077385
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002501/bg_a002501.png",
+          "sha256": "8bfce79f71a6279a37e2209afbf27c00bd8829e96cefed02875d03d110abb0bc",
+          "size": 3081481,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002503",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "efefce4ab352a7403cfbe170b2ea2cf1",
+      "catalogFileSize": 1025238,
+      "downloadedBytes": 1026030,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002503",
+        "sha256": "567273d95667b427b2476d25cf28ecbfba2c16ea64428ca52a707b5572f73cca",
+        "size": 1026030
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002503/bg_a002503.png",
+          "sha256": "755926b2b0d539526a076e590d79d58d99f7644133b5a993d37479772d3641ee",
+          "size": 2548962,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002504",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ca530ed0dcf04fdc4d55c0cfb09c2b02",
+      "catalogFileSize": 1049212,
+      "downloadedBytes": 1049985,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002504",
+        "sha256": "a9d2a0a336dea63e0e7131eabe77725b39a5a43dfdd61d02fc3ae6f7c4377cb3",
+        "size": 1049985
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002504/bg_a002504.png",
+          "sha256": "681e03287f9e4b7bd2b294cfd1ca79018dd440fd1f326ea71da95d14290001b0",
+          "size": 2712183,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002505",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4c3e12b179e04c2f154a05119430d78c",
+      "catalogFileSize": 1090645,
+      "downloadedBytes": 1090987,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002505",
+        "sha256": "71f99891af12bd76b4b392a69f569033b17a0bb69acd6821624f8a668f96a38b",
+        "size": 1090987
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002505/bg_a002505.png",
+          "sha256": "94251394495a9229eec217781652ab7f6fbd68ca4a10d9a3c875fc6f56f662a6",
+          "size": 3149627,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002506",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "51c3120e3dff4fd6e0347692d7d9a14c",
+      "catalogFileSize": 1084329,
+      "downloadedBytes": 1084782,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002506",
+        "sha256": "aa0ed9bc3a717773a4dbd5f808c7bcdccf09caf43c65b8453fc232af77e66ff3",
+        "size": 1084782
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002506/bg_a002506.png",
+          "sha256": "74f1b612e7482b641d2139497664d1aa5efc248dbb596a4838f4c3cbb2156b6e",
+          "size": 3195757,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002601",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7edd890790461caf36bb49eab95021d1",
+      "catalogFileSize": 1101280,
+      "downloadedBytes": 1101967,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002601",
+        "sha256": "583142d4125e0f2a68bbbb801a65e8b5bd7b8ff3352030f53a7c81842c31c01b",
+        "size": 1101967
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002601/bg_a002601.png",
+          "sha256": "6100e90bc4ec628adf6264bc8ac90abccabd2f290f7505f62ca582b448119bee",
+          "size": 3229115,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002604",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "af317de9902754e948138e38e48fd312",
+      "catalogFileSize": 1044759,
+      "downloadedBytes": 1045488,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002604",
+        "sha256": "54ecaded9aa9f223b08e2f1ff579a0e973cdc7cd7888f9b91bd62d6e035d4a9a",
+        "size": 1045488
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002604/bg_a002604.png",
+          "sha256": "d399e0a0c82dcde8128b48fbb8b0bf07253f1b0ed83a24c7d2e5f7cc3e4e86f3",
+          "size": 2659827,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002701",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "66cdcd5e0d5c0c125d645565217f2d44",
+      "catalogFileSize": 1120919,
+      "downloadedBytes": 1121211,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002701",
+        "sha256": "d7db47c0817a17b02e8dd01f0ab6394958a31fcf1c89a9c2fbb6e76f169375a3",
+        "size": 1121211
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002701/bg_a002701.png",
+          "sha256": "649e5ab3fec873e9ade495264b0221f6f4789a5b57889d9d62e50be8247bf8ad",
+          "size": 3764380,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002801",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "40a5b315ae6b37183fc44e46daf553af",
+      "catalogFileSize": 1040664,
+      "downloadedBytes": 1041064,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002801",
+        "sha256": "e874c6346da1800b8a2ff386947f2603cc99136c59046de0d2637e4e9e935004",
+        "size": 1041064
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002801/bg_a002801.png",
+          "sha256": "e49180eac4555401e277c1f3d8e26f6aa8e30f3fa9404f33e372ab7daab8fec4",
+          "size": 2620202,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a002901",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "19d562003931431c4e04a2d2aa6b9742",
+      "catalogFileSize": 1112346,
+      "downloadedBytes": 1112429,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a002901",
+        "sha256": "e214e0fe7b193fbefdc5b41344f5d3e65ee58482947b5508e9981b534398f9d3",
+        "size": 1112429
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a002901/bg_a002901.png",
+          "sha256": "76d33595ce3c7889f7bfd7b980bd0ef711789add24fc11d56d50d9fe0a613b96",
+          "size": 3681534,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3baf2605b802c9a95acaf8a532f6a31c",
+      "catalogFileSize": 1134721,
+      "downloadedBytes": 1135109,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003001",
+        "sha256": "17151d9783832e7e265e0d346cfadf61f11e5de0859075fabb4a954f43cd2815",
+        "size": 1135109
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003001/bg_a003001.png",
+          "sha256": "7fb350cf43b1a733e0dd88058a67207f170140589928e359e09329d1793d8d11",
+          "size": 3503886,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003003",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5b4eb7b6359a3dc3ff1d3dda5fb1724b",
+      "catalogFileSize": 1083769,
+      "downloadedBytes": 1084507,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003003",
+        "sha256": "eb8053a620b2540ec506f74eaea1f0126455275c76cb5027227af2fb53ea0bde",
+        "size": 1084507
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003003/bg_a003003.png",
+          "sha256": "a93175dd654acb569fda40aea2861ef458b6d5825d3373d68892bcc8c31b1eb7",
+          "size": 2875649,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003101",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "79b81c5e5f48462c86da9838fd817ed5",
+      "catalogFileSize": 1130647,
+      "downloadedBytes": 1131042,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003101",
+        "sha256": "09b5a2e35c6435b1f58c23cd64d534ee5c777df2502edd37d0f259f441ffb36b",
+        "size": 1131042
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003101/bg_a003101.png",
+          "sha256": "227a6fbff0f5fe17bae94ca8ae827619f6ff7570559417413ba723e6ceaed634",
+          "size": 3481603,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003201",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "70c426989cf7e8d085f1a5881ae24e12",
+      "catalogFileSize": 1043253,
+      "downloadedBytes": 1043267,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003201",
+        "sha256": "3ad1a8e39e1860281f3947b358eac73c2bffffce32bc51e41699a9d70951f10e",
+        "size": 1043267
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003201/bg_a003201.png",
+          "sha256": "799ef5858ad84b9583a0cef040a8b8ada8254679c5a0c43dddbea25d4ca56f66",
+          "size": 3058969,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003301",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5cfb5edac96e2723dadbd5037e8299a1",
+      "catalogFileSize": 1062434,
+      "downloadedBytes": 1063436,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003301",
+        "sha256": "75f3da600383f816cc867db45dfcd2ad824328ce68161d61cc246b6e2def0efa",
+        "size": 1063436
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003301/bg_a003301.png",
+          "sha256": "f333ece6c1c0015af87e0af15420a9d5ca633b9bb41a2be126a37168f0060270",
+          "size": 2798465,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "20ac85a7ce51cfd8a6f46eb6ec2853b3",
+      "catalogFileSize": 1120879,
+      "downloadedBytes": 1121222,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003401",
+        "sha256": "9322746678b223092032e1a3707562bb21d64b44496136b978ac129a8a395f67",
+        "size": 1121222
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003401/bg_a003401.png",
+          "sha256": "1d4df32aeee47cac4d7288e23b8472b93939c30573fcd4e8ef5c7d72ff675070",
+          "size": 3921341,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003402",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "095534936b29d6f6f7558634fcee86cc",
+      "catalogFileSize": 1082409,
+      "downloadedBytes": 1082716,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003402",
+        "sha256": "769a0c29ef5d99c3445d5692ea70643414c5c3162707b4a4a73bd4f71b878da3",
+        "size": 1082716
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003402/bg_a003402.png",
+          "sha256": "a8f7b0d2771f30ca23076a484d30d0c1852da6b24e39a718875c9207edb47dc9",
+          "size": 3515472,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003403",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "185322afe66cd8b5b1ffe5d4423ec6c0",
+      "catalogFileSize": 1115835,
+      "downloadedBytes": 1116090,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003403",
+        "sha256": "e0063af3495a276c092d9d6dcd3f1a99d4b0cb17dd4d33631465d903bd6cadee",
+        "size": 1116090
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003403/bg_a003403.png",
+          "sha256": "0bf074cc6c05ff2b9ecb1010672ad062aa06ee3a78d012d4f41fa317d602e93a",
+          "size": 3728468,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003503",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "17fc5781767d84ce20792be2227f56fd",
+      "catalogFileSize": 1043878,
+      "downloadedBytes": 1044483,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003503",
+        "sha256": "99ea33a7840e7efd1c95d6526425d4eee4d52ec5994309d3877f92d0ae9a99f2",
+        "size": 1044483
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003503/bg_a003503.png",
+          "sha256": "b27db074ca6898eeb782802da515b2439526c8df123a471be2e086904fb3259a",
+          "size": 2577118,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003603",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9d728529e780c2735447aba57c0e5f02",
+      "catalogFileSize": 1051954,
+      "downloadedBytes": 1052614,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003603",
+        "sha256": "aaf053302a87d721a4bd87e84f0e1b744606dd3d15f60911fa5c05ea46e3f4e1",
+        "size": 1052614
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003603/bg_a003603.png",
+          "sha256": "0f6cfcb000029cb9ece7bb6f6d5a0d4011a4b08be8c1b14f28f014bbcfa3b47c",
+          "size": 2574591,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003701",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8181e82c357824b154f5a12766923119",
+      "catalogFileSize": 756215,
+      "downloadedBytes": 756923,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003701",
+        "sha256": "fa1579f84ba6cd0bd10f713f7f46cdd4f763c18cf8fa9b185ba1ee81878fd817",
+        "size": 756923
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003701/bg_a003701.png",
+          "sha256": "a1c5ad56044fc74c3a54fa4e8f957100719a268906c643743c37d6b718a0b352",
+          "size": 1481107,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003703",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a4fdab5d1f0c51544b9482b31541ed89",
+      "catalogFileSize": 392315,
+      "downloadedBytes": 392692,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003703",
+        "sha256": "ba45ba4a03387cde7fffac486478b0c0787e87726043a737242abaae11d2af7f",
+        "size": 392692
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003703/bg_a003703.png",
+          "sha256": "a64089a62287c595cf4035848b9962885f2a5727ad716dcc7df714d47a2160dc",
+          "size": 514985,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003801",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ee4abf5820906e3b45df7816afbb6a5c",
+      "catalogFileSize": 1023878,
+      "downloadedBytes": 1024220,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003801",
+        "sha256": "0369734a7e99d384115797db10cec7ae1123e83b22428adc3a9fe1f7b6fa1064",
+        "size": 1024220
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003801/bg_a003801.png",
+          "sha256": "ebf54dcb1637cd70dcca39953058ad14da5094baa79da0d3f38abedd05436718",
+          "size": 2466770,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003802",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f9e6f8fc35de2ad7b954bdcb3f14ba94",
+      "catalogFileSize": 1016523,
+      "downloadedBytes": 1017226,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003802",
+        "sha256": "95842199e1183ed7e328c819e7c50906483e6678ccc8abc94e380d7f80820782",
+        "size": 1017226
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003802/bg_a003802.png",
+          "sha256": "cd0d91be0ae32044a6efc8e31788eda79f4b4be4c4980b8eb0544ef5a9516759",
+          "size": 2287938,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003803",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7ff5ba4017530993c7bcae51c0f60792",
+      "catalogFileSize": 993185,
+      "downloadedBytes": 994483,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003803",
+        "sha256": "57427e10300a78b7fea43565d7225be7703121d0313cc8d8f8e266b36926728a",
+        "size": 994483
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003803/bg_a003803.png",
+          "sha256": "f24dbf776a4f57635d525f4684dd3139e9bda0efe92ea3fceb91b763db345027",
+          "size": 2083580,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a003901",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2e813b2a7fe10ca4e217166914076fb4",
+      "catalogFileSize": 895185,
+      "downloadedBytes": 895765,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a003901",
+        "sha256": "3b0b2b179a23856606effbbcb3a4fa3448a2275d8e4e4e0c2146f5359e3c0ca9",
+        "size": 895765
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a003901/bg_a003901.png",
+          "sha256": "ef907e662fba7c103918b28862c1ff62ac67c0a8f94298618847de6ede5d0afd",
+          "size": 1836016,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "338408cf861634f6b2813096f3888b15",
+      "catalogFileSize": 1003246,
+      "downloadedBytes": 1004004,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004001",
+        "sha256": "9769133bddb28fb1bfcc8419e13edeb38c1ff75e114b1fb24bfc506be310644a",
+        "size": 1004004
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004001/bg_a004001.png",
+          "sha256": "79d13bd3a5a605be4030cab84c3bfd21bc8a6ccc6aa0e8dd73e724a12ded617e",
+          "size": 2349494,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004002",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a6afa4ffc048c34ac86f96b4c03a98f7",
+      "catalogFileSize": 1037698,
+      "downloadedBytes": 1038441,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004002",
+        "sha256": "8c60837777e91155ede79e51548034eafd1c428563ba0dcc71dd2e2be7dc4bbd",
+        "size": 1038441
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004002/bg_a004002.png",
+          "sha256": "b2e1541b2ae3c2613697be246229739a927b16173f26d18e6ff00800b1a484a1",
+          "size": 2846041,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004003",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fa7cf0bd31a9f8f8d4ffaf35617f6c71",
+      "catalogFileSize": 1025137,
+      "downloadedBytes": 1025730,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004003",
+        "sha256": "117e223e1dd9f862a2c297e8b7e5a0d9cff3724550fe105948d4c467a554851e",
+        "size": 1025730
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004003/bg_a004003.png",
+          "sha256": "d243a1da65f87790a51cd2b5262a1ee547ad37735428b48f35212e923fdbb795",
+          "size": 3414627,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004004",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a68508fb16b6e90949e918af157fbd7",
+      "catalogFileSize": 1075872,
+      "downloadedBytes": 1076625,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004004",
+        "sha256": "3c9b0b340e974261b173cd40eeb376f61368c9d24d35c17fc8470e2d7abbadd7",
+        "size": 1076625
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004004/bg_a004004.png",
+          "sha256": "68f91d77c7c4796baec379cc9a56604f9444b4ccbc87a20b546e43ce7dbd9b7c",
+          "size": 2646857,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4420e969f225ce26d00c5a41e480c524",
+      "catalogFileSize": 1014015,
+      "downloadedBytes": 1014798,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004401",
+        "sha256": "e5208a098b8f99197261c04330d2c8c8dcb49538543aca4e4b5cb37af33af954",
+        "size": 1014798
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004401/bg_a004401.png",
+          "sha256": "20b6f847da251dd7db2f248460e8ae172baaacec32e345517341298c7825c4d1",
+          "size": 2266069,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004501",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "155f5fe9bd0ec984130969f76e4b474d",
+      "catalogFileSize": 1011611,
+      "downloadedBytes": 1012977,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004501",
+        "sha256": "99636d6180bb7043783e9707152c5797814e3b61829dc64b239ac3794592a701",
+        "size": 1012977
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004501/bg_a004501.png",
+          "sha256": "6e422de8d0f64b1969caaeaa7acc3eaa726ed32b4a3a72d2bf6b7f224935abb4",
+          "size": 2076417,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004504",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "53ba93f22e8908bd2e719038ef5bf609",
+      "catalogFileSize": 1041535,
+      "downloadedBytes": 1042524,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004504",
+        "sha256": "5f8b4af2448ea80a99b46f528549d92d9c67c35fe65ab8d6d7443add72a28d19",
+        "size": 1042524
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004504/bg_a004504.png",
+          "sha256": "dfdf60404c8eefbe2aba010c8cbca2ec71850d7eb5c09958fd596d13bd6475db",
+          "size": 2354016,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004601",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e7472f3bd720ef25eb1a4f3da2009fb7",
+      "catalogFileSize": 977135,
+      "downloadedBytes": 978459,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004601",
+        "sha256": "74c5de619cce4b249d3ffe88b68a1949fb1242f4256eadb49aa599a06d8de995",
+        "size": 978459
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004601/bg_a004601.png",
+          "sha256": "2e46ef7c656a18943635823c5a76d60674af5b729603ddadfd90fca8df7bd72c",
+          "size": 2182952,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004701",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7716f0e686d45f1379fbdb0253df0d21",
+      "catalogFileSize": 1030177,
+      "downloadedBytes": 1030362,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004701",
+        "sha256": "1619f053fbd436eab991ae2b5b6598a464eb5b84b319c9ae92f6da37c1fb905c",
+        "size": 1030362
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004701/bg_a004701.png",
+          "sha256": "985671dae3436d7c2e11fe946fd36f16560cbe2d3a7ce91f584debb644c24d4e",
+          "size": 2549866,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004702",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ff3a0efea09ab160c4847e388b316b5f",
+      "catalogFileSize": 1016273,
+      "downloadedBytes": 1016973,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004702",
+        "sha256": "1d2f778040fb91bc1477fe85c938ca164eb539c25950fbd443d9a00aec2d4f8c",
+        "size": 1016973
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004702/bg_a004702.png",
+          "sha256": "b1c5cc47d7df2906c67cdc3adb362abaf93553a3f7188ee84b797b801a085bb0",
+          "size": 2286452,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004703",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bf577886872282b9265262c74d03bc56",
+      "catalogFileSize": 990195,
+      "downloadedBytes": 991467,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004703",
+        "sha256": "78a4791b356f7eeea617fa491b1f0697681965ad2421226b77aa0d0bc4f9369b",
+        "size": 991467
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004703/bg_a004703.png",
+          "sha256": "d0d83767828294b3488cf691513a76ccff1bd1409d65161d35114e561a599299",
+          "size": 2025159,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004704",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dc0dc6db20307098dd77328b51fbf453",
+      "catalogFileSize": 997124,
+      "downloadedBytes": 998083,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004704",
+        "sha256": "e4b977aa9a475abf672fa00a2808063096e8a7ba8d8cf2476423bda25ac18e72",
+        "size": 998083
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004704/bg_a004704.png",
+          "sha256": "e69be9dfede0e0d10388ea177078ff98592190002a38af2e4d812508249589c7",
+          "size": 2065301,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004801",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ea74819c6d23aefcbb783ceaea57c632",
+      "catalogFileSize": 1050744,
+      "downloadedBytes": 1051236,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004801",
+        "sha256": "e20e7202e6d7c4cb4a16627a6a1d0379a3d066916ce5350c17e0646f2673b822",
+        "size": 1051236
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004801/bg_a004801.png",
+          "sha256": "064f159375b44aa72d20b975cf3d42d8dbf2ecce61b6bdc5542d14ddbb3320b2",
+          "size": 2762845,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a004901",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f2c21f38f2553622940b90ce342a0b99",
+      "catalogFileSize": 1085164,
+      "downloadedBytes": 1085800,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a004901",
+        "sha256": "9ee6b5dfc6ae4cbc8676409ea77997f124f74e24cc858596b9d625621d8ffbd1",
+        "size": 1085800
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a004901/bg_a004901.png",
+          "sha256": "ea5400b1ec2e69536caf6f2dbca798d8ae2b66c5e4e4f554656982a68d158a68",
+          "size": 2855982,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "79dbcdc77690838d191c681c4ad17e6b",
+      "catalogFileSize": 1052161,
+      "downloadedBytes": 1052627,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005001",
+        "sha256": "736185d17a2a2a70d97dc449235f3983058a094fdea871f7cc82977d5a41fbd5",
+        "size": 1052627
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005001/bg_a005001.png",
+          "sha256": "ca6ce6daac54e940fbef3ee1fda196868c2d66e67dfe8c4b5d16a55f95e5a02c",
+          "size": 2707339,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005002",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "50e501c264bbb800098d069609ebda88",
+      "catalogFileSize": 1046828,
+      "downloadedBytes": 1046927,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005002",
+        "sha256": "4066cda9a84faee1d869de7b35715c8799aa3ab0cafad3a57e875001dca30db8",
+        "size": 1046927
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005002/bg_a005002.png",
+          "sha256": "f9abb391b0c8d5c113bd454e87c23b69f57d90c69f464d8bab91bbb11b4e9ae0",
+          "size": 2420339,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005101",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "671d803d9fd751080f4d970699fb111e",
+      "catalogFileSize": 1040076,
+      "downloadedBytes": 1040367,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005101",
+        "sha256": "9696fc07531a432f34c52221b5eb3ebf609e8a312480279228f802359821368d",
+        "size": 1040367
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005101/bg_a005101.png",
+          "sha256": "25738be65b1eb8c16522d566a803dc99e2d727adf4b904f7b3d827f20f80636d",
+          "size": 2912644,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005102",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "59b0f4b6220ca2d2acfe2a1703d8125c",
+      "catalogFileSize": 1033897,
+      "downloadedBytes": 1034438,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005102",
+        "sha256": "5539039e4166d8ce8e828354bc14bd32731e611ce6f521c2e9ae925dc72f2691",
+        "size": 1034438
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005102/bg_a005102.png",
+          "sha256": "89dadb482bc68897656cc1d7dd20d19293d2a4a6f07278677ab8c10351fc79e0",
+          "size": 2882295,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005201",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "389ba51f1fa75afe81cdb32317c553fe",
+      "catalogFileSize": 1031949,
+      "downloadedBytes": 1032960,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005201",
+        "sha256": "80a87b88a3c688f93b4727bd225399c8653f7675ed19f14a974a8fce65d4ec23",
+        "size": 1032960
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005201/bg_a005201.png",
+          "sha256": "baf02a0be9d7a2b47e6cdebd4ec0c488ed6aa46878badc53d1ff3170377556b8",
+          "size": 2545878,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005202",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cba498de1ca920cad870bef732e6b0ca",
+      "catalogFileSize": 1001873,
+      "downloadedBytes": 1002651,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005202",
+        "sha256": "6743f1733c9e279999ec9e35701d3c97ac4158d579d9df02eb9a0af4cf4efe93",
+        "size": 1002651
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005202/bg_a005202.png",
+          "sha256": "60419694f65d4e397400e630e3e42f8069734f0e1c8ac72667d7bbe67237cc17",
+          "size": 2173978,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005301",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "edf3e99e165f192563922fad5ef31097",
+      "catalogFileSize": 1049312,
+      "downloadedBytes": 1049340,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005301",
+        "sha256": "8012aea7924bbdf62722a0c866a68ba89dfb5f84bfe3ed6641f02440a06d971d",
+        "size": 1049340
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005301/bg_a005301.png",
+          "sha256": "ec156a5bd735d1965dae0308dd5a5c0d5559a89b81fb2f2dc6d423d510acda57",
+          "size": 2668997,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005303",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c518c6bf76d772771c6feb7cd3d261d2",
+      "catalogFileSize": 1051182,
+      "downloadedBytes": 1051733,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005303",
+        "sha256": "bb193ac99b53bfcff77dc38d015c1ff98ff4973370a6915993d43653c22baccd",
+        "size": 1051733
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005303/bg_a005303.png",
+          "sha256": "e062503e76c2644e42be260650130914fa5c557a03292f849f3e3a93b5524300",
+          "size": 2381200,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b2df4ff1958372aaf3fbeef720d06551",
+      "catalogFileSize": 1028165,
+      "downloadedBytes": 1028823,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005401",
+        "sha256": "400985ec5c5ee6ee9b789bcb598338b5ef141eceaa09944def5e1adc7d3c3ecd",
+        "size": 1028823
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005401/bg_a005401.png",
+          "sha256": "8959e116890eb85afb35ea0f04fc7977670bd42d671df86ad3cbb7b8e0fe6f64",
+          "size": 2237786,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005501",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8700eddc8bf75882a7077e255570a4fe",
+      "catalogFileSize": 1035424,
+      "downloadedBytes": 1036370,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005501",
+        "sha256": "09adcb307c5b93171fd696199c411e6905849df2f4e3e9877d8ff34bc889d738",
+        "size": 1036370
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005501/bg_a005501.png",
+          "sha256": "bd6c6a40ec56b97eac6ee708ea251b9cf03618d0fccac766669b8c4b5c0dbfe7",
+          "size": 2353628,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005601",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fc96d0cd5af4a3350b1856866279f4fb",
+      "catalogFileSize": 1045579,
+      "downloadedBytes": 1046163,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005601",
+        "sha256": "32a2ebde2995e6af8c3a79d6271971e64ef8e3aee277804e374e1ab5f51219ec",
+        "size": 1046163
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005601/bg_a005601.png",
+          "sha256": "0a5498933c7101c1bbd34cfa55117849ca90c35d27dbcafe837ca4bfdb5f1ab7",
+          "size": 2961456,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005701",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "39a592c8c5d8dc539d14d0b77f424aff",
+      "catalogFileSize": 1024429,
+      "downloadedBytes": 1025034,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005701",
+        "sha256": "30a024d6503be911d5fdfb473add8bceec0595f4e6278016b56fa4a61a39f870",
+        "size": 1025034
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005701/bg_a005701.png",
+          "sha256": "5ef5cdb994ffddb852df99dbf78134dd827836695fad36b20e7e680d01520cec",
+          "size": 2339703,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005702",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a3ea74fa593ed2ce40bfa470d2640c75",
+      "catalogFileSize": 1017154,
+      "downloadedBytes": 1017531,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005702",
+        "sha256": "fe79c2066ac5129ac0fe3fb4935c5923a92b71923bc1c4d8eef8f2a0d5fe1c24",
+        "size": 1017531
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005702/bg_a005702.png",
+          "sha256": "48a58600166ec8a889f7739fa7a03c70f15751079155e17e62395f0f68426cd8",
+          "size": 2313415,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005801",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4489c100f43c5cd4fcb99ddd36ff68a0",
+      "catalogFileSize": 887218,
+      "downloadedBytes": 889077,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005801",
+        "sha256": "4b36aeb9d3fe0c2d07f02e64ccb789652bc9c6394a4d23189e618f6ad032c78e",
+        "size": 889077
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005801/bg_a005801.png",
+          "sha256": "5f2e925bbcf0b0120452d50541139abba0cf0a88b28423cf9ea92933455c29aa",
+          "size": 1969351,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a005901",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a15b082bf109917c33425f42825e0688",
+      "catalogFileSize": 1040870,
+      "downloadedBytes": 1041738,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a005901",
+        "sha256": "11a3320df27350df47e4de0b4209d1f0be3ca90526ddc6a153765d42552570ae",
+        "size": 1041738
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a005901/bg_a005901.png",
+          "sha256": "814cb72a0a9297930449a143233f15afa4fb227d34b361fbf2f6b01c01fe3240",
+          "size": 2715010,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006003",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4686bed5cc185418c80bdd789f1b010d",
+      "catalogFileSize": 1036982,
+      "downloadedBytes": 1038214,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006003",
+        "sha256": "758c628cfd341c755cc53bef0a2077b1db43a210ea6fc28ac83fae381842edf9",
+        "size": 1038214
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006003/bg_a006003.png",
+          "sha256": "b2382c6cef1b95fe2f2a9474bde0115e8a118755fa0e1423a1c5ad4158be1e95",
+          "size": 2561485,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006101",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4d4dae597da4d7f391e193d022c3c9a9",
+      "catalogFileSize": 1049321,
+      "downloadedBytes": 1049310,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006101",
+        "sha256": "45ed8379c4169ebfd1992be0dce79bdeccba4f9d5a01f3b93fcd387e73f71901",
+        "size": 1049310
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006101/bg_a006101.png",
+          "sha256": "c8bd7bfe38764a6b254d85ccfcf9363bac20af5ede4a4c2e6a6deb103e66ced9",
+          "size": 2803678,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006102",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "910dbc8e877c6acdc875dd94808f5589",
+      "catalogFileSize": 1038777,
+      "downloadedBytes": 1039641,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006102",
+        "sha256": "b7a47056de65e77dc89dabf16d048d58820a45fa539596569943734a4463c92b",
+        "size": 1039641
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006102/bg_a006102.png",
+          "sha256": "474ab763cb50ed7352781bf2630e46a704de22968e7758570bbf42e3ef8b2cab",
+          "size": 2512092,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006201",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "81be04ac6a04f103de9a576be1edb94d",
+      "catalogFileSize": 1033012,
+      "downloadedBytes": 1033999,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006201",
+        "sha256": "085f81bace503136dea384928ed22d409d944d323ccf846800718aa2f4fc3f3c",
+        "size": 1033999
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006201/bg_a006201.png",
+          "sha256": "eadb015f1832ce9a4c2a67ab67c16d302d4e33a63bff2cf38f1379e9bcfc8b0e",
+          "size": 2689010,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006301",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fb4384b56cddd94dfa5f4228644d09d2",
+      "catalogFileSize": 940834,
+      "downloadedBytes": 941928,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006301",
+        "sha256": "f23e7e1c39bb145b5bfb5f963c4a0b325c7fb9ef150175819a600a4eac099cab",
+        "size": 941928
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006301/bg_a006301.png",
+          "sha256": "58c98e247b08ae92a18cbb3c883d6570308600a50e0049052ee6a5dd62960fe4",
+          "size": 2673314,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e5199608a6dcee4d3c8270a74154f8f7",
+      "catalogFileSize": 1074739,
+      "downloadedBytes": 1075189,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006401",
+        "sha256": "32380fb7df7fef637f8ca98a0d5b44fe03aad2214989b423923fc798ea199214",
+        "size": 1075189
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006401/bg_a006401.png",
+          "sha256": "1bd99e779743d635a187fd059e009b11154440fb9cbb2d108c3851fde9dfeb9e",
+          "size": 3017858,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006501",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ade254f99045187afdff2e1dcb6027fd",
+      "catalogFileSize": 1009111,
+      "downloadedBytes": 1009896,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006501",
+        "sha256": "a5b55b44ef5bd63f4db88b1962a724ba353bb749a485837b51daf284fc82cf5e",
+        "size": 1009896
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006501/bg_a006501.png",
+          "sha256": "c94f045d8b68bbf004f7f1f9613ca8c6d26ae0d88c81077d0a77aa7a5354eba1",
+          "size": 2522760,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006601",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a9e0f8c9ce3ba8e83026ddd3bb9d998e",
+      "catalogFileSize": 1088435,
+      "downloadedBytes": 1089142,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006601",
+        "sha256": "a509ed5d0617e62233b7167bcd7eb36419bca7145f8e0ba6f9e604bda5d1c5d7",
+        "size": 1089142
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006601/bg_a006601.png",
+          "sha256": "60ae452c5d2c352916cd41583c1777c5bccfac3b2040362b38d66442eff021bf",
+          "size": 3215196,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006604",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "37dff8d85699591641de7af29be8e753",
+      "catalogFileSize": 1109235,
+      "downloadedBytes": 1109235,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006604",
+        "sha256": "27606193e8eba3f2c926fb3a0de05512c928c85f2e84ff3769aa93dfb8b26eee",
+        "size": 1109235
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006604/bg_a006604.png",
+          "sha256": "69e73a6c22cff6afb5d8f314f469e62739447d061510c8e262cbd3b508cbe628",
+          "size": 3499730,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006701",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5836bc5d0e59c2bc4b10b9529f3633d1",
+      "catalogFileSize": 1035217,
+      "downloadedBytes": 1035576,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006701",
+        "sha256": "7687ac99d6b518e536f0103541cd93f4aa6558de18a28a255cea8484d31b2389",
+        "size": 1035576
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006701/bg_a006701.png",
+          "sha256": "fe594ec4e5614c392309a40f9f8dcf521da22589b1e127dc7e5133c3d57bea9b",
+          "size": 2970066,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006801",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ac1533112275fe5cefec4a3f5b9e72bd",
+      "catalogFileSize": 965062,
+      "downloadedBytes": 966438,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006801",
+        "sha256": "dde708f42c7cfe4119b0f316e37a600042fbf67f49cda515c96ca38a3e7e6191",
+        "size": 966438
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006801/bg_a006801.png",
+          "sha256": "35fff0da50a4b7a73f5435413ded0ecad7d2c3a2dac04ee7c10a59a426429877",
+          "size": 2285480,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a006901",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1e2132dacefc2ef51139d7cd3b62529",
+      "catalogFileSize": 890207,
+      "downloadedBytes": 892398,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a006901",
+        "sha256": "a7806576a3bf12d4d34b92d60439ed964069e805b2acc36fa8951b9f6291a97b",
+        "size": 892398
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a006901/bg_a006901.png",
+          "sha256": "acde871c62f5d95a0d7423338895f4432eac69ca450933e8e40787717e61c958",
+          "size": 1545889,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a007001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "814b4eeaf4438c9e8e08c94090220c65",
+      "catalogFileSize": 933633,
+      "downloadedBytes": 933927,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a007001",
+        "sha256": "aa36f3d08ed75a0381be4ac4696e30d8d1390dce08beed7301481546462d4189",
+        "size": 933927
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a007001/bg_a007001.png",
+          "sha256": "32eb1cfd537d3530ac3fd6b232fd25c39fd26f9cc516a26fabb884afb52d9473",
+          "size": 1596085,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a008001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6f8af643693abd4247a0cfb3850f12aa",
+      "catalogFileSize": 1017539,
+      "downloadedBytes": 1017532,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a008001",
+        "sha256": "7828cfface35921effe49072fd41989038c72c880638193f65b3fff4a34dac6d",
+        "size": 1017532
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a008001/bg_a008001.png",
+          "sha256": "f0eb626d45a1186a253483ab85c70138444b3dd3aa5578e1f4d3aa6b2394653b",
+          "size": 2890351,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a009001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1651b7079b2dcbecfa4f8d5891063c9f",
+      "catalogFileSize": 1003918,
+      "downloadedBytes": 1004591,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a009001",
+        "sha256": "908a8fb46c68b164b746e06b1c58de97d0da51ae7621f32fa4608070801793b1",
+        "size": 1004591
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a009001/bg_a009001.png",
+          "sha256": "126690030d91da25ea24c602c420f72a385327a6023f24a42de426dab2849c5f",
+          "size": 2787313,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a009101",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "75224ffd42bdbd1ed2d9acf07845e312",
+      "catalogFileSize": 1024532,
+      "downloadedBytes": 1025896,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a009101",
+        "sha256": "8f6771e3736b43d07e195f3353f6309af341a9313baf3053c6d88d25a9bf4c6b",
+        "size": 1025896
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a009101/bg_a009101.png",
+          "sha256": "0a5d1c912acac675e11465ecaeb63886a48f6f5b46a942c3fa42409d9fd27147",
+          "size": 2358428,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a009201",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0edafa350c358fdb072d335e0280e42b",
+      "catalogFileSize": 1082205,
+      "downloadedBytes": 1082885,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a009201",
+        "sha256": "b4811e263059748769e3d1740ab3366ac4b866ea7980b8ff81283278f4c39a31",
+        "size": 1082885
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a009201/bg_a009201.png",
+          "sha256": "0705f8d443ac17b8137fb00fc67be96d0f3d9948001e215eb54a7629b97e6b3a",
+          "size": 2962858,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a009301",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "97b7720b9df7be67b41beb7de128f948",
+      "catalogFileSize": 989203,
+      "downloadedBytes": 989203,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a009301",
+        "sha256": "c7ed962ca7d1aab3f7f2f8f39e52a2106262c087b4ba7235fbb8d7f022ac8142",
+        "size": 989203
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a009301/bg_a009301.png",
+          "sha256": "88ba720cfe76acc46f87dbe1f785f9345e95d681cb946d184c581c2e086b17ff",
+          "size": 2581579,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/background/bg_a009401",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "82f0f9467afae9aaeb5b7745b7dd4084",
+      "catalogFileSize": 976529,
+      "downloadedBytes": 976529,
+      "bundleFile": {
+        "path": "bundles/scenario/background/bg_a009401",
+        "sha256": "004c86def7aff2c47bab1a4c7e452568b4eacacf544af1376c8003b388d9a89c",
+        "size": 976529
+      },
+      "outputs": [
+        {
+          "path": "scenario/background/bg_a009401/bg_a009401.png",
+          "sha256": "9149317e3f4315059e818bf7c47d69f38badf979a54329490bb003466811b5f8",
+          "size": 2566801,
+          "width": 2048,
+          "height": 1261
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
