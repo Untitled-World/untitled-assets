@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-scenario-movie-link3",
+  "kind": "scenario",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-09T13:20:32.754287+09:00",
+  "repository": "Untitled-World/untitled-scenario-movie-link3",
+  "publicationCommit": "8e01b836ea6fe3cbe2018a7508b7c239638f497b",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "scenario/movie/link3_team03_ed",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6d51c418d6c0881c707d890111c7b9a9",
+      "catalogFileSize": 8256824,
+      "downloadedBytes": 8256824,
+      "bundleFile": {
+        "path": "bundles/scenario/movie/link3_team03_ed",
+        "sha256": "756a7b100fd0e8a3a50c7175b24b7c87050a751125f15de7234f7129da475ba2",
+        "size": 8256824
+      },
+      "outputs": [
+        {
+          "path": "scenario/movie/link3_team03_ed/MovieBundleBuildData.json",
+          "sha256": "befb57e6d728f67a92032603e7208b37da71c0680e29f2ecf12846894086b060",
+          "size": 667
+        },
+        {
+          "path": "scenario/movie/link3_team03_ed/link3_team03_ed-004.usm",
+          "sha256": "0fbdbb017f68b9f375724b5fa1dde494a03f91383f3487322905f621eb6c5531",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team03_ed/link3_team03_ed-001.usm",
+          "sha256": "0d2b4baf58394a21f445d5de0a1b22ca0a39195b3a0c5876c337d80fd58a159d",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team03_ed/link3_team03_ed-003.usm",
+          "sha256": "3e8f50ff56b9a53d492b59b630ed7f1b1df2374a7226775b03ac919a35bb9493",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team03_ed/link3_team03_ed-005.usm",
+          "sha256": "ce838ca4bcff6f6e091e4b597597236854859ca0cf70e8d59754ba403a95bdbf",
+          "size": 513280
+        },
+        {
+          "path": "scenario/movie/link3_team03_ed/link3_team03_ed-002.usm",
+          "sha256": "ecbb173fcc2082e501542bc02b40739e7a68fbd4ffd7cc372a335eb2150f12ce",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team03_ed/link3_team03_ed.mp4",
+          "sha256": "fab396a46a88791af3dae8ad11cbbb1f951d62c19455467b685e40e6384dba82",
+          "size": 7059149
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/movie/link3_sapling",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "97bce45b8b39895697d1ee39a1e04aba",
+      "catalogFileSize": 19836395,
+      "downloadedBytes": 19836395,
+      "bundleFile": {
+        "path": "bundles/scenario/movie/link3_sapling",
+        "sha256": "6b4720ca66e46a4d2950f3df3d7783a180083c89dc2acb23816672b371035c11",
+        "size": 19836395
+      },
+      "outputs": [
+        {
+          "path": "scenario/movie/link3_sapling/MovieBundleBuildData.json",
+          "sha256": "5f6dd253df965090ae7778b4e0e369764c7f37c15e79f9df530b6a07c055cd17",
+          "size": 1068
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-003.usm",
+          "sha256": "173170ac56a1bf79a3075111644edb6d30e76157e8c6bdee3dcfb600b8d567f3",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-002.usm",
+          "sha256": "457ca11c07248d48292a55ed732fff0261c10b7337637946c0cf1fa0f7faeef6",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-001.usm",
+          "sha256": "450f1c7d3cb9bac9aae91815c6cff67f4640ba0a68f2acc2b44b665679268dd9",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-010.usm",
+          "sha256": "506f8de425049654b6573547c0ff7da7fc426b006473ea6e2aa94b22a15473c3",
+          "size": 1485440
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-009.usm",
+          "sha256": "9a4e2f167948bd2433035bff60cd778232e0ba568ffe716d0a6746efdfce588c",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-008.usm",
+          "sha256": "d8cb5d0eb10fc3ff20f04fe81059aa94552e89e07fc87e0168f89ee3e375bd8a",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-004.usm",
+          "sha256": "a17db2cb0861d2f2466bd5f01246c1db471123ce8457b7174f3abf74d729b2a2",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-005.usm",
+          "sha256": "42f02fa9cd9ff1566adf783a697b854a6f88b42a725f55744b7d42df8272b9c1",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-007.usm",
+          "sha256": "3ac92b10b4034d659a6092c9b8eca7c2ea9308c616aa969e7c6268e84da23724",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling-006.usm",
+          "sha256": "0735162038fb70ae1db6141aae26f044ae47c2c38fc6549a8fbe08c6cfcadacf",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_sapling/link3_sapling.mp4",
+          "sha256": "eb250077c9e6ee8bbdcd6dc8ebb89eb660078c99654127281c6bbd002f0bea4e",
+          "size": 21919328
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/movie/link3_team01_ed",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8964b5f628558ff2e224bb512cc41657",
+      "catalogFileSize": 14846926,
+      "downloadedBytes": 14846926,
+      "bundleFile": {
+        "path": "bundles/scenario/movie/link3_team01_ed",
+        "sha256": "cc1af2bfd6a8af16589bccc57db9bf52c02736a961a29285834b3bcd936cda4f",
+        "size": 14846926
+      },
+      "outputs": [
+        {
+          "path": "scenario/movie/link3_team01_ed/MovieBundleBuildData.json",
+          "sha256": "1c5580e76bb53c68de045834841919eca9567173efa34e137dd1fc35e30ad1b6",
+          "size": 920
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-005.usm",
+          "sha256": "9d41ad06dd86e017e52d362c5b48e786dee8ee6550e666a918722a3d76c0ccc9",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-004.usm",
+          "sha256": "7ca17bb86f869a193662a23685f700472acb40bd6ae31afedcb75c0d17726831",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-003.usm",
+          "sha256": "95bcd42275ebf4f52b955f78f2ca4c79674228840b6dbdb2d9203dd6ce17609f",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-002.usm",
+          "sha256": "3fe17bc0598635c73ace94f9f1f1abe00d8e2a0372c62ac7e599e3ee97bfdda2",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-008.usm",
+          "sha256": "46cf82d00151396f58611e96a69c936770411ec8a0da704791afac9f1e3e12f2",
+          "size": 691104
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-007.usm",
+          "sha256": "bed6acfb426046653c858bf22ffb53dc2328132173782f6ac6b4e65016ae7447",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-001.usm",
+          "sha256": "daec212da9223d845c32f46723f34fc10c6bc7c10cbe9fbb85c39c08eab00dd6",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed-006.usm",
+          "sha256": "55bda2de781467fa209f803643d3825feaaa6bc359a0f96f249aed9c749fe33a",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team01_ed/link3_team01_ed.mp4",
+          "sha256": "0c2cc2ca42889ad83cce4627c22b30955c932622e4cb7475cf3876565e4c7a79",
+          "size": 6035322
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/movie/link3_team02_ed",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d6920ba1c36a9647f06e8427776e40b9",
+      "catalogFileSize": 8338150,
+      "downloadedBytes": 8338150,
+      "bundleFile": {
+        "path": "bundles/scenario/movie/link3_team02_ed",
+        "sha256": "290abbad8caf8b0590a5d16ded6e8d119149ecba6637f694b25ef19c7ab15351",
+        "size": 8338150
+      },
+      "outputs": [
+        {
+          "path": "scenario/movie/link3_team02_ed/MovieBundleBuildData.json",
+          "sha256": "7c44a0763a52b67f1f0373deed612ed37cb31690dffb422b24576fab62f6e1d6",
+          "size": 667
+        },
+        {
+          "path": "scenario/movie/link3_team02_ed/link3_team02_ed-005.usm",
+          "sha256": "d76d6a1255d43f38f27fa2bf67322109d89bf925984d3c313198f1bee742025d",
+          "size": 595008
+        },
+        {
+          "path": "scenario/movie/link3_team02_ed/link3_team02_ed-002.usm",
+          "sha256": "60fdb03afe2d41cd10a07328c9b3a2a53c339cb24a96fedf801aa0bc87afd79d",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team02_ed/link3_team02_ed-004.usm",
+          "sha256": "7d6ad56fa8f25e0efb1a67f6897e8ff155233c2c06dd05b77e81abd2014f3cc1",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team02_ed/link3_team02_ed-001.usm",
+          "sha256": "9da09cc510ef32b5bc9ea14f04138d565fcf925a723582d4580d226c6054f363",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team02_ed/link3_team02_ed-003.usm",
+          "sha256": "ca64d5ef3bd59c545cd1f593c0e0b7409b266b7b38367b8bebd5d12f4b09d2d3",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team02_ed/link3_team02_ed.mp4",
+          "sha256": "d2af846bbb61d4db304b7a0b7c6463e1730fc3003267c4f6ffe434baa94232e4",
+          "size": 7244305
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/movie/link3_team04_ed",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3264ec1106b1ff941ca08aca41376d15",
+      "catalogFileSize": 8447776,
+      "downloadedBytes": 8447776,
+      "bundleFile": {
+        "path": "bundles/scenario/movie/link3_team04_ed",
+        "sha256": "92e2bef39bcb1a88234c12ce87e4996a9581dd6b1b3087616c0b119090b7f731",
+        "size": 8447776
+      },
+      "outputs": [
+        {
+          "path": "scenario/movie/link3_team04_ed/MovieBundleBuildData.json",
+          "sha256": "5b8b7638026a9c2c796ee3fa0e5dbb7bd9b5f48d3a3ec7dc8889c36c6b77687d",
+          "size": 667
+        },
+        {
+          "path": "scenario/movie/link3_team04_ed/link3_team04_ed-004.usm",
+          "sha256": "ad9623764103f624ed64832735602cfc037e667d91a6ff1085d60a92b669439d",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team04_ed/link3_team04_ed-005.usm",
+          "sha256": "b093c60595b8bbbd2d3451b4929ebdb24fd582000627f121a2ba736dea1a3281",
+          "size": 680896
+        },
+        {
+          "path": "scenario/movie/link3_team04_ed/link3_team04_ed-003.usm",
+          "sha256": "21bb72195147f0e9dda6c39d3d6b83be75303d7ba0154364da5c0d499d66f58f",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team04_ed/link3_team04_ed-001.usm",
+          "sha256": "8a489f309b6a6d9e1cd1bd19b1d751b8fe99fbb6750756d587d37552342afbd2",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team04_ed/link3_team04_ed-002.usm",
+          "sha256": "3b796073396669dbf3cd56747eac64f6e020d2871f33484cc12cf29a74ea4d90",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team04_ed/link3_team04_ed.mp4",
+          "sha256": "d79973e42641e987c92f9d4911e2893864c90a8cdd5b5779e631f2cd5cda5338",
+          "size": 7351810
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "scenario/movie/link3_team05_ed",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ae904f63c6ff5db39dccd339022ff256",
+      "catalogFileSize": 10841277,
+      "downloadedBytes": 10841277,
+      "bundleFile": {
+        "path": "bundles/scenario/movie/link3_team05_ed",
+        "sha256": "991d0004f58f5030d13c2ab6548588fbba6b1440f69c7aaaadc611a60b56ddd3",
+        "size": 10841277
+      },
+      "outputs": [
+        {
+          "path": "scenario/movie/link3_team05_ed/MovieBundleBuildData.json",
+          "sha256": "7057bcec33d2891a9b28703fa55602328fae9638ef3846817827391e21fafe7e",
+          "size": 752
+        },
+        {
+          "path": "scenario/movie/link3_team05_ed/link3_team05_ed-004.usm",
+          "sha256": "e10c0038b05b32a1943f3e58cdaf2851cc42653952df5a3da075ea65e2839f47",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team05_ed/link3_team05_ed-005.usm",
+          "sha256": "1fc55b91ab7195f08dba53af125c074708407a43b8898ced5ef03ec2eab7dae0",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team05_ed/link3_team05_ed-006.usm",
+          "sha256": "19fb12403e74dc96f4537bc429dff6ba99d53d1e642ad9a60ffc60d8502833cb",
+          "size": 917248
+        },
+        {
+          "path": "scenario/movie/link3_team05_ed/link3_team05_ed-002.usm",
+          "sha256": "e3467233325864f808bf69456428df5ad3418bced379d27dd3596a4ff764e076",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team05_ed/link3_team05_ed-001.usm",
+          "sha256": "e1b54c80ad102ae3401624bdbc69a952574bb482685c00e92af3b959ed7f6100",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team05_ed/link3_team05_ed-003.usm",
+          "sha256": "606515a4be2dd918a8bfd4d4dc492e53aa7e63733ed0a07475019d39da83b6e0",
+          "size": 2097152
+        },
+        {
+          "path": "scenario/movie/link3_team05_ed/link3_team05_ed.mp4",
+          "sha256": "9721aac81813c45889e5c20cf2e83d0521540937639a0124512050a15d90394c",
+          "size": 12404189
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
