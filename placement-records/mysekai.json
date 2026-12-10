@@ -3,9 +3,9 @@
   "parent": "untitled-mysekai",
   "kind": "mysekai",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-12-10T08:54:46+09:00",
+  "updatedAt": "2026-12-10T09:51:50+09:00",
   "repository": "Untitled-World/untitled-mysekai",
-  "publicationCommit": "f5254225fc9831ce379d759edf530f268b5dede0",
+  "publicationCommit": "eda6e67b61b02d9998ee36d5f0d85efd5101bc80",
   "extractor": "UnityPy 1.25.4",
   "records": [
     {
@@ -240865,6 +240865,190 @@
           "path": "mysekai/cut_scene/tl_cutscene_returngate_055_001/55-6.json",
           "sha256": "b61473a2799c4ef151864a820f54f25439ed04ff2acc8d10955bcd64f6b59a44",
           "size": 12031
+        }
+      ]
+    },
+    {
+      "bundleName": "mysekai/character_alone_action",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "84e1d9f6f305cdf93440cb9648b662a1",
+      "catalogFileSize": 32358,
+      "status": "ready",
+      "outputs": [
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_21.lua.txt",
+          "sha256": "cfee509ab9cdefa5e5a38fd178cfe837bbd6353da7cda6d475a2c0d84bf7e8a0",
+          "size": 1944
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_19.lua.txt",
+          "sha256": "7208566f10c94eaf32d90ffbd8361cedc247eddbe3a198bbd23d7ef7752b89f5",
+          "size": 15068
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_30.lua.txt",
+          "sha256": "d30d89a8513799ba969362092a00b0e7e28512e1f5a13dc5c3072f49f2050cec",
+          "size": 12066
+        },
+        {
+          "path": "mysekai/character_alone_action/xluautil.lua.txt",
+          "sha256": "9eb3bb05687fe8c0a148aefd2a24b967f12ef5da4d139869a9da568bc6e95a1e",
+          "size": 4927
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_18.lua.txt",
+          "sha256": "9e4c9d6d02184cd5b1aac97fe06d05f1e733b789742844d4ff79e76f0717f163",
+          "size": 8382
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_29.lua.txt",
+          "sha256": "3d1a9ed11d9450997431aeb673df3ee080dac43d7dff4eb407fc79bfaea9ed32",
+          "size": 13411
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_3.lua.txt",
+          "sha256": "e0a0cffb8f79e2b2139950beffba8175711bb15ce0e2802a8c500775021dba0c",
+          "size": 13936
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_17.lua.txt",
+          "sha256": "e3fb688662dd673756ad579e611632a643b77afac98ad6adc1798b2cb1948f9e",
+          "size": 11597
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_15.lua.txt",
+          "sha256": "3d0c1f752e05d006d1a6173ab5d351b848d5466aa2f7ad281d7a4f55035b6b72",
+          "size": 14890
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_11.lua.txt",
+          "sha256": "7f2b7144959745e4bee228ed695eae82bc5f7a40a7cdbcff18d9c1a43f8abe93",
+          "size": 11333
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_39.lua.txt",
+          "sha256": "3cefb52be8cd1d51a47dc6b26c8a05b67513989167bce3826853c83a05b89df5",
+          "size": 13709
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_4.lua.txt",
+          "sha256": "da07db2d9d7d98c00c68f035d0206a44d4562d3501feacb6e700af361cdb6edb",
+          "size": 12643
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_20.lua.txt",
+          "sha256": "0723c2f9d51cd8cc8007b0fa3439715e12ff4a1716381cd1f6b60e80f89fad25",
+          "size": 14789
+        },
+        {
+          "path": "mysekai/character_alone_action/lib_for_scripter.lua.txt",
+          "sha256": "998eda1e3ef08377b2082208d81811870975990d7448b688b4442d9e7f235b1c",
+          "size": 3
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_7.lua.txt",
+          "sha256": "56456d65e9fce566c5df9e5f30c8e30d516fc371b9a52500d6ed2618d6f66e2d",
+          "size": 13624
+        },
+        {
+          "path": "mysekai/character_alone_action/defines.lua.txt",
+          "sha256": "62fff9778e2818d7c8625f9cd72d2f3203e27bc3e3fc18b623a1e116d7373a47",
+          "size": 21157
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_5.lua.txt",
+          "sha256": "d2e9bc17225daf89c723e80fbf1a51befdad26a6fdd03f97001c5dcd207083e7",
+          "size": 13838
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_49.lua.txt",
+          "sha256": "d0ffb04f2a1a7619f47da2fbe91822c6c11aaeacc3fbc3ba98bf2022514d0eba",
+          "size": 13120
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_27.lua.txt",
+          "sha256": "c0e4b8c7c27cd530e0bc21b201c7dd49c120db6cf8bdf89b7ff381116f08a37a",
+          "size": 12887
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_33.lua.txt",
+          "sha256": "1c65f67c818dba528c28053484e54f6121456fe1256f35678f14470041b7f552",
+          "size": 14634
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_16.lua.txt",
+          "sha256": "5a52e5313178184ef11ef8d56610678304cda31578f150f7f3060d578b00513d",
+          "size": 15340
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_55.lua.txt",
+          "sha256": "3918e1a61019e380aed3d8d552ca2b568035305d1e6a576a8a91bf0ab1599142",
+          "size": 11499
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_1.lua.txt",
+          "sha256": "c00524cc30b50370be74493b7033fd238e05e98df612d3ea417229491cc60aca",
+          "size": 14743
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_13.lua.txt",
+          "sha256": "7a2e0a9b45f337a8271b6028479660a9703976c2fb8db52aee10488001fb4238",
+          "size": 14290
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_9.lua.txt",
+          "sha256": "757ed9369646ab265600977109b2973f24aa715ea30d4a94edc9d6fb88c54cc8",
+          "size": 12755
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_8.lua.txt",
+          "sha256": "218409f98ec6f37e464e7129f22bacd12974f8a296aabaafb7982eed95afbc64",
+          "size": 17306
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_14.lua.txt",
+          "sha256": "502f04712127d83474e750d57f02b82d5ef971d24ae53c5e4fe0486e8216a123",
+          "size": 11598
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_42.lua.txt",
+          "sha256": "84886637368c2cddc68251c45691e3c71c30cfb4d8f0f87da194b05488c3bd0f",
+          "size": 12937
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_12.lua.txt",
+          "sha256": "4c5ca29e2f43bc5f7d7cb4145bafba6df9d04c16e74e0fd0eb6363534682b659",
+          "size": 11409
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_28.lua.txt",
+          "sha256": "50180b9431d03daf3ba63133d197089fa837068748007359033baf03b073b940",
+          "size": 14592
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_10.lua.txt",
+          "sha256": "a838f72b6cab4b9f91b935548dee17d96171b4a5ae97d1c56c240cf7b0ed9345",
+          "size": 13033
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_6.lua.txt",
+          "sha256": "dcf332138a864c2595f0c85943ba76ab79222c5d83f170fa8b2206bb7c457953",
+          "size": 12707
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_2.lua.txt",
+          "sha256": "3c5fbb2b2cf8ed39655dafb62910097e426632bd8b19ef8ab894ca705d0467f6",
+          "size": 14519
+        },
+        {
+          "path": "mysekai/character_alone_action/character_alone_action_31.lua.txt",
+          "sha256": "c8ab8901fffe1bb705a699951c3c093dbc7d735e6dd03d9cb8d8fd9951bf49b7",
+          "size": 9180
+        },
+        {
+          "path": "mysekai/character_alone_action/lib.lua.txt",
+          "sha256": "fc97c31aa986c21a6b618f5bff3357563ddc4cb96aa1b50ae37cde0d8aa670c6",
+          "size": 2432
         }
       ]
     }
