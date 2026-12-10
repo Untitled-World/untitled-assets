@@ -1,0 +1,2027 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-sound-scenario-bgm-900xx",
+  "kind": "sound_scenario",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-10T09:31:15.937225+09:00",
+  "repository": "Untitled-World/untitled-sound-scenario-bgm-900xx",
+  "publicationCommit": "506e5f6d44c8522509af7a1c31e1d08e5fc3d820",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "sound/scenario/bgm/bgm90001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "82e93d9d3668d3aeaa2eceeef8923e13",
+      "catalogFileSize": 12220258,
+      "downloadedBytes": 12220258,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90001",
+        "sha256": "9182157367559d60974a9953c6366905257abe1bfd308db8dac70fb330aa2280",
+        "size": 12220258
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90001/SoundBundleBuildData.json",
+          "sha256": "67987c571a69ef9ea34e32b8b662b1710c3c2962d18a196837efa43bdc124167",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001.wav",
+          "sha256": "29c9ef90170c50152e5f79012d5412e866e974dc835604fd679bf809f874cd56",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-2.wav",
+          "sha256": "29c9ef90170c50152e5f79012d5412e866e974dc835604fd679bf809f874cd56",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-3.wav",
+          "sha256": "2ce6d975186fc9372bc3ea4b0499a230ac77962b8ff33321f00ac17242abb347",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-4.wav",
+          "sha256": "29c9ef90170c50152e5f79012d5412e866e974dc835604fd679bf809f874cd56",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-5.wav",
+          "sha256": "29c9ef90170c50152e5f79012d5412e866e974dc835604fd679bf809f874cd56",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-6.wav",
+          "sha256": "1f8408c74d8bd2c8b3f63cfb59fe6be891e73c31f68bd670b423cfde0c2f30be",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-7.wav",
+          "sha256": "7f300fb6414c56a9d6b8a52fc5d4364d63c7d47f943a5aa92b84863ac5878d38",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-8.wav",
+          "sha256": "2d887da9dcfac6c1e9ad2d9c36317622570b7fb6c1aa0897e4858161ab676459",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-9.wav",
+          "sha256": "555841119bffc28fb06d1f6320094aeead368e40417b283404e62b2c5958d06c",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-10.wav",
+          "sha256": "13ff966e92a25248a564e6fa5d4efb567ebed877af3c78d574a29c81595c9d57",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-11.wav",
+          "sha256": "9419afa550475c47c2e51a8fc2f0790678a25be8d57e58784c837d4974835fbf",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-12.wav",
+          "sha256": "abf3522eab4dfacfc733755b14804cde3cf5e850629704d7bb18317429e9f19b",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-13.wav",
+          "sha256": "291f6f4e065ed2a5b4821b28be5adcbdf7a8eea408a743c913047ad9916b2d94",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-14.wav",
+          "sha256": "609a78d58da1385f737900972ed325bbae4153f69b37a83fabb5a28e1b176a1e",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-15.wav",
+          "sha256": "ef386d012456c894738a2b70644c928631b972ae8fedc36da2077f3efbb12a14",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-16.wav",
+          "sha256": "a8d423cbf4f1ce54728e12e350e58f794b1bb4f6e2f9caed73e885206e36c27a",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-17.wav",
+          "sha256": "a508beb157a8f9effbe5a0075a3248d504410e56b9e383747f4fac29ca107a13",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-18.wav",
+          "sha256": "52f1ef8933a0d7dab6bf0d418101673346f93e32bcfaac94c31a584986a182c1",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-19.wav",
+          "sha256": "b1c0082458f956f33fc0b04c03a1b9ac319d91ea91f6c63cb10ed9543db9ff80",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-20.wav",
+          "sha256": "f0718015d4a3cef33ce5497f0aa0e404cbb13f21490c8474cf675555903fc9b5",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-21.wav",
+          "sha256": "9856eb6608d27267e50b519f2bc986ecf2f06c24c3540cb7409b13821621cde4",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-22.wav",
+          "sha256": "caa4340869866788cba5a4f6f56b66a204a083e86b67e9980b2cbc85eb4f3ab5",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-23.wav",
+          "sha256": "7ff303ddc6d7df14b13d03d7e67850c00cd99c846e8e6dbdd21a52286b75b68c",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-24.wav",
+          "sha256": "42e27f49995da0f1a1e006eab4e45946ff647696b58ee94cdb416f56e7b0fdf3",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-25.wav",
+          "sha256": "ca48d5ab9b2063fd09fe7883050de4be8cf829636f17c8c6aa96eae17fc6dc6f",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-26.wav",
+          "sha256": "f6b1edc6cb886dd3758d988cda019aa9c1da0921df49178c2b77058743bc4068",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-27.wav",
+          "sha256": "8ab87f0d9b3fcfd28ef9ccda7ef3bbe333e200df5ba257d87e56730abd55d249",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-28.wav",
+          "sha256": "6f3b2a2fe4c4605a611cd7d2209273bb6ca06b9a3ca45e85936916197b00f011",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-29.wav",
+          "sha256": "e0799eae42265844b180718be6e0e9efd660f2548fe242942c6e48c747b939c2",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-30.wav",
+          "sha256": "2f9c9896ae2c34e37a9aa62558107ca8308af4ad8a49c84f3236707bffe00615",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-31.wav",
+          "sha256": "7020ba14ebcbe4544ee31abd2486118b6bb14711ec7cebe5603c7d8d44d40dff",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-32.wav",
+          "sha256": "db038735a76d8c0a261ed9280388082b9c97a2f15a5d28100491a052b508047f",
+          "size": 610760
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-33.wav",
+          "sha256": "13ff966e92a25248a564e6fa5d4efb567ebed877af3c78d574a29c81595c9d57",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-34.wav",
+          "sha256": "0320d5c29b37379578ab873f067c444c9c601b6f84b849272e520feae328280b",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-35.wav",
+          "sha256": "449adf35d04d9ac7544a1cb2f794ce5d00dee9778f6024cab53520af019966b0",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-36.wav",
+          "sha256": "f4a204408779e037242a054854bef3679b399423670dff86abf1a709153802bf",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-37.wav",
+          "sha256": "4d2519672f3b5d0b1a222e91e162acb9265ed165209121b5a75cd3588e58bc79",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-38.wav",
+          "sha256": "74392cbe094e045a8df0f6f3e96bc019abd24578c3ff845748ce854173092e5f",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-39.wav",
+          "sha256": "0acff92523fe34f43861ed4a7508d4fc137bcf2e9e67c79f38c93155d0b4cadc",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-40.wav",
+          "sha256": "cc0e19a7ac4ce0d4a6596a9982a17fc3f1afe683014c8adc29be8ec5cbf3242c",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-41.wav",
+          "sha256": "bfd69f1a0e597f4bd5a02d3c7c199a84ee22cc219771ee2b7316948bb887d745",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-42.wav",
+          "sha256": "051cf005e9cff55bc0c2669683f4fe8df23bab36b3b7db25eb73e9864f6b0fe7",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-43.wav",
+          "sha256": "9be580f7b493eac3cf95d21f15103cbe12f17d9d4b2b7b94f94b02d56f688da1",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-44.wav",
+          "sha256": "a7e43f2beaca7ce490fd616e4a9428490b600d68e641ccbeeac631e95208b9fe",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-45.wav",
+          "sha256": "3061fc1e2cc942676fec85638add5f191d73e998b9a0e9fc7c14ba4712bde21a",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-46.wav",
+          "sha256": "2a4ed23beb6b58f607d1075f5fedd00b4a9594446bb6ca7363434ca39041d3fb",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-47.wav",
+          "sha256": "1e4ff350bf98df03e46caff59f866516ed6bbb1479882c651ec7b914f0e7f26e",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-48.wav",
+          "sha256": "8b379c8b90f2b1d445d99f6aafcc6a742e28bf1a8a630967e34b1e5bf2dd5cb8",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-49.wav",
+          "sha256": "2b2f8fb646dbc9cf4ef18c5303bfda2e68d439dba8baa636d74111f5a57c662d",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-50.wav",
+          "sha256": "3e1612caff56cc12036d0c36f20bc0d1f563c08a67c38bcb0596293962727989",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-51.wav",
+          "sha256": "34a517a299724309d8cc3af80191892924123720915122997838d0adc61532aa",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-52.wav",
+          "sha256": "3cdf565cebd0b0c1c42e2ab385e14e9b59e71e63770762ef912b2d32fce3565a",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-53.wav",
+          "sha256": "14d552759eff75bfd34fcd64994d4f4eed2988d9d0d38a2cc20b7e48ab168efe",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-54.wav",
+          "sha256": "7febb2dfbb9ad049cc0e130a92ff7bfd81b223627914aca53579cf2483c798e8",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-55.wav",
+          "sha256": "4804820a57b8ad6cd80975804aa3c2bc373f96ba668c5a7bc1a62aacd8909451",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-56.wav",
+          "sha256": "5bd0149a84936d976238f182dfea781cec72382fde15ac43fdaad18f2ceea9cf",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-57.wav",
+          "sha256": "4cb081b01b1234c6f00e58ad65633d6032eb2f9ca75e9f1fc01436f37dd6758d",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-58.wav",
+          "sha256": "2eef6a59da69111f9e4f5ad6bed190458fcb8e4c3985880d03b953e69e4efde3",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-59.wav",
+          "sha256": "2deacbc7e9e70fd0bb90b5f4d0ecc96f91b9137080f72620dc0e1fe11c379e97",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-60.wav",
+          "sha256": "15f74cbddf8a4db85e24699d333f6f69852a257fcb89a39742c71272ae1158c2",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-61.wav",
+          "sha256": "218d36c9bf3b91d87273638c55c6bbc8e99d01eaad0aaeac55c2dd5a601b86db",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-62.wav",
+          "sha256": "fed656cb33809e209e685db07e9f956291a534c77e84ac41a0db5c53d5d3c99d",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-63.wav",
+          "sha256": "76f427b4fc936d439566f7f1aefa4b24c49f6678f19c97f712efa39c8ed20466",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-64.wav",
+          "sha256": "c872e65e6aa166e11b936f98a902567fc6eadff5b585239d76a0038e39a9a94f",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-65.wav",
+          "sha256": "08a6826b2ff09e3261e155c6f9e7608658f68016d5bd3a265691983224c7faa3",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-66.wav",
+          "sha256": "497b482a86ac505993c713a47fa8586c172a217a829e06a79abf179325afe5f1",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-67.wav",
+          "sha256": "0993bf8cb712bb77d86abe0fb781bce89a8f5cce8393af9bbc9c000626c8fd2f",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-68.wav",
+          "sha256": "2e575109b4c8242b3fb77c9c378a733b51b9d17c2593f9f0308793a14f900ecd",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-69.wav",
+          "sha256": "9856eb6608d27267e50b519f2bc986ecf2f06c24c3540cb7409b13821621cde4",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-70.wav",
+          "sha256": "b9bbdac448ee6dcf0e0fbd7e27f5d364344a0cb46a7eb9616f7a9bfbb8dbdf85",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-71.wav",
+          "sha256": "f9a68863f5573b6006e1bdafbcf4ecb914a09f1530a70df1f8232bda3c00be36",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-72.wav",
+          "sha256": "f2a281a41b3692e49dee584b8f18b3f5b087e4c139543f3102019cf412fc2c17",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-73.wav",
+          "sha256": "4728f2492b5d944c20cd04010bcb47fd965e9c8ca14a526c77e6c9753ea44c72",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-74.wav",
+          "sha256": "e450796a76dbbe7d0b9c45beb5072600137bf71bee79e8a0b05cfbbeeba07548",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-75.wav",
+          "sha256": "a61c0bf609b720625e2dd1fee2a17af175464b5a39784f11076610f148eac22f",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-76.wav",
+          "sha256": "857f934678aa8922cdd30b5ac824d385202286f197bd5a86bacc51c121a74e5b",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-77.wav",
+          "sha256": "fc6a6292b6e4995a026ff96570fe2b8749f32749db3c63f593888ec9da29caf9",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-78.wav",
+          "sha256": "ab5b22f426847690ac297318d790d7d618b92537189e412eb7522a8330cb5a21",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-79.wav",
+          "sha256": "a3ef7bad3d8681d2f2a67fee5ffc7a69c8b7a8c28eea007534451f866ef30096",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-80.wav",
+          "sha256": "88d5f1e658156494c1a96a5b72ab494832008270ae3f22caaacb75fd24d0adf6",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-81.wav",
+          "sha256": "14aa32a0f733cab1d44407ac89f19469a3cab8199ae962e931967286084a21e2",
+          "size": 608124
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-82.wav",
+          "sha256": "4710370191e40ff8124c78bc7f9d4734f3ef75b0caf3bc95d91460ce5b6b06a8",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-83.wav",
+          "sha256": "7f17f13321571320e53a14545ef52ea70bfbc5ee9f01e6ca360785698d07b1b3",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-84.wav",
+          "sha256": "7663c6ed40391204ec70c082f17932e32fd8a9c5ca997c3607b4cc8f55f52e29",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-85.wav",
+          "sha256": "13ff966e92a25248a564e6fa5d4efb567ebed877af3c78d574a29c81595c9d57",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-86.wav",
+          "sha256": "51af3cff226cd1231ab72a7cfcbf4952e20a25027fc202a43758665e3f826e6c",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-87.wav",
+          "sha256": "282297753be5604a7c0e069e767ef9fce7fc785272f416fa4527826e822bdb7d",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-88.wav",
+          "sha256": "86a7d97aba6316b447980385848d74236d123f75fb77f11d90eeca2b904c488d",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-89.wav",
+          "sha256": "11bba5dcf40de5db7694dfdf9b35ea58245bcbb4dcca39a6074d64a86704fc85",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-90.wav",
+          "sha256": "32fc04906a3a4b633a85ea530c8b5c60f675dbebffd151b4519ab3e1a79a94e6",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-91.wav",
+          "sha256": "e450796a76dbbe7d0b9c45beb5072600137bf71bee79e8a0b05cfbbeeba07548",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-92.wav",
+          "sha256": "1a411acfce89fe7c53d2b9e6198c5c13ccdcf09f308afc6fc70658a9fdffdaf7",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-93.wav",
+          "sha256": "ebeccc9d9e9424edb123cbb9f6eb0233838afc825ed5eea6d5063dac8dbaaa70",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-94.wav",
+          "sha256": "07b3832fee006d3c2b554723cf5fad8383b689ea577572142131399e79e497c7",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-95.wav",
+          "sha256": "c9a84121f358f66077d525e9dbf5fc3410b9cadc179630b9ba9feb9b2deb441a",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-96.wav",
+          "sha256": "c5a020ceeb8189f95904db71779cceb633cca79c5c0be56cc789664e274a9748",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-97.wav",
+          "sha256": "4426fa223c6dc2b63d76e0095bf829673d2f78a308a8a5bf687f1b46f588804b",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-98.wav",
+          "sha256": "bf8aee8dfef4897ea37a5ff923e084bfc156190f3ebff3685afa95abd73a2b8b",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-99.wav",
+          "sha256": "f01f711250e1bd4c7d61cbc68625e1033a9450e2dbae02d35cd0be5d1c63b545",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-100.wav",
+          "sha256": "28ddd96fb194254d8adc2bcde37007af26875c6399aa4c50ed18841b72de3808",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-101.wav",
+          "sha256": "3b627f3ea0e095fb84817dc556cc43fab24f5c078f791fdd668e5ab340f082f1",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-102.wav",
+          "sha256": "ad422da54c02a9646095a1ed0fbeacfed8d38c014b744226a51a97d21ba8662b",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-103.wav",
+          "sha256": "811b8ab56e5c88c45d96b1e888b9bd84a077dd9efd4fcc95eab4c07bb649b9de",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-104.wav",
+          "sha256": "6fe0652359de3e6a3ebc8a1c01789c992a0a0c4140bbed08a6b5d72c730c9581",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-105.wav",
+          "sha256": "4f59353a95e2a2ad7500db45fb4b11101444400569322b7e0da14bda208b74cf",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-106.wav",
+          "sha256": "a2248c5cabb8afc5673741b9bbcd086fe7d488fb356395c907b012b54f3d27bd",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-107.wav",
+          "sha256": "01a50de7aff47ca56482641fc66b68d9af9a73da345e684fd0988b4148c4d673",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-108.wav",
+          "sha256": "4d82552bbf744b0edbde02a63d64ac7f7b1bc8a3aa7bbf37f7838b78011ee143",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-109.wav",
+          "sha256": "fbe5bd5bb65c07265fad10e3d5b6ef686f29a23a6462256a32f5e9df31374ab4",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-110.wav",
+          "sha256": "a07d6896f93f1fc4dd6f1f2464d1dc4df241bbebc230a1ef9003ed96ccc3903c",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-111.wav",
+          "sha256": "8c14c83f497f84b21b06fa0331b7dcda6211ba3c7490b788aa0210b39ba9dcfd",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-112.wav",
+          "sha256": "e7721c3f37c46be409f343e18be06839483b8123c6b436994b5256dedb5c50c4",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-113.wav",
+          "sha256": "4eec6a18e74b44185a696647ea550996060d95970cb6bbbe0119142001cf701f",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-114.wav",
+          "sha256": "99ca3a03cfded1e12445e33ed9b4455e23646b9952c36f68d34ea40fdb1c4235",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-115.wav",
+          "sha256": "2466e0aca281d32f526eb0a8f2764cc08c4f980c072fb3cbef1b8199c098cce1",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-116.wav",
+          "sha256": "6617862e6c6599018f5f29a55ba35e81f4c6e9735b8588bfab40afd9579d9fa1",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-117.wav",
+          "sha256": "62889407e8c3d4ad29eb544602018ec8d349f86bb146e7336daabc6bf172465f",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-118.wav",
+          "sha256": "f0e7c3e2dd05199b624cc28d3d50c060af44569ba8c513b75924856a5c342795",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-119.wav",
+          "sha256": "284a688f60c789c4066f2206c807835dcc673ce4a3bfbecdc2450fc1bc0b1cda",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-120.wav",
+          "sha256": "2556a682bcc90daef9c6d87a2ae775ecf36f9d7d70ec81a1efb2d7ad2712fe2d",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-121.wav",
+          "sha256": "13ff966e92a25248a564e6fa5d4efb567ebed877af3c78d574a29c81595c9d57",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-122.wav",
+          "sha256": "77f93656afb8a280a1499866c0ba3c329ccb77e36764c60e274559f3f6807254",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-123.wav",
+          "sha256": "e59e565ee854c32b1d4f8ee03a79d134d3f726ad4ad6b55af502984d08cbb519",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-124.wav",
+          "sha256": "9c2f9bc7f730876eb38d09637fa9cae81fe6798f311029c605dab4f738b8ac61",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-125.wav",
+          "sha256": "917e4842c252923384635d7bd8c8d79979b76c5569bfaa2cb21b962c69bbce8a",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-126.wav",
+          "sha256": "98d63192425c2b6065a61f007f01fbcae21940a906b88aa6bb105b04edc7ee28",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-127.wav",
+          "sha256": "4eec6a18e74b44185a696647ea550996060d95970cb6bbbe0119142001cf701f",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-128.wav",
+          "sha256": "c511e7ebce69d5bfa2cdac9f7a1d6efa7d1d405b0524b948bea4ada69381079d",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-129.wav",
+          "sha256": "4eec6a18e74b44185a696647ea550996060d95970cb6bbbe0119142001cf701f",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-130.wav",
+          "sha256": "11baa54c9653ef3db1f2902e5ec3d303eaf31b2e155d30069758062c212e634f",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-131.wav",
+          "sha256": "b7303129e5063ce5f36e3c7ff90f6e9d4f8a6130e5774fd1d613e2f551ffae4c",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-132.wav",
+          "sha256": "eed8e2904fc7cf9bc49a416954acf1cb9eb3a95bc8f6abe78c04a69400cb9d3d",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-133.wav",
+          "sha256": "d98e2c06483cd1c1ce066e27e80d38bc734adfe357282872b0b0dfd2c3422d09",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-134.wav",
+          "sha256": "0004435da2f54b9874ba852f38148ad0f5df41e95f3cb81a5923e2c4229ccd40",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-135.wav",
+          "sha256": "01f6535694795611add680a3fb89152c1a95d7d03ef5ef12ff029fbf4b456fdf",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-136.wav",
+          "sha256": "3e3aecf46ab3962c38e95e0b59a22df48340ffe907a5071896e67c2304135071",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-137.wav",
+          "sha256": "f9d9cfd2aef62786072ece434b7e9f0cf4f35494eea1a21481a0acb2d3d2167e",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-138.wav",
+          "sha256": "aedaf9f8e62b529fe9fb3f690c9a33f17f5b29ed037a4c45f15a99291dd70d44",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-139.wav",
+          "sha256": "38c42cb5e121d6b4812905efa40d7acf9c10834fd23b836d784cf11f6b7e7e5d",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-140.wav",
+          "sha256": "9bc745e41c997549662a4c7ef157b59bc4a686093d090c7f4e2beaabbc2ed938",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-141.wav",
+          "sha256": "1732bba8a1325237ca867179af8d6e2a8728ba9dc96efe55ee7a90aad5f470ed",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-142.wav",
+          "sha256": "58b78f9c3435bdf7b6987805e1289d0d3a8061753b59882fd378594ba30eafec",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-143.wav",
+          "sha256": "95b988b6531f0d3840852d0f9a03be3169e8a96c2d6473ba3f147367a8163341",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-144.wav",
+          "sha256": "e71863b814e41d0647b3dec3bf7799969b43bbc8259753407f4151ba4af04c72",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-145.wav",
+          "sha256": "6f2d03cf2bbedabf19fc4561892dd68af7c86adf94074ca26773fbe114993926",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-146.wav",
+          "sha256": "a562ff909880e49873588d1b641d492467fa93a4b7c3d0f42026267f082ebead",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-147.wav",
+          "sha256": "274eab4ebc5c9f96f9f757f04f653b57fdc0b06214286e158b4ea58f6677ad3a",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-148.wav",
+          "sha256": "c75554de8e3cbb147adbf03f54275930fa97c7a4922864e89e88d1821e6d971b",
+          "size": 1814448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-149.wav",
+          "sha256": "e860afeba7a6d16b4e0ebd08f8a2d4fffcb92e4fbecc9fe7974d4f21a6cc17d5",
+          "size": 1814448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-150.wav",
+          "sha256": "05586fdb49f4331f6631c7c6d02a4e9a80a5364cb3a36d679d5e961dfb85438c",
+          "size": 1814448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-151.wav",
+          "sha256": "b3675c265d79b45364ba46b226387cc64047e052f535be87c07b36da40000be3",
+          "size": 1814448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-152.wav",
+          "sha256": "091f5f6ad2b61a1a0402f59c9f6c95ef8d395fefe18be42a8df9d7bdd2b1bfc6",
+          "size": 1814448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-153.wav",
+          "sha256": "b31f98483870c13ea20cdd9a1bc777bc5994fec1e7976735ffb42098c8ddf8d8",
+          "size": 1814448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-154.wav",
+          "sha256": "18d5140f2eaeb68cee7c27cf9420bdd8c3f9549f83a9bf7a1e71e7dcc14df9e3",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-155.wav",
+          "sha256": "d54d850128f654663bb54ae629a070e809c6d65932307b9f44d4120f7413f539",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-156.wav",
+          "sha256": "fd409fb27bd7db41c112104fd516dbeaa2232d25adb952b4fc27ad8c22f8cbc6",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-157.wav",
+          "sha256": "d330ccab33016ee57ba7fa00b1e57b47f3cbde12f65ef893aeb56f395eb469ef",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-158.wav",
+          "sha256": "5632448da018258ff5f9b773239ecae05a19b4a071c2147a506c28da56beceb4",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-159.wav",
+          "sha256": "b7f6652561008f19ddefdc06d634fc18974a436b3ff25787c6b80dfca81a4c27",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-160.wav",
+          "sha256": "b5bb790f5deab01872011f990a66b77e5688a1aab109521c8173cb1808cb7854",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-161.wav",
+          "sha256": "336e581d1a2c400668341f56357a673082e896b67b9bffc48d74ecf764c209d1",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-162.wav",
+          "sha256": "01ffb5aa1eb6efc4941088bdef1944085fa2dd7db967e7426a687a6826bf3e34",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-163.wav",
+          "sha256": "80763148de7e8657052717fd2455a4133e3bb68f471f8a9bf469d659a12d300d",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-164.wav",
+          "sha256": "20d17a281883108ee1c213e87889275882910951eced029b3c8b52a0056f2de7",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-165.wav",
+          "sha256": "8b22a964d65e8d6cc6c9960b49a9e18cee2c5a097f74d6e625b4cc597eba48f1",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-166.wav",
+          "sha256": "ab687de257d628b6539aa8fbae885e0fa8ffe3c1375bc37997daef80abdf320e",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-167.wav",
+          "sha256": "d6fb7640adb3e82cd95d07636880414253bf5c833c25538888b0b2e11f3087f6",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-168.wav",
+          "sha256": "19fafb724514c677f50b710844a5522263a7ad6d85fffcf3cb32e775245fb0c7",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-169.wav",
+          "sha256": "033d593f8b61138c879d574f16498e2481e28a47a4572c51bfa22732c64d7cc1",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-170.wav",
+          "sha256": "a8dd972914f457bbd3f43e67b5b4693f43d2369f7b5c23e27aecf002466bf4d1",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-171.wav",
+          "sha256": "2c94ee99a4d969696aaa1049371224f2d9c861af068840c86db725a97b2e3bee",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-172.wav",
+          "sha256": "85094df56152bcffb72e105359da7dd306a0bc3519a412bc895b6e0e58a5c3a1",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-173.wav",
+          "sha256": "366ca86eb0cb9cd59f97bc3872613ab365a40825397bde201bbf48a40df92e44",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-174.wav",
+          "sha256": "7f5f3eae50f1c520f2f76523b6d64674ff003f6203c2b8073512227237ab309f",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-175.wav",
+          "sha256": "2e575109b4c8242b3fb77c9c378a733b51b9d17c2593f9f0308793a14f900ecd",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-176.wav",
+          "sha256": "14eed8b67ad2b0a70aad680a3e91142e32d6085f7b25e67a291af5c8ed26a4ec",
+          "size": 612956
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-177.wav",
+          "sha256": "fde96e8be41b176b9a9f6f0b662fc3574a08869164193c40a11a39a450d68d47",
+          "size": 898624
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-178.wav",
+          "sha256": "413b7a25cd00cdd8c6520d5ac3f73bf90a6d6de08b2fc175ac0707e1e966ad39",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-179.wav",
+          "sha256": "4f5eab6a90b864d9146b8a73fc9c9d757e4066736b29eb5927eaccc81d3d7c09",
+          "size": 907248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-180.wav",
+          "sha256": "2b5b54daf5bca16d9a3a0286245e3c0115e3ba52d98bfbd547428999e93f9774",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-181.wav",
+          "sha256": "a1be9ab426fc1833dd2d318e4d73699833c85abdcf04f15eddae86b137f80ab0",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-182.wav",
+          "sha256": "b508cfd7f38a6806995edf412137bf3dcc2ff5d59d164ed7292dcc8fdc8d5770",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-183.wav",
+          "sha256": "73f84c48cf9087408fa09cd43cb25bbed430ec82a10ce51efdc580f6e30b3d1a",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-184.wav",
+          "sha256": "752c1cf521739147e07a1c7bb4763a17ee731f47dd23cd20aff4098f3234ab5b",
+          "size": 302448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90001/bgm90001-185.wav",
+          "sha256": "53d6bca4e8936781a2a226bca69c4171af3f68a6120fef240dc0fc60154b61d5",
+          "size": 302448
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90002",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2cdd946cd029eeba91d0506b96d2bf7f",
+      "catalogFileSize": 4979565,
+      "downloadedBytes": 4979565,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90002",
+        "sha256": "4e6c468831a75eddfda5fd42756f1e5338f49331f3855bcb45bea9284e770bb1",
+        "size": 4979565
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90002/SoundBundleBuildData.json",
+          "sha256": "2a9bf5104b04a37c6ff759fdfe6148d6b703b219a58c5a466f995d78013fabeb",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002.wav",
+          "sha256": "29c9ef90170c50152e5f79012d5412e866e974dc835604fd679bf809f874cd56",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-2.wav",
+          "sha256": "29c9ef90170c50152e5f79012d5412e866e974dc835604fd679bf809f874cd56",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-3.wav",
+          "sha256": "1f8408c74d8bd2c8b3f63cfb59fe6be891e73c31f68bd670b423cfde0c2f30be",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-4.wav",
+          "sha256": "2deacbc7e9e70fd0bb90b5f4d0ecc96f91b9137080f72620dc0e1fe11c379e97",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-5.wav",
+          "sha256": "15f74cbddf8a4db85e24699d333f6f69852a257fcb89a39742c71272ae1158c2",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-6.wav",
+          "sha256": "c872e65e6aa166e11b936f98a902567fc6eadff5b585239d76a0038e39a9a94f",
+          "size": 37848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-7.wav",
+          "sha256": "3a22e397a02bb084d3be288b6af96eb095fc96681e9fa36ccf91a9602e4ae95a",
+          "size": 306608
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-8.wav",
+          "sha256": "d3a037b402e3530c6b0901119f5ebc768f32a81eaec39975637cd39ec6f4c8e5",
+          "size": 306608
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-9.wav",
+          "sha256": "6f6bb8192c497a39347d4a091d5eb400e031b2bdc8e98fed37b2713972f20905",
+          "size": 305548
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-10.wav",
+          "sha256": "9381984195cc0d73fdc9d0ca38eaf2eee62b4970b59fb8254179d9ec9726750f",
+          "size": 151168
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-11.wav",
+          "sha256": "811b8ab56e5c88c45d96b1e888b9bd84a077dd9efd4fcc95eab4c07bb649b9de",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-12.wav",
+          "sha256": "6fe0652359de3e6a3ebc8a1c01789c992a0a0c4140bbed08a6b5d72c730c9581",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-13.wav",
+          "sha256": "112e78baa9241ab82fc368cf31ddac036653ddf6819668930e39bbf523b8384b",
+          "size": 1060156
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-14.wav",
+          "sha256": "e55fa6c171f6143fc541a3b6eb8edde5c57f14798c7b9c74a2507573401ba1b5",
+          "size": 1209908
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-15.wav",
+          "sha256": "7036d56490d993aead6480c97538966d18fcd13f62043da2916e6062033a23ba",
+          "size": 666188
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-16.wav",
+          "sha256": "29388dbe4050850932bb964e92d5bb27939532874b0b92135d385a14b25d9d91",
+          "size": 605952
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-17.wav",
+          "sha256": "4f59353a95e2a2ad7500db45fb4b11101444400569322b7e0da14bda208b74cf",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-18.wav",
+          "sha256": "a2248c5cabb8afc5673741b9bbcd086fe7d488fb356395c907b012b54f3d27bd",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-19.wav",
+          "sha256": "4616c221e57ad0d45c0eb771571ef6ae0a6ae41c686c8794af821fdd5987d990",
+          "size": 1059324
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-20.wav",
+          "sha256": "01a50de7aff47ca56482641fc66b68d9af9a73da345e684fd0988b4148c4d673",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-21.wav",
+          "sha256": "4d82552bbf744b0edbde02a63d64ac7f7b1bc8a3aa7bbf37f7838b78011ee143",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-22.wav",
+          "sha256": "97508f4825f962a96c70026780697ee16ac17be86086c98fb3c41758871c4495",
+          "size": 1208656
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-23.wav",
+          "sha256": "de8f838876e6e97d583f889046e23b3ad43fb067ab3bc5c51435e447a905cfeb",
+          "size": 1209884
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-24.wav",
+          "sha256": "fbe5bd5bb65c07265fad10e3d5b6ef686f29a23a6462256a32f5e9df31374ab4",
+          "size": 2419248
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-25.wav",
+          "sha256": "a07d6896f93f1fc4dd6f1f2464d1dc4df241bbebc230a1ef9003ed96ccc3903c",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-26.wav",
+          "sha256": "8c14c83f497f84b21b06fa0331b7dcda6211ba3c7490b788aa0210b39ba9dcfd",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-27.wav",
+          "sha256": "e7721c3f37c46be409f343e18be06839483b8123c6b436994b5256dedb5c50c4",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-28.wav",
+          "sha256": "4eec6a18e74b44185a696647ea550996060d95970cb6bbbe0119142001cf701f",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-29.wav",
+          "sha256": "99ca3a03cfded1e12445e33ed9b4455e23646b9952c36f68d34ea40fdb1c4235",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-30.wav",
+          "sha256": "2466e0aca281d32f526eb0a8f2764cc08c4f980c072fb3cbef1b8199c098cce1",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-31.wav",
+          "sha256": "41f98019e2e9d73b7097d52fb1799364d2a8193f140a68d51a73b28f825ed2fa",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-32.wav",
+          "sha256": "5be8e49243577149c26d318cac5f50853de2825da992ad91136c054121736c4b",
+          "size": 611732
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-33.wav",
+          "sha256": "f0e7c3e2dd05199b624cc28d3d50c060af44569ba8c513b75924856a5c342795",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-34.wav",
+          "sha256": "4c3aaffd63d9e60c438e9ee236a6ea0502afc735e29e7db848341df6822602f6",
+          "size": 612332
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-35.wav",
+          "sha256": "2556a682bcc90daef9c6d87a2ae775ecf36f9d7d70ec81a1efb2d7ad2712fe2d",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-36.wav",
+          "sha256": "e50dfac5bcaebddf93da2b40799b28a7109d6f337cb11e729850d0c5099c55c7",
+          "size": 611732
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-37.wav",
+          "sha256": "13ff966e92a25248a564e6fa5d4efb567ebed877af3c78d574a29c81595c9d57",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-38.wav",
+          "sha256": "5b933fd11fdb54620d8c993d09d1918b3453be017bffd1494bf258645a45c6ee",
+          "size": 607532
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-39.wav",
+          "sha256": "77f93656afb8a280a1499866c0ba3c329ccb77e36764c60e274559f3f6807254",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-40.wav",
+          "sha256": "7bf88a8dd889b92c447de62546dcfd67d0ba7ad0b7c7de38422534b651d73237",
+          "size": 609632
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-41.wav",
+          "sha256": "0e48d8b57e81da7693db28997b4e918ddd1350e652eaa7d5b0e8b0f617806191",
+          "size": 656124
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-42.wav",
+          "sha256": "917e4842c252923384635d7bd8c8d79979b76c5569bfaa2cb21b962c69bbce8a",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-43.wav",
+          "sha256": "fed83973b99fb237291afaed7c2c101c919f58492cb62c2f4171bd492ba95b11",
+          "size": 503536
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-44.wav",
+          "sha256": "e29185df234cb6d1678ab808da75027d8632a542cfac4e74034bc71bbc7b86d6",
+          "size": 74256
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-45.wav",
+          "sha256": "124359251ee4aae2c6904d1cee210cf38eae3a548536b4530025bf12f7ff05ee",
+          "size": 76184
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-46.wav",
+          "sha256": "4eec6a18e74b44185a696647ea550996060d95970cb6bbbe0119142001cf701f",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-47.wav",
+          "sha256": "c511e7ebce69d5bfa2cdac9f7a1d6efa7d1d405b0524b948bea4ada69381079d",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-48.wav",
+          "sha256": "4eec6a18e74b44185a696647ea550996060d95970cb6bbbe0119142001cf701f",
+          "size": 604848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-49.wav",
+          "sha256": "01f6535694795611add680a3fb89152c1a95d7d03ef5ef12ff029fbf4b456fdf",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-50.wav",
+          "sha256": "790596d8de40736400cd54200d6a606bc317cfd10aa579001441d83659f3c2d9",
+          "size": 3322024
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-51.wav",
+          "sha256": "f9d9cfd2aef62786072ece434b7e9f0cf4f35494eea1a21481a0acb2d3d2167e",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-52.wav",
+          "sha256": "aedaf9f8e62b529fe9fb3f690c9a33f17f5b29ed037a4c45f15a99291dd70d44",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-53.wav",
+          "sha256": "38c42cb5e121d6b4812905efa40d7acf9c10834fd23b836d784cf11f6b7e7e5d",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-54.wav",
+          "sha256": "9bc745e41c997549662a4c7ef157b59bc4a686093d090c7f4e2beaabbc2ed938",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-55.wav",
+          "sha256": "1732bba8a1325237ca867179af8d6e2a8728ba9dc96efe55ee7a90aad5f470ed",
+          "size": 3326448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-56.wav",
+          "sha256": "274eab4ebc5c9f96f9f757f04f653b57fdc0b06214286e158b4ea58f6677ad3a",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-57.wav",
+          "sha256": "c5cd05bae18dd5c72d44a427e92e91dca2151b72475321fe6d0bc646eb766d34",
+          "size": 515544
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-58.wav",
+          "sha256": "6ecb53d47691475983dfe5524a9d2ab4c39b638e31ea9255c0f29e277f794e73",
+          "size": 593912
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-59.wav",
+          "sha256": "336e581d1a2c400668341f56357a673082e896b67b9bffc48d74ecf764c209d1",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-60.wav",
+          "sha256": "213bbf7fd4aa6202bb31d217b8dadc174b4a5200d8b534dba7b3d71d36bf44d5",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-61.wav",
+          "sha256": "213bbf7fd4aa6202bb31d217b8dadc174b4a5200d8b534dba7b3d71d36bf44d5",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-62.wav",
+          "sha256": "2ec3be14388044dd6c7541a8f283a9526acb1345c65bde3aae27d3e28aff1005",
+          "size": 607940
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-63.wav",
+          "sha256": "16c1fef8d9fcbb3ebd0fb8958d6cff185bd39e4d375a4406b3bef98a895fee50",
+          "size": 98656
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-64.wav",
+          "sha256": "213bbf7fd4aa6202bb31d217b8dadc174b4a5200d8b534dba7b3d71d36bf44d5",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-65.wav",
+          "sha256": "213bbf7fd4aa6202bb31d217b8dadc174b4a5200d8b534dba7b3d71d36bf44d5",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-66.wav",
+          "sha256": "213bbf7fd4aa6202bb31d217b8dadc174b4a5200d8b534dba7b3d71d36bf44d5",
+          "size": 1209648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90002/bgm90002-67.wav",
+          "sha256": "213bbf7fd4aa6202bb31d217b8dadc174b4a5200d8b534dba7b3d71d36bf44d5",
+          "size": 1209648
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90003",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bed3f133b4296f57597b294bc123cca7",
+      "catalogFileSize": 1914263,
+      "downloadedBytes": 1914263,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90003",
+        "sha256": "33cecc0034cb588110afbd64edb43885e132a9003e0f6da64496fc9d5ce47df3",
+        "size": 1914263
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90003/SoundBundleBuildData.json",
+          "sha256": "c45d8a38d40bebcfb17c4a2d33fc3641b228901ca2f86f9ff78683be18c09510",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90003/bgm90003.wav",
+          "sha256": "7f617b0ccc08d6b92e81010505df76835ae9aabb20cc23f7e55fc0fb41f7acd4",
+          "size": 5292048
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90003/bgm90003-2.wav",
+          "sha256": "a4f48be1c082514053c90a21da843ded798bdd51530109a81f105ebed575e6b4",
+          "size": 55576
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90003/bgm90003-3.wav",
+          "sha256": "da06bbc32018c03f86ab34a33493ace0ccc1fb532ecefe032e8ed443b0048a85",
+          "size": 10695948
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90003/bgm90003-4.wav",
+          "sha256": "7b72254c5dda3d16f2ee297392929dc29be96a983741dfeac4ef456727378a3a",
+          "size": 835616
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90003/bgm90003-5.wav",
+          "sha256": "40decd0a49b3a05fa5edf76bdba1e643c4cf184af75a25d3ee01e4b98f080ed2",
+          "size": 6019240
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90004",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3e345dddc7101f28c633dd667971341a",
+      "catalogFileSize": 1754662,
+      "downloadedBytes": 1754662,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90004",
+        "sha256": "2c6d4bebddbb867569e47c5afd2c139b2e05e9a1fcc5b0511db51deb6d9c5a0b",
+        "size": 1754662
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90004/SoundBundleBuildData.json",
+          "sha256": "9f63640a999d2ff73dd04d4a426c2ff89d2834e6f7040da676ee062895128412",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004.wav",
+          "sha256": "ec0955f4584298785a2159c6c2317a45ec96ac4fbd1b1c26602ac7c3766e0c29",
+          "size": 153952
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-2.wav",
+          "sha256": "96008fb10b21c9d98cccb21f111083cefce9838a5541bda396e8d0107ad5796f",
+          "size": 567520
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-3.wav",
+          "sha256": "7369103139a94ef1c2aa8ee3d85e8b6b93cce899e2b151ab952a5a201793b248",
+          "size": 4520668
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-4.wav",
+          "sha256": "0ec030377c9dd7950eb3b5948e7cc92551666ac886b767e2906bcfb30bc296ae",
+          "size": 287848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-5.wav",
+          "sha256": "c415ec3ff07df4347a4ac05ee9ff4caf8aa3fef5eadbf9a855a360b6901e459d",
+          "size": 4517196
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-6.wav",
+          "sha256": "ebc30e815479c23ca441494c34dd0a0f9bf9b333ec7d78245e852f579d7d0f3e",
+          "size": 565848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-7.wav",
+          "sha256": "e3bc500770817f71ffcf0b0ce56095aff94b4466213034805a1bcdac61198127",
+          "size": 566612
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-8.wav",
+          "sha256": "e2e8b47b50f2bbcba539e2b5c4609dc9a0ab3697805073b8b6f19e69db190595",
+          "size": 9031728
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90004/bgm90004-9.wav",
+          "sha256": "e090ce5c59e2cf7c112f43b7fea504cbcdaf2dad116cffd1479ce51fa5f60948",
+          "size": 791628
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90005",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "517c6247a254768c0f8063562e327e0b",
+      "catalogFileSize": 1310563,
+      "downloadedBytes": 1310563,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90005",
+        "sha256": "b31aca58f7b6570cdad061ac1fc8517187672e62230d63c27411ab2e9cc8409e",
+        "size": 1310563
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90005/bgm90005.wav",
+          "sha256": "aee676db6746fa7b2142a3f18a1cf0fcc6fca5984eebfefddaaf4c813669ed8b",
+          "size": 1058448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90005/bgm90005-2.wav",
+          "sha256": "200808c08592563b6d1a30945cbc634b9d15f4b2d899fde81268ec5cfb6bc78b",
+          "size": 1760764
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90005/bgm90005-3.wav",
+          "sha256": "f66c9fb441d8f13b96ae76590fe7eee84ecdc2ae39fd9e0e3f72617e73180bfd",
+          "size": 4233648
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90005/bgm90005-4.wav",
+          "sha256": "8b1156b64781bc3277590ec298b75a9d859be5882cd60e1348ea8571ab24943b",
+          "size": 2116848
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90005/bgm90005-5.wav",
+          "sha256": "e4d98463b5637efc8bea48a4106e0d0b2712e834359f8c0caa159a89f0c7b928",
+          "size": 2121700
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90005/bgm90005-6.wav",
+          "sha256": "4006a43e1e59c60a627b0ef9c3f6750c60d0f327755ddcdd24da0d5488336e7d",
+          "size": 2118056
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90005/bgm90005-7.wav",
+          "sha256": "f30dc3dff4a000f339fd8bdd8c3aece291e7d534d2745f8cf2ac39e8e397b248",
+          "size": 2249148
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90005/SoundBundleBuildData.json",
+          "sha256": "b945da09fc39596807f114a4cf27423ee2703a0ceccee7a72e3a7a0332f53871",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90006",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a8aeb0514cb593484f0d48606443dae1",
+      "catalogFileSize": 1288891,
+      "downloadedBytes": 1288891,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90006",
+        "sha256": "b23edc5e6c0ce42ffc5271691c8cc3a96f7f382f812b23a526708201c0869f97",
+        "size": 1288891
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90006/SoundBundleBuildData.json",
+          "sha256": "6775e6cbaa34aa6bce2049404a1dcd26d553afc543218164f9a81facd67dc554",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90006/bgm90006.wav",
+          "sha256": "8a71803ccd3020921d9bb03026ae024ea05c35e44cb2b64542300c50470841e1",
+          "size": 962228
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90006/bgm90006-2.wav",
+          "sha256": "7a0cdf47ba78275f5d366b79296beb52e5ee98801d3c306d4527776cca192059",
+          "size": 1443320
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90006/bgm90006-3.wav",
+          "sha256": "2669aa0ffec5228acd04bce02c2f2aa41e38663b5d25797b4bb3f2b6e7669384",
+          "size": 481136
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90006/bgm90006-4.wav",
+          "sha256": "8e3225a94c404858886f959897a9ad31552bc9ce3356bd836f3e8a2346837683",
+          "size": 962232
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90006/bgm90006-5.wav",
+          "sha256": "acfcb4e2ddcefddf5300db160f3318520450ced1e863fb8db7ae5f9c2ef5590c",
+          "size": 11546604
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90007",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "50887a2b4fb6979bd668fcd6a7f7f5c9",
+      "catalogFileSize": 1587974,
+      "downloadedBytes": 1587974,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90007",
+        "sha256": "15c7d3d21613654fdcc29547169155a3e24c5d912b7c715d1f3e6979dcc97d37",
+        "size": 1587974
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90007/SoundBundleBuildData.json",
+          "sha256": "991fce4a901a8ffb4c1dab61a3184d99c46df3bb2b31a08fda66040984c0837b",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007.wav",
+          "sha256": "24d598d6c0d8b67abc2ce3685b44af32e9fa363cd5968d9297a64d840e386cf3",
+          "size": 352844
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-2.wav",
+          "sha256": "5890306dc1bc6895fd6f0dbd5c359b950ffa2ad551b99163b15c038a874a8c20",
+          "size": 3887024
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-3.wav",
+          "sha256": "9b6d000cbbbba86009263ebcb6b8df9ce01e208a9add29e0ecae762e27ed9714",
+          "size": 4562116
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-4.wav",
+          "sha256": "fd14d458a26dec8362bdbd0841c29848d80c2102f61973a142632f75cf462669",
+          "size": 1453812
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-5.wav",
+          "sha256": "10694c8c00e595287b3781bb43e9cbb5223236fa6ced430fbc2debc5db451bf5",
+          "size": 1460980
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-6.wav",
+          "sha256": "5a30d3b7a7617868809449e10c50a56a247f3b3ac244e8329a955862d5d0cd54",
+          "size": 1702228
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-7.wav",
+          "sha256": "8e3aabe36a55df9085e30e999a8565c82c536d6ec0c4b1c9e566909353556785",
+          "size": 241748
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-8.wav",
+          "sha256": "f3aaae6905efbc7225aa336b0ce8734fac7654f935f0522602ad8da056c49340",
+          "size": 1946532
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-9.wav",
+          "sha256": "b806a90f34d139f44d06c3aa5dea49ace65137d8de2e9a2f36ff85100915e94b",
+          "size": 1959200
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-10.wav",
+          "sha256": "3cdb4cb1bf0abff9a0cb85ecfc793aa0ed5e90b58478d3d00f9496f49ec8a18d",
+          "size": 1459908
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-11.wav",
+          "sha256": "841307be8917a1e71f9dc02b489dbee2846afded20dc788b1072b42043a8a18b",
+          "size": 8388
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90007/bgm90007-12.wav",
+          "sha256": "f13d66a2d595d3190a03b7b969433b0954d0e7a687282a3356e901f2a98563c5",
+          "size": 134324
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90008",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cd83be9444585452c84a500abc94d498",
+      "catalogFileSize": 1600163,
+      "downloadedBytes": 1600163,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90008",
+        "sha256": "3715a5de7109a09184c42f00ba2705a80e06c3d8b12420231faaed20ba84067c",
+        "size": 1600163
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90008/bgm90008.wav",
+          "sha256": "5368f941ea3c8ae8fc9448502ed47ff1c0ec22e7a51cb60f2d46e54fa8672d44",
+          "size": 182532
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90008/bgm90008-2.wav",
+          "sha256": "4c37e7165243c0532d4f76916510b9247a539b25a6f2ac01fbc64aa51c8696aa",
+          "size": 5839496
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90008/bgm90008-3.wav",
+          "sha256": "3d480b9a0e3c21232b3d009d1d7c81f1f7c8217bf7b76b50c16175cd6ea3aeeb",
+          "size": 13138804
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90008/SoundBundleBuildData.json",
+          "sha256": "f5ef383027583fc46530b5ae511cfa905735ae6110cef460ced0d45a99055e31",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90009",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "13191b61ab5709146dcfc18b07e8250e",
+      "catalogFileSize": 1439953,
+      "downloadedBytes": 1439953,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90009",
+        "sha256": "7c01c9b857059b443d1080d2882c82baf99efa4c7d23ed23baf56fef50ea98d2",
+        "size": 1439953
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90009/SoundBundleBuildData.json",
+          "sha256": "54bc359d903ab27b313c087fc9cf86c7d3e26e96a826c2447fa33b0dca59cb29",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90009/bgm90009.wav",
+          "sha256": "39d5526bfe792a04ac124d7635afa584d171b7866469f4e8fcc85ecab7f34e74",
+          "size": 384920
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90009/bgm90009-2.wav",
+          "sha256": "090f3948bdb41a2ced0442008d685fccdf8e1f23714cba53f6b04da407e0f29d",
+          "size": 1539536
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90009/bgm90009-3.wav",
+          "sha256": "6d067d8f3f94fed3a06231e73652eb81db9baaf4d19c67d0cdedd4f64cebadb1",
+          "size": 1539540
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90009/bgm90009-4.wav",
+          "sha256": "385c5937313d4dc9569557903294cc4a928b96b6faa20849c2923236995b54a1",
+          "size": 1539536
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90009/bgm90009-5.wav",
+          "sha256": "b9e46a8f05ca9523a9c5f8b20a9836967db0dd6ff5f6cf827bfaef3e38fe3bf3",
+          "size": 12315968
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90010",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "45051dd0fefab102c7cfb593cb6b7a06",
+      "catalogFileSize": 3062179,
+      "downloadedBytes": 3062179,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90010",
+        "sha256": "16c1cd0a34347bf8eb56048d822f0d844beab0d5d8036d482ea09a075cbbfe04",
+        "size": 3062179
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90010/bgm90010.wav",
+          "sha256": "828aa1f392d6ed75a5454e1af5a4bf21a0343af13b5acb96133ae25c4acf2bc4",
+          "size": 9031068
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90010/bgm90010-2.wav",
+          "sha256": "a66430259ed8645774e14d85880ee0401e0bbcfd1ec62f8e161edfbb475d9c00",
+          "size": 15241340
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90010/bgm90010-3.wav",
+          "sha256": "56fe826e109e74aa68479f9975d3a0da69d21cc091ed4e8656703c60ce5b7c61",
+          "size": 9031900
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90010/bgm90010-4.wav",
+          "sha256": "c42ed21f2bdc22556e5d6c3734e2c6fc6868111bd9ca6833f617601301e01649",
+          "size": 3389628
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90010/SoundBundleBuildData.json",
+          "sha256": "35b490b25a1b6706236a8e8dfbd4c9abdec06f6e6b4fe1e3d0ecd07e32d4b44f",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90011",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "142c5d9397899f50362ee0c4c5932e72",
+      "catalogFileSize": 1757027,
+      "downloadedBytes": 1757027,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90011",
+        "sha256": "5dc51abb78bafd4523db0c67b72183b2e48b718400ab80d94babab707f0e6c30",
+        "size": 1757027
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90011/bgm90011.wav",
+          "sha256": "fff6aea249fe47d2b837e0ecbcab24c796261d02ae235712bc51b5986c3b73f1",
+          "size": 1365724
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90011/bgm90011-2.wav",
+          "sha256": "6d5bb7776c1db786039487ae923a8b02f16828523070116c8cf7a590fbc67ede",
+          "size": 1092592
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90011/bgm90011-3.wav",
+          "sha256": "27cc7b8e19763f8a54d4601b461c43375abe3647b2a844437adffcf3ca7b0400",
+          "size": 14749364
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90011/bgm90011-4.wav",
+          "sha256": "c921bddda76f46c294d95473ed1a8c08579dcf3663abc927b148682140dbc2ce",
+          "size": 1092592
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90011/bgm90011-5.wav",
+          "sha256": "4940027767d0cd7ce866c52c2646dfe1166769cb50a30a8b1611682ede2dde7f",
+          "size": 2731404
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90011/bgm90011-6.wav",
+          "sha256": "506b0aea59492c4a87a81faa61f8b41ce4821dbbf3b4992d950d0e144ffd8cf8",
+          "size": 470468
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90011/SoundBundleBuildData.json",
+          "sha256": "f382fbd53e5e0d2913d205ab7521886a6d4fc132b7bbfe5e08e3c3a9c0f92798",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90012",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9e8913569b0a7f911b3c435a1a6d1114",
+      "catalogFileSize": 312382,
+      "downloadedBytes": 312382,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90012",
+        "sha256": "fed32a3cd6c9c640e218dc963010afb6045f1225e0100000500dc06fa21b120c",
+        "size": 312382
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90012/bgm90012.wav",
+          "sha256": "6889d00109d04f2406bb877f05f6965632d2b5cd34e5dc7e40735daf1099ad98",
+          "size": 325708
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90012/bgm90012-2.wav",
+          "sha256": "292222dfcd298b04bf04287d839d3124e792c6de3966ba7abf8dfb1d2432a946",
+          "size": 294656
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90012/bgm90012-3.wav",
+          "sha256": "280f1e2d81d1593ea2866b1a9437d7656296989bf13e1d161d801aecc675d433",
+          "size": 651508
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90012/bgm90012-4.wav",
+          "sha256": "cc37e910b8ef462866081ac7d81dc23f7437e7e26288fcc6026bb3884dcc20b6",
+          "size": 1326160
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90012/bgm90012-5.wav",
+          "sha256": "b85b414d538990733b6c41e024f836f52387c3fb21efd5cf13efbb0ae237de53",
+          "size": 651372
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90012/bgm90012-6.wav",
+          "sha256": "cec54cfbd1b54d51b268393e56c0401aeef72cb70a8380181a01c83816f3894c",
+          "size": 651372
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90012/SoundBundleBuildData.json",
+          "sha256": "a6b233adef06675b93473ed5073c79f5852f50e4c168d7b0dc768cf21a7694dc",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90013",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3ca447d514638892b8f81a9c2e324b50",
+      "catalogFileSize": 2174397,
+      "downloadedBytes": 2174397,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90013",
+        "sha256": "5b816cd339cc1d45eaba5ab354565a6a931640d28102dd3d37fbf3f4095d8d03",
+        "size": 2174397
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90013/SoundBundleBuildData.json",
+          "sha256": "bdaf505a3ff8aa21b3690c1df500cdc5dd970a4d7a421825d95f0d1788f15148",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90013/bgm90013.wav",
+          "sha256": "edcf669f06594d5ff0683ac45f08b5ed0a7fc1c9639ce58623ae12ee24fda5fd",
+          "size": 68352
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90013/bgm90013-2.wav",
+          "sha256": "9f7a2b18fa736bceb55cf5fcb8b20048d0a03bf307318e23cfe473a8a6df7940",
+          "size": 673484
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90013/bgm90013-3.wav",
+          "sha256": "514a05896b08e2fa15cf5ed327e351b429ed0f232844bc01abe310dd5fb2e3f9",
+          "size": 5211512
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90013/bgm90013-4.wav",
+          "sha256": "42760d31ea771081df0a8eb594ac7effdb5dfe599e9a8bce9756f20df0173766",
+          "size": 569956
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90013/bgm90013-5.wav",
+          "sha256": "f5ce6343d775bbbc881f4ea714adc3461c84d972409f6902a1146a1a0144460e",
+          "size": 5210636
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90013/bgm90013-6.wav",
+          "sha256": "a2d09be45bdd478d0e69b6d6e295cf18e3685aa83d564e79554d3892c661fe3b",
+          "size": 9118568
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90013/bgm90013-7.wav",
+          "sha256": "c05a3357ac97c8bfe781c6a00d2aee0c804c1dd53fa719e6c940dc446e6a8035",
+          "size": 5232680
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "88de68006dcd8689a5e965ae387c075f",
+      "catalogFileSize": 734982,
+      "downloadedBytes": 734982,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90026",
+        "sha256": "eaf21b08c0fd94fa4ed6ac2cc66d5dd6904543d637bf05a604b3073fe23fb67c",
+        "size": 734982
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90026/SoundBundleBuildData.json",
+          "sha256": "ea8a389b097aa028fa6cef31dd624f3aecf6a004f4f36a4d558f35b133921316",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90026/bgm90026.wav",
+          "sha256": "9e6c767534c1ee9a1805f90ad651e00ba79dd9e949b9943c05c72e393cfe3131",
+          "size": 8808756
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90032",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9f37db541216526e6d13e5980485afd3",
+      "catalogFileSize": 728375,
+      "downloadedBytes": 728375,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90032",
+        "sha256": "f723e52dd0b20a1467a456dc06f43185bb7e8a15f887afbbcf687d3ca028fc18",
+        "size": 728375
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90032/SoundBundleBuildData.json",
+          "sha256": "7f386de23975e6ee0cddb884bab0c9dbdc09fb350cce3b1c16d26881272abe27",
+          "size": 378
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90032/bgm90032.wav",
+          "sha256": "50e18f8a5fc652e3caacafc2eb6f1296c26435b4c9460e3359a5424fd84e4641",
+          "size": 8690068
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90037",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "37b36ab0fd50dbebc18af59f6975bc99",
+      "catalogFileSize": 448202,
+      "downloadedBytes": 448202,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90037",
+        "sha256": "4aab87f717d7ae0fdba0d8082311607adc0ea14a4ac811296433da55ad987f7d",
+        "size": 448202
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90037/bgm90037.wav",
+          "sha256": "b42491d078b0a879b32b70b4d119db67525839ca413d00ee1e72d307a5700a4e",
+          "size": 5331728
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90037/SoundBundleBuildData.json",
+          "sha256": "d37686e6d693e6ec5d08ef10017a5bc6d5aa43ccc830eddee69f9cf66a019263",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90038",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b07594cf100be06c95c61f64430746ce",
+      "catalogFileSize": 255850,
+      "downloadedBytes": 255850,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90038",
+        "sha256": "74d6fa7a3f07986a8d66d3ea27ec5a1757b9d2c4fd9cad354940b363ef8de4ff",
+        "size": 255850
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90038/bgm90038.wav",
+          "sha256": "6a619095a7b5c6504377d07252883d7e0b1c98982f55ef65cf10ff2a8c4167d1",
+          "size": 2539800
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90038/SoundBundleBuildData.json",
+          "sha256": "303502a34ef8c8f89ff18bf25262cd2486a7590fcac59a3a97343652eef57f41",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90039",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2059d041d7686f537930e08836161af1",
+      "catalogFileSize": 1249900,
+      "downloadedBytes": 1249900,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90039",
+        "sha256": "2edf9154670e9fe3b15b9665b55b43bc82147b6e81231324ce7cbff2d8a66300",
+        "size": 1249900
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90039/bgm90039.wav",
+          "sha256": "b296a00a598521eac457794673875fc843decbe5406022ff8d0dabeaf461a2a3",
+          "size": 9957448
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90039/SoundBundleBuildData.json",
+          "sha256": "a9ba3991dc5cb226456e55e3fd804991a6c30a7114d151484b4588754fde4f57",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "sound/scenario/bgm/bgm90040",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8fa8a32a1fbf6d8b2228f022f7f350a5",
+      "catalogFileSize": 70594,
+      "downloadedBytes": 70594,
+      "bundleFile": {
+        "path": "bundles/sound/scenario/bgm/bgm90040",
+        "sha256": "b7a0910dba1f599146d305830d02917ec2bdffe7afc06767726ae0b9515199ea",
+        "size": 70594
+      },
+      "outputs": [
+        {
+          "path": "sound/scenario/bgm/bgm90040/bgm90040.wav",
+          "sha256": "7e27494080f324da14185e430478b62074934ca1b36e4e4495c9f7e9e831a44d",
+          "size": 797876
+        },
+        {
+          "path": "sound/scenario/bgm/bgm90040/SoundBundleBuildData.json",
+          "sha256": "15367f52abf0294c2e2a3c4fd90756f03cb9093d187de1543cb06f79df59d12d",
+          "size": 378
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}

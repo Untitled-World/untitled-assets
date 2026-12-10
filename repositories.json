@@ -279,7 +279,7 @@
     },
     {
       "name": "untitled-sound",
-      "status": "partial",
+      "status": "ready",
       "url": "https://untitled-world.github.io/untitled-sound/"
     },
     {
@@ -713,9 +713,9 @@
     {
       "prefix": "sound",
       "bundles": 9264,
-      "status": "partial",
+      "status": "ready",
       "parent": "untitled-sound",
-      "coverage": "partial",
+      "coverage": "full",
       "children": [
         {
           "name": "untitled-sound-area-bgm",
@@ -4109,7 +4109,7 @@
         },
         {
           "name": "untitled-sound-scenario-bgm-900xx",
-          "status": "partial",
+          "status": "ready",
           "url": "https://untitled-world.github.io/untitled-sound-scenario-bgm-900xx/",
           "covers": [
             {"match": "prefix", "value": "sound/scenario/bgm/bgm90001"},
