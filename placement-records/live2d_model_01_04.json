@@ -1,0 +1,4438 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-live2d-model-01-04",
+  "kind": "live2d_model",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-15T19:02:10.056631+09:00",
+  "repository": "Untitled-World/untitled-live2d-model-01-04",
+  "publicationCommit": "161c52fd01e5daa308f546194919aaefdff23462",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "live2d/model/01ichika_cloth001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0e57e87d8984a604fa711798747735b2",
+      "catalogFileSize": 1186675,
+      "downloadedBytes": 1186675,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_cloth001",
+        "sha256": "57ee4be6464207c385981ac16147c957d89ac53a6b93124eb0b0791c66243785",
+        "size": 1186675
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_cloth001/01ichika_cloth001_3.1_f_t01.moc3",
+          "sha256": "69242bd6ff99ef1c032ff5a6f71c11dbb4ff0c1ad8536193d801f827346eb3c5",
+          "size": 993024
+        },
+        {
+          "path": "live2d/model/01ichika_cloth001/01ichika_cloth001_3.1_f_t01.model3.json",
+          "sha256": "8df5a64df17c125d34858591e7d976261a6a209bd3aa53b95af5d9e01593270d",
+          "size": 375
+        },
+        {
+          "path": "live2d/model/01ichika_cloth001/01ichika_cloth001_3.1_f_t01.physics3.json",
+          "sha256": "8bbc758b54be0b1699bcc38c96c92595e596869f8bef2a0d311611d3c348c0f5",
+          "size": 22988
+        },
+        {
+          "path": "live2d/model/01ichika_cloth001/w-normal-posetrouble02.motion3.json",
+          "sha256": "33a98f25699d08446771b24f9290d700eb0f4535e4e0e7f14928fc277f830cf4",
+          "size": 15369
+        },
+        {
+          "path": "live2d/model/01ichika_cloth001/w-normal-tilthead01r.motion3.json",
+          "sha256": "7bf6b7b2e0facf6d07f15c60b0b3d56c79c4e4b8b9a84b1144b6a6c93c1178e4",
+          "size": 26027
+        },
+        {
+          "path": "live2d/model/01ichika_cloth001/w-normal-trouble02.motion3.json",
+          "sha256": "8e821e227459d30f6fe126468c0d5371f268b8491a38714383e57305c0a1d3ff",
+          "size": 25952
+        },
+        {
+          "path": "live2d/model/01ichika_cloth001/01ichika_cloth001_3.1_f_t01.2048/texture_00.png",
+          "sha256": "b1b32fc8bd3575e31734040cb273bcb88e45461b9715ab8ca8cbbf93f2406be3",
+          "size": 1899289
+        }
+      ],
+      "curveCount": 183,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/01ichika_culture",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "95c3f040c0b87b98b9bfe07ac3cc3817",
+      "catalogFileSize": 1048980,
+      "downloadedBytes": 1048980,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_culture",
+        "sha256": "cd7e96cb16ff364dd7c87e3452f98ed086c7d4809e6fe7ede9886387617a51a6",
+        "size": 1048980
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_culture/01ichika_culture_t01.moc3",
+          "sha256": "64cf7dccdc76250f51e882e7d1596a80db061ee15db0e54d9218abde5b2a1c43",
+          "size": 958144
+        },
+        {
+          "path": "live2d/model/01ichika_culture/01ichika_culture_t01.model3.json",
+          "sha256": "afce02a2f418a4959767d4d8569e6687ca49704718ed163bfa8c190b39afdad4",
+          "size": 354
+        },
+        {
+          "path": "live2d/model/01ichika_culture/01ichika_culture_t01.physics3.json",
+          "sha256": "41396d62973b6ce88901d6c15621527735c8ae805558ebb3de78aa63ad29f5fc",
+          "size": 22216
+        },
+        {
+          "path": "live2d/model/01ichika_culture/01ichika_culture_t01.2048/texture_00.png",
+          "sha256": "a116b5e166e040fb014a5e88a4f12fd4b3e0415d4f1356fcb63f29d6cd5ae9a0",
+          "size": 1610085
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/01ichika_jc",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8a8f24388ca1a10bc9c927a637993080",
+      "catalogFileSize": 1054375,
+      "downloadedBytes": 1054375,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_jc",
+        "sha256": "9b99803068e59197ec3aa20824c8037391ae03faaa8bc0eb930e41311b697377",
+        "size": 1054375
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_jc/01ichika_normal_3.0_f_t03.moc3",
+          "sha256": "71a265daeb522eb1f37cf80808b6622219348186ae598cb97ede5b2c11e3e9d6",
+          "size": 934912
+        },
+        {
+          "path": "live2d/model/01ichika_jc/01ichika_normal_3.0_f_t03.model3.json",
+          "sha256": "b7a3689527bf6a818c12fd44861961761c408c21ead2b70a0acb0c4e00d21047",
+          "size": 369
+        },
+        {
+          "path": "live2d/model/01ichika_jc/01ichika_normal_3.0_f_t03.physics3.json",
+          "sha256": "41396d62973b6ce88901d6c15621527735c8ae805558ebb3de78aa63ad29f5fc",
+          "size": 22216
+        },
+        {
+          "path": "live2d/model/01ichika_jc/01ichika_normal_3.0_f_t03.2048/texture_00.png",
+          "sha256": "7224117322db653c80245d6b261a96e9509936be4a315b8df1b64b9448a84b06",
+          "size": 1676846
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/01ichika_normal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0a8c93e254ea37a2b5fe9ceadb1bd19c",
+      "catalogFileSize": 1047165,
+      "downloadedBytes": 1047165,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_normal",
+        "sha256": "17e8f7c996ede369aa1e1cf85946788a8b294378253da85029edfbc755db64e5",
+        "size": 1047165
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_normal/01ichika_normal_3.0_f_t04.moc3",
+          "sha256": "6b263e2fcacefebea6b516b8324b37c0c45f741c51bb166fe257c4d0e3a374aa",
+          "size": 944576
+        },
+        {
+          "path": "live2d/model/01ichika_normal/01ichika_normal_3.0_f_t04.model3.json",
+          "sha256": "fb2c5661d216c44940b9d756f0f7e80e12fd3abe642c9e88a0d4da47386a0353",
+          "size": 369
+        },
+        {
+          "path": "live2d/model/01ichika_normal/01ichika_normal_3.0_f_t04.physics3.json",
+          "sha256": "41396d62973b6ce88901d6c15621527735c8ae805558ebb3de78aa63ad29f5fc",
+          "size": 22216
+        },
+        {
+          "path": "live2d/model/01ichika_normal/01ichika_normal_3.0_f_t04.2048/texture_00.png",
+          "sha256": "d9b2c26ed8ddca9ee4c795066de72a83b1e05005357f37f55faf2607152d17e9",
+          "size": 1687463
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/01ichika_sports",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a8113e1ff0427ecc509948a7be969321",
+      "catalogFileSize": 1054273,
+      "downloadedBytes": 1054273,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_sports",
+        "sha256": "69b84adad7c9ee37b81eee9ef02ebff3a92809fd7c0ef4850f2705f0303cf58e",
+        "size": 1054273
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_sports/01ichika_sports_t01.moc3",
+          "sha256": "55a8451cad082c785f0977a61833b43e774b4b440cb2b00388ddf1772c87d8de",
+          "size": 894976
+        },
+        {
+          "path": "live2d/model/01ichika_sports/01ichika_sports_t01.model3.json",
+          "sha256": "a2807aca44bc10eda9f851ffefe7a855225d376c61cd8d8808ffcb33292fa4d3",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/01ichika_sports/01ichika_sports_t01.physics3.json",
+          "sha256": "57f553a42936464e466d0a16059ebca6b5989c938e4414832a8914245c24574b",
+          "size": 18789
+        },
+        {
+          "path": "live2d/model/01ichika_sports/01ichika_sports_t01.2048/texture_00.png",
+          "sha256": "1d936ecdeb6a658505ffb22a51cc3e769d0cc33c36dbff58054a56d8d0873888",
+          "size": 1635316
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/01ichika_sports02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "63df4383a0d0ffe1476c4e3d396fc75d",
+      "catalogFileSize": 1040584,
+      "downloadedBytes": 1040584,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_sports02",
+        "sha256": "387d2c4088dc4f49f775ca2fedc53be69697e2eb8a5b2b5b616621afbfddcb4a",
+        "size": 1040584
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_sports02/01ichika_sports02_t01.moc3",
+          "sha256": "09361453c61022013e00c33d54916f78a6a29d59a6984e19288dd3eb7d544045",
+          "size": 901120
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/01ichika_sports02_t01.model3.json",
+          "sha256": "a90819931c05aaf722eecaafa2e5866d282c384e639ea1d1668dadba25568475",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/01ichika_sports02_t01.physics3.json",
+          "sha256": "57f553a42936464e466d0a16059ebca6b5989c938e4414832a8914245c24574b",
+          "size": 18789
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-animal-nod02.motion3.json",
+          "sha256": "f82e63398755cfccd42409afaf6ac852ab8c2b3b72abdf77f592021f783e0cc9",
+          "size": 27316
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-animal-tilthead01.motion3.json",
+          "sha256": "59dd1b282e980f0e07c35a504008eff03167eab3cfb8e2844e6cff40ee5660c5",
+          "size": 31773
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-cool-nod01.motion3.json",
+          "sha256": "da1d10cfdb89f952a38717d87cfa558de43f97bbe17f1ada990f391931d687c4",
+          "size": 30231
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-cool-posenod01.motion3.json",
+          "sha256": "977d6ddcc59849401c20278eedaccfc4df5ee421315505811b2ccd69181bab0b",
+          "size": 14451
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-cool-tilthead01.motion3.json",
+          "sha256": "af7a766700f9d1e9089ca801a34c4fd4959380eb8a55ee883f83fbbbd91e838a",
+          "size": 29340
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-happy-forward01.motion3.json",
+          "sha256": "c2a1dd6ba635efbfd99991119853990885d506c8cff9d413684fba6f5114d404",
+          "size": 28900
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-happy-nod01.motion3.json",
+          "sha256": "f13bd570f4bb971de2fb0a858ef56a7757c2148b5ce1d65a9779ea72739f1981",
+          "size": 29267
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/w-happy-sigh01.motion3.json",
+          "sha256": "76f11f17b63746ff45b1f041759580c3b4661d1df0782ff59cc0e0ab23a86fcc",
+          "size": 29477
+        },
+        {
+          "path": "live2d/model/01ichika_sports02/01ichika_sports02_t01.2048/texture_00.png",
+          "sha256": "500ef0a70bcfbe3811447cc7fed6c4db036d5fa2329119a97aae3164c12b7230",
+          "size": 1562373
+        }
+      ],
+      "curveCount": 488,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/01ichika_swim",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c9242a397259d343bf717a0f2c174b3a",
+      "catalogFileSize": 979698,
+      "downloadedBytes": 979698,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_swim",
+        "sha256": "b696488ede7d83c2370cb689322109eb1a840e9adba6050176a62db1c47ff3da",
+        "size": 979698
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_swim/01ichika_swimsuit.moc3",
+          "sha256": "2d39cf06287c7de850d7c85f7e08d46209c0080111ba8e04b2715d0ef28564ef",
+          "size": 881920
+        },
+        {
+          "path": "live2d/model/01ichika_swim/01ichika_swimsuit.model3.json",
+          "sha256": "16f772bf5bc5faa50ad719c9d32d9fb1c5e649d51a5e429eb9f53431c968ca16",
+          "size": 345
+        },
+        {
+          "path": "live2d/model/01ichika_swim/01ichika_swimsuit.physics3.json",
+          "sha256": "762a1b7ee1d450e7b326ee64bc0f92ab6d31fb5049ed26273ad4db2a0a9fff5b",
+          "size": 13144
+        },
+        {
+          "path": "live2d/model/01ichika_swim/01ichika_swimsuit.2048/texture_00.png",
+          "sha256": "c1888314fbc2b66be1a3dc9a8f731276a36c8ede2a70a4347ae3a0649fa58bd5",
+          "size": 1459154
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/01ichika_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c036dfaddf3cbc0275626a01fdab0f47",
+      "catalogFileSize": 1306457,
+      "downloadedBytes": 1306457,
+      "bundleFile": {
+        "path": "bundles/live2d/model/01ichika_unit",
+        "sha256": "3ddac513129fc601b5fb39a8ae96a2cf9987106e83e56faad49d540aa3f57ab4",
+        "size": 1306457
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/01ichika_unit/01ichika_unit_3.0_f_t03.moc3",
+          "sha256": "f5e1f6a8f89ddfc438ef3a657e8500dd51c52284e099e320709c2ec8aa68ed8e",
+          "size": 929024
+        },
+        {
+          "path": "live2d/model/01ichika_unit/01ichika_unit_3.0_f_t03.model3.json",
+          "sha256": "33d8cc061f2fdecffaf53c92869c3d8f879e01de35d7e5cc038b917d10038612",
+          "size": 363
+        },
+        {
+          "path": "live2d/model/01ichika_unit/01ichika_unit_3.0_f_t03.physics3.json",
+          "sha256": "0f67caec2df6a4b1fabd75ea318e0295cb35643e716c22e48926067b19bb3cf6",
+          "size": 24167
+        },
+        {
+          "path": "live2d/model/01ichika_unit/01ichika_unit_3.0_f_t03.2048/texture_00.png",
+          "sha256": "2260ed10b31d27ab551eaf7a10e8ab081a619630f4f9cbcbca2432a75c2673dc",
+          "size": 2085604
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_black",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c9fbca886eda7f211b6cddca2704c64a",
+      "catalogFileSize": 756052,
+      "downloadedBytes": 756052,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_black",
+        "sha256": "64951e18389f25de095f0e15e47c85c4b43bf241cdd101b8b5b0a531a33cde6e",
+        "size": 756052
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_black/02saki_black_3.0_t01.moc3",
+          "sha256": "d9e631047fdec67264860ce471cbb59c7eef25816b400c7324239ba9f3d78bac",
+          "size": 1210560
+        },
+        {
+          "path": "live2d/model/02saki_black/02saki_black_3.0_t01.model3.json",
+          "sha256": "be9340281e84591c73bc1d973b4cd1f7cd3d3fd697356809f951468f1f3c2dab",
+          "size": 354
+        },
+        {
+          "path": "live2d/model/02saki_black/02saki_black_3.0_t01.physics3.json",
+          "sha256": "c3111c50b1f1f99924054854fa5aa87caff8ec78f6ecdec6d785d64dbb47acd9",
+          "size": 10786
+        },
+        {
+          "path": "live2d/model/02saki_black/02saki_black_3.0_t01.2048/texture_00.png",
+          "sha256": "babdb06c984d6360517cbbe1a2597b40a3b9fc6c13eb97a6fb52d5a41954c5c3",
+          "size": 420343
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_cloth001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b8f97d142073a5dd15d5956f348578b0",
+      "catalogFileSize": 1334460,
+      "downloadedBytes": 1334460,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_cloth001",
+        "sha256": "f208b59c8d597337aa0a52d7fbdd3d909abfb23fdf094208fad6ab40337cda94",
+        "size": 1334460
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_cloth001/02saki_cloth001_3.0_f_t09.moc3",
+          "sha256": "b583dc7f0299e71474222c951c07cc5f07b811f18c73bd1bfb9600d38148bd34",
+          "size": 1269120
+        },
+        {
+          "path": "live2d/model/02saki_cloth001/02saki_cloth001_3.0_f_t09.model3.json",
+          "sha256": "ae756c91e79a0072825fe36b8a3e7afde28da4d2a41bc82573bc436b7fbd1b48",
+          "size": 369
+        },
+        {
+          "path": "live2d/model/02saki_cloth001/02saki_cloth001_3.0_f_t09.physics3.json",
+          "sha256": "f1760a83d357b366f02a67a69dba75e78eaa063a98328092fe863d3551326642",
+          "size": 22760
+        },
+        {
+          "path": "live2d/model/02saki_cloth001/02saki_cloth001_3.0_f_t09.2048/texture_00.png",
+          "sha256": "737b339cdca37cd0605d34961f520af81419a8c55dfce2a0b569f880eccea4f3",
+          "size": 2307370
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_culture",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a1047078923977970fc74b6bd59c3e0e",
+      "catalogFileSize": 1112288,
+      "downloadedBytes": 1112288,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_culture",
+        "sha256": "baf517a6e1ebc5c20b05cdc35f162087200e194bb467173b9fc81e1cd6c8bf9a",
+        "size": 1112288
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_culture/02saki_culture_t01.moc3",
+          "sha256": "36ca0b0b903f11facf804e803d2bcbea3548f11ece0dedb8766367f3a5a9aa9f",
+          "size": 1176320
+        },
+        {
+          "path": "live2d/model/02saki_culture/02saki_culture_t01.model3.json",
+          "sha256": "32b26459b4b1125ed811332fdc6c4e44fc10ae0ca3642597e6caff28fbf803b2",
+          "size": 348
+        },
+        {
+          "path": "live2d/model/02saki_culture/02saki_culture_t01.physics3.json",
+          "sha256": "51e73422d1f627b0162863a0279a623cefdaa97351d53ddfd5be1c5f4a6dcef7",
+          "size": 15177
+        },
+        {
+          "path": "live2d/model/02saki_culture/02saki_culture_t01.2048/texture_00.png",
+          "sha256": "cf3a0aa2c49b35e990e1067162778e9baaf5ec71b55007355653dfa097a295bd",
+          "size": 1774963
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_jc",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4e75fc30d61beb8308a3fbb363096ed8",
+      "catalogFileSize": 1048841,
+      "downloadedBytes": 1048841,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_jc",
+        "sha256": "5ad5c9b610e142b1cfc29f48b649e2f24b4a486308f63eb7bbd10e09e9a06876",
+        "size": 1048841
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_jc/02saki_jc_3.0_f_t05.moc3",
+          "sha256": "8042fe97fe3ddf0cd9514c3c2daafb15ba66f9319d554ba66889ed0209538bfc",
+          "size": 1064192
+        },
+        {
+          "path": "live2d/model/02saki_jc/02saki_jc_3.0_f_t05.model3.json",
+          "sha256": "f9a6ce11486379a8b71a7f9adc1d5f78406782f7d11fe649319358c94a214cc4",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/02saki_jc/02saki_jc_3.0_f_t05.physics3.json",
+          "sha256": "c3111c50b1f1f99924054854fa5aa87caff8ec78f6ecdec6d785d64dbb47acd9",
+          "size": 10786
+        },
+        {
+          "path": "live2d/model/02saki_jc/02saki_jc_3.0_f_t05.2048/texture_00.png",
+          "sha256": "2a15e0d328090b4300bc3bdb98fb6c2eab14d4ef4c22e6e2be0a71898c92ab54",
+          "size": 1732205
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_normal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8e87db7732c64e4452031f4e2b7ae7d7",
+      "catalogFileSize": 1131848,
+      "downloadedBytes": 1131848,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_normal",
+        "sha256": "1b0679204855def2f9b6841bddaaa9d0badb621b365fd09ffad4f327b2788ddf",
+        "size": 1131848
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_normal/02saki_normal_3.0_f_t07.moc3",
+          "sha256": "200972c46745d8d80d00dafc384530523168d4974e50db10d11187c457bf10e9",
+          "size": 1231296
+        },
+        {
+          "path": "live2d/model/02saki_normal/02saki_normal_3.0_f_t07.model3.json",
+          "sha256": "cb5f8d569b317e61d85163f34ed9d15ff589760194d481c36001064b1098d83b",
+          "size": 363
+        },
+        {
+          "path": "live2d/model/02saki_normal/02saki_normal_3.0_f_t07.physics3.json",
+          "sha256": "c3111c50b1f1f99924054854fa5aa87caff8ec78f6ecdec6d785d64dbb47acd9",
+          "size": 10786
+        },
+        {
+          "path": "live2d/model/02saki_normal/w-happy-shakehand02.motion3.json",
+          "sha256": "4db1e76eecf1a67000279c75cb8af77e86a90f9473f5c100b89cd9b961ac3a76",
+          "size": 35589
+        },
+        {
+          "path": "live2d/model/02saki_normal/02saki_normal_3.0_f_t07.2048/texture_00.png",
+          "sha256": "ce0c77edc9aef539080c77b27814e559618525dd0325064d02a6c39237ddc965",
+          "size": 1851396
+        }
+      ],
+      "curveCount": 61,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_pajamas",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "44d8e29769daa68097a40bb81e546c0c",
+      "catalogFileSize": 1178215,
+      "downloadedBytes": 1178215,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_pajamas",
+        "sha256": "dd9d13d22bcb456ca60c3ad7d27781569edda7458b6988d50d40eac37cadf991",
+        "size": 1178215
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_pajamas/02saki_pajamas_t07.moc3",
+          "sha256": "98989a7c86c7befc6544fbd1d22afe76904f4435e167257eb184425a4de3169c",
+          "size": 1228352
+        },
+        {
+          "path": "live2d/model/02saki_pajamas/02saki_pajamas_t07.model3.json",
+          "sha256": "99485968e5d182af11eea6a4d98a583e9711dcc2304da5310cc0cefe112e41ab",
+          "size": 348
+        },
+        {
+          "path": "live2d/model/02saki_pajamas/02saki_pajamas_t07.physics3.json",
+          "sha256": "cf78c6eff55fc10da90cedcb4a5168a111f621b860259457d691c84dc86c859b",
+          "size": 19657
+        },
+        {
+          "path": "live2d/model/02saki_pajamas/02saki_pajamas_t07.2048/texture_00.png",
+          "sha256": "a5447541d17f498f00eb088b337acc1ab6dd7122d8f80e7837cc2dbcae45175d",
+          "size": 1863168
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_parttime",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "93dc4f9876e7f249cf392d475a098ef2",
+      "catalogFileSize": 1297642,
+      "downloadedBytes": 1297642,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_parttime",
+        "sha256": "8a58874e716526d5d52d03ddc8ae6a5574d20d68bd62cc667f2b06ba77aedb06",
+        "size": 1297642
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_parttime/02saki_parttime_t07.moc3",
+          "sha256": "bc7460ba33b318e0ffe503913573c265a5cdf31df54a67b6809bf6be7aba62a7",
+          "size": 1178496
+        },
+        {
+          "path": "live2d/model/02saki_parttime/02saki_parttime_t07.model3.json",
+          "sha256": "63012614a7daf132805a6908cfff8c905b680b7fb491d97a191ebe97f9dd4797",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/02saki_parttime/02saki_parttime_t07.physics3.json",
+          "sha256": "216b417112762c4106ebd92539ffdcccdfdff1603bed9f30dc6a41e60aca4849",
+          "size": 27846
+        },
+        {
+          "path": "live2d/model/02saki_parttime/02saki_parttime_t07.2048/texture_00.png",
+          "sha256": "870cc82224517c3299ec99274f96d64900ce44f1118780e2c4c7a0a46815136d",
+          "size": 2133026
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_sports",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cc3dfe2e6b348f992e952b720e9e15c3",
+      "catalogFileSize": 1058934,
+      "downloadedBytes": 1058934,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_sports",
+        "sha256": "e2b4e897becb09e54c1a99c44cd6e11358680f6ce442b040897cc6ac0eed14e2",
+        "size": 1058934
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_sports/02saki_sports_t01.moc3",
+          "sha256": "9900dfedc445c7f05809f230250e24f8eae9b631096a545375e6d2eef3be83d5",
+          "size": 912832
+        },
+        {
+          "path": "live2d/model/02saki_sports/02saki_sports_t01.model3.json",
+          "sha256": "97115d6c6ee20e9c5419c8331c591a191e189681c58210b1a65f951aa84850b1",
+          "size": 345
+        },
+        {
+          "path": "live2d/model/02saki_sports/02saki_sports_t01.physics3.json",
+          "sha256": "af0e4fb70be9a774a66c24d536c27feeee4d0b906138bf4f4ffdc72c641e78bd",
+          "size": 19146
+        },
+        {
+          "path": "live2d/model/02saki_sports/02saki_sports_t01.2048/texture_00.png",
+          "sha256": "69e4350904c8e2dac88d32cdbb061a033c7d8d401d2c95195aff3bd0180f90d9",
+          "size": 1729918
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_sports02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3b7f2a8946c561c859a561216dd10a8b",
+      "catalogFileSize": 1123295,
+      "downloadedBytes": 1123295,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_sports02",
+        "sha256": "7c5fba7385075b37e56e3106e1eb75af091d1c0de26d9ba4bff9401f1896fb90",
+        "size": 1123295
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_sports02/02saki_sports02_t01.moc3",
+          "sha256": "4875c92d4d9bc87a5d27a708aa29b1a86a2e5924999c4d64f51a9a39d24c6440",
+          "size": 1127808
+        },
+        {
+          "path": "live2d/model/02saki_sports02/02saki_sports02_t01.model3.json",
+          "sha256": "cb85afc935ca738c6376da1e04280f30c9df54c0af9599747d1ce71f187778e8",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/02saki_sports02/02saki_sports02_t01.physics3.json",
+          "sha256": "af0e4fb70be9a774a66c24d536c27feeee4d0b906138bf4f4ffdc72c641e78bd",
+          "size": 19146
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-animal-nod02.motion3.json",
+          "sha256": "f82e63398755cfccd42409afaf6ac852ab8c2b3b72abdf77f592021f783e0cc9",
+          "size": 27316
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-animal-tilthead01.motion3.json",
+          "sha256": "59dd1b282e980f0e07c35a504008eff03167eab3cfb8e2844e6cff40ee5660c5",
+          "size": 31773
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-cool-nod01.motion3.json",
+          "sha256": "da1d10cfdb89f952a38717d87cfa558de43f97bbe17f1ada990f391931d687c4",
+          "size": 30231
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-cool-posenod01.motion3.json",
+          "sha256": "977d6ddcc59849401c20278eedaccfc4df5ee421315505811b2ccd69181bab0b",
+          "size": 14451
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-cool-tilthead01.motion3.json",
+          "sha256": "af7a766700f9d1e9089ca801a34c4fd4959380eb8a55ee883f83fbbbd91e838a",
+          "size": 29340
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-happy-forward01.motion3.json",
+          "sha256": "c2a1dd6ba635efbfd99991119853990885d506c8cff9d413684fba6f5114d404",
+          "size": 28900
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-happy-nod01.motion3.json",
+          "sha256": "f13bd570f4bb971de2fb0a858ef56a7757c2148b5ce1d65a9779ea72739f1981",
+          "size": 29267
+        },
+        {
+          "path": "live2d/model/02saki_sports02/w-happy-sigh01.motion3.json",
+          "sha256": "76f11f17b63746ff45b1f041759580c3b4661d1df0782ff59cc0e0ab23a86fcc",
+          "size": 29477
+        },
+        {
+          "path": "live2d/model/02saki_sports02/02saki_sports02_t01.2048/texture_00.png",
+          "sha256": "9dc4e5628b52e8fa0c8d21002b33e5d7d5b5770e0c60f2d2a843499bc0d781f2",
+          "size": 1730996
+        }
+      ],
+      "curveCount": 488,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_swim",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d93689667c65c6bedd55daa4548ee3a0",
+      "catalogFileSize": 1062015,
+      "downloadedBytes": 1062015,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_swim",
+        "sha256": "2380ae5635144fa43c949c7235d0e2c438055a5757d27486e411e7d03be5405c",
+        "size": 1062015
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_swim/02saki_swimsuit_t01.moc3",
+          "sha256": "699cf5bbb09c4e3c565e528c78c77796a632709fdf45e0932af094200a2caddb",
+          "size": 1128576
+        },
+        {
+          "path": "live2d/model/02saki_swim/02saki_swimsuit_t01.model3.json",
+          "sha256": "89f54fada8e339708f8e2b468172f3529a3ad9ac5cc107070bfa3cdadd6d90a6",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/02saki_swim/02saki_swimsuit_t01.physics3.json",
+          "sha256": "a004e8dcc56bc51069704be1abfb8c371642a83209a15a9963909c118fef9209",
+          "size": 12792
+        },
+        {
+          "path": "live2d/model/02saki_swim/02saki_swimsuit_t01.2048/texture_00.png",
+          "sha256": "c9b2700090519277cc19c6ae84706c9d25ae566673bf1078a466ff1ea1c2bb0d",
+          "size": 1632689
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/02saki_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "36986567fcb4438f6d41128ca7545ef0",
+      "catalogFileSize": 1265138,
+      "downloadedBytes": 1265138,
+      "bundleFile": {
+        "path": "bundles/live2d/model/02saki_unit",
+        "sha256": "5a3341171ff4ee5dd587beedde31e0376753933bee175ef4975a6cc8ce7072b3",
+        "size": 1265138
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/02saki_unit/02saki_unit_3.0_f_t05.moc3",
+          "sha256": "60273b12091ca57c6d02328c78fdd7e03db97e564f4121ad3190de0aeee024be",
+          "size": 1165568
+        },
+        {
+          "path": "live2d/model/02saki_unit/02saki_unit_3.0_f_t05.model3.json",
+          "sha256": "d6b83801ed1abc10b3672e88f1c0f2f7d220a8e532a01a5058e6817499235198",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/02saki_unit/02saki_unit_3.0_f_t05.physics3.json",
+          "sha256": "ca5b2f9800d3db59de87f77309a5be815a1d9543f45e3d69f82ba2cc032ddc35",
+          "size": 26079
+        },
+        {
+          "path": "live2d/model/02saki_unit/02saki_unit_3.0_f_t05.2048/texture_00.png",
+          "sha256": "63c630a44c284c8eb5624e1af1e1c49686e662342db7a13953b237d23c6790cc",
+          "size": 2125846
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_black",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2d75d3a91536616d095579a7067feb83",
+      "catalogFileSize": 681909,
+      "downloadedBytes": 681909,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_black",
+        "sha256": "8f198b5778e433a0abb1ec29edbfe378605edb815e69c966dafe381e56aa0bec",
+        "size": 681909
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_black/03honami_black_3.0_t05.moc3",
+          "sha256": "d7546e746fa0d7e36d480002b51ae9486753c5ed8424b066cfd776a99413fc6f",
+          "size": 1159872
+        },
+        {
+          "path": "live2d/model/03honami_black/03honami_black_3.0_t05.model3.json",
+          "sha256": "dfbcf4978afb386204a3505b3d2567a2d4356fa2ebc8e7d822d22ea4a90e5040",
+          "size": 360
+        },
+        {
+          "path": "live2d/model/03honami_black/03honami_black_3.0_t05.physics3.json",
+          "sha256": "b47364569f2a3cece1c1757af818e24b3debf03467eaf08d5d9b5b6f318739f5",
+          "size": 16303
+        },
+        {
+          "path": "live2d/model/03honami_black/03honami_black_3.0_t05.2048/texture_00.png",
+          "sha256": "156bba14b38e80f98579197dfc44d83b880cb899687021ad4e2a385c23e6e9bf",
+          "size": 495967
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_cloth001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6da8f39468c609ced9b8d2e5a75cebbd",
+      "catalogFileSize": 1154599,
+      "downloadedBytes": 1154599,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_cloth001",
+        "sha256": "f0a64651db4760093f2f804c618e4ea06a27abd32edd2d122f0472258a5364fa",
+        "size": 1154599
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_cloth001/03honami_cloth001_3.1_f_t01.moc3",
+          "sha256": "da3bd8ecd05fa55887a7f18d8cd2d75c325dbc0dd9bcddc4ef7f393b17fbfa02",
+          "size": 1260544
+        },
+        {
+          "path": "live2d/model/03honami_cloth001/03honami_cloth001_3.1_f_t01.model3.json",
+          "sha256": "750105c7aacfd409108bedf8198f1aea4cc812ad29131389956bc11a68a40912",
+          "size": 375
+        },
+        {
+          "path": "live2d/model/03honami_cloth001/03honami_cloth001_3.1_f_t01.physics3.json",
+          "sha256": "5fc6a3ac3a02e1409befe9e99dbb9dddd349ee7745718844e5df4aac8c0fc01e",
+          "size": 28013
+        },
+        {
+          "path": "live2d/model/03honami_cloth001/03honami_cloth001_3.1_f_t01.2048/texture_00.png",
+          "sha256": "53b1c0713ce72233107724c424a0095abb9e4a9f66ec5e708fef9b43a1091b06",
+          "size": 1765258
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_culture",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ed284c40376165a37807dd246d1b9400",
+      "catalogFileSize": 1043377,
+      "downloadedBytes": 1043377,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_culture",
+        "sha256": "c92bfb89696a8f156e8055489e935c2499a3b163e44d58d8f0650bda7bc721b7",
+        "size": 1043377
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_culture/03honami_culture_3.0_f_t01.moc3",
+          "sha256": "665ee9574149df1f4d5d288527894691e99e13b28b90240bcc30d562a0dd4ef9",
+          "size": 1067840
+        },
+        {
+          "path": "live2d/model/03honami_culture/03honami_culture_3.0_f_t01.model3.json",
+          "sha256": "b49815663b13286014e1669b1e38af6844b46526f0a1b4a1f7701b3663a39676",
+          "size": 372
+        },
+        {
+          "path": "live2d/model/03honami_culture/03honami_culture_3.0_f_t01.physics3.json",
+          "sha256": "5fc6a3ac3a02e1409befe9e99dbb9dddd349ee7745718844e5df4aac8c0fc01e",
+          "size": 28013
+        },
+        {
+          "path": "live2d/model/03honami_culture/03honami_culture_3.0_f_t01.2048/texture_00.png",
+          "sha256": "473ad5bb3158a1c4304a568a3b328de338d55a3288fe051da88c7d9787807f46",
+          "size": 1647467
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_jc",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "60decf0ed56abac87e46e389d47cd6b3",
+      "catalogFileSize": 1028662,
+      "downloadedBytes": 1028662,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_jc",
+        "sha256": "4d4023ce50d9374e0b91f9b9d79eef203243902e3ca48e107ceedafd5ac1625e",
+        "size": 1028662
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_jc/03honami_jc_3.0_f_t03.moc3",
+          "sha256": "af454232d269cf9c881fefc9f4f0844f25436e7c6c203f20448801dd441cd77b",
+          "size": 1082048
+        },
+        {
+          "path": "live2d/model/03honami_jc/03honami_jc_3.0_f_t03.model3.json",
+          "sha256": "5dd3e4879baaf982f8711ddecce544026223639335b92927b5f0bb218df8d3c5",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/03honami_jc/03honami_jc_3.0_f_t03.physics3.json",
+          "sha256": "b47364569f2a3cece1c1757af818e24b3debf03467eaf08d5d9b5b6f318739f5",
+          "size": 16303
+        },
+        {
+          "path": "live2d/model/03honami_jc/03honami_jc_3.0_f_t03.2048/texture_00.png",
+          "sha256": "a4312957eb9e850b554fa7da0b734c5389fba72950d894eb1d45ed80ff91a529",
+          "size": 1642979
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_normal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1d0d6fa60ab3a4ae78ccfc735e3c784a",
+      "catalogFileSize": 1164979,
+      "downloadedBytes": 1164979,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_normal",
+        "sha256": "7724eb9f75529e4b12eeb1b2a4460f04153ed87a0ab6368b772dad0f6d39c400",
+        "size": 1164979
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_normal/03honami_normal_3.0_f_t05.moc3",
+          "sha256": "807d5f30caa2eb2b28f69c08f4b127f01a1a7d118283b35c1c99588fd9268929",
+          "size": 1171264
+        },
+        {
+          "path": "live2d/model/03honami_normal/03honami_normal_3.0_f_t05.model3.json",
+          "sha256": "283dbba99f6a6306076b7ba6713c9be29bc7bbc2d841e41159aa297edaaf5105",
+          "size": 369
+        },
+        {
+          "path": "live2d/model/03honami_normal/03honami_normal_3.0_f_t05.physics3.json",
+          "sha256": "b47364569f2a3cece1c1757af818e24b3debf03467eaf08d5d9b5b6f318739f5",
+          "size": 16303
+        },
+        {
+          "path": "live2d/model/03honami_normal/03honami_normal_3.0_f_t05.2048/texture_00.png",
+          "sha256": "a650108c74117332b9202c4e83e3d36447e900f7e41d0c940a846edef72689fb",
+          "size": 1883261
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_sports",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2c3169d261e600a658e50163974a977b",
+      "catalogFileSize": 1107853,
+      "downloadedBytes": 1107853,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_sports",
+        "sha256": "80cf93b236aded453bc40286715b1769e760ec3751ae38516c94ad327f0f8d28",
+        "size": 1107853
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_sports/03honami_sports_t01.moc3",
+          "sha256": "ecf2b246f90c994b388abc751ddb6e3b1fd3150ecd4306e5c98ac42a1d5b4d57",
+          "size": 1076032
+        },
+        {
+          "path": "live2d/model/03honami_sports/03honami_sports_t01.model3.json",
+          "sha256": "ba8e04d2bdf9e19749336bb3bdd9ca37520b37e15a5ab5f584a91397d04d2a2e",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/03honami_sports/03honami_sports_t01.physics3.json",
+          "sha256": "477ee68832505f6cd467268586c74afb1616be550ff80640801b6b528a8041e4",
+          "size": 18792
+        },
+        {
+          "path": "live2d/model/03honami_sports/03honami_sports_t01.2048/texture_00.png",
+          "sha256": "406e57953f3da0b0f5b0a52a17eb9083daa3ef9dd75cdf55bbe006f77176bc1d",
+          "size": 1655973
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_sports02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c8514944f6000febdaf7847ab74987ab",
+      "catalogFileSize": 1056795,
+      "downloadedBytes": 1056795,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_sports02",
+        "sha256": "8ccd56b8f00c80cf1e7b8461dec508a3aa2a71bf89d1559291675c5d876a3b1c",
+        "size": 1056795
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_sports02/03honami_sports02_t01.moc3",
+          "sha256": "ed45ae5b447a87e70d2b41cfcb2bb4dd3c34e55534f33d8aa71dabb322f4cd3e",
+          "size": 1056384
+        },
+        {
+          "path": "live2d/model/03honami_sports02/03honami_sports02_t01.model3.json",
+          "sha256": "dc1844ddba07910297fd0340bb45d62555e7e57cfa947292e94778af3a79077e",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/03honami_sports02/03honami_sports02_t01.physics3.json",
+          "sha256": "477ee68832505f6cd467268586c74afb1616be550ff80640801b6b528a8041e4",
+          "size": 18792
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-animal-nod02.motion3.json",
+          "sha256": "f82e63398755cfccd42409afaf6ac852ab8c2b3b72abdf77f592021f783e0cc9",
+          "size": 27316
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-animal-tilthead01.motion3.json",
+          "sha256": "59dd1b282e980f0e07c35a504008eff03167eab3cfb8e2844e6cff40ee5660c5",
+          "size": 31773
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-cool-nod01.motion3.json",
+          "sha256": "da1d10cfdb89f952a38717d87cfa558de43f97bbe17f1ada990f391931d687c4",
+          "size": 30231
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-cool-posenod01.motion3.json",
+          "sha256": "977d6ddcc59849401c20278eedaccfc4df5ee421315505811b2ccd69181bab0b",
+          "size": 14451
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-cool-tilthead01.motion3.json",
+          "sha256": "af7a766700f9d1e9089ca801a34c4fd4959380eb8a55ee883f83fbbbd91e838a",
+          "size": 29340
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-happy-forward01.motion3.json",
+          "sha256": "c2a1dd6ba635efbfd99991119853990885d506c8cff9d413684fba6f5114d404",
+          "size": 28900
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-happy-nod01.motion3.json",
+          "sha256": "f13bd570f4bb971de2fb0a858ef56a7757c2148b5ce1d65a9779ea72739f1981",
+          "size": 29267
+        },
+        {
+          "path": "live2d/model/03honami_sports02/w-happy-sigh01.motion3.json",
+          "sha256": "76f11f17b63746ff45b1f041759580c3b4661d1df0782ff59cc0e0ab23a86fcc",
+          "size": 29477
+        },
+        {
+          "path": "live2d/model/03honami_sports02/03honami_sports02_t01.2048/texture_00.png",
+          "sha256": "cc7908f668483f3407705069815550cfd0aa5422c6a019b534fc6ccf968099fa",
+          "size": 1544626
+        }
+      ],
+      "curveCount": 488,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_swim",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "18cb1391caf98b19aa57e5cb1d7f0e08",
+      "catalogFileSize": 988964,
+      "downloadedBytes": 988964,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_swim",
+        "sha256": "c4c67ffbadebd597b74509b38939e23a3c3f09fc731de3abaf04dca574d06ddf",
+        "size": 988964
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_swim/03honami_swimsuit.moc3",
+          "sha256": "5662b3679ffdc924ec7781904b28ea20cab623446703931ae399455604dde6da",
+          "size": 1051520
+        },
+        {
+          "path": "live2d/model/03honami_swim/03honami_swimsuit.model3.json",
+          "sha256": "bc2da6dd65a384d8edef524c6c2cf9656c5760c9c03cf4c0e7f36e8fd4d50376",
+          "size": 345
+        },
+        {
+          "path": "live2d/model/03honami_swim/03honami_swimsuit.physics3.json",
+          "sha256": "9672d2d8f56d8be0ab3773ee07c92760ec4b2095075604031324a2f81cd78956",
+          "size": 13928
+        },
+        {
+          "path": "live2d/model/03honami_swim/03honami_swimsuit.2048/texture_00.png",
+          "sha256": "c539a9d3bd66a67198ead4e0964a2ca311e7ed9e6e9b6cb40b120ac44cec7ee9",
+          "size": 1406847
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2fa28afa6b12b55392ded2b1d1a52579",
+      "catalogFileSize": 1308112,
+      "downloadedBytes": 1308112,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_unit",
+        "sha256": "bc793a431975d411f94d74abdd594028dbd6865940e1f0e06ca06bfa4e12af81",
+        "size": 1308112
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_unit/03honami_unit_3.0_f_t02.moc3",
+          "sha256": "45818918acd48b88cb5aa4e5a769cf2333b0f1cf2f1394227a2ef6c2fa6a2123",
+          "size": 1141312
+        },
+        {
+          "path": "live2d/model/03honami_unit/03honami_unit_3.0_f_t02.model3.json",
+          "sha256": "bd0c45f91fe7f511da297322488ae8dcc87508b822fa45bde44e460a17601452",
+          "size": 363
+        },
+        {
+          "path": "live2d/model/03honami_unit/03honami_unit_3.0_f_t02.physics3.json",
+          "sha256": "6195ea45e658cc17b816c2275d2e955dc891938eda5c316fc92878d1cc825b8b",
+          "size": 25714
+        },
+        {
+          "path": "live2d/model/03honami_unit/03honami_unit_3.0_f_t02.2048/texture_00.png",
+          "sha256": "452c8be60dbc443f7fdbda60c2538560c59353bcf086362665299766b026ce3d",
+          "size": 2191899
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/03honami_wedding",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "383ed7eed37a80a427af594aa648d3e8",
+      "catalogFileSize": 1226450,
+      "downloadedBytes": 1226450,
+      "bundleFile": {
+        "path": "bundles/live2d/model/03honami_wedding",
+        "sha256": "9217640ff1ecfe4f05a690df832bc33336553537c2dfcc96302a7eaec435edf9",
+        "size": 1226450
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/03honami_wedding/03honami_wedding_t01.moc3",
+          "sha256": "d5a99b30d29eebf33b253a9aa9983688e8ddccdba29ae9f3ecb594b7af6026bd",
+          "size": 1097152
+        },
+        {
+          "path": "live2d/model/03honami_wedding/03honami_wedding_t01.model3.json",
+          "sha256": "692b64600a0c15d69cd818cffd937cf510677c2c46c208172f6b933899a8d829",
+          "size": 354
+        },
+        {
+          "path": "live2d/model/03honami_wedding/03honami_wedding_t01.physics3.json",
+          "sha256": "ad07b31136008b574e470551d61f8af036421793e8fe15fafd6e2ddc0e6c1da6",
+          "size": 17278
+        },
+        {
+          "path": "live2d/model/03honami_wedding/03honami_wedding_t01.2048/texture_00.png",
+          "sha256": "56e3c667fc9fa73cf5fb786c66610b5e834a0bdd82b17c7d53716b7d90a4608c",
+          "size": 1941677
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_black",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7eda50fabafc174f728bcdcc20959171",
+      "catalogFileSize": 820458,
+      "downloadedBytes": 820458,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_black",
+        "sha256": "41c27e6c0751f61fe3040358e6005879fc722df4f926caddaf41fb3dc1705db6",
+        "size": 820458
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_black/04shiho_black_3.0_t01.moc3",
+          "sha256": "5bb464ffa1a12450629eb56e2620b258d0d1c129c767cb977e67c5a111007231",
+          "size": 989312
+        },
+        {
+          "path": "live2d/model/04shiho_black/04shiho_black_3.0_t01.model3.json",
+          "sha256": "cb644b4135dc80cdadeec82b7e927302a68d8c3c3fa3c07e9ab134a050679812",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/04shiho_black/04shiho_black_3.0_t01.physics3.json",
+          "sha256": "0755c0ce85c1f53442770b0155e5844b89a45542c777a304f1cfafaaa49035e1",
+          "size": 18613
+        },
+        {
+          "path": "live2d/model/04shiho_black/04shiho_black_3.0_t01.2048/texture_00.png",
+          "sha256": "7afec86da67664133f24d6ac4423799a4ceb69f7011e382ccf385e324c8cfbff",
+          "size": 448990
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_cloth001",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "18a8b465d2c0d7ed3af469c71dbe527a",
+      "catalogFileSize": 1013794,
+      "downloadedBytes": 1013794,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_cloth001",
+        "sha256": "7145bd0494b1971361cc490474ed18e6711347cf855924d0039226da21ea1834",
+        "size": 1013794
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_cloth001/04shiho_cloth001_3.0_f_t03.moc3",
+          "sha256": "fc4015fd32f518263f5a03babb9e1addfbf716a72ad7f75b9bc38ffff3567554",
+          "size": 1040192
+        },
+        {
+          "path": "live2d/model/04shiho_cloth001/04shiho_cloth001_3.0_f_t03.model3.json",
+          "sha256": "58f84222380a828a77d56c3ec10075b45221278135f5f2db9a92ac56d69ee793",
+          "size": 372
+        },
+        {
+          "path": "live2d/model/04shiho_cloth001/04shiho_cloth001_3.0_f_t03.physics3.json",
+          "sha256": "86054ae1d15b34b8485104b0d388896fa3c7c4e2688eac244e6d7ce11632eadf",
+          "size": 25999
+        },
+        {
+          "path": "live2d/model/04shiho_cloth001/04shiho_cloth001_3.0_f_t03.2048/texture_00.png",
+          "sha256": "153db6d3699345b87af9035d341417e097f175e93299d5bc386eefa66548026e",
+          "size": 1461482
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_culture",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7a538d4db9a94d76b044976a5db93e28",
+      "catalogFileSize": 1006966,
+      "downloadedBytes": 1006966,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_culture",
+        "sha256": "d5e32167b2a91c377370ecb22ef2f65c5e1387ea4b3eed9a4f26f237521ab040",
+        "size": 1006966
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_culture/04shiho_culture_t01.moc3",
+          "sha256": "c4a0fc93c1bed38c66f6aaeaeb94b941988b8847538b49155c79dc37d7247645",
+          "size": 991040
+        },
+        {
+          "path": "live2d/model/04shiho_culture/04shiho_culture_t01.model3.json",
+          "sha256": "144762cce9ae6b876ae89d5f9bd0af28a0ff22ed92407ecd8baf21c2a31f9454",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/04shiho_culture/04shiho_culture_t01.physics3.json",
+          "sha256": "86054ae1d15b34b8485104b0d388896fa3c7c4e2688eac244e6d7ce11632eadf",
+          "size": 25999
+        },
+        {
+          "path": "live2d/model/04shiho_culture/04shiho_culture_t01.2048/texture_00.png",
+          "sha256": "e9d72f7ce212ca4cee0381ddb2ca8ac404d2a6496f62ffac87fcf3d6d0461b76",
+          "size": 1444671
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_jc",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d5152b8c5ffd38e1a0ae1d4be41ca22f",
+      "catalogFileSize": 976068,
+      "downloadedBytes": 976068,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_jc",
+        "sha256": "862680229d7b8cc799a0425d9c5f05bdbc461befa606aa5724d3073abbfda0d2",
+        "size": 976068
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_jc/04shiho_jc_3.0_f_t04.moc3",
+          "sha256": "d3046beaa20e81be3f77edb3a5c61a94b0b99c697feb2de049c5382d0647e53f",
+          "size": 937856
+        },
+        {
+          "path": "live2d/model/04shiho_jc/04shiho_jc_3.0_f_t04.model3.json",
+          "sha256": "51977a4a83f11ff874e9f79a2880f0ae1938c9bc0bffc5f8e9a141059a7d0f18",
+          "size": 354
+        },
+        {
+          "path": "live2d/model/04shiho_jc/04shiho_jc_3.0_f_t04.physics3.json",
+          "sha256": "0755c0ce85c1f53442770b0155e5844b89a45542c777a304f1cfafaaa49035e1",
+          "size": 18613
+        },
+        {
+          "path": "live2d/model/04shiho_jc/04shiho_jc_3.0_f_t04.2048/texture_00.png",
+          "sha256": "e25d306758b91f1fc4295e80565a1a736a90902eaa47b81d55264e9384373c42",
+          "size": 1525202
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_normal",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cee44746b80706412a4c9355ac594446",
+      "catalogFileSize": 1097751,
+      "downloadedBytes": 1097751,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_normal",
+        "sha256": "7561e93ec46b9a2e4fde53dd151e56ce5a00a5d9633b021036a5e91ffa69bcf8",
+        "size": 1097751
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_normal/04shiho_normal_3.0_f_t03.moc3",
+          "sha256": "ac4c689f680c6b9a23813eadc9aa04b3c617baba7862260f408dcffdf6bf6f52",
+          "size": 1003712
+        },
+        {
+          "path": "live2d/model/04shiho_normal/04shiho_normal_3.0_f_t03.model3.json",
+          "sha256": "6f8ab7b12e3dc5b98faaba9970df130d263169d2c10f6c3c7c8d8eedb9be4c3a",
+          "size": 366
+        },
+        {
+          "path": "live2d/model/04shiho_normal/04shiho_normal_3.0_f_t03.physics3.json",
+          "sha256": "0755c0ce85c1f53442770b0155e5844b89a45542c777a304f1cfafaaa49035e1",
+          "size": 18613
+        },
+        {
+          "path": "live2d/model/04shiho_normal/04shiho_normal_3.0_f_t03.2048/texture_00.png",
+          "sha256": "c8e084b7e75e835521f521bd3489f884731c2a3076b15fee0fadcfe8f31bb83d",
+          "size": 1706287
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_sports",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c8ccf9b975cf761fc0787486530b0c09",
+      "catalogFileSize": 1021784,
+      "downloadedBytes": 1021784,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_sports",
+        "sha256": "013763271751ed8a5bcd3df291eb66279250db106c0bd1fcf79198e7dede28c0",
+        "size": 1021784
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_sports/04shiho_sports.moc3",
+          "sha256": "36406886a25279255b7ee09caf028d6771d653acd9f64c29b5d3bcbfc0f20e3a",
+          "size": 927488
+        },
+        {
+          "path": "live2d/model/04shiho_sports/04shiho_sports.model3.json",
+          "sha256": "a7efb667f6762d630fd214fec2844693d43a515fd0ce968a21c889407bbddbff",
+          "size": 336
+        },
+        {
+          "path": "live2d/model/04shiho_sports/04shiho_sports.physics3.json",
+          "sha256": "af0e4fb70be9a774a66c24d536c27feeee4d0b906138bf4f4ffdc72c641e78bd",
+          "size": 19146
+        },
+        {
+          "path": "live2d/model/04shiho_sports/04shiho_sports.2048/texture_00.png",
+          "sha256": "6b702edbb192e284cb60c0074868664fde220743db03448c793f6d5ac255ac62",
+          "size": 1528290
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_sports02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e1900a6eb4caaa121e086fcb393b9c48",
+      "catalogFileSize": 981571,
+      "downloadedBytes": 981571,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_sports02",
+        "sha256": "547a31bcd8a900caad575189d937e1d5b2ad76d7a60015dd8bc46b566a44f394",
+        "size": 981571
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_sports02/04shiho_sports02_t02.moc3",
+          "sha256": "6b9d13d87ac398309a3e69f791e14ad59b2ad814fb78b4c02648f5ae54dd55da",
+          "size": 899072
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/04shiho_sports02_t02.model3.json",
+          "sha256": "c31b9c2ad660dfbd6c758227062f699d9125064ead58c827bcce0af377683dfe",
+          "size": 354
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/04shiho_sports02_t02.physics3.json",
+          "sha256": "af0e4fb70be9a774a66c24d536c27feeee4d0b906138bf4f4ffdc72c641e78bd",
+          "size": 19146
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-animal-nod02.motion3.json",
+          "sha256": "f82e63398755cfccd42409afaf6ac852ab8c2b3b72abdf77f592021f783e0cc9",
+          "size": 27316
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-animal-tilthead01.motion3.json",
+          "sha256": "59dd1b282e980f0e07c35a504008eff03167eab3cfb8e2844e6cff40ee5660c5",
+          "size": 31773
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-cool-nod01.motion3.json",
+          "sha256": "da1d10cfdb89f952a38717d87cfa558de43f97bbe17f1ada990f391931d687c4",
+          "size": 30231
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-cool-posenod01.motion3.json",
+          "sha256": "977d6ddcc59849401c20278eedaccfc4df5ee421315505811b2ccd69181bab0b",
+          "size": 14451
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-cool-tilthead01.motion3.json",
+          "sha256": "af7a766700f9d1e9089ca801a34c4fd4959380eb8a55ee883f83fbbbd91e838a",
+          "size": 29340
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-happy-forward01.motion3.json",
+          "sha256": "c2a1dd6ba635efbfd99991119853990885d506c8cff9d413684fba6f5114d404",
+          "size": 28900
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-happy-nod01.motion3.json",
+          "sha256": "f13bd570f4bb971de2fb0a858ef56a7757c2148b5ce1d65a9779ea72739f1981",
+          "size": 29267
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/w-happy-sigh01.motion3.json",
+          "sha256": "76f11f17b63746ff45b1f041759580c3b4661d1df0782ff59cc0e0ab23a86fcc",
+          "size": 29477
+        },
+        {
+          "path": "live2d/model/04shiho_sports02/04shiho_sports02_t02.2048/texture_00.png",
+          "sha256": "88d275937184fddd18d898157873542d17327efc048fdc5f7dd602426140e237",
+          "size": 1418026
+        }
+      ],
+      "curveCount": 488,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_swim",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "50ffdfa6b47f609900d1fe5c8577807d",
+      "catalogFileSize": 883771,
+      "downloadedBytes": 883771,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_swim",
+        "sha256": "177dcf70c14b61d70e95ce708ae46371be13631f4c8ef887260ed8d030334280",
+        "size": 883771
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_swim/04shiho_swimsuit.moc3",
+          "sha256": "aa0591a48b44eead62b5eba4e6198c7689ae226f112d017b1650f3724d98e09f",
+          "size": 824960
+        },
+        {
+          "path": "live2d/model/04shiho_swim/04shiho_swimsuit.model3.json",
+          "sha256": "8267cc8489462e5482a1de8e7cbba0ca875947ccd675900a0a28d867846a8abd",
+          "size": 342
+        },
+        {
+          "path": "live2d/model/04shiho_swim/04shiho_swimsuit.physics3.json",
+          "sha256": "5a695fd69392e69beaab82a529b6569e285eeec233baaee7e0041f0102b5ea80",
+          "size": 13573
+        },
+        {
+          "path": "live2d/model/04shiho_swim/04shiho_swimsuit.2048/texture_00.png",
+          "sha256": "399633acd963f144eec1b1829d052ad9c726de5d6352ee777f948c3dc43d4ec3",
+          "size": 1311797
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bb1e128b7e708ff8710ee0c8a32b8419",
+      "catalogFileSize": 1311927,
+      "downloadedBytes": 1311927,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_unit",
+        "sha256": "675cf7dbbd9a8abf3cd507dd67ad1e069b033384b1eb8239995787414756b480",
+        "size": 1311927
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_unit/04shiho_unit_3.0_f_t04.moc3",
+          "sha256": "668fc363077915226816b432695937bc59a929a64db7880b4d8e3489e6af8dc0",
+          "size": 1187840
+        },
+        {
+          "path": "live2d/model/04shiho_unit/04shiho_unit_3.0_f_t04.model3.json",
+          "sha256": "908ee6e2da15fddbe02107d9f42087f6a9e9a7b123ea56e69038bc93894fab8a",
+          "size": 360
+        },
+        {
+          "path": "live2d/model/04shiho_unit/04shiho_unit_3.0_f_t04.physics3.json",
+          "sha256": "a9d4c5acdd6cd1b328833b578999ebe76bc9f8766f0682bd09550ac5343b24ba",
+          "size": 30580
+        },
+        {
+          "path": "live2d/model/04shiho_unit/04shiho_unit_3.0_f_t04.2048/texture_00.png",
+          "sha256": "c2e3b92058c36f0fc958f622795b6b215642989a0c2683c5c22ffd13156a1980",
+          "size": 2185578
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/04shiho_yumeyume",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1c91261e1f77a88bfda6f31725673cf3",
+      "catalogFileSize": 1341010,
+      "downloadedBytes": 1341010,
+      "bundleFile": {
+        "path": "bundles/live2d/model/04shiho_yumeyume",
+        "sha256": "203d54b7c847edb2a3d01750a028b7c4f5f6023d72af4c2a78f17c10197aab57",
+        "size": 1341010
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/04shiho_yumeyume/04shiho_april_t02.moc3",
+          "sha256": "0437d08d2f9cd34e2d7908f6de73a9e50191996d8db0d5f995f50f3e7ffee1e3",
+          "size": 1077248
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/04shiho_april_t02.model3.json",
+          "sha256": "c52e87b7a0272980d17ed89715db615c4286cc739348f59407813763c09104af",
+          "size": 345
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/04shiho_april_t02.physics3.json",
+          "sha256": "49fc26f2a4e6482684ebc4ba9d40feef9e735e8fe41c5c64b53647a9165d9e15",
+          "size": 34080
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-happy-nod05.motion3.json",
+          "sha256": "6ff202bb06c98a0a0654d83f741fa91719e396a231a1f28004fb9854f79df27c",
+          "size": 27957
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-happy-sad02.motion3.json",
+          "sha256": "2b3acb9841f38e72c1e41166d2b85b5f0f916fcc10df7760fb5b653deb8bc634",
+          "size": 29455
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-nod05.motion3.json",
+          "sha256": "5573652a4cbfa8d4432dd6fce2657930b39eeea243f6257e7ba22c04b914dc99",
+          "size": 26624
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-pose05.motion3.json",
+          "sha256": "738f711dfbdc0f3eb4a832d2d83a8db00d1be354c61e40f2e53fd57a7db1767e",
+          "size": 13998
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-relief01.motion3.json",
+          "sha256": "3e15ec5ed1952fcf379116beeea011b079cac410abcc04fcebbba72750f3fd71",
+          "size": 27956
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-sad01.motion3.json",
+          "sha256": "61682f57aa03f67970f415542d435069f723013c923aca6b54a5d45b2f5a1756",
+          "size": 27642
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-shakehead05.motion3.json",
+          "sha256": "3f75a29486ee2962fb9d5761176696e2b01e93d035c11f8a8908c20ecbff84d1",
+          "size": 26488
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-shy01.motion3.json",
+          "sha256": "575823b587b97451bc441a9401d09ab5c164ab4e936d159faacb2a00139f170f",
+          "size": 27732
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-tilthead05.motion3.json",
+          "sha256": "4a1880e79d4a56fbaa35e2dc205c9a4d0c5d5675bd1b810115adb0fb473edf3d",
+          "size": 28235
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/w-normal-trouble02.motion3.json",
+          "sha256": "43e93b50aed9eee1ae1a617062a8ab8d7cdcee4d8144c1afbb041ab1c176fee5",
+          "size": 25959
+        },
+        {
+          "path": "live2d/model/04shiho_yumeyume/04shiho_april_t02.2048/texture_00.png",
+          "sha256": "fd57728e5f3aecfdbedb5d9f065755689699bd599a0fa910ad93e978584df970",
+          "size": 2404519
+        }
+      ],
+      "curveCount": 608,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_01ichika_april2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "514be1996b356a6a711cba73a1b0048f",
+      "catalogFileSize": 1388686,
+      "downloadedBytes": 1388686,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_01ichika_april2025",
+        "sha256": "1b91658be92f841712b891c48157ac3c87298188d0d09f474095b6a216c3edd8",
+        "size": 1388686
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_01ichika_april2025/01ichika_2025aprilfool_t01.moc3",
+          "sha256": "4f97468edc1cf81d3943e6237c9df4ac3e7f6e823a69c27d29e308f3ac4e424c",
+          "size": 1245888
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/01ichika_2025aprilfool_t01.model3.json",
+          "sha256": "f9c6a6ba6f7fbf275b24d2b35759f1af72f3e7590dbe0db3be918a53715b6471",
+          "size": 372
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/01ichika_2025aprilfool_t01.physics3.json",
+          "sha256": "f5730b2853001a3bed2f4fe18de1635b4b77e77a7e4629287047da9bcff5df14",
+          "size": 26050
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-cool01-shakehand.motion3.json",
+          "sha256": "35e80222847ceee58ef9ebe222cee310dcab8d6b6d2996348c4813b66d026fdf",
+          "size": 35496
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal01-glad.motion3.json",
+          "sha256": "b8a7e78bd888b5c7b592e0d8a918ded49ae6cc27a7e67577b91fdece2b26a733",
+          "size": 30295
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal01-guts.motion3.json",
+          "sha256": "b3c52b0cf8a4dd6fb761ffa83330da226ffc7c233a19e1c6a8d7e8647b878e7b",
+          "size": 29127
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal01-nod.motion3.json",
+          "sha256": "ec1cab2df066e3e4c88560619e08851663b31a37f5332d1e5c093a088272be12",
+          "size": 26456
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal01-pose.motion3.json",
+          "sha256": "4adfcd3034b3b2d1c85040dce1182444c3ba6cf5c86d6bb4a01194047ef2ff49",
+          "size": 14458
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal01-purpose.motion3.json",
+          "sha256": "3c367299b421584ff790a97b1b4414356d10b9ea46af2e7b6bbfb462197a44ca",
+          "size": 30050
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal01-shakehead.motion3.json",
+          "sha256": "17e4b1a66125de8703a92f9e82edb36891023ea3a3445ac611ebf48cbd2ac30d",
+          "size": 27004
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal01-tilthead.motion3.json",
+          "sha256": "e4a9b10f30ff5cd5625d0be997a78e26388b87017a3a6e7aedfabd922e28bcd4",
+          "size": 27691
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal0103-tilthead.motion3.json",
+          "sha256": "409d088d02d5719920888447e910cecab86f666c28cbf2c870c6ecd0c1dadfda",
+          "size": 29483
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal0115-tilthead.motion3.json",
+          "sha256": "a0da442c292d76e222c44a9dd6c4c3d5ac6ab43fe09bf05ae45ea6d56f3882a1",
+          "size": 28335
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-blushed.motion3.json",
+          "sha256": "04215d9eee5893055f766c447c966fa2b68186e2a1803002dbce6e673efff933",
+          "size": 28737
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-forward.motion3.json",
+          "sha256": "de0f894c86aceb638644b44155d76a40e71dbfc250c947f64909f6a5dc03db29",
+          "size": 28873
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-lookleft.motion3.json",
+          "sha256": "a8d4dbc754b8daa2acc473f0bb37807dfba8e62b98ad73989b21a4de679b5391",
+          "size": 27588
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-lookright.motion3.json",
+          "sha256": "3b0e5a5ed0d257b531a68b6146d10e8d46c481b891450b2920560f9ecd6a8d0b",
+          "size": 27420
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-nod.motion3.json",
+          "sha256": "d36e2c01793c7c41b2253b834e69cce0eb0ab258def1d49d80d8245cf261208b",
+          "size": 26318
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-pose.motion3.json",
+          "sha256": "c0843d6a707a40e408d240c7dbd1b5f47944aa4051884b71d8fe17023d96562b",
+          "size": 13958
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-relief.motion3.json",
+          "sha256": "68235d5ab2f87aa9737c5db2074211ae2310c1d31e548388f5274391464d69ac",
+          "size": 28403
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-shakehead.motion3.json",
+          "sha256": "5edbee07bbe49a9ef4d6d1dd42e888ee1b3cb7997b78872dae77dea23efb895d",
+          "size": 27620
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-shakeheadB.motion3.json",
+          "sha256": "bc360109c5abfde125eba7a71cbf1592f4c0635d0815f1a93c0467a8d8786717",
+          "size": 28906
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-tilthead.motion3.json",
+          "sha256": "3169906690308d96b22afc189fee3db6d256a7e22e375ce3636c6e49e562623c",
+          "size": 27625
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-tiltheadB.motion3.json",
+          "sha256": "44f772a7c5edf8b54aef50c2aa28be25d3685b5ce202349e6a928883cb9b0e2d",
+          "size": 27906
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal03-trouble.motion3.json",
+          "sha256": "1fb9ea5c8569d4d15ddd8c17127bfb1dd6f0829fcc8b512486226ed95468873b",
+          "size": 26290
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal0301-tilthead.motion3.json",
+          "sha256": "52f50a16c6e696849bd5b8f22b77fdd321dfc0c13894708d8e0ba82f606bb8bc",
+          "size": 27919
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal0316-tilthead.motion3.json",
+          "sha256": "d95eecab935adacab344336ca85edd9ffeeac60ce3be9a6f3e69fc99373351de",
+          "size": 28578
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal1501-tilthead.motion3.json",
+          "sha256": "847a0f5889cb0c0066644a1ca02e6e2a5d531fff1221575a95977c2088ff8edb",
+          "size": 29586
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal1603-tilthead.motion3.json",
+          "sha256": "4020b48723639fe92ae3c20cfff6a7d77f3e7aa0776262a63ac9ad10dedb88d9",
+          "size": 32386
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/w-normal1701-tilthead.motion3.json",
+          "sha256": "a21f390c51683af61a2122e1b1f58115ea981c19fc40e5abce9ecb951fc0ce6c",
+          "size": 42256
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2025/01ichika_2025aprilfool_t01.2048/texture_00.png",
+          "sha256": "2ca51094fd8d2d7ed39090afcb6d23cc3566b705168fefb2a8fff9091b2130e9",
+          "size": 1960653
+        }
+      ],
+      "curveCount": 1665,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_01ichika_april2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3d7615dc598e6089813f6457df6ecb61",
+      "catalogFileSize": 1505896,
+      "downloadedBytes": 1505896,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_01ichika_april2026",
+        "sha256": "8e21cdc859b41993e28612c631571efe7e1587392dc93099a33272668a0df6b3",
+        "size": 1505896
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_01ichika_april2026/01ichika_clothes2_2026april_t01.moc3",
+          "sha256": "c2708a57177458087fff53dedc579e282535b0678435e1b4780685f32fe9f694",
+          "size": 1521664
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/01ichika_clothes2_2026april_t01.model3.json",
+          "sha256": "f31cb66ce23c07b4dc4f4564d2d223a5cd7c8be1379f43792ead79384b4946b3",
+          "size": 387
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/01ichika_clothes2_2026april_t01.physics3.json",
+          "sha256": "723faa78532b22a0d5123cf9df02748fd21913e0017b7f7b6f0756f4c2c2f240",
+          "size": 35045
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-cool01-shakehand.motion3.json",
+          "sha256": "35e80222847ceee58ef9ebe222cee310dcab8d6b6d2996348c4813b66d026fdf",
+          "size": 35496
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal01-glad.motion3.json",
+          "sha256": "b8a7e78bd888b5c7b592e0d8a918ded49ae6cc27a7e67577b91fdece2b26a733",
+          "size": 30295
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal01-guts.motion3.json",
+          "sha256": "b3c52b0cf8a4dd6fb761ffa83330da226ffc7c233a19e1c6a8d7e8647b878e7b",
+          "size": 29127
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal01-nod.motion3.json",
+          "sha256": "ec1cab2df066e3e4c88560619e08851663b31a37f5332d1e5c093a088272be12",
+          "size": 26456
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal01-pose.motion3.json",
+          "sha256": "4adfcd3034b3b2d1c85040dce1182444c3ba6cf5c86d6bb4a01194047ef2ff49",
+          "size": 14458
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal01-purpose.motion3.json",
+          "sha256": "3c367299b421584ff790a97b1b4414356d10b9ea46af2e7b6bbfb462197a44ca",
+          "size": 30050
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal01-shakehead.motion3.json",
+          "sha256": "17e4b1a66125de8703a92f9e82edb36891023ea3a3445ac611ebf48cbd2ac30d",
+          "size": 27004
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal01-tilthead.motion3.json",
+          "sha256": "e4a9b10f30ff5cd5625d0be997a78e26388b87017a3a6e7aedfabd922e28bcd4",
+          "size": 27691
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal0103-tilthead.motion3.json",
+          "sha256": "409d088d02d5719920888447e910cecab86f666c28cbf2c870c6ecd0c1dadfda",
+          "size": 29483
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal0115-tilthead.motion3.json",
+          "sha256": "a0da442c292d76e222c44a9dd6c4c3d5ac6ab43fe09bf05ae45ea6d56f3882a1",
+          "size": 28335
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-blushed.motion3.json",
+          "sha256": "04215d9eee5893055f766c447c966fa2b68186e2a1803002dbce6e673efff933",
+          "size": 28737
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-forward.motion3.json",
+          "sha256": "de0f894c86aceb638644b44155d76a40e71dbfc250c947f64909f6a5dc03db29",
+          "size": 28873
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-lookleft.motion3.json",
+          "sha256": "a8d4dbc754b8daa2acc473f0bb37807dfba8e62b98ad73989b21a4de679b5391",
+          "size": 27588
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-lookright.motion3.json",
+          "sha256": "3b0e5a5ed0d257b531a68b6146d10e8d46c481b891450b2920560f9ecd6a8d0b",
+          "size": 27420
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-nod.motion3.json",
+          "sha256": "d36e2c01793c7c41b2253b834e69cce0eb0ab258def1d49d80d8245cf261208b",
+          "size": 26318
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-pose.motion3.json",
+          "sha256": "c0843d6a707a40e408d240c7dbd1b5f47944aa4051884b71d8fe17023d96562b",
+          "size": 13958
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-relief.motion3.json",
+          "sha256": "68235d5ab2f87aa9737c5db2074211ae2310c1d31e548388f5274391464d69ac",
+          "size": 28403
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-shakehead.motion3.json",
+          "sha256": "5edbee07bbe49a9ef4d6d1dd42e888ee1b3cb7997b78872dae77dea23efb895d",
+          "size": 27620
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-shakeheadB.motion3.json",
+          "sha256": "bc360109c5abfde125eba7a71cbf1592f4c0635d0815f1a93c0467a8d8786717",
+          "size": 28906
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-tilthead.motion3.json",
+          "sha256": "3169906690308d96b22afc189fee3db6d256a7e22e375ce3636c6e49e562623c",
+          "size": 27625
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-tiltheadB.motion3.json",
+          "sha256": "44f772a7c5edf8b54aef50c2aa28be25d3685b5ce202349e6a928883cb9b0e2d",
+          "size": 27906
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal03-trouble.motion3.json",
+          "sha256": "1fb9ea5c8569d4d15ddd8c17127bfb1dd6f0829fcc8b512486226ed95468873b",
+          "size": 26290
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal0301-tilthead.motion3.json",
+          "sha256": "52f50a16c6e696849bd5b8f22b77fdd321dfc0c13894708d8e0ba82f606bb8bc",
+          "size": 27919
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal0316-tilthead.motion3.json",
+          "sha256": "d95eecab935adacab344336ca85edd9ffeeac60ce3be9a6f3e69fc99373351de",
+          "size": 28578
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal1501-tilthead.motion3.json",
+          "sha256": "847a0f5889cb0c0066644a1ca02e6e2a5d531fff1221575a95977c2088ff8edb",
+          "size": 29586
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal1603-tilthead.motion3.json",
+          "sha256": "4020b48723639fe92ae3c20cfff6a7d77f3e7aa0776262a63ac9ad10dedb88d9",
+          "size": 32386
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/w-normal1701-tilthead.motion3.json",
+          "sha256": "a21f390c51683af61a2122e1b1f58115ea981c19fc40e5abce9ecb951fc0ce6c",
+          "size": 42256
+        },
+        {
+          "path": "live2d/model/v2_01ichika_april2026/01ichika_clothes2_2026april_t01.2048/texture_00.png",
+          "sha256": "1b922545ff0da8175d0114decd0802943733845a3ec3142505f724591ad83d61",
+          "size": 2021445
+        }
+      ],
+      "curveCount": 1665,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_01ichika_casual",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f03fd6a6ee5255c492c7255b898da8c4",
+      "catalogFileSize": 1441313,
+      "downloadedBytes": 1441313,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_01ichika_casual",
+        "sha256": "921de541922726d20073f599980e1eafb787a1d1934e2be1be6a8e0accdab6b0",
+        "size": 1441313
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_01ichika_casual/01ichika_clothes2_4_t10.moc3",
+          "sha256": "1d686224201723424c4b1651c982d88e985ee847d1a4c555e968936c07fc5137",
+          "size": 1413120
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/01ichika_clothes2_4_t10.model3.json",
+          "sha256": "5161ad3a60a2851978d54a687b87b980ebee67e08a300c9852e03910aed7386a",
+          "size": 363
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/01ichika_clothes2_4_t10.physics3.json",
+          "sha256": "bccd61ec481f5343b0451fcf947c2d631b446461cc50ecf0c09620b36d017b7c",
+          "size": 26044
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-cool01-shakehand.motion3.json",
+          "sha256": "35e80222847ceee58ef9ebe222cee310dcab8d6b6d2996348c4813b66d026fdf",
+          "size": 35496
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal01-glad.motion3.json",
+          "sha256": "b8a7e78bd888b5c7b592e0d8a918ded49ae6cc27a7e67577b91fdece2b26a733",
+          "size": 30295
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal01-guts.motion3.json",
+          "sha256": "b3c52b0cf8a4dd6fb761ffa83330da226ffc7c233a19e1c6a8d7e8647b878e7b",
+          "size": 29127
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal01-nod.motion3.json",
+          "sha256": "ec1cab2df066e3e4c88560619e08851663b31a37f5332d1e5c093a088272be12",
+          "size": 26456
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal01-pose.motion3.json",
+          "sha256": "4adfcd3034b3b2d1c85040dce1182444c3ba6cf5c86d6bb4a01194047ef2ff49",
+          "size": 14458
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal01-purpose.motion3.json",
+          "sha256": "3c367299b421584ff790a97b1b4414356d10b9ea46af2e7b6bbfb462197a44ca",
+          "size": 30050
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal01-shakehead.motion3.json",
+          "sha256": "17e4b1a66125de8703a92f9e82edb36891023ea3a3445ac611ebf48cbd2ac30d",
+          "size": 27004
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal01-tilthead.motion3.json",
+          "sha256": "e4a9b10f30ff5cd5625d0be997a78e26388b87017a3a6e7aedfabd922e28bcd4",
+          "size": 27691
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal0103-tilthead.motion3.json",
+          "sha256": "409d088d02d5719920888447e910cecab86f666c28cbf2c870c6ecd0c1dadfda",
+          "size": 29483
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal0115-tilthead.motion3.json",
+          "sha256": "a0da442c292d76e222c44a9dd6c4c3d5ac6ab43fe09bf05ae45ea6d56f3882a1",
+          "size": 28335
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-blushed.motion3.json",
+          "sha256": "04215d9eee5893055f766c447c966fa2b68186e2a1803002dbce6e673efff933",
+          "size": 28737
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-forward.motion3.json",
+          "sha256": "de0f894c86aceb638644b44155d76a40e71dbfc250c947f64909f6a5dc03db29",
+          "size": 28873
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-lookleft.motion3.json",
+          "sha256": "a8d4dbc754b8daa2acc473f0bb37807dfba8e62b98ad73989b21a4de679b5391",
+          "size": 27588
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-lookright.motion3.json",
+          "sha256": "3b0e5a5ed0d257b531a68b6146d10e8d46c481b891450b2920560f9ecd6a8d0b",
+          "size": 27420
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-nod.motion3.json",
+          "sha256": "d36e2c01793c7c41b2253b834e69cce0eb0ab258def1d49d80d8245cf261208b",
+          "size": 26318
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-pose.motion3.json",
+          "sha256": "c0843d6a707a40e408d240c7dbd1b5f47944aa4051884b71d8fe17023d96562b",
+          "size": 13958
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-relief.motion3.json",
+          "sha256": "68235d5ab2f87aa9737c5db2074211ae2310c1d31e548388f5274391464d69ac",
+          "size": 28403
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-shakehead.motion3.json",
+          "sha256": "5edbee07bbe49a9ef4d6d1dd42e888ee1b3cb7997b78872dae77dea23efb895d",
+          "size": 27620
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-shakeheadB.motion3.json",
+          "sha256": "bc360109c5abfde125eba7a71cbf1592f4c0635d0815f1a93c0467a8d8786717",
+          "size": 28906
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-tilthead.motion3.json",
+          "sha256": "3169906690308d96b22afc189fee3db6d256a7e22e375ce3636c6e49e562623c",
+          "size": 27625
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-tiltheadB.motion3.json",
+          "sha256": "44f772a7c5edf8b54aef50c2aa28be25d3685b5ce202349e6a928883cb9b0e2d",
+          "size": 27906
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal03-trouble.motion3.json",
+          "sha256": "1fb9ea5c8569d4d15ddd8c17127bfb1dd6f0829fcc8b512486226ed95468873b",
+          "size": 26290
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal0301-tilthead.motion3.json",
+          "sha256": "52f50a16c6e696849bd5b8f22b77fdd321dfc0c13894708d8e0ba82f606bb8bc",
+          "size": 27919
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal0316-tilthead.motion3.json",
+          "sha256": "d95eecab935adacab344336ca85edd9ffeeac60ce3be9a6f3e69fc99373351de",
+          "size": 28578
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal1501-tilthead.motion3.json",
+          "sha256": "847a0f5889cb0c0066644a1ca02e6e2a5d531fff1221575a95977c2088ff8edb",
+          "size": 29586
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal1603-tilthead.motion3.json",
+          "sha256": "4020b48723639fe92ae3c20cfff6a7d77f3e7aa0776262a63ac9ad10dedb88d9",
+          "size": 32386
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/w-normal1701-tilthead.motion3.json",
+          "sha256": "a21f390c51683af61a2122e1b1f58115ea981c19fc40e5abce9ecb951fc0ce6c",
+          "size": 42256
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual/01ichika_clothes2_4_t10.2048/texture_00.png",
+          "sha256": "f2f80956fff4f92a4abac00723ae31ba96a4f8b503d0703567794a92a9729489",
+          "size": 1942885
+        }
+      ],
+      "curveCount": 1665,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_01ichika_casual_black",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "643857f306a9befbe961e87081589e89",
+      "catalogFileSize": 805180,
+      "downloadedBytes": 805180,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_01ichika_casual_black",
+        "sha256": "dd4cb4ae8a3a659f4b0bbacd59eb965c36d70165aa0e71f4ae06f042bc64423c",
+        "size": 805180
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_01ichika_casual_black/01ichika_clothes2_4_t06_black.moc3",
+          "sha256": "528ccf97415f85355166c82543de096f166f66d058c763a143840a4b9009f8e6",
+          "size": 1240448
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual_black/01ichika_clothes2_4_t06_black.model3.json",
+          "sha256": "3b7502f2ef0d69d4f7f1fb9caad5f7ea3177ba008fe758aaafd30bd07425dcb3",
+          "size": 381
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual_black/01ichika_clothes2_4_t06_black.physics3.json",
+          "sha256": "bccd61ec481f5343b0451fcf947c2d631b446461cc50ecf0c09620b36d017b7c",
+          "size": 26044
+        },
+        {
+          "path": "live2d/model/v2_01ichika_casual_black/01ichika_clothes2_4_t06_black.2048/texture_00.png",
+          "sha256": "4a7c3c43ed7dfe30327ebc604db2e55098f9f1a16c3bea62eb5065a8956d7e73",
+          "size": 493720
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_01ichika_school01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1d974b17fba6a6deec408a44fc330480",
+      "catalogFileSize": 1297707,
+      "downloadedBytes": 1297707,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_01ichika_school01",
+        "sha256": "3c3bf52dae4516caa4bf0ea0bc3b1c2441971898d59d370d0cc907ffe489392b",
+        "size": 1297707
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_01ichika_school01/v2_01ichika_school_t07.moc3",
+          "sha256": "36570a3392e046bafcc11b33e8b508da8e6d18cbb963cbfb0d504732f0443606",
+          "size": 1377728
+        },
+        {
+          "path": "live2d/model/v2_01ichika_school01/v2_01ichika_school_t07.model3.json",
+          "sha256": "371706d1f19756f644738344bfe10d3e42ac5233ac31cb034778bd3c9592d23e",
+          "size": 360
+        },
+        {
+          "path": "live2d/model/v2_01ichika_school01/v2_01ichika_school_t07.physics3.json",
+          "sha256": "455cfa97ebd08eb34bc52b30c467b015f95252309aadb7eb226478fbfd9453b0",
+          "size": 27450
+        },
+        {
+          "path": "live2d/model/v2_01ichika_school01/v2_01ichika_school_t07.2048/texture_00.png",
+          "sha256": "0e2b4d9e9cf9c0355a3d5f0d72efa6356e784e8f81e3579746ff14a2fbc9bcb8",
+          "size": 1837082
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_01ichika_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1a24fd40f9d341d40f6e45e7a720c17",
+      "catalogFileSize": 1417358,
+      "downloadedBytes": 1417358,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_01ichika_unit",
+        "sha256": "cf39631a1e51483fea72c1cd77663500c541f8ba1e131808387b0b959b72fa89",
+        "size": 1417358
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_01ichika_unit/01ichika_unit2_t05.moc3",
+          "sha256": "8959f0266fb63f4a4524b7886e45af7e36bc2a997fda8b14b550d0c5b53379cd",
+          "size": 1492096
+        },
+        {
+          "path": "live2d/model/v2_01ichika_unit/01ichika_unit2_t05.model3.json",
+          "sha256": "8b498cbcd2532bde59ade64630a09a32a10cbe0eae43307a83af26e0641de5af",
+          "size": 348
+        },
+        {
+          "path": "live2d/model/v2_01ichika_unit/01ichika_unit2_t05.physics3.json",
+          "sha256": "e857a5fc348792578a90c8dd0d59f0d257069c75741ca3e74f0b283b058bf0ff",
+          "size": 26447
+        },
+        {
+          "path": "live2d/model/v2_01ichika_unit/01ichika_unit2_t05.2048/texture_00.png",
+          "sha256": "5fdcd5555b2cfe5ebcd7ac4d8ebf780d52d48401d641dce9c53f8c542438be4c",
+          "size": 1888718
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_april2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f11d5957bfdd6e1c6978436e6aace597",
+      "catalogFileSize": 1542649,
+      "downloadedBytes": 1542649,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_april2025",
+        "sha256": "7f7bfa755e19c4dea18544b61c9ac936512bea7c44d9192bdc7b399afbe9a423",
+        "size": 1542649
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_april2025/v2_02saki_2025aprilfool_t02.moc3",
+          "sha256": "93c7435c4c438c2f32d32f1131de787ca30478148ee76002b6d9eb7ca55f8359",
+          "size": 1409920
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/v2_02saki_2025aprilfool_t02.model3.json",
+          "sha256": "15b6494f1b1eba23dd708aa934e2278c6d4c997830e1bf1aa8d18cc39045dd69",
+          "size": 375
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/v2_02saki_2025aprilfool_t02.physics3.json",
+          "sha256": "0544843bc2d440b4810568fb8a3617a203f66c008f30624666237e909c596cfb",
+          "size": 25831
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/w-normal07-nod.motion3.json",
+          "sha256": "59706c514874eca2e291c8131a5160af052db99f8c26a954fca28cbf04341768",
+          "size": 28047
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/w-normal07-sigh.motion3.json",
+          "sha256": "096bd66bbef80780cb2c850f4511f73dc5eff770d2079edae069ab418003fcbe",
+          "size": 28572
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/w-normal07-tilthead.motion3.json",
+          "sha256": "6a5e116257cc9c06c698a2cf70a568d3cdfb3b2fbeec0a913666a14356a5f83a",
+          "size": 27289
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/w-normal08-nod.motion3.json",
+          "sha256": "2315c73c44fba01e23ae968eb4bd561beaa1a5d3fffa33775e5e07aeaa1a5289",
+          "size": 30555
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/w-normal08-tilthead.motion3.json",
+          "sha256": "6688d377078b3d281c6231da4b50ec905a5f01d62760ff0772e6e5111565d273",
+          "size": 30443
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025/v2_02saki_2025aprilfool_t02.2048/texture_00.png",
+          "sha256": "dd30da6df324683c94e6ad446ba00799ab89ecb482c4f5b11f9118620dc29365",
+          "size": 2453595
+        }
+      ],
+      "curveCount": 354,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_april2025_school",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5e62bdd79f7ae98279734b74cbd14fe5",
+      "catalogFileSize": 1429840,
+      "downloadedBytes": 1429840,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_april2025_school",
+        "sha256": "80df3cbd1b8f80aa4890a2c20569f66751c4fe456fb5adefc1533c78b6bf747d",
+        "size": 1429840
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_april2025_school/v2_02saki_2025aprilfool_school_t01.moc3",
+          "sha256": "057c2ac08630643f7f3682f6ae361709a7c3a2b94b847e15a27335d77a44810f",
+          "size": 1505152
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025_school/v2_02saki_2025aprilfool_school_t01.model3.json",
+          "sha256": "692615089ce6858e3a2425d7dd2941091581586e311581e8772c884c3a906a53",
+          "size": 396
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025_school/v2_02saki_2025aprilfool_school_t01.physics3.json",
+          "sha256": "45064bcd2cc1fc31ffeb36ffb2518c075d2d11da3b4ed39b804a9dac8d39663b",
+          "size": 23138
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2025_school/v2_02saki_2025aprilfool_school_t01.2048/texture_00.png",
+          "sha256": "2c129119511b22094baef9529f9cf7047acb40e5044bed442d5e7ba560deaa86",
+          "size": 2159888
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_april2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "38b62c2bd9978a4368d2a903d4dcd4c5",
+      "catalogFileSize": 1605541,
+      "downloadedBytes": 1605541,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_april2026",
+        "sha256": "4713421a11166286f5cf8cafa2e54193211b07d8809824a367046285db1aa85d",
+        "size": 1605541
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_april2026/v2_02saki_clothes_2026april.moc3",
+          "sha256": "0e5868cf7a57dfbe15f0cb0cc70f80abd0da7d40da2836225113641f14227cff",
+          "size": 1481856
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/v2_02saki_clothes_2026april.model3.json",
+          "sha256": "33b5833b9f8dae50120ebfadda0006bd7a78d20e0591e6407ae4fe7e10643ae5",
+          "size": 375
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/v2_02saki_clothes_2026april.physics3.json",
+          "sha256": "13d32ab3cf697af60dceef0bb084d35f1a72dfd807d71dd61e9711f347157309",
+          "size": 35687
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/w-cute01-sleep05.motion3.json",
+          "sha256": "bf75a8c62297c49734eb868792eec64bcd17345b982482149dbe9d1a4d7854a2",
+          "size": 40210
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/w-cute01-sleep05B.motion3.json",
+          "sha256": "fc1e4f672ee354c697dcbf42be9d8c6dec32211100c678bb56202a0065e8efec",
+          "size": 34719
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/w-normal07-nod.motion3.json",
+          "sha256": "59706c514874eca2e291c8131a5160af052db99f8c26a954fca28cbf04341768",
+          "size": 28047
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/w-normal07-sigh.motion3.json",
+          "sha256": "096bd66bbef80780cb2c850f4511f73dc5eff770d2079edae069ab418003fcbe",
+          "size": 28572
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/w-normal07-tilthead.motion3.json",
+          "sha256": "6a5e116257cc9c06c698a2cf70a568d3cdfb3b2fbeec0a913666a14356a5f83a",
+          "size": 27289
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/w-normal08-nod.motion3.json",
+          "sha256": "2315c73c44fba01e23ae968eb4bd561beaa1a5d3fffa33775e5e07aeaa1a5289",
+          "size": 30555
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/w-normal08-tilthead.motion3.json",
+          "sha256": "6688d377078b3d281c6231da4b50ec905a5f01d62760ff0772e6e5111565d273",
+          "size": 30443
+        },
+        {
+          "path": "live2d/model/v2_02saki_april2026/v2_02saki_clothes_2026april.2048/texture_00.png",
+          "sha256": "e10bc73287310ecfee3a61517f5e40a7a9441bfa4e0ba754ce052cf2208ad700",
+          "size": 2514956
+        }
+      ],
+      "curveCount": 486,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_casual",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "01ff3b1d97085a59142b19dd85c53a33",
+      "catalogFileSize": 3019227,
+      "downloadedBytes": 3019227,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_casual",
+        "sha256": "eb80e277d6a87e5464bae83cc0435257bd95e24ff496bf72912e0f29389e9022",
+        "size": 3019227
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_casual/v2_02saki_clothes_t09.moc3",
+          "sha256": "06c8f87eb82edeb3ea7115b2a74b85150ea1e165b940d957b513eee5733ad132",
+          "size": 1409536
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/v2_02saki_clothes_t09.model3.json",
+          "sha256": "72b0cc3850e3d81bef5d47ecd70c5709be3e17bb43a9a6fa093fbc9f3f5d9758",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/v2_02saki_clothes_t10.moc3",
+          "sha256": "3486216f2170989377fe7af5e10bb93545c5601be5208e6a3aaebf7d844815a4",
+          "size": 1409536
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/v2_02saki_clothes_t10.model3.json",
+          "sha256": "c96bda6c6f228a8062cbb5a3c11fc3be16135f4dab184d2c4092799845cffb55",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/v2_02saki_clothes_t10.physics3.json",
+          "sha256": "0544843bc2d440b4810568fb8a3617a203f66c008f30624666237e909c596cfb",
+          "size": 25831
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/w-cute01-sleep05.motion3.json",
+          "sha256": "bf75a8c62297c49734eb868792eec64bcd17345b982482149dbe9d1a4d7854a2",
+          "size": 40210
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/w-cute01-sleep05B.motion3.json",
+          "sha256": "fc1e4f672ee354c697dcbf42be9d8c6dec32211100c678bb56202a0065e8efec",
+          "size": 34719
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/w-normal07-nod.motion3.json",
+          "sha256": "59706c514874eca2e291c8131a5160af052db99f8c26a954fca28cbf04341768",
+          "size": 28047
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/w-normal07-sigh.motion3.json",
+          "sha256": "096bd66bbef80780cb2c850f4511f73dc5eff770d2079edae069ab418003fcbe",
+          "size": 28572
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/w-normal07-tilthead.motion3.json",
+          "sha256": "6a5e116257cc9c06c698a2cf70a568d3cdfb3b2fbeec0a913666a14356a5f83a",
+          "size": 27289
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/w-normal08-nod.motion3.json",
+          "sha256": "2315c73c44fba01e23ae968eb4bd561beaa1a5d3fffa33775e5e07aeaa1a5289",
+          "size": 30555
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/w-normal08-tilthead.motion3.json",
+          "sha256": "6688d377078b3d281c6231da4b50ec905a5f01d62760ff0772e6e5111565d273",
+          "size": 30443
+        },
+        {
+          "path": "live2d/model/v2_02saki_casual/v2_02saki_clothes_t10.2048/texture_00.png",
+          "sha256": "812974438490c027b2545bd0acfa0a5f66c9f99d7212043434647aa65a2e387b",
+          "size": 2412348
+        }
+      ],
+      "curveCount": 486,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_pajamas",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c5bfe30cf2daf98e1a40a71a06127d54",
+      "catalogFileSize": 1275900,
+      "downloadedBytes": 1275900,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_pajamas",
+        "sha256": "5fa8f045efc34694a0417f0b1e590b36743906d1ad1f89361780b5a14f97c2ba",
+        "size": 1275900
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_pajamas/v2_02saki_pajamas_t08.moc3",
+          "sha256": "930a2675ad485cdf80659a7db1b31e5376d85f2e4448e7f732ecdf42f122e0c8",
+          "size": 1280640
+        },
+        {
+          "path": "live2d/model/v2_02saki_pajamas/v2_02saki_pajamas_t08.model3.json",
+          "sha256": "ac24bba9eb405c386d4b851c664d6ae6bdf53880ed7e978508d76776b7c81f72",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/v2_02saki_pajamas/v2_02saki_pajamas_t08.physics3.json",
+          "sha256": "8b6c46a4b5a679fab7447f23efd633dc3ca3b4ba2223afc954b256e7f8dfded0",
+          "size": 23406
+        },
+        {
+          "path": "live2d/model/v2_02saki_pajamas/v2_02saki_pajamas_t08.2048/texture_00.png",
+          "sha256": "c8d6bc6e602b08a302279b7a178ffd1b8e2bc514161a293aa71b81514ca41a04",
+          "size": 1920261
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_parttime",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "433388bf5845205b5237bde072c0e4af",
+      "catalogFileSize": 1391522,
+      "downloadedBytes": 1391522,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_parttime",
+        "sha256": "6a49971262e35c4304c18ea3791d87b1ef5f469a3c74fa4fb5c26eca83b87577",
+        "size": 1391522
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_parttime/v2_02saki_parttime_t10.moc3",
+          "sha256": "0441a4b5575341b920c83442e2bdab8c106303ab0629c8d1cd3fcba8aa348f3f",
+          "size": 1325056
+        },
+        {
+          "path": "live2d/model/v2_02saki_parttime/v2_02saki_parttime_t10.model3.json",
+          "sha256": "8db16b6ca213e76083d07b5fd35829118355ed07648bca8f6bb4bf47b82e40a4",
+          "size": 360
+        },
+        {
+          "path": "live2d/model/v2_02saki_parttime/v2_02saki_parttime_t10.physics3.json",
+          "sha256": "216b417112762c4106ebd92539ffdcccdfdff1603bed9f30dc6a41e60aca4849",
+          "size": 27846
+        },
+        {
+          "path": "live2d/model/v2_02saki_parttime/v2_02saki_parttime_t10.2048/texture_00.png",
+          "sha256": "5f1991968be1eef0438117121216f35aa2f63bc60dfb5e97e4c18a225661280a",
+          "size": 2098113
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_school01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "aebf6e1a960a7cf5aca290fcc9686f90",
+      "catalogFileSize": 1456002,
+      "downloadedBytes": 1456002,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_school01",
+        "sha256": "a550c9d632d3c34126f13386a7503489bf1743891dff164bb9dc5e6522b17e50",
+        "size": 1456002
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_school01/v2_02saki_uniform_t05.moc3",
+          "sha256": "454e007df5bc73d63b0d4bfaaa32aa2a4d92676320281500848cfe59b1af4268",
+          "size": 1499648
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/v2_02saki_uniform_t05.model3.json",
+          "sha256": "52a95b85aaf57cde7a3cc6b97e8c5cd4b4ade1c41485740f058615679f898bb8",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/v2_02saki_uniform_t05.physics3.json",
+          "sha256": "45064bcd2cc1fc31ffeb36ffb2518c075d2d11da3b4ed39b804a9dac8d39663b",
+          "size": 23138
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-adult01-blushed.motion3.json",
+          "sha256": "b8be28ff15c1127ebb372b16a4874a82f0201e69ff37aba54f1b8ee32aad415b",
+          "size": 34000
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-adult01-nod.motion3.json",
+          "sha256": "09261024a6199cb4ae665d80231fb9f391497f7f7e52fd6483673e3463b7943b",
+          "size": 32067
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-adult01-pose.motion3.json",
+          "sha256": "b6abcf09a610a9afb00c91234b76d6a60cf551a86ccabb7a923cefad1c38f73f",
+          "size": 17955
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-cute13-angry.motion3.json",
+          "sha256": "4e5b793f34991022ff9dc77154ebd25e23792006949fa9cc5c86b2a7c2493fef",
+          "size": 32859
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-cute13-nod.motion3.json",
+          "sha256": "a5f91410b6ae606c82cbc143413d20aa5459bc58bc088d67d8b6b44dcadd94e4",
+          "size": 31479
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal01-glad.motion3.json",
+          "sha256": "09084296b26b1ba53f5ffb0432dc80781b90467b59b7ae33e155cf804edaa83c",
+          "size": 30163
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal01-guts.motion3.json",
+          "sha256": "54ba5fbe02b954896550aa75227fe9c53f7c7cebba0e8287250a6a9f4792fa71",
+          "size": 28988
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal01-nod.motion3.json",
+          "sha256": "8a041e5e17850090dfda2b04fa063685ea45715cfa1e60d52703aed5ab48057c",
+          "size": 26462
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal01-piece.motion3.json",
+          "sha256": "dde8620738e1da171e1912f4d34659f1d84dcbd92259ec770b21f338fdd640f3",
+          "size": 32558
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal01-pose.motion3.json",
+          "sha256": "1f64dc21a070e38b5c34cecb647690705fa92733733e63915719a7135a8103bd",
+          "size": 16746
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal01-tilthead.motion3.json",
+          "sha256": "e434a4221d2d7dd7bb4721a9ed56c4457aae379b993c915282135fdefd394432",
+          "size": 30095
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal01-tiltheadB.motion3.json",
+          "sha256": "fd7c0c272f514d09991e618a6d7c19dd20d9eaeb11f0d7e1b9b388b49e35ea8c",
+          "size": 31277
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal03-nod.motion3.json",
+          "sha256": "9bb21ea56c026364a148a86d0f35b382aafff29495117ec1a6c1a19c1fc3287b",
+          "size": 28301
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal03-pose.motion3.json",
+          "sha256": "0f4f2f3ccf61c8a9ce35ce3763afccce1d9e9b556f72842acd923215299b29e4",
+          "size": 16674
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal03-tilthead.motion3.json",
+          "sha256": "184514628d270c3c00522366ee253b9f8e7ee04bfeb742fbfaaabb42f2bcbfa2",
+          "size": 27493
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal03-tiltheadB.motion3.json",
+          "sha256": "382973b52e8a986571af33e1c0bd3d3aeb6c6864ff8209277ddfdb42e7584802",
+          "size": 27871
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/w-normal03-trouble.motion3.json",
+          "sha256": "af2fc1b32168d132bc1ae8bfb0c0698621fdccdb54a1b44b22fe707cdec4b4fc",
+          "size": 26080
+        },
+        {
+          "path": "live2d/model/v2_02saki_school01/v2_02saki_uniform_t05.2048/texture_00.png",
+          "sha256": "a908d10c45d9e5cc73ef2ed4084e77f676ed0a710f5543393bf582160d7db322",
+          "size": 2117710
+        }
+      ],
+      "curveCount": 1143,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_sports",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c35b46df29b721309e34d395714b22ce",
+      "catalogFileSize": 1222736,
+      "downloadedBytes": 1222736,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_sports",
+        "sha256": "e0a408abec7489abc68c874cca4b276aaacaf17f25013af0f557f9b6e883d2ea",
+        "size": 1222736
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_sports/v2_02saki_sports_t02.moc3",
+          "sha256": "058de8a976c5ec521b22f28d64672e498c2c0fb5b1ffb58e0e6ae1f3ee14439e",
+          "size": 1192192
+        },
+        {
+          "path": "live2d/model/v2_02saki_sports/v2_02saki_sports_t02.model3.json",
+          "sha256": "69cb6cb9c14012e703869b5ba76ae9db506d88188bfece7889f32f942457dad5",
+          "size": 354
+        },
+        {
+          "path": "live2d/model/v2_02saki_sports/v2_02saki_sports_t02.physics3.json",
+          "sha256": "68f42e549f957369c1048523ce7b3238adfb564b90a8de67a62842d0e4059c5e",
+          "size": 17207
+        },
+        {
+          "path": "live2d/model/v2_02saki_sports/v2_02saki_sports_t02.2048/texture_00.png",
+          "sha256": "0d251b245a91054775d20c3f54645f57b6d021f83a981b46848bddbc0e6bca2f",
+          "size": 1817722
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_tenniswear",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b533fe6f5b4180d5a89fcf69817d0465",
+      "catalogFileSize": 1236681,
+      "downloadedBytes": 1236681,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_tenniswear",
+        "sha256": "9781137d4cd649f0cee593c96b9225711ccccdc1d085b2bbb3bcefe13f683216",
+        "size": 1236681
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_tenniswear/v2_02saki_tenniswear_t02.moc3",
+          "sha256": "50a7c3bdc38922be33a743f1977d21eabd7b2bea4a543a43f25e360572df90eb",
+          "size": 1212608
+        },
+        {
+          "path": "live2d/model/v2_02saki_tenniswear/v2_02saki_tenniswear_t02.model3.json",
+          "sha256": "b095bbb251610ed4c5a23e6eccf9427293bf42629dfbf12c99547e77f1156146",
+          "size": 366
+        },
+        {
+          "path": "live2d/model/v2_02saki_tenniswear/v2_02saki_tenniswear_t02.physics3.json",
+          "sha256": "36025697893c0f6a285f52a12b2351c1f413d933c6a3013f0eb6fcdacab48281",
+          "size": 18722
+        },
+        {
+          "path": "live2d/model/v2_02saki_tenniswear/v2_02saki_tenniswear_t02.2048/texture_00.png",
+          "sha256": "80fcf5a1845fb9cafb026aa17ae13364098341abcaa9391badd3bfd6c370aaa9",
+          "size": 1792586
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_02saki_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5572e59ca3dbe447e575e9d1a4e7ab50",
+      "catalogFileSize": 1487686,
+      "downloadedBytes": 1487686,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_02saki_unit",
+        "sha256": "608585969e1f9de3bb107dab86db5f4a3cc9d95e87d0dddb964f97f7bdaa187e",
+        "size": 1487686
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_02saki_unit/v2_02saki_unit_t04.moc3",
+          "sha256": "1858dda3c40ac9d2ed34c914927e24e14d5478be10adf8658ddfefb03efd09d8",
+          "size": 1555008
+        },
+        {
+          "path": "live2d/model/v2_02saki_unit/v2_02saki_unit_t04.model3.json",
+          "sha256": "c2b8d0d03f49ffcee19b27e0ed98e01add4cc5c521ec298215bbee6923b103d1",
+          "size": 348
+        },
+        {
+          "path": "live2d/model/v2_02saki_unit/v2_02saki_unit_t04.physics3.json",
+          "sha256": "60fb2431926e9d7c296d834fb8581e292876fbdda25533e49ed2b0060ad11ebd",
+          "size": 23136
+        },
+        {
+          "path": "live2d/model/v2_02saki_unit/w-cute01-forward03.motion3.json",
+          "sha256": "47382001bcab92af7c00fbf9940561dfa5ac6b0c2725e79a9c5cc2ca0d29e921",
+          "size": 29507
+        },
+        {
+          "path": "live2d/model/v2_02saki_unit/v2_02saki_unit_t04.2048/texture_00.png",
+          "sha256": "81d96cf69732f69d81c4126754b8eb18ffa0c074723ff75e1759ecc4cf61e4e7",
+          "size": 2126608
+        }
+      ],
+      "curveCount": 61,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_03honami_april2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b0632dc162685ed8fc5239ddc97959dc",
+      "catalogFileSize": 1474193,
+      "downloadedBytes": 1474193,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_03honami_april2025",
+        "sha256": "2f74ccc9a29cbec567c95ac7b09ddfb7fd441cad10c0dd9b09d17b6b0d955a33",
+        "size": 1474193
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_03honami_april2025/03honami_2025aprilfool_t01.moc3",
+          "sha256": "b735de1d84bfdae512340c5dac489b84901593b514becc951af031761b05fb13",
+          "size": 1432704
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2025/03honami_2025aprilfool_t01.model3.json",
+          "sha256": "0b778333951bc9218d7ee0408b06424819c32b1eea2162721abd5ed221d68a5f",
+          "size": 372
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2025/03honami_2025aprilfool_t01.physics3.json",
+          "sha256": "d9b7d446223063d94b6147f79c3225c431e0d96cec521a318450674e6bf42526",
+          "size": 24687
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2025/03honami_2025aprilfool_t01.2048/texture_00.png",
+          "sha256": "b07bad6ac4cf88c51f7cb58539d1331ede6357981b80a334f90afcd60bb34c50",
+          "size": 2252768
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_03honami_april2025_school",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2e27ae8163b29bb9a9c79ff3fa004cd5",
+      "catalogFileSize": 1358878,
+      "downloadedBytes": 1358878,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_03honami_april2025_school",
+        "sha256": "2e7e8531505e03da8c3482d54b5b8919385ca0b524d2d06e4712f51f50d9877f",
+        "size": 1358878
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_03honami_april2025_school/v2_03honami_2025aprilfool_school_t01.moc3",
+          "sha256": "b66142bb8c31d1dbcab5d760b91c8511cb32d2d88ea266bbc4ff491d88f4b8c7",
+          "size": 1441152
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2025_school/v2_03honami_2025aprilfool_school_t01.model3.json",
+          "sha256": "f647344d3c63441dea51a73addb5c4183dabe78939d29960fd6d1498c4b4c1d3",
+          "size": 402
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2025_school/v2_03honami_2025aprilfool_school_t01.physics3.json",
+          "sha256": "64ef86ff8c674fdd89a5425f6b1c9074c1ea2e9bbe7a8c3aa3522923fb03a233",
+          "size": 22433
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2025_school/v2_03honami_2025aprilfool_school_t01.2048/texture_00.png",
+          "sha256": "79529d0fcd907ff3891a652ac3a35ec4b144bb13f49974044b6bcc2c1d650fdb",
+          "size": 1968330
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_03honami_april2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ea2eb86390490071803ba7692cca8520",
+      "catalogFileSize": 1544147,
+      "downloadedBytes": 1544147,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_03honami_april2026",
+        "sha256": "18e0be6516aff57f54b0104762de75cebf0320acd5c627e76544d98b5a3136ee",
+        "size": 1544147
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_03honami_april2026/03honami_april2026_t01.moc3",
+          "sha256": "8f796c628a44c0dd20ea27b5363f51cee56852d101cf11f1faea51a27b36ebcc",
+          "size": 1546048
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2026/03honami_april2026_t01.model3.json",
+          "sha256": "5df14f546897c7e7ba78d38cd640776d92ef5d6e4cd4314d1c596299b9899bcf",
+          "size": 360
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2026/03honami_april2026_t01.physics3.json",
+          "sha256": "3e66ae40d6cdd78a8ab2a2e979ab1122039f4ab2253d8ced1a817d79e0458cd7",
+          "size": 33707
+        },
+        {
+          "path": "live2d/model/v2_03honami_april2026/03honami_april2026_t01.2048/texture_00.png",
+          "sha256": "4552820aedb69c80a8c3f3f424a10c6b8b46963ee4ec69d907c28c19c7e27c52",
+          "size": 2301019
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_03honami_casual",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6895a9dcc13b534ea7d0bf02a49ed895",
+      "catalogFileSize": 1462902,
+      "downloadedBytes": 1462902,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_03honami_casual",
+        "sha256": "6102b89590ff235152c46c043f60b3239e40a3c455039cd6ea020dd0f1dd67fa",
+        "size": 1462902
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_03honami_casual/03honami_clothes2_4_t04.moc3",
+          "sha256": "e3c95e413e14706217e975b629d37d311d10450b700b5aae7d2bba4eb203640a",
+          "size": 1449280
+        },
+        {
+          "path": "live2d/model/v2_03honami_casual/03honami_clothes2_4_t04.model3.json",
+          "sha256": "a9cd973905245534b6824bf820b7717dfe6eeb08d9606da0229a8f77de5fb9bd",
+          "size": 363
+        },
+        {
+          "path": "live2d/model/v2_03honami_casual/03honami_clothes2_4_t04.physics3.json",
+          "sha256": "d9b7d446223063d94b6147f79c3225c431e0d96cec521a318450674e6bf42526",
+          "size": 24687
+        },
+        {
+          "path": "live2d/model/v2_03honami_casual/03honami_clothes2_4_t04.2048/texture_00.png",
+          "sha256": "2e4bb8bc9efe3d91d8804b6fe722474864754c04dfadf1297aa7cd3d613bdbc8",
+          "size": 2194957
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_03honami_casual_black",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "adaa4e085bef16f90e16e3fbfafe23eb",
+      "catalogFileSize": 794033,
+      "downloadedBytes": 794033,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_03honami_casual_black",
+        "sha256": "c2171f2009a4804067f6b76ffb291fd7dd0ce223d6fb08e6a63bc3b126e4be6d",
+        "size": 794033
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_03honami_casual_black/03honami_clothes2_4_t03_black.moc3",
+          "sha256": "ff0e174743b423ee52d32166a46a0fa2d1a134d87725c6d02b40f5a9d7b15357",
+          "size": 1427200
+        },
+        {
+          "path": "live2d/model/v2_03honami_casual_black/03honami_clothes2_4_t03_black.model3.json",
+          "sha256": "58f8fc5a2ee1ad3554665e32bf546771da63d206b6ece3eb5dea69e834983d33",
+          "size": 381
+        },
+        {
+          "path": "live2d/model/v2_03honami_casual_black/03honami_clothes2_4_t03_black.physics3.json",
+          "sha256": "d9b7d446223063d94b6147f79c3225c431e0d96cec521a318450674e6bf42526",
+          "size": 24687
+        },
+        {
+          "path": "live2d/model/v2_03honami_casual_black/03honami_clothes2_4_t03_black.2048/texture_00.png",
+          "sha256": "835053adad39a17f040077280b4f462ddb4fe795b094de971c6cc90d7569203b",
+          "size": 464450
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_03honami_school01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "618c2c51dc49eab1996a174798c2f0a3",
+      "catalogFileSize": 1346055,
+      "downloadedBytes": 1346055,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_03honami_school01",
+        "sha256": "e3b114ed7510be31ab447871ebc8968c33bceddf749d5d5f7a775f16c71fd724",
+        "size": 1346055
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_03honami_school01/v2_03honami_school_t04.moc3",
+          "sha256": "653e7c3dcf97462d8f4acccf7138505c65192d0e1e6a88cbbf4d29efb6c130f6",
+          "size": 1457664
+        },
+        {
+          "path": "live2d/model/v2_03honami_school01/v2_03honami_school_t04.model3.json",
+          "sha256": "abee428e1bafecf2be707e0db25ce7404346567ba29f8d26c9ceb1f5fdfb9157",
+          "size": 360
+        },
+        {
+          "path": "live2d/model/v2_03honami_school01/v2_03honami_school_t04.physics3.json",
+          "sha256": "64ef86ff8c674fdd89a5425f6b1c9074c1ea2e9bbe7a8c3aa3522923fb03a233",
+          "size": 22433
+        },
+        {
+          "path": "live2d/model/v2_03honami_school01/v2_03honami_school_t04.2048/texture_00.png",
+          "sha256": "3f3b5797ddd261f08859c052c58bad87d54339195efef8b2af90075b9bd43cd2",
+          "size": 1909941
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_03honami_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "684a41f2a844bdb5685ca53d981b124f",
+      "catalogFileSize": 1524917,
+      "downloadedBytes": 1524917,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_03honami_unit",
+        "sha256": "9407cf66364f23c3fd2f02106c696bdf435c8e0aa63b424df500cb736784591b",
+        "size": 1524917
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_03honami_unit/03honami_unit2_t06.moc3",
+          "sha256": "5628365e9e49ff0fbc642d02a41a251d4e6526d63129f9517ab4234d960d7ce0",
+          "size": 1541888
+        },
+        {
+          "path": "live2d/model/v2_03honami_unit/03honami_unit2_t06.model3.json",
+          "sha256": "4f7dd6c560909fc787ec3af7d9f96a7d22aa8d26e1908c685139af02fc071c56",
+          "size": 348
+        },
+        {
+          "path": "live2d/model/v2_03honami_unit/03honami_unit2_t06.physics3.json",
+          "sha256": "a3984f8e257bd01cd39991492c75d3b9816fdced4c3aece56577f7e4bda05355",
+          "size": 24285
+        },
+        {
+          "path": "live2d/model/v2_03honami_unit/03honami_unit2_t06.2048/texture_00.png",
+          "sha256": "8af247d3353101c195cbaa20a8461e381d3849a78c670d8f95557551aeedf465",
+          "size": 2121243
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_04shiho_april2025",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ae2bfb80cd3fb45b84e82294f13d0274",
+      "catalogFileSize": 1463203,
+      "downloadedBytes": 1463203,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_04shiho_april2025",
+        "sha256": "55ce0630920dad9ed5c046c70284ad087dcef1cbad637d3bfedafa261a6731f4",
+        "size": 1463203
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_04shiho_april2025/v2_04shiho_2025aprilfool_t01.moc3",
+          "sha256": "6c2a1197b5314f55963e16191dd901c2ff48635d0c54831fabd8646481ae6fdf",
+          "size": 1403776
+        },
+        {
+          "path": "live2d/model/v2_04shiho_april2025/v2_04shiho_2025aprilfool_t01.model3.json",
+          "sha256": "affaff135adfc8b24a05ec431f42757676a9260e0de6aa7b8d05b0e5f5d2224e",
+          "size": 378
+        },
+        {
+          "path": "live2d/model/v2_04shiho_april2025/v2_04shiho_2025aprilfool_t01.physics3.json",
+          "sha256": "427b4603b005c5feed794dc9c4bdbdcf9024b91dbe2c867636e9581c97ada6eb",
+          "size": 25807
+        },
+        {
+          "path": "live2d/model/v2_04shiho_april2025/v2_04shiho_2025aprilfool_t01.2048/texture_00.png",
+          "sha256": "6d6038502427523adece5c5182720b80c8e0332c6d42485c75dad57d88f92d9b",
+          "size": 2100337
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_04shiho_april2026",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "abf07bc187b7d891928ed475f64a66d0",
+      "catalogFileSize": 1521535,
+      "downloadedBytes": 1521535,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_04shiho_april2026",
+        "sha256": "e724cc0ef2276ddd9e436b46997964739022301e55dfd48bf0f8be3889bec7ce",
+        "size": 1521535
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_04shiho_april2026/v2_04shiho_april2026_t01.moc3",
+          "sha256": "96e7fbbfb702e5a3c34c5a92e61ff6209e3193be486c916afb7bf5ee88bb9dad",
+          "size": 1521792
+        },
+        {
+          "path": "live2d/model/v2_04shiho_april2026/v2_04shiho_april2026_t01.model3.json",
+          "sha256": "6e475d6833bdcaa0231a320b9398dcc8016ce4bcd8e4280344cdfb48e47c5f5a",
+          "size": 366
+        },
+        {
+          "path": "live2d/model/v2_04shiho_april2026/v2_04shiho_april2026_t01.physics3.json",
+          "sha256": "c1aba8827c255ed836b2c893f99de91fdfcf372d5d1f49e8a3432b772f5e0ce0",
+          "size": 35524
+        },
+        {
+          "path": "live2d/model/v2_04shiho_april2026/w-normal08-nod.motion3.json",
+          "sha256": "f61e1b5110b139dfc911984597b2e21b1644e030ee408b8fc26ce91868f47962",
+          "size": 30527
+        },
+        {
+          "path": "live2d/model/v2_04shiho_april2026/v2_04shiho_april2026_t01.2048/texture_00.png",
+          "sha256": "daf0e32f964a8cae6e4ef5aed18f92ddf02505e1cefe575699192dcdd06319d0",
+          "size": 2141131
+        }
+      ],
+      "curveCount": 71,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_04shiho_casual",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8ddea78be757c6f2c0423f44abfb03c7",
+      "catalogFileSize": 1463406,
+      "downloadedBytes": 1463406,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_04shiho_casual",
+        "sha256": "924887951c3af8e8c255c8d1ee59f6a09dc403c6243777a72419a042277b3833",
+        "size": 1463406
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_04shiho_casual/v2_04shiho_casual_t04.moc3",
+          "sha256": "bf853a98bde1db58d7036d1ebe6bbb60280e7f8b40782171ab316ff75ccb7e17",
+          "size": 1448768
+        },
+        {
+          "path": "live2d/model/v2_04shiho_casual/v2_04shiho_casual_t04.model3.json",
+          "sha256": "8dcd5fbf266fdd0a1c22cb8c16364adaaefa52605146bf7998df14d1ab75d9cd",
+          "size": 357
+        },
+        {
+          "path": "live2d/model/v2_04shiho_casual/v2_04shiho_casual_t04.physics3.json",
+          "sha256": "427b4603b005c5feed794dc9c4bdbdcf9024b91dbe2c867636e9581c97ada6eb",
+          "size": 25807
+        },
+        {
+          "path": "live2d/model/v2_04shiho_casual/w-normal08-nod.motion3.json",
+          "sha256": "f61e1b5110b139dfc911984597b2e21b1644e030ee408b8fc26ce91868f47962",
+          "size": 30527
+        },
+        {
+          "path": "live2d/model/v2_04shiho_casual/v2_04shiho_casual_t04.2048/texture_00.png",
+          "sha256": "387ce9cd6203a1d329a3464fdf3a9837e82283ef41e07849870f01bbfa0c5613",
+          "size": 2050209
+        }
+      ],
+      "curveCount": 71,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_04shiho_school01",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "70d0fc54eda458aa7f0a8533dd7ef31f",
+      "catalogFileSize": 1392571,
+      "downloadedBytes": 1392571,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_04shiho_school01",
+        "sha256": "301f76a934f68fe9a13eea1384f3cc1d7d0a2c502d8f913b517147e66e3d516b",
+        "size": 1392571
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_04shiho_school01/04shiho_uniform2_4_t03.moc3",
+          "sha256": "439a0839c0791692e6f53696bcb5a21b6ba13e24b19cbe42b53cff4cca159633",
+          "size": 1361216
+        },
+        {
+          "path": "live2d/model/v2_04shiho_school01/04shiho_uniform2_4_t03.model3.json",
+          "sha256": "6817ca0ad6c17066a16431afd091940b55c7cbe6fc1d20c614d04bb84daa3c67",
+          "size": 360
+        },
+        {
+          "path": "live2d/model/v2_04shiho_school01/04shiho_uniform2_4_t03.physics3.json",
+          "sha256": "e8f530458da5f88d0709fa6ea2c0f1fc7b38e526d2c0a3af3f6e8be9f0de7ff3",
+          "size": 26677
+        },
+        {
+          "path": "live2d/model/v2_04shiho_school01/w-normal08-nod.motion3.json",
+          "sha256": "f61e1b5110b139dfc911984597b2e21b1644e030ee408b8fc26ce91868f47962",
+          "size": 30527
+        },
+        {
+          "path": "live2d/model/v2_04shiho_school01/w-normal08-sad.motion3.json",
+          "sha256": "5971b8d43d237e47779b4897e0306f64c4463bb683e1fa68939961511023d3aa",
+          "size": 29619
+        },
+        {
+          "path": "live2d/model/v2_04shiho_school01/w-normal08-tilthead.motion3.json",
+          "sha256": "209c3e01a1ded4fc7519ead133b8f5f6ee369379b4699ec1c9179af95490f61f",
+          "size": 27987
+        },
+        {
+          "path": "live2d/model/v2_04shiho_school01/04shiho_uniform2_4_t03.2048/texture_00.png",
+          "sha256": "9aa6a53a40adc7e8c2889f14102f8fa8581dbaa62e7854066a14d1718e08bbfb",
+          "size": 1942048
+        }
+      ],
+      "curveCount": 193,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_04shiho_sports02",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "742b744d1ba6785b917dcef4751666c7",
+      "catalogFileSize": 1454324,
+      "downloadedBytes": 1454324,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_04shiho_sports02",
+        "sha256": "802841070da1f174e65028434d2124dc3fbcee1f86be364667a3bfcb62392e21",
+        "size": 1454324
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_04shiho_sports02/v2_04shiho_sports02.moc3",
+          "sha256": "024b308286531c32e1f16ba25f6e5877c82adfeb9295eb763ec41289d775800b",
+          "size": 1214592
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/v2_04shiho_sports02.model3.json",
+          "sha256": "f92c3618c4947dd907452f0bc17eb97219ae658a329c2093f3e2110f2270fa37",
+          "size": 351
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/v2_04shiho_sports02.physics3.json",
+          "sha256": "e8f530458da5f88d0709fa6ea2c0f1fc7b38e526d2c0a3af3f6e8be9f0de7ff3",
+          "size": 26677
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-adult01-shakehand.motion3.json",
+          "sha256": "8232739aa3b9240ec83f01107c7f80e3b0009da2724d52c4bd0c992a25930c2d",
+          "size": 37382
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-adult02-pose.motion3.json",
+          "sha256": "b0388935e5c42c5839c15cef74cc100556635af88562c3fff2fbb8635c94b198",
+          "size": 18588
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-adult11-piece.motion3.json",
+          "sha256": "34533ea2136bf0b9e5963e7c25259cedfdf7c377ccb489310bc09faf5fbfe7e9",
+          "size": 32262
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal01-nod.motion3.json",
+          "sha256": "22da2000943dc959555a8e6e7702fa878ff813a4fdacd8b8c4fc050ade2ec83f",
+          "size": 29732
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal02-tilthead.motion3.json",
+          "sha256": "bca290db5b72ede91f0be92aeba05d70a90fb165b549a4a7438e83576f739b78",
+          "size": 34344
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal0212-tiltheadnod.motion3.json",
+          "sha256": "8abe570d6c24c480da841fa6a124dbd4b3e11fc2e1dd08ba519683349cbab0a2",
+          "size": 33377
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal12-fidget02.motion3.json",
+          "sha256": "6ed3025129d94f37017f908e4e7febfe8220a50c38aa8eabbf4d3abe68e1f22f",
+          "size": 30970
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal12-fidget02B.motion3.json",
+          "sha256": "d1eee576e17a8a1c7f584171f376e2ef79067f20d58839d30d8e48b3f812e196",
+          "size": 30863
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal12-lookright02.motion3.json",
+          "sha256": "bf52707076c6e09e160a76b8713538e1c1a829906ff4a2f1518b2264126101f1",
+          "size": 33454
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal12-nod.motion3.json",
+          "sha256": "7c87a4302b630abca3862eef34ada2defab2205fe1ef54513626957ed1699185",
+          "size": 30794
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal12-pose.motion3.json",
+          "sha256": "1f6b5d48bf133f65b587ef3082a16a78e5b7dcbd0a5012cef746136e5b43d97d",
+          "size": 16712
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal12-shy02.motion3.json",
+          "sha256": "3ba3398cfaa38d98b8257b1448eb370f6de21a698029e82537d9c5faadf5dab0",
+          "size": 36822
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-animal1202-nodtilthead.motion3.json",
+          "sha256": "d70901221ddab5a8b3dc4972057c1e9169b7a5e443477b01cec07d5dcf7af59b",
+          "size": 33327
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool01-shakehand.motion3.json",
+          "sha256": "9bf7641472b324e918d3019f56d2dd018967dcb2f316b5eee841ce722a04a7e3",
+          "size": 36640
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool01-thumb.motion3.json",
+          "sha256": "0fa5f85ba4c0beb2c088718a16ef22f786d0e50f463496bfe596ce5588d36efd",
+          "size": 33777
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool02-guts.motion3.json",
+          "sha256": "37a9fcbb5d4710d91b058edd904a90e1acf509873055d48bf180d38c7dce90a2",
+          "size": 33289
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool02-pose.motion3.json",
+          "sha256": "945c6aad46bb72197e85f927d59ae5fc0300823fc12e0f6f5bf5a8a83072aeaa",
+          "size": 19822
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool02-thumb.motion3.json",
+          "sha256": "4d433447755d2d07d0f9117cbba722475a16826b3a5b624dcdf28bd683802dc6",
+          "size": 33366
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool02-tilthead.motion3.json",
+          "sha256": "410fc65252824e3e696f2710bcdf159074c96c5610442579190f1e77e50ebc82",
+          "size": 33702
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool0213-tilthead.motion3.json",
+          "sha256": "b92b1d898b4d0dc577e9965f43954baeab0df6dfbccc4b4bbab3b87bd42010b1",
+          "size": 31103
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool06-blushed.motion3.json",
+          "sha256": "7c0c367b2bc1dcb5ff379379a862322b13ecf2ee7ca6c95238a228498f63bff9",
+          "size": 35043
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool06-nod.motion3.json",
+          "sha256": "e54c391b27b144c92cea6177a8565de88c5f03c3925efb85970f4f3e07a5b385",
+          "size": 30950
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool06-pose.motion3.json",
+          "sha256": "53512ae91f02c24bf9e0430a2a8449aee78cb57bdd94315aedf418bae03517b8",
+          "size": 19816
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool06-tilthead.motion3.json",
+          "sha256": "acbbc06a43236a31fc83c929d914cc4799fde4d2d4c8493f9d0d8325be71f96a",
+          "size": 30443
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool09-pose.motion3.json",
+          "sha256": "e8b5926647c1c227da1f59ce569632b4cd73f97987db163e619007b14dfb9c92",
+          "size": 16744
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool09-tilthead.motion3.json",
+          "sha256": "241490ec7ffb4216324eb0c75c46f927800274446b14529a8f6a73175218a5f4",
+          "size": 31781
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool0913-tilthead.motion3.json",
+          "sha256": "23e5b0d9e0d1ac5a7259860f20e8e1973097be440f63467a892cc8511cb1d4fe",
+          "size": 32826
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool09normal15-tilthead.motion3.json",
+          "sha256": "3ba568d33e9e6e5ee7b4bf3c733b3bd2a94ea62fc701b7d799be03b591d694ef",
+          "size": 33417
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool10-angry.motion3.json",
+          "sha256": "18820b615f7d732608daa257bb9d3e9d28c725808e0180de3f3ccf1449ae55e8",
+          "size": 33788
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool10-forward.motion3.json",
+          "sha256": "720ac236e95fb2049cfccab1505a8c9661b7bbcdb7eee7faf33edc0b241b98aa",
+          "size": 31730
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool10-nod.motion3.json",
+          "sha256": "92a2b75504e436203919078ac4d3d0ebd9dc0662566ba68e1e24154c7ce0ed56",
+          "size": 32669
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool10-pose.motion3.json",
+          "sha256": "be550a18e94afdcb8dc0923a1095665cfa3b92e662bf4f3037de7128311c2886",
+          "size": 16738
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool10-shakehead.motion3.json",
+          "sha256": "1bed5911e016a44f10452d30debeae45168d13e9548ca16bc66ce7d5ff856cca",
+          "size": 30914
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool10-tilthead.motion3.json",
+          "sha256": "3e8bb921d9748c7b1aa8f8eaf974a911dd0347f68914b74fe1b483673a327bda",
+          "size": 31072
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool10-trouble.motion3.json",
+          "sha256": "fdd544d78d63828e6f35bf5dddba5cdf0bc3e7ec6b685e248e0d7c0772c55809",
+          "size": 32754
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool1013-nodtilthead.motion3.json",
+          "sha256": "01131201fd7eb658f571d16f9fae119832d49d92815978d42c948e9218eea8b3",
+          "size": 32975
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool13-forward.motion3.json",
+          "sha256": "a9fa9f7791d7bed0d9ca3b1e07f4b475ea6ee52b4c67e15ee82460137b6a3c01",
+          "size": 29960
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool13-nod.motion3.json",
+          "sha256": "02632d9412fded2796668e1100cf45839ccd393a77f901fe33e397181842b70f",
+          "size": 30225
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool13-pose.motion3.json",
+          "sha256": "fd5d3518353eab6208a10fef2f36ea4bc2d8f28446cae405c0b6ede50b7b6d33",
+          "size": 19576
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool13-shakehead.motion3.json",
+          "sha256": "cb18e4bef43476d51813f0f4e498967e7f0b43141887b3179830d0185cb10797",
+          "size": 28033
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool13-sigh.motion3.json",
+          "sha256": "2c18fd66a34bd3faf97bac99ab35b43af06735ae3677801c1ba10404efe30464",
+          "size": 26569
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool13-tilthead.motion3.json",
+          "sha256": "9d0103a0d4bff871b52229ade9913a465ad472e13575da142b817c4f21c99718",
+          "size": 30928
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool16-pose.motion3.json",
+          "sha256": "acd0c13a3f7b01b3e38c5f64375e6a8934761d257431329cd44288c319ee2fd6",
+          "size": 18551
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cool16-sad.motion3.json",
+          "sha256": "5a57f56dea524c72c1700541a3ba5f9eb9306139614aad0871b1f6ca6909c8e7",
+          "size": 29914
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute-nbtilthead09.motion3.json",
+          "sha256": "de110cdac39262d4969731ed8c449a765ca511a555338650489d8a4adb16f11a",
+          "size": 30328
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-delicious02.motion3.json",
+          "sha256": "6f03fca5916f361e857b9a4546bcfd06909ef5f212a7b090e39ce538d0c4500d",
+          "size": 35160
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-forward03.motion3.json",
+          "sha256": "9afed131de2a762bcf480474bd3f2f09aecc8f81815bb7c57118157128c4bed1",
+          "size": 31666
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-glad.motion3.json",
+          "sha256": "5f12821421a24a29c2baf1c91ba7c3f8746ce5b906f1dc7cc28dc69911b853e8",
+          "size": 33203
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-glad03.motion3.json",
+          "sha256": "5b72ed10f4eacc4d4430c922fbc5e609123aa2d2ceeef7a15f68c20bcc1b8b59",
+          "size": 32677
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-nod04.motion3.json",
+          "sha256": "2cfa688016159370156577d03b515d1797b1c0ac3c55c11d8cb88a60636361ef",
+          "size": 31903
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-pose.motion3.json",
+          "sha256": "0b385405eb28a3d1d98cd83ff58d207938f0ad500157f0dafb14795df2201ffc",
+          "size": 17864
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-shakehead04.motion3.json",
+          "sha256": "38e7a9ed62502ebfc819597a674d5e3da47d45c3824e3ad8b97e575a662782aa",
+          "size": 30972
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-shy.motion3.json",
+          "sha256": "cb41da59571e4d78e2a90bb771c704c7f8bd1255d286e48e1a25a17be0ed7861",
+          "size": 31953
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-sleep05.motion3.json",
+          "sha256": "a5009aca4757d7bcf0fada13fb78b7f64c0664d982b1253cc34e5dc18941527d",
+          "size": 41141
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-sleep05B.motion3.json",
+          "sha256": "2bae6820ab0f2b287e9208a3cdff5f19b4814e8a91890f872b55300d802ba57a",
+          "size": 37131
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-tilthead.motion3.json",
+          "sha256": "3763c51dad3cc6f6b3528bec749608f0af693fc286ed0f1bf672bfa0e1b727a5",
+          "size": 31245
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-tilthead02.motion3.json",
+          "sha256": "b90d4cb81f3c8a64ff577eec44b0e91b398843b102b93f1a81180087ab9d278c",
+          "size": 32193
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-tilthead04.motion3.json",
+          "sha256": "57a5c423e12298171bba51a3e82325d4b757cff1e3dbb07cb112c51d55797879",
+          "size": 31547
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute01-wink04.motion3.json",
+          "sha256": "65aed7ff5bf50277d2601dd52fab5193f6545e6175eb374df4b2cf49f893b452",
+          "size": 30329
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-forward.motion3.json",
+          "sha256": "38ca28d6ad31f418bcca5d010c16ba0891199b7cb5682904feafb3286776a914",
+          "size": 34416
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-glad.motion3.json",
+          "sha256": "3682a1c404d213de3af7c0702a200599261111736e2390688ec31239c581e94f",
+          "size": 35562
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-guts.motion3.json",
+          "sha256": "2404dc2d9783ee09bc6eb27a8b63e92c8a87b5eaa56fcd03b953c0e76b494404",
+          "size": 34432
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-nod.motion3.json",
+          "sha256": "bf891aec97608a9d92fe70ca0983bf1a7178b70973507283ed61610e127aec5a",
+          "size": 31576
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-nodB.motion3.json",
+          "sha256": "a12743aa6a4a28ef57fdbcd5d9f7a14b49278f5b2074e157bcc3fd4083c3fb5e",
+          "size": 31111
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-pose.motion3.json",
+          "sha256": "edea50fcf0a0bf8f7270dd70c6a3f5747f26c5d62ce2de6ea6676c10a54f812a",
+          "size": 19822
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-tilthead.motion3.json",
+          "sha256": "de04cd21e27b0399c960d0837ded171a2f63bb0914dd8f99b3842fee7d94d2f4",
+          "size": 32627
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute02-wink.motion3.json",
+          "sha256": "e00d6c2d2c3383d4bb9febddb0847c10493c2ec87196cd7491126f450db0a878",
+          "size": 31255
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-delicious.motion3.json",
+          "sha256": "1905dc71d249dd83beb3537955b2b9759771426cb28a38316657573218456e88",
+          "size": 34881
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-deliciousB.motion3.json",
+          "sha256": "c6872c5772c15041a68cc5223484052ea40cb3030502702accf40adf61b09b58",
+          "size": 40453
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-fidget02.motion3.json",
+          "sha256": "20a3fd2a1598dd2d4f61b7f0a7a1f1285de6bd1d98a04bb288e3f319729dd7a3",
+          "size": 32516
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-forward.motion3.json",
+          "sha256": "4512d594df12ed9678379eb75d1fc3bb9e0f5a0f96b20ad46c6a54ef5eceb534",
+          "size": 33786
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-glad.motion3.json",
+          "sha256": "72d214feb7247333b059fc420d96fc73fc23f55551e55e78c0bbe4f5131090b4",
+          "size": 35435
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-glad02.motion3.json",
+          "sha256": "4c9deaf5f56bea2303f0a5199d7ec064334e918212e3fd872658acceed046659",
+          "size": 37805
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-guts.motion3.json",
+          "sha256": "3d5b526305e1022aab75cf1641924c57461e203f86a4d940517c8685e434e46b",
+          "size": 33697
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-nbforward.motion3.json",
+          "sha256": "0fdd91d55725e104c0621876b219c70e16fa816b16462f32e18fcede09c3f045",
+          "size": 32421
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-nbglad02.motion3.json",
+          "sha256": "5df46ae70077f1c775f0d8f664aef9fc5498f75c784a4545eae6e30d143a38a7",
+          "size": 36584
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-nbshy02.motion3.json",
+          "sha256": "ae3b807eed55cc7aec42d07e4e10337eaaf0fea1751712efc737d88fff852856",
+          "size": 33264
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-nbtilthead.motion3.json",
+          "sha256": "476a1c6e71154e8cdab1bc1965624600dd12744dbeec623b7a070939601e611e",
+          "size": 30708
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-pose.motion3.json",
+          "sha256": "e2788c69115f942a6ae25227d5339d87214d142df010ef9a4db974dbe5145559",
+          "size": 16774
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-shy02.motion3.json",
+          "sha256": "d2a88223fde422aa8cc54275094dab7d89de14ec1ad2aea1d8dc9c16228ca678",
+          "size": 34457
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-shy02B.motion3.json",
+          "sha256": "5dfa8088f1877154a563ebf7a36de548b26c6c5b9dff01f633b3ff695ad19b36",
+          "size": 28150
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-tilthead.motion3.json",
+          "sha256": "6d8b2842ad554ddc37b0f33504e97573a501790df8f89ab8113ae7c7695ad84e",
+          "size": 31923
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-tilthead02.motion3.json",
+          "sha256": "3d7e50b5e3b19008e147e15e047db17df6f4240c3c7818539206d67a20646233",
+          "size": 32015
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11-wink.motion3.json",
+          "sha256": "98bd96e6918ea117b1e69d7c190f0f237c996b5a78d9aabed44e730611f3705b",
+          "size": 30288
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute11normal15-tilthead.motion3.json",
+          "sha256": "60ae08f4ee4d974aae6f15dc928531b3554f7f9b10c873ef2d1c3cb6faf75bd1",
+          "size": 33810
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute12-nbnod.motion3.json",
+          "sha256": "fea48f17d8c49f6086ac3a911ceefe461d596e834e5d2d21cac2e107ec5e0248",
+          "size": 26831
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute12-nod.motion3.json",
+          "sha256": "f2e8d4d5929858dd49c4bd889fe43309804a71b07a452c2f4bcc4cf1435002b8",
+          "size": 28198
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute12-pose.motion3.json",
+          "sha256": "17537124effeb2e23d817837d7d68365842980ae265ea36b0ccc010b126b39f7",
+          "size": 17804
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute12-shakehead.motion3.json",
+          "sha256": "73b6ac905cc11d8cf8f2fddbdac8c41f8eeac73056b13ad542604b2f88db3913",
+          "size": 33979
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute12-tilthead.motion3.json",
+          "sha256": "c008f1f1950bd11dd3afadc1ade7fc9797a0df9512087929f1e1db9f846cdefe",
+          "size": 32016
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute12happy16-shakeheadsad.motion3.json",
+          "sha256": "1bd335d9a3418d6fd1dc276191c1c13f12c0f066ff4a7c220b01ab537662b3e3",
+          "size": 39631
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute13-angry.motion3.json",
+          "sha256": "f21fbb19b49e4675697cd42f6b5ac0b389fb8ce13bac798be72e817f86f69c39",
+          "size": 35299
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute13-forward.motion3.json",
+          "sha256": "d59312a4f87a87e9e99f11af43e660356a330ad6bcd4c4bf8a39d28fab91a5bd",
+          "size": 31623
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute13-nod.motion3.json",
+          "sha256": "a5f91410b6ae606c82cbc143413d20aa5459bc58bc088d67d8b6b44dcadd94e4",
+          "size": 31479
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute13-tilthead.motion3.json",
+          "sha256": "aa8f673c928c239a0fbe6aae2e914e90ff8649f0ace4cd591fdcf4d764b3b1e5",
+          "size": 29680
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute14-nod.motion3.json",
+          "sha256": "958f15ab87b6730d787ec97b562de31aa8dee2620138f1d48c7cb31a2323df79",
+          "size": 32843
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute14-pose.motion3.json",
+          "sha256": "2a3c4d397683534f1515bb6f9b2f00d92483df66e95312e3d1c6b1efab1c4d45",
+          "size": 16738
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute14-shakehead.motion3.json",
+          "sha256": "2dd0b7d081fe16a84110f751c8323fd5f70ca13bcba0478a174c7bcbb1a2e4bb",
+          "size": 33963
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute14-smug.motion3.json",
+          "sha256": "82eee7098ea72e5c86fffa0ea684bcf1a5efa9408690dfc07a5198088c90b5e5",
+          "size": 36689
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-cute14-tilthead.motion3.json",
+          "sha256": "f1d9da52ab887b30c34d58ce652473aec4e5dc49ecf7eb2f89cb9a9a3ff0b648",
+          "size": 31083
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy01-shakehand.motion3.json",
+          "sha256": "d48658f05ba035dfd9afad9401b6d1cae1ee7b362c930bf882c5c8ae8838c1f9",
+          "size": 39147
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy02-nod.motion3.json",
+          "sha256": "fdbd582916783d604931ddcac8eb9a170d12d7449dbc2f5b2216e8f7c800e134",
+          "size": 32580
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy02-pose.motion3.json",
+          "sha256": "9b011402cf901b711d592d53b3a63e8ad873368dd3ae8b8aecd63c5cb291e168",
+          "size": 18562
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy02-purpose.motion3.json",
+          "sha256": "9d89f61b07573f4079e496efb3c533fbed319f6e2ba9fcb4dc3c1920287f10df",
+          "size": 36279
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy02-shakehand.motion3.json",
+          "sha256": "eb00487cd86492fd313c66403f61eb7e4536fabe704082862798e8b550456943",
+          "size": 39765
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy09-angry.motion3.json",
+          "sha256": "63e8a9992bc0be130b0f1fa0f5a43717f0e57943a4e0045a204af05be17679d4",
+          "size": 31482
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy09-forward.motion3.json",
+          "sha256": "ba86d94818de64b4da4edde4d6e1d2f761fc32beda5dc871f4644278eaabf34e",
+          "size": 31707
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy09-nod.motion3.json",
+          "sha256": "7647f4a9c9496075aecbba48ebe9617d4ed3eec692913466d2a4b75837729be2",
+          "size": 31849
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy09-sigh.motion3.json",
+          "sha256": "46757b7e102736ddd48b12904f8d2d27c228c478503769672028bde514d7ab33",
+          "size": 32271
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy09-tilthead.motion3.json",
+          "sha256": "9b04ebf628981d720baf355db3ab9d5d5749d83ac671d307f180e1294a68c162",
+          "size": 32470
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy11-guts.motion3.json",
+          "sha256": "cbb32528721b63b6fe734500c9a0eaf4d14956556d783c433b1c254cf9614e2a",
+          "size": 34417
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy11-piece.motion3.json",
+          "sha256": "6a974a612ab61b8acc49716925a82cbd19787c138a515bf0f8d65d3a156dce02",
+          "size": 36069
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy11-pose.motion3.json",
+          "sha256": "dc20bba29d182777c7a2615b0f57a05ca254f56bb8a745a1fd0b061ec15b9ac9",
+          "size": 16775
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy11-shakehand.motion3.json",
+          "sha256": "3cc7bd3e16fbcc2868ed806e9775bbc4bd1a91af85eac1e3af3300012c127b1a",
+          "size": 41232
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-angry.motion3.json",
+          "sha256": "39df2ed5b3a91b856c2abc74d4a6e076624e692f75f639e8bb4c1fc4cfc8029d",
+          "size": 30962
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-forward.motion3.json",
+          "sha256": "7f74d966f2adfaa1012e2ff37760fba7b87fe0f2bfda7f0ec56df43fb1dd4be3",
+          "size": 31872
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-glad.motion3.json",
+          "sha256": "0d7866a732395eb4edd2bfb54c34a22e5cc2b098a1ff97bd8f11e156a3135e59",
+          "size": 39087
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-lookaway.motion3.json",
+          "sha256": "b0b7a8fe9a797d0e000a27b5862e51f544f1b184dd2b0d4d994a7bfd8ed8b83f",
+          "size": 29376
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-nod.motion3.json",
+          "sha256": "43456dcd3cc1550110bef85bdb245eca40c7be11ba07f61eab2faf65e04d6155",
+          "size": 24319
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-pose.motion3.json",
+          "sha256": "bde8741cd6014155852deed07214e4fba54a59ed50b449352477158467537fa8",
+          "size": 16841
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-shakehead.motion3.json",
+          "sha256": "1a8ccab953852d337215907be57feab6ee87e0463356f1494dd9779bc5c5f598",
+          "size": 31183
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-shakeheadC.motion3.json",
+          "sha256": "495262f4efb71244b155f378440e43a50d2ed1e9ba2b258fd885395d175819f2",
+          "size": 35460
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy14-tilthead.motion3.json",
+          "sha256": "c18b3fe917b3f85679e025985ea83c454cc6e2dfe099ddbc31345a78d51718be",
+          "size": 30495
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy16-nod.motion3.json",
+          "sha256": "97bec9a7c3fc2584c45233660f34be5ea82ce927da0da6b709de165c52c5d908",
+          "size": 32792
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy16-sad.motion3.json",
+          "sha256": "f882d8d61f143c37f5045a294632c91c5771bc4c522215f9b1ddb3838f0b29f3",
+          "size": 35736
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy16-shakehead.motion3.json",
+          "sha256": "4ed58b1628b4e70175ce66a793ff1f980c50eef3287dea8fdd99cd44eb6dd48b",
+          "size": 31576
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-happy16-tilthead.motion3.json",
+          "sha256": "0687ac528994b4e23a512596e3197678cb51cf3c163204edaf32033fbc9dbb13",
+          "size": 29531
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-glad.motion3.json",
+          "sha256": "76ae549bb4443c18a4a15fe79739245fd1ffe01c24b346b0436ccb054adfacf9",
+          "size": 32719
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-guts.motion3.json",
+          "sha256": "a7a055fc9a897883159bc06c4497accabcd804ef7992acdfa9e46d551f39892b",
+          "size": 31564
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-nod.motion3.json",
+          "sha256": "e23547b3c366fb814c9cf2ece247f3c9126cd66c9d8de961c5b88d4a9e14ffa2",
+          "size": 28752
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-piece.motion3.json",
+          "sha256": "1d8c2420b8935ab353b95a3f596efdb62b6ba08a8bd31a4de5b96975912d4fb4",
+          "size": 32567
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-pose.motion3.json",
+          "sha256": "c53c6677036189d75854c68f7c57a0e3251714369803f5a751d92998421a48f3",
+          "size": 16746
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-purpose.motion3.json",
+          "sha256": "6208667832ac24770ccbe21a804535bc98948fcdb9039de9ddfb2e3e489773ba",
+          "size": 32343
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-shakehead.motion3.json",
+          "sha256": "04a6c0438a79b8e1bd4740b8149c08fc20ad751094ec32a353c98b0641aa6f0d",
+          "size": 29237
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal01-tilthead.motion3.json",
+          "sha256": "e5a42cbce1dbe704aa610ea138264d83c6152e7b7411f580bf3a3116777272aa",
+          "size": 30133
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal0103-tilthead.motion3.json",
+          "sha256": "91d03f8799e06b8e38c42296a73f13a8f365f2cc565a608061e29aa8f03b5a52",
+          "size": 31142
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal0115-tilthead.motion3.json",
+          "sha256": "ae0a7cfe3dda45f3ddb3043fdca54fcfe8034f5de25c5f7193b63f4c17d645fc",
+          "size": 30554
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal02-piece.motion3.json",
+          "sha256": "b85cd29770d4ac79818a5669b6b1b8aaa24ffa7f11703925ba75016e868173f8",
+          "size": 28982
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal02-shakehead.motion3.json",
+          "sha256": "4559c4089f96fb1f472ac0a701fe16a605200bb58c4dd326e63094dd36b194ab",
+          "size": 30324
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-blushed.motion3.json",
+          "sha256": "895ca2871ee624c673d5794dee5124bb2c6ed42995ffa08dac0281f9e9ee83d7",
+          "size": 30510
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-forward.motion3.json",
+          "sha256": "89aebd98b834f5a867e924ccc9886ba3e794eb62601cc6e6d1208f931d5e433d",
+          "size": 31298
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-lookleft.motion3.json",
+          "sha256": "2c40340819294ff159165517cb1917e8e77221145c8bc4d468ab4be99c6d4146",
+          "size": 29598
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-lookright.motion3.json",
+          "sha256": "b54e7236b35ff69ba06565bfd5d44c0181673f0e36dbafab0372a60b05eadd0b",
+          "size": 29211
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-nod.motion3.json",
+          "sha256": "45b0cd71237e3f79de8d0b41a57ebdc7c55a570b1fcec44444e5c7093f9d785f",
+          "size": 28336
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-pose.motion3.json",
+          "sha256": "5d940032ccad4d9742bfb675add9e3ad8e19ef61a25a4b3147b87623773b4ff3",
+          "size": 16248
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-relief.motion3.json",
+          "sha256": "b93e5274375a6d0a375bbfcd9103376ab006818621009fb58323a7ba727c8493",
+          "size": 30238
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-shakehead.motion3.json",
+          "sha256": "938938178ac44214d9aead78eaa4098e84cd36a7c6b47cc52193d7c0073c326b",
+          "size": 29480
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-shakeheadB.motion3.json",
+          "sha256": "9840e95b0ed07232835faf1b9b4e96c662326a3d87295d3f81a4970022f27278",
+          "size": 30689
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-tilthead.motion3.json",
+          "sha256": "4a452616ff9a23eec06a385de308e2c79671726b2258a06e1b133f4763bfe240",
+          "size": 30068
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-tiltheadB.motion3.json",
+          "sha256": "453653115110098df552ec59274baa62a9c86dfcdce7d236348b73062420c440",
+          "size": 30343
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal03-trouble.motion3.json",
+          "sha256": "bc18736c4ac13b096ad5981cc40927610eded187881d117d282982456331559c",
+          "size": 28520
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal0301-tilthead.motion3.json",
+          "sha256": "60d6f94d84dab65b9abc495aa27be37d5061143fd85a00c2d2e60c4726a5ce5e",
+          "size": 29643
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal0316-tilthead.motion3.json",
+          "sha256": "e46bc33e0a1ee38c07510d3c2b6aa75885ddfe7b6ffd79c39eecce6b59f94287",
+          "size": 31275
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal04-nod.motion3.json",
+          "sha256": "3306be0c9fe5818879dbeaebdc92c7902e3bd31cbfdd425032e972eec0429f57",
+          "size": 29217
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal04-pose.motion3.json",
+          "sha256": "0ea9fc6e739c61e1bdcbb64e0bfbb49fa0c3ae7bed7f1714c919fe938d0be185",
+          "size": 17800
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal04-shakehead.motion3.json",
+          "sha256": "dfba328664fee32ac3d72ad69d49884d8954abf2a400ca5eedf4394b5d9496ab",
+          "size": 29019
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal04-tilthead.motion3.json",
+          "sha256": "b976b787f21c5115388d2911207667e4a3a8847db749fa420121290ae8f25f07",
+          "size": 29423
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal04-trouble.motion3.json",
+          "sha256": "0fce29093952cf8d17346cef12634fdd22d7991cd480518eefb0bf7602baae3b",
+          "size": 28394
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal07-nod.motion3.json",
+          "sha256": "908a1f57d94c299f4228e3eecc54215c761fc89dcf3a113ce0b307cc4c72ec88",
+          "size": 28490
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal07-pose.motion3.json",
+          "sha256": "03e3d7bc1685839ef42fcb93e0e6f7c2ffc9b3c58c234280730f948fd3ef8081",
+          "size": 19779
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal07-sad.motion3.json",
+          "sha256": "1377187244854c09229138ef1f4e0247887782d666e0a4d6dc0d67a6e99f5b49",
+          "size": 29830
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal07-shakehead.motion3.json",
+          "sha256": "5ccc85f5ac972b25dcae033aff046ad8ab7d94cf4a7888a14415115600b06d00",
+          "size": 27819
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal07-sigh.motion3.json",
+          "sha256": "a0981d783b4054fd0a8559f33cf6a5dd6981e57797d9bdecbb1b3e7b3efe43e6",
+          "size": 28397
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal07-tilthead.motion3.json",
+          "sha256": "d4d2d9ec619a74fdd22052ab8fa95efe8687b7ffc6b6abd924ef833420f97c1d",
+          "size": 27423
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal0701-tilthead.motion3.json",
+          "sha256": "d10e855117a1fc7f96d02b409199741a58658a9a7a458ccfca6f2fa1981130cf",
+          "size": 31015
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal07cool02-tilthead.motion3.json",
+          "sha256": "fcb2792d6bb849c4f8ae26f16f191dc0c870c564023bbc1c0f7870afa6bfd0c5",
+          "size": 38049
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal08-nod.motion3.json",
+          "sha256": "2f2362efa05c0f06655d1f39773fdc93d6c1dd3b8e4ea236ff1306b21a405d6b",
+          "size": 30604
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal08-pose.motion3.json",
+          "sha256": "6c5502dd35ee2e11f30c504b194474350b7b3e8d754e4276986e936021b5a504",
+          "size": 16562
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal08-sad.motion3.json",
+          "sha256": "42ef361cce8251129bc1e6d2d29d4f7ac336cac786ecbcda0050cb0ff01ebfd0",
+          "size": 33212
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal08-tilthead.motion3.json",
+          "sha256": "04256fdfb4ed9695a20884f2072823cc87dea6d85c2ea36edbb7872638a30030",
+          "size": 30772
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-greeting.motion3.json",
+          "sha256": "5c67c5ccadd49ee3577bcba19d0d171e84d1b01db210b6f210fb2119cb8d1884",
+          "size": 28635
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-lookaround.motion3.json",
+          "sha256": "df63647f6b8fb1f365510ab340de5f878f3df3e89d2410c51122be46ba9242a6",
+          "size": 42566
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-lookleft.motion3.json",
+          "sha256": "1d1fea0a842a98da843e43c187df5948e5dffa821671700a3841d38ceb3eb6d1",
+          "size": 31703
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-lookright.motion3.json",
+          "sha256": "916c0c7f7e785474878de279656142999d606a71c155c4ec4b90f632bfa1794c",
+          "size": 31472
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-nod.motion3.json",
+          "sha256": "06d5dfee937445849263f600ac9fe31aec7465afdabfb544936a211de3452ba7",
+          "size": 29456
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-pose.motion3.json",
+          "sha256": "971371c4853a91b4dbb89be517a04a5047bee9832f24233520c2ba41ee7a1421",
+          "size": 16626
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-shakehead.motion3.json",
+          "sha256": "5d68fdac63b73d28a19b888c2c246e6b08ba96976b8f7cadfc339ef31a216e72",
+          "size": 29275
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-shy.motion3.json",
+          "sha256": "39c5f980f340c7e43b0712e9fdf535d142f5f0d97a684309d8ac398a54e56454",
+          "size": 30708
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal15-tilthead.motion3.json",
+          "sha256": "d99f8a98e2965d0509d188757da37481b41294732eac7cc475afb79845fcf212",
+          "size": 31064
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal1501-tilthead.motion3.json",
+          "sha256": "729b994716a8c20fa2f0c803ad500aef111b47007f5b04e8caa01846b3639f01",
+          "size": 31043
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal1503-tilthead.motion3.json",
+          "sha256": "d84c68ee55dbb382eb4bba682a0784433cc75dde07de8f77a2b84ac88803c61e",
+          "size": 33722
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal16-angry.motion3.json",
+          "sha256": "4a6da3f954e28d1e9aa9607331aa638642344c6c584f543e26f12655835e5901",
+          "size": 31278
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal16-forward.motion3.json",
+          "sha256": "a41bd6269d83467581b84dcaa6fcdac1b086ffe67bb901d29d916f45dec1e973",
+          "size": 30630
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal16-nod.motion3.json",
+          "sha256": "5d0d973182ef69b5a944e16270e6141f1364e347a56ae95b4931e6347c36c28a",
+          "size": 28927
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal16-pose.motion3.json",
+          "sha256": "68c761c377c8f9a6eca0610b232ca5319f84e849bcab388f622376a35460ab4a",
+          "size": 16514
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal16-shakehead.motion3.json",
+          "sha256": "91cf136e1a15d1fdb24ef9e85e25076774afbff626d9030bd1264a95607d395f",
+          "size": 28821
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal16-tilthead.motion3.json",
+          "sha256": "60ae91c8648bf74243752e670f853e3ae041c0b55f910026c34fc4913b09b49b",
+          "size": 29527
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal1603-tilthead.motion3.json",
+          "sha256": "6aeca3ec34c15aa200924555a0a9fd797e593e8a7b9462afc4508bdd113a71c1",
+          "size": 33732
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal1605-tilthead.motion3.json",
+          "sha256": "15257e46c9ef0a300358dcf990a29f9793d8d3e6f6c21ebd087187ba07fbf8bf",
+          "size": 33779
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal1607-tilthead.motion3.json",
+          "sha256": "be8842b0a77af992e0da88bcbd6fcf1516de48a0ef323bf2b302038c8247a9d1",
+          "size": 31233
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal16cute12-nodshakehead.motion3.json",
+          "sha256": "bb8752612e8ba4e073ac6483d27845cdbdcd8e2ed7686965905d04865866e073",
+          "size": 35310
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal17-fidget.motion3.json",
+          "sha256": "27c1ae36d51487e685cf28fa212b422387ba10429b59ebb34d6a4d83897ecd0d",
+          "size": 25654
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal17-forward.motion3.json",
+          "sha256": "e4e40dc5f20d171cc930e891dfabef0c138c21f847f3dc6e285af8e184431e84",
+          "size": 26194
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal17-nod.motion3.json",
+          "sha256": "b1ee5257c2a93d78819667562d7060dc50a89531fe0cb2cb9f06f9be945e65fa",
+          "size": 26135
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal17-pose.motion3.json",
+          "sha256": "a218fd713ad38132148045acb49b48e5564d67b4bfe2184374646352e58360f8",
+          "size": 16678
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal17-shakehead.motion3.json",
+          "sha256": "63694609599bfee10d160c126c1b4f6fd39958a0e06f4d7e32f3932443b4f4e8",
+          "size": 25608
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal17-tilthead.motion3.json",
+          "sha256": "c17638e97a8ce1d479747010509062a85779b0a331e441ece90158366882e721",
+          "size": 25616
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-normal1701-tilthead.motion3.json",
+          "sha256": "cb155d50bc0892ae14e25b2ecdb5f405182ec4c9fd0dd74d25d5cf525b3880b7",
+          "size": 43429
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special01-joke.motion3.json",
+          "sha256": "0bd01fa1a38d47996aab7ca73b9dc41a0b009d9dcd0d94bf9d7517f17bc3a7e9",
+          "size": 38497
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special01-nod.motion3.json",
+          "sha256": "8565805b17e689d5d5e7bb4f2dd61293e4075e6204e58dc0b304f2b36b5bb2d1",
+          "size": 28841
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special01-salute.motion3.json",
+          "sha256": "debcd8b3db355561b461c40c19f0972e0ae91904097405f910d99a59a1a16965",
+          "size": 35511
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special01-smug.motion3.json",
+          "sha256": "b169852bc35188ed998bd593f8f42e19d53bafc3f74814b76d70010482417cb8",
+          "size": 33492
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special02-guruguru.motion3.json",
+          "sha256": "fda9403e6e16b7c198b3c597b680300bdf192dd904779dc39d588201b817ab0b",
+          "size": 36689
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special11-cheek.motion3.json",
+          "sha256": "19a283eba5f2447ffd8d7f4c48772da846da17689f42f003c9cf92b624856b8b",
+          "size": 34339
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special11-cheekB.motion3.json",
+          "sha256": "7c204a157699624aa9517a9f7583491056dc33a1935dab455afd7e5e21fcee7f",
+          "size": 34657
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special11-cheekC.motion3.json",
+          "sha256": "6fe31449574038b9aed21e1e1874e7d15cbc6de73a9da4351437c3aa123b12b6",
+          "size": 26126
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special15-ignition.motion3.json",
+          "sha256": "f8e550706b0800308eb6e6d7c90a66daa9c7f0f0ef7c334b0bb20cc78849942e",
+          "size": 50058
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special15-ignitionB.motion3.json",
+          "sha256": "a41e68b4149c2cdeb81238c566f689f3ccb8370c8e66c754c9c054fbc1b4608e",
+          "size": 50708
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special15-ignitionC.motion3.json",
+          "sha256": "3b93ad8f020bb23a9a70dab714a164aea0675668a3acfe35a1d0bb1a913a7889",
+          "size": 50009
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special15-ignitionD.motion3.json",
+          "sha256": "6d5d60ed6bde704bd570073bca1db34aaed35093af4efc9e266ccbd29360600d",
+          "size": 75629
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/w-special15-yurayura.motion3.json",
+          "sha256": "e36b0775fe977330500418d3e2380bec59bbabb50c140184d02ab85e0a4e0383",
+          "size": 37187
+        },
+        {
+          "path": "live2d/model/v2_04shiho_sports02/v2_04shiho_sports02.2048/texture_00.png",
+          "sha256": "d7e8a1762089198ddba0d45fc83d959e20c3194db1e598af0b03d834e1dede6e",
+          "size": 1591566
+        }
+      ],
+      "curveCount": 15074,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    },
+    {
+      "bundleName": "live2d/model/v2_04shiho_unit",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "829f676b22020be37ffc313b8c1aaa91",
+      "catalogFileSize": 1529695,
+      "downloadedBytes": 1529695,
+      "bundleFile": {
+        "path": "bundles/live2d/model/v2_04shiho_unit",
+        "sha256": "4a09bfcae68b0d5b8c9b2f626e8b7a832883245f23d269696dfeb2458e0af9d9",
+        "size": 1529695
+      },
+      "outputs": [
+        {
+          "path": "live2d/model/v2_04shiho_unit/04shiho_unit2_t05.moc3",
+          "sha256": "47d1af200f22836424c793bd4327bbd3ab4074fe759e2d4011952e26aae49660",
+          "size": 1559616
+        },
+        {
+          "path": "live2d/model/v2_04shiho_unit/04shiho_unit2_t05.model3.json",
+          "sha256": "7aad323a0247751bd18b613ffc65424db2ab8fef9f9d8c44227642eb666ff79f",
+          "size": 345
+        },
+        {
+          "path": "live2d/model/v2_04shiho_unit/04shiho_unit2_t05.physics3.json",
+          "sha256": "3f053a915f6b213c2013b1f6aec8c07afac061c3e27ea9e7cb652039fcfe92cd",
+          "size": 25895
+        },
+        {
+          "path": "live2d/model/v2_04shiho_unit/04shiho_unit2_t05.2048/texture_00.png",
+          "sha256": "00c167d68d9ca10a96a20cbaf6f38cfcd69cc6156f03a2589ee4a0915bc00577",
+          "size": 1951017
+        }
+      ],
+      "curveCount": 0,
+      "numericCurveIdCount": 0,
+      "status": "ready"
+    }
+  ]
+}
