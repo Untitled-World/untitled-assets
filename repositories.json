@@ -306,6 +306,11 @@
       "name": "untitled-custom-profile",
       "status": "ready",
       "url": "https://untitled-world.github.io/untitled-custom-profile/"
+    },
+    {
+      "name": "untitled-live2d",
+      "status": "ready",
+      "url": "https://untitled-world.github.io/untitled-live2d/"
     }
   ],
   "categories": [
@@ -14180,8 +14185,335 @@
     {
       "prefix": "live2d",
       "bundles": 880,
-      "status": "catalog-only",
-      "parent": null
+      "status": "ready",
+      "parent": "untitled-live2d",
+      "coverage": "full",
+      "children": [
+        {
+          "name": "untitled-live2d-model-01-04",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-model-01-04/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/model/01"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_01"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/02"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_02"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/03"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_03"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/04"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_04"
+            }
+          ]
+        },
+        {
+          "name": "untitled-live2d-model-05-08",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-model-05-08/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/model/05"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_05"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/06"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_06"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/07"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_07"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/08"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_08"
+            }
+          ]
+        },
+        {
+          "name": "untitled-live2d-model-09-12",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-model-09-12/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/model/09"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_09"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/10"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_10"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/11"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_11"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/12"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_12"
+            }
+          ]
+        },
+        {
+          "name": "untitled-live2d-model-13-16",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-model-13-16/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/model/13"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_13"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/14"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_14"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/15"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_15"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/16"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_16"
+            }
+          ]
+        },
+        {
+          "name": "untitled-live2d-model-17-20",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-model-17-20/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/model/17"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_17"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/18"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_18"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/19"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_19"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/20"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_20"
+            }
+          ]
+        },
+        {
+          "name": "untitled-live2d-model-21-26",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-model-21-26/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/model/21"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_21"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/clb01_21"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_clb01_21"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/22"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_22"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/clb01_22"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_clb01_22"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/23"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_23"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/clb01_23"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_clb01_23"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/24"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_24"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/clb01_24"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_clb01_24"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/25"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_25"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/clb01_25"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_clb01_25"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/26"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_26"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/clb01_26"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_clb01_26"
+            }
+          ]
+        },
+        {
+          "name": "untitled-live2d-model-sub",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-model-sub/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/model/sub_"
+            },
+            {
+              "match": "prefix",
+              "value": "live2d/model/v2_sub_"
+            }
+          ]
+        },
+        {
+          "name": "untitled-live2d-motion",
+          "status": "ready",
+          "url": "https://untitled-world.github.io/untitled-live2d-motion/",
+          "covers": [
+            {
+              "match": "prefix",
+              "value": "live2d/motion/"
+            }
+          ]
+        }
+      ]
     },
     {
       "prefix": "event_story",
