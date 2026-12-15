@@ -1,0 +1,2337 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-movie-900-999",
+  "kind": "movie",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-15T21:11:19.234205+09:00",
+  "repository": "Untitled-World/untitled-movie-900-999",
+  "publicationCommit": "27d69fcbb69cd6e70a9b91037a10e0315514c020",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "movie/gacha/ab_gacha_901_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6dd2fc77387cfb2bbf6737cb15481b02",
+      "catalogFileSize": 5177501,
+      "downloadedBytes": 5177501,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_901_mv1",
+        "sha256": "6d838e34de30aec77849e80a21f6f7405588cd8c4792e768c9f55d4784c7e1df",
+        "size": 5177501
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_901_mv1/MovieBundleBuildData.json",
+          "sha256": "01caf07ff3946b9f16dc2852d6e893da8875fad19b88f66862131a6d35fdae1b",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_901_mv1/ab_gacha_901_mv1.mp4",
+          "sha256": "061c0433549a1cd2338c541ea7cc554913079ec255df3f808825f1aaea0ab700",
+          "size": 4353750
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_901_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e03fa5184b51bc4783cb17c5b1bc76c2",
+      "catalogFileSize": 4361919,
+      "downloadedBytes": 4361919,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_901_mv2",
+        "sha256": "dc27a3a7aae9f007f88232d9b0e153aa29e63e76c1a087b75f45e1c8b2aa9d2e",
+        "size": 4361919
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_901_mv2/MovieBundleBuildData.json",
+          "sha256": "582908d11dbe37183a9ed5f7627de46333e2ba69f7712c5c0e33c569d108bf3d",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_901_mv2/ab_gacha_901_mv2.mp4",
+          "sha256": "500b688d64903d15c6355bc63ef0196ee51fc95a509330b5af28a102b523e453",
+          "size": 3515385
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_901_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8bc7c6b8a319fa505ed975a314274f1a",
+      "catalogFileSize": 2419072,
+      "downloadedBytes": 2419072,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_901_mv3",
+        "sha256": "ed78345c5162a3129dacf7c044822edb8549f4feedcddea6804f6b873ca837fd",
+        "size": 2419072
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_901_mv3/MovieBundleBuildData.json",
+          "sha256": "5644471e82fb6ce4ee4649d799cd2e981da8a0e31b4454f4934dbbafb13bea33",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_901_mv3/ab_gacha_901_mv3.mp4",
+          "sha256": "221ce852acca85725ac682f6d9f4c6e44d4d1f4d2dda1e367e144628e0763648",
+          "size": 2149032
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_906_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cc8e500711eaf7c778b2c3b38e609c30",
+      "catalogFileSize": 4469010,
+      "downloadedBytes": 4469010,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_906_mv1",
+        "sha256": "387953e81e7b3eb296120bd49bf8774950a51777fe8556ce3ca1f28ace6a2376",
+        "size": 4469010
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_906_mv1/MovieBundleBuildData.json",
+          "sha256": "cb57489bf60521eee178fac8661c207065a3c1b6986824a4ac78636e028b4d6b",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_906_mv1/ab_gacha_906_mv1.mp4",
+          "sha256": "23d018930d0bbf3db0a3038fa5d689acde49b235c8a533acb82acaf3da2e162b",
+          "size": 3904664
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_906_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "31bdc9e9e9b02f85fd73d763e2561e91",
+      "catalogFileSize": 5214524,
+      "downloadedBytes": 5214524,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_906_mv2",
+        "sha256": "b8d13abcf6aec20998d68e48336ef29934c13c84dfe3b49970eac2baa17c9733",
+        "size": 5214524
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_906_mv2/MovieBundleBuildData.json",
+          "sha256": "cc5ab9221702d8ba3025a3bdf253d4af3205e1c4d483cc56b45c399071cb78e0",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_906_mv2/ab_gacha_906_mv2.mp4",
+          "sha256": "9c3c39474465b51b45a9ce4d8990ef0e4d31841579baf22791f97f845cf4d847",
+          "size": 4786053
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_906_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8d453ea7a7a04948ba83c59ab592826f",
+      "catalogFileSize": 5005154,
+      "downloadedBytes": 5005154,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_906_mv3",
+        "sha256": "9346c298daa4613365ef49f42436a07d3e1722efb71a4a67b4d3ccc5a353afe8",
+        "size": 5005154
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_906_mv3/MovieBundleBuildData.json",
+          "sha256": "78f1437a7c8cd4c029b121bb4bb6c3d8ca7c0778ef7b9ea5dace54f3d9022a71",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_906_mv3/ab_gacha_906_mv3.mp4",
+          "sha256": "fea922ff827da738188d22e7fcb4867f4eb1e028f486950c4f1ba3078ece9df9",
+          "size": 4615020
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_911_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "54258e98b96c5f4eb113abd1c07292ca",
+      "catalogFileSize": 5117105,
+      "downloadedBytes": 5117105,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_911_mv1",
+        "sha256": "ed3e42ac5b0f1d2f0d17b2a4ab12e62ecd8c461cde02669193e6441f38e7cb32",
+        "size": 5117105
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_911_mv1/MovieBundleBuildData.json",
+          "sha256": "54c24c9298bdd5bfc44572876d3f582a1690d999d522df0757fe11b50d6cb72b",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_911_mv1/ab_gacha_911_mv1.mp4",
+          "sha256": "c3a07efbb723341fbc9b7a89cb7a7b60fe4aaf458489cc692620ec5a276b573e",
+          "size": 4613997
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_911_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "306882d7501328ff4f5d4b2a0a1ebad0",
+      "catalogFileSize": 5171859,
+      "downloadedBytes": 5171859,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_911_mv2",
+        "sha256": "c45a5f0c601127164ae628166a14f9095310726fe1a42a327bc4b62e0498ab00",
+        "size": 5171859
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_911_mv2/MovieBundleBuildData.json",
+          "sha256": "86aac0c1dd110e7613ca7427cab36c663201f91b859536b6ae60bef5c718df15",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_911_mv2/ab_gacha_911_mv2.mp4",
+          "sha256": "d740d5e6fd25a144e43be5aff3cd14ad3d6ac9f7a90f9dd51ccaa9c3a4bf9046",
+          "size": 4338460
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_911_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5c6ad0a6a52391238a6783f1bfca1a87",
+      "catalogFileSize": 4744313,
+      "downloadedBytes": 4744313,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_911_mv3",
+        "sha256": "36b89d2820d486988486456d69c42971416efc79de58cefd36ad8e6b30d3fb89",
+        "size": 4744313
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_911_mv3/MovieBundleBuildData.json",
+          "sha256": "63c13a3f7f338234eee488bc6fe8fa813f734452c21b7b7438f558fe8efb739a",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_911_mv3/ab_gacha_911_mv3.mp4",
+          "sha256": "5c3c92417f7449b683dec54d27b2076cea2b0d286a56f67d6abdb19ec8a87f21",
+          "size": 4246125
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_915_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "90b93096aa6c994b2334097fd0725569",
+      "catalogFileSize": 3088305,
+      "downloadedBytes": 3088305,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_915_mv1",
+        "sha256": "214121ac4816af96863ead29a3e9e7dd9f9c357c370125bce4d045cd65ca8ae5",
+        "size": 3088305
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_915_mv1/MovieBundleBuildData.json",
+          "sha256": "40cc2e4af94f9268d2d40fbf315bc80ba37ae6c92a56ef2b81009776a9130b4f",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_915_mv1/ab_gacha_915_mv1.mp4",
+          "sha256": "b33fd3d4122e536cbbc868523c2a2b3b3f5823b3855779a36d58938a02d34c99",
+          "size": 2532572
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_915_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d9ab58476c9616c1386f8b350248969a",
+      "catalogFileSize": 4182770,
+      "downloadedBytes": 4182770,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_915_mv2",
+        "sha256": "9a0c0bf797325b9fd5038bcd4f64b9fa512bf6e6e55ec268b4a91c18d7d85fd8",
+        "size": 4182770
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_915_mv2/MovieBundleBuildData.json",
+          "sha256": "41813b0295d6ff88dec52ffbe0b639254ce0b4a945b6551e46324fa56eef4a7f",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_915_mv2/ab_gacha_915_mv2.mp4",
+          "sha256": "2d9dc1af61afc57117a26c88bcf7024da93b86f85a0b2c874babb2c6e2d6d304",
+          "size": 3577461
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_915_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "507d99118fb35419a64ee37ce0976bdb",
+      "catalogFileSize": 4144279,
+      "downloadedBytes": 4144279,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_915_mv3",
+        "sha256": "961083180beeeae448953a0ee4d95fc7ddb77514d969f083a98b6358da6352fa",
+        "size": 4144279
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_915_mv3/MovieBundleBuildData.json",
+          "sha256": "b2690d1f81b668f281e07b717b975be4981645a133ec09b895d21805c22c3584",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_915_mv3/ab_gacha_915_mv3.mp4",
+          "sha256": "bba79046fe81751db0dd25c8a08ed1a7e4cc6e25f47ed60ba6e20513a1a57dda",
+          "size": 3698095
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_917_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9b54e6e5736417cfc63515cd9062017f",
+      "catalogFileSize": 5382173,
+      "downloadedBytes": 5382173,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_917_mv1",
+        "sha256": "4ad6dab8cc195cacdce17138e8b2133724a207df0dfe70516b51f336b7615fe7",
+        "size": 5382173
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_917_mv1/MovieBundleBuildData.json",
+          "sha256": "bb91e02c6f720aaf7f70fc66dda345217b5c8b98afbf7271cf82a3246da969b3",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_917_mv1/ab_gacha_917_mv1.mp4",
+          "sha256": "06bc895fa909c565605dd55029b504888133be10717605aa2ed41f02298f1c27",
+          "size": 4838993
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_917_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a94835cf042764bb506031e2adbf967b",
+      "catalogFileSize": 6753974,
+      "downloadedBytes": 6753974,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_917_mv2",
+        "sha256": "f8259af640afc5c3c6750bfb5cffb874725d9941ff021fbee32d511b61a2f65e",
+        "size": 6753974
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_917_mv2/MovieBundleBuildData.json",
+          "sha256": "aeaaf7b22622dfee23bb54398548d3b848304b3ae071f0b9d49a610e102b3b7d",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_917_mv2/ab_gacha_917_mv2.mp4",
+          "sha256": "2c7df34b456725976c0f2717000fae12667943e24e8eda1796d5b93a6eda23c4",
+          "size": 6053744
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_917_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6cb0b580a766bdfc3c6880d279c335cf",
+      "catalogFileSize": 5714801,
+      "downloadedBytes": 5714801,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_917_mv3",
+        "sha256": "55d49cd89199f8f586767576dcb7d7abfc1b191cef7f62fced7ba00b24e0ba69",
+        "size": 5714801
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_917_mv3/MovieBundleBuildData.json",
+          "sha256": "96bc9ef807668e0be384ce19b25b2fe54d8abe660d69de21b4ec3a13b3e2022c",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_917_mv3/ab_gacha_917_mv3.mp4",
+          "sha256": "6245c7fe80d59af71920d734adc63b9deddd34090008b6aac5d5925b4c4ac3b3",
+          "size": 4630519
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_922_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "84d67ce5d31d9d5f1e411c124eb51367",
+      "catalogFileSize": 2289062,
+      "downloadedBytes": 2289062,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_922_mv1",
+        "sha256": "f82c563d35d31554bfebdb75cf6ed10ebc0f46dd47a32ddadeb66a0d22a6d855",
+        "size": 2289062
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_922_mv1/MovieBundleBuildData.json",
+          "sha256": "241429bec7edc2b610fcfa601e4bb7ac50e8ea84419d0e248e3691242ada980e",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_922_mv1/ab_gacha_922_mv1.mp4",
+          "sha256": "9a813d8d56fd0123a3267e763c1e9ad68cd7d66274dfc8b1262d81cca8fcff09",
+          "size": 1852925
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_922_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8696bf4eed6b01e3b0ca5206961b77af",
+      "catalogFileSize": 2712012,
+      "downloadedBytes": 2712012,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_922_mv2",
+        "sha256": "d0e49a37aaba3666de264f48c8941552db9dba9b0bd2187700b6fc8af930b19e",
+        "size": 2712012
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_922_mv2/MovieBundleBuildData.json",
+          "sha256": "a9a54a91d8c5fb3eee885a04d80642d9710451f7f9d9df2016d8c4d9b63b2111",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_922_mv2/ab_gacha_922_mv2.mp4",
+          "sha256": "a208354ec7de745f37f364a22e991a9853a8780dce8fbb51daf3b97f036abb37",
+          "size": 2300757
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_922_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c63481e16fb38e543fc6c94be7874403",
+      "catalogFileSize": 2861634,
+      "downloadedBytes": 2861634,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_922_mv3",
+        "sha256": "942d85374d1e05dd1438683dfcc2c5bac3ff3d7bbaa486a499df1084a15c3855",
+        "size": 2861634
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_922_mv3/MovieBundleBuildData.json",
+          "sha256": "91764f8cc217b1bff3276d7097acd6a05b2d60b86718d5655495f5654512d0a4",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_922_mv3/ab_gacha_922_mv3.mp4",
+          "sha256": "d3307036c1cb370dbb78eff71a63d457f102331c126afcd567ce0d6330161b39",
+          "size": 2459929
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_923_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f8e184d94a91495e3da1e023439a0df0",
+      "catalogFileSize": 2502789,
+      "downloadedBytes": 2502789,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_923_mv1",
+        "sha256": "932e7fd6e0e28dc7544bf8a0b22c5f223a7bb41c00c44f4405a3a7afcc759c1c",
+        "size": 2502789
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_923_mv1/MovieBundleBuildData.json",
+          "sha256": "f6ea8fda51119dd8f39c78d25660e7732edb0a9f01948d332f0ff4a06938e5dd",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_923_mv1/ab_gacha_923_mv1.mp4",
+          "sha256": "8fa463f578a0e80acab8030bfb217d2482319fd5a0ea19ee82dd045964337146",
+          "size": 2208095
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_923_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "de553dfcb57f50c2efdd1c09c6f27cdd",
+      "catalogFileSize": 3572121,
+      "downloadedBytes": 3572121,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_923_mv2",
+        "sha256": "c1947205242e028640af87d3088e181c6cb1c1ffefe871d2433b66c75dd59079",
+        "size": 3572121
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_923_mv2/MovieBundleBuildData.json",
+          "sha256": "13dab82c43de89acf574a1c1f55ec68366c2b3f3354dd903299f6e4f6c3a5d22",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_923_mv2/ab_gacha_923_mv2.mp4",
+          "sha256": "dcad4d0865d8b1402e48296d4476a02968b5bde5ace164b68965c55e0b6822b2",
+          "size": 3114144
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_925_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2069f71a96ecc39b270691e00280a7ad",
+      "catalogFileSize": 6412820,
+      "downloadedBytes": 6412820,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_925_mv1",
+        "sha256": "d5f91e3bd1fdc422129359ca275610deef6b42162206a86e52671baec1988613",
+        "size": 6412820
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_925_mv1/MovieBundleBuildData.json",
+          "sha256": "083f7913c56d9f375f4a5bc5994ef0b23fb81ae326e3d9ee6b1e75f9e458aa02",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_925_mv1/ab_gacha_925_mv1.mp4",
+          "sha256": "943a84b2fca678ae72d36507f37edbe240daee02deaff2c7bd60bffe308fc8b9",
+          "size": 5515633
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_928_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cb7899a9730b10bd180cbb1d9462af6f",
+      "catalogFileSize": 4739310,
+      "downloadedBytes": 4739310,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_928_mv1",
+        "sha256": "fce7465a3ee137b7c832724e421ae21d9f6f71edaf31bc8615d1db1a9a5cd2ab",
+        "size": 4739310
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_928_mv1/MovieBundleBuildData.json",
+          "sha256": "18f14f5c67faced62ef31e8b129c3cdbcdd41515b13fdb2dc11f28c26eae7a45",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_928_mv1/ab_gacha_928_mv1.mp4",
+          "sha256": "9293885056279193124aea6809df47b4f20177d32a13db5e795e09387d138e86",
+          "size": 3798017
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_928_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3d7253c496ad61f5ac944d426fb42bcb",
+      "catalogFileSize": 4374017,
+      "downloadedBytes": 4374017,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_928_mv2",
+        "sha256": "c4566fa7732d9535c6f68e39c63432f3bba93497db113001c60f94215b95d22c",
+        "size": 4374017
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_928_mv2/MovieBundleBuildData.json",
+          "sha256": "83c3400a2ab940aaa8a46df40b355b6e4d54649ebaaa905b2daa7c964ea771c9",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_928_mv2/ab_gacha_928_mv2.mp4",
+          "sha256": "28319128120b725c14957e5c766906c44f3dd3063a4ac2beb2b5900717cdcd05",
+          "size": 3639980
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_928_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "adfec37e77c9c22e7af38660c1caa647",
+      "catalogFileSize": 4269442,
+      "downloadedBytes": 4269442,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_928_mv3",
+        "sha256": "464a70e3fc5e37d542ebc60901273323cbae5adab2a143c939cc3612d9b1ca62",
+        "size": 4269442
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_928_mv3/MovieBundleBuildData.json",
+          "sha256": "4a9b70524ec21b7e2b723acf20a655d215d763a233ff6e90de229f143ce0f343",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_928_mv3/ab_gacha_928_mv3.mp4",
+          "sha256": "b054b62b9fed7704fb571f41a6418ddd0c3536137c84aa5f5c01f410341bd1db",
+          "size": 3302731
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_930_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fcd56c779a01da15f19bc89f0b71b5ed",
+      "catalogFileSize": 4473651,
+      "downloadedBytes": 4473651,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_930_mv1",
+        "sha256": "778c5c1be98a6d5c4606dfd6d3763bf5ef8504a1e3a60d7566a5c392cda49e2b",
+        "size": 4473651
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_930_mv1/MovieBundleBuildData.json",
+          "sha256": "8befc27967eee9954469bdd418a04cb4282c0968fcdd746393e9e18f3be851e0",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_930_mv1/ab_gacha_930_mv1.mp4",
+          "sha256": "029375648dad9729345807685feec5aad6f8a473a1e44c210e0fb3f3206a58cc",
+          "size": 3654828
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_930_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8192bb963304a4bf684b593c49473a91",
+      "catalogFileSize": 3577570,
+      "downloadedBytes": 3577570,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_930_mv2",
+        "sha256": "6c2e42cb3e3ac2e98765e59cc2943b5fb79a7d09d33f1f40eee910fb276eca76",
+        "size": 3577570
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_930_mv2/MovieBundleBuildData.json",
+          "sha256": "0f1edc62371c9972271f459a44c056bc225edf8614e28874411e60839da8aafa",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_930_mv2/ab_gacha_930_mv2.mp4",
+          "sha256": "efbbd0c82584867027f76655449be5281e12eb57e0a8d7bc0720958d7e8d78a6",
+          "size": 2883097
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_930_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4fd72e0da00f2e81d7298bb33d2eda79",
+      "catalogFileSize": 3580874,
+      "downloadedBytes": 3580874,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_930_mv3",
+        "sha256": "63eabf7ed4b48a593a03660f397f24610e588280f744fd7a0ecdb9d021978571",
+        "size": 3580874
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_930_mv3/MovieBundleBuildData.json",
+          "sha256": "693c77f7bec1cfe1acececaf77f890411d91532f6670ad4cf1a61f834f29acaa",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_930_mv3/ab_gacha_930_mv3.mp4",
+          "sha256": "248e137603972d601bfab8d7af3d26c38396cad4392712d5bb0876fced8aa960",
+          "size": 2995279
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_937_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1ac125cd0898e2cb2badb5ce4179c6f",
+      "catalogFileSize": 4980988,
+      "downloadedBytes": 4980988,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_937_mv1",
+        "sha256": "0ea35f82cf90c15861b69591fd86eab1cbb61bec580f51002004451787533e34",
+        "size": 4980988
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_937_mv1/MovieBundleBuildData.json",
+          "sha256": "fa85970d0d7d83c1722bf90beb225aeb83d6691fb9200b4d54394e1a0def98b3",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_937_mv1/ab_gacha_937_mv1.mp4",
+          "sha256": "723d38a3d6938142dd4c57ca380f7905291e794437f53133ec9c5c27d04d8757",
+          "size": 3885377
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_937_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3d5463978d800197e1627701580d0013",
+      "catalogFileSize": 3737568,
+      "downloadedBytes": 3737568,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_937_mv2",
+        "sha256": "bdc08fe2d0fb0590290cc2db557e3e753bd55832a44041eeb51605ffb695d3f2",
+        "size": 3737568
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_937_mv2/MovieBundleBuildData.json",
+          "sha256": "31c94c52fff44ef89d131c86b08baf36055ca0ded9b7fa1f4a22903855a4654e",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_937_mv2/ab_gacha_937_mv2.mp4",
+          "sha256": "c1e099f5529f4209da70fb872a03a1d2bb66ffaf1359d53385e7c302d6a58457",
+          "size": 3049734
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_937_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "550767c774d89993a291f297423d8d16",
+      "catalogFileSize": 4314291,
+      "downloadedBytes": 4314291,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_937_mv3",
+        "sha256": "ad796265c81431f62750b9360927404faef8c652dc7d5adb24c12193b3ecd36c",
+        "size": 4314291
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_937_mv3/MovieBundleBuildData.json",
+          "sha256": "497d8af917ef521130f641b49cdf141616144c1c4de134bb757b8ad17c9354eb",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_937_mv3/ab_gacha_937_mv3.mp4",
+          "sha256": "04da8fa3ac7854a26195017ff6c8443713019ef0c9546d45f2db0724958f89b0",
+          "size": 3483244
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_937_mv4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8bdebd5ee834a233d93163269757c0c7",
+      "catalogFileSize": 3984505,
+      "downloadedBytes": 3984505,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_937_mv4",
+        "sha256": "2c01de348cfb2f1ab7cdb0b0c763e358417c2766a0572d889f78f446d1b00b0d",
+        "size": 3984505
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_937_mv4/MovieBundleBuildData.json",
+          "sha256": "270e6ff6d7a8e1e1b506222d68eb51519a449c745dd0bae9d4520ebb8b0a18c4",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_937_mv4/ab_gacha_937_mv4.mp4",
+          "sha256": "e74f302066d33aab236dc6b48d7f4a68dd19eec3fbbead4f32af3a56e5ba0db2",
+          "size": 3501387
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_937_mv5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "757c5a12c16c751bf702b2eb0378ed80",
+      "catalogFileSize": 2983041,
+      "downloadedBytes": 2983041,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_937_mv5",
+        "sha256": "db4ba9fc75843412bc09463f3527b00d33ba55d976954057e594c74701c812ce",
+        "size": 2983041
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_937_mv5/MovieBundleBuildData.json",
+          "sha256": "9781f8836ce4c3502b05195d3db113b5ddff5c63c80a68be278fca9a5346833d",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_937_mv5/ab_gacha_937_mv5.mp4",
+          "sha256": "24e186b5766b4a494e3dffaccbc0a62f2e474b4a43aee2a184bc42ab4c18f3c9",
+          "size": 2378572
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_941_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "918e7e8e02adc55430bde54c51a6001d",
+      "catalogFileSize": 4203146,
+      "downloadedBytes": 4203146,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_941_mv1",
+        "sha256": "e54067be43d763d5804542c109d406d9d534b200895c60c25d4de4024127bc7b",
+        "size": 4203146
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_941_mv1/MovieBundleBuildData.json",
+          "sha256": "954b18eedb7d240e63341c8fd81aacf3f6e8b8a35566fefc4c8697ce4f9e2387",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_941_mv1/ab_gacha_941_mv1.mp4",
+          "sha256": "df6d60b0a2e4eea4648554a9cc05336089813078eb3a17c6a5c2917b29a42077",
+          "size": 3595425
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_941_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "612c2824531f2ac709b4186b5e9b1849",
+      "catalogFileSize": 4623238,
+      "downloadedBytes": 4623238,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_941_mv2",
+        "sha256": "98b9b6a60be45be0030fc29d597733c4f0b8167a51334cc2c72b69bb4a709d69",
+        "size": 4623238
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_941_mv2/MovieBundleBuildData.json",
+          "sha256": "87fe101264a97be8179e1eff6298a23285f248c28f01c1449754ebcd03f91a92",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_941_mv2/ab_gacha_941_mv2.mp4",
+          "sha256": "ccc1aab3657b6785f6aca0da1ca4e160e95e5dea6cf14e93c404e137ce3f06c7",
+          "size": 3916281
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_941_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "35bacb162c4db334d6d6295776765170",
+      "catalogFileSize": 4263984,
+      "downloadedBytes": 4263984,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_941_mv3",
+        "sha256": "bf7712bdba81b148da0d04bc220e5b9291218372c734417a18fa1d063190f58c",
+        "size": 4263984
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_941_mv3/MovieBundleBuildData.json",
+          "sha256": "c725266112343aa2877212fbb3fff237deb8d3bf0e99d2de793fe746c390e791",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_941_mv3/ab_gacha_941_mv3.mp4",
+          "sha256": "9382ff5ba24687d864078c7140e45d7894578c5ce0bc6efadedeaa8c65ccba74",
+          "size": 3825221
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_945_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "498d3e2743ae694737c1c42faa3aab88",
+      "catalogFileSize": 4561810,
+      "downloadedBytes": 4561810,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_945_mv1",
+        "sha256": "a12c9b5949eb522fdf82a6a2d30a477d69877981f9f126d17b6cdeb1e268b07e",
+        "size": 4561810
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_945_mv1/MovieBundleBuildData.json",
+          "sha256": "2b00cfa432ab2bc089486743e0be21a745f7f2487b482fe5cabea1fa466e99df",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_945_mv1/ab_gacha_945_mv1.mp4",
+          "sha256": "fbd81c6bc936806c65d4a7e8fc54116889d9203aa420df28aa8b3ca9428913ee",
+          "size": 3943727
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_945_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "29c65daac2d9d7547325ddf1b75c8942",
+      "catalogFileSize": 4393742,
+      "downloadedBytes": 4393742,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_945_mv2",
+        "sha256": "5a70b24826116fda56d4fbf521ff4bca69f6f3e9cc739e778bb5452a95462828",
+        "size": 4393742
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_945_mv2/MovieBundleBuildData.json",
+          "sha256": "3c6477c18fd39cd392566e0b8be3bc774b1b333e77b1372a5c91ec1ec4e90d00",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_945_mv2/ab_gacha_945_mv2.mp4",
+          "sha256": "c7141fa4c15b1bf2be37e844fa954793091b89c1608a0b9d775a0db9794d5355",
+          "size": 3607985
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_945_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "24292b1db7a431823ecf2eb4e0c7ad90",
+      "catalogFileSize": 4142695,
+      "downloadedBytes": 4142695,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_945_mv3",
+        "sha256": "9c6d117d4a22741ea6669c2a5b02944dbd4514d889af832e4449f4553be85569",
+        "size": 4142695
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_945_mv3/MovieBundleBuildData.json",
+          "sha256": "18ac716aaec123f92c387690014429c5faaa08ac903c9f3d5378d2e00b490a5b",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_945_mv3/ab_gacha_945_mv3.mp4",
+          "sha256": "22e28a74f28bb37514618d495ad7cd9ba5179ce11040d741487af0e5110aa01d",
+          "size": 3326692
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_947_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fee3b9bb3831583815647a1f4daa4928",
+      "catalogFileSize": 7603462,
+      "downloadedBytes": 7603462,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_947_mv1",
+        "sha256": "b55b2e0326c01880e9bc0ebd0d24fa1572f4c79b897a7cfc5701a7780a154f0e",
+        "size": 7603462
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_947_mv1/MovieBundleBuildData.json",
+          "sha256": "7fede850295d8aa848b817fdeff8d6282c75c88c0a80fba7f00163b49b7a6245",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_947_mv1/ab_gacha_947_mv1.mp4",
+          "sha256": "eb754f0e5a39b15330c99f32b9da851dbe3a963f0a19d32ce61c6d971122178b",
+          "size": 5823699
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_952_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fe71b92bae6ffc21ee772b85bd1e2049",
+      "catalogFileSize": 6103754,
+      "downloadedBytes": 6103754,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_952_mv1",
+        "sha256": "c24e22b7f873a8a7471de07c8a8fef528be4958df66344c19598d8d84c69a1bc",
+        "size": 6103754
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_952_mv1/MovieBundleBuildData.json",
+          "sha256": "3233e31b93e2bcd723b77c014737d5950f84c2ca5a53b2e6100eb61f78a673e3",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_952_mv1/ab_gacha_952_mv1.mp4",
+          "sha256": "c97b502d9d292e1f3cf7a8f0b21c3656b755ad93e85a494bfb743bbd001988a1",
+          "size": 5763861
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_952_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "22e42194912ffbb4908c041964ad78bc",
+      "catalogFileSize": 6347984,
+      "downloadedBytes": 6347984,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_952_mv2",
+        "sha256": "4f8e7540bd4fe747d6a1ffe5e681753090d0c296267eb8e9f831ab25b88f5e49",
+        "size": 6347984
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_952_mv2/MovieBundleBuildData.json",
+          "sha256": "87537e0b5d43150a72a6c34fb8012198989757a3697e832bbdda9ca5682584e7",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_952_mv2/ab_gacha_952_mv2.mp4",
+          "sha256": "8244ea4c3ae9fd18b369d2b8403fb383efd88006e334f7f797dbea7aed297429",
+          "size": 5624452
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_952_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "45465d556c534d8cc7e8b0dac8b74f51",
+      "catalogFileSize": 6042751,
+      "downloadedBytes": 6042751,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_952_mv3",
+        "sha256": "d7384d98bc187e4c301b45e4ff7d0ee7be526204ea21a56cda4607272314b9ad",
+        "size": 6042751
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_952_mv3/MovieBundleBuildData.json",
+          "sha256": "11909b078851394b1bca34e01db766c82e1b809a231410aaa0a321bc3765f0b5",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_952_mv3/ab_gacha_952_mv3.mp4",
+          "sha256": "6c81c1c8dfe9d8a7dad8274b1c69835b8d16de99f209f8ad51d13d1b1158ea61",
+          "size": 5482625
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_952_mv4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "246dc15e936026e3074d8af779a5142c",
+      "catalogFileSize": 7187751,
+      "downloadedBytes": 7187751,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_952_mv4",
+        "sha256": "a20a27077ba02a74a1be6b1082a3a6cc14fed46b7b2d4358084da90c81326c05",
+        "size": 7187751
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_952_mv4/MovieBundleBuildData.json",
+          "sha256": "f95d70983ad2b755f7a90c46d05660da4da78ab1e1c7fae5aae57e35b4fbf492",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_952_mv4/ab_gacha_952_mv4.mp4",
+          "sha256": "e09bea26f421c4579ee8fe6a1c692c3ca16ace55aa582b07cca16dd1121e87d7",
+          "size": 7011579
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_952_mv5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4ff75e1aa108b6dfeccb6d3e4fd488e0",
+      "catalogFileSize": 6417586,
+      "downloadedBytes": 6417586,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_952_mv5",
+        "sha256": "c9a86476b208df3d51fc88fd4d6e9230fb7649712330492500691f96f9d853ae",
+        "size": 6417586
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_952_mv5/MovieBundleBuildData.json",
+          "sha256": "d6f0e1b190a058df606aaf858ef79972aa76fe49592eab1636e997573e2be538",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_952_mv5/ab_gacha_952_mv5.mp4",
+          "sha256": "7ebf3a36e9774a4e4ea72e7c15358999d39574a99ec16c11367a49e14d6871c2",
+          "size": 6199724
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_952_mv6",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "922f50bfc0eb66215e082478c3239641",
+      "catalogFileSize": 7093299,
+      "downloadedBytes": 7093299,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_952_mv6",
+        "sha256": "803d01162e5b8567618fc50c61c3b0368f070b6c6138a12fe5b15f28a1e178a4",
+        "size": 7093299
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_952_mv6/MovieBundleBuildData.json",
+          "sha256": "94c70855303029a13f5f7be97a00cdcdbbc91e7b816fa34ab1861542ee365447",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_952_mv6/ab_gacha_952_mv6.mp4",
+          "sha256": "cd352328f5f6b0c923360d98e9bc71b7a97110ebc8254212ee67173e4bf8cc08",
+          "size": 6146616
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_956_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d330739458d2c28d22fd6c032f4ddac6",
+      "catalogFileSize": 2434481,
+      "downloadedBytes": 2434481,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_956_mv1",
+        "sha256": "7e781f576a4a96c83d749f43a4d00edda628236be360814d9a76f5abbfcc328b",
+        "size": 2434481
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_956_mv1/MovieBundleBuildData.json",
+          "sha256": "d5325cf4635aaca04a36d8ee3901d793aa7ad16cb7ef513c1a548914a8d599d3",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_956_mv1/ab_gacha_956_mv1.mp4",
+          "sha256": "5643222837176f72d16b356b7a3895c737a552465874037feb3d204b3725490c",
+          "size": 2242325
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_956_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "00a1f60a1261d4aeef532c432adada7f",
+      "catalogFileSize": 3522756,
+      "downloadedBytes": 3522756,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_956_mv2",
+        "sha256": "e53e2de987b3e908ae98d0c3d96b99a649ac71f7b15a4b96e26736dc5180562f",
+        "size": 3522756
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_956_mv2/MovieBundleBuildData.json",
+          "sha256": "f84448deafa15205f04595a90413de0738a84d9e38b9e701f8b5db7cf89bab6e",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_956_mv2/ab_gacha_956_mv2.mp4",
+          "sha256": "0332b91d58ad9c367a929cb6b8b67fc0dbbbe87c070d9cca0681fb6b0de8737f",
+          "size": 3181264
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_956_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "52c42b663ff78e7d0f84d506f8b2875b",
+      "catalogFileSize": 3778023,
+      "downloadedBytes": 3778023,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_956_mv3",
+        "sha256": "693f0955ee98ce2707f22a5b6fc69b2af6d253f731a1ff95663bc0b4b9c7f08c",
+        "size": 3778023
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_956_mv3/MovieBundleBuildData.json",
+          "sha256": "e8754027a167ca5496858e02a4919c65081b67081251ad304e688ef82b09ccdc",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_956_mv3/ab_gacha_956_mv3.mp4",
+          "sha256": "0bfb38aeb5d7af5ce5c68ae2cec1da13215ea11a3172d929dbbbbf0c0c799e0b",
+          "size": 3219234
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_959_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9d5c6492cba921d8c67f49a5a541f1a5",
+      "catalogFileSize": 4298497,
+      "downloadedBytes": 4298497,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_959_mv1",
+        "sha256": "c314165adebdf60b9d6469eb6da2cafd29cfbc9d2371af5ff0748767eb7b3e40",
+        "size": 4298497
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_959_mv1/MovieBundleBuildData.json",
+          "sha256": "f16938e1d6a19ee7cf7bef101a98a45ba7d6db215ae73928aadff07b02268657",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_959_mv1/ab_gacha_959_mv1.mp4",
+          "sha256": "bebc53598631912608b0d31af2b41f4f66cadec61756c4b10bc776ff7bd77eb3",
+          "size": 3656191
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_959_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "70dc6f2898fed8176b74cd796e843835",
+      "catalogFileSize": 2693486,
+      "downloadedBytes": 2693486,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_959_mv2",
+        "sha256": "6215376aa0c5718347d2504dbb4d622fbbc8fc4f63431c755d1be24fe3545622",
+        "size": 2693486
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_959_mv2/MovieBundleBuildData.json",
+          "sha256": "41af3cf85e7657e1e4d659777c43adb774a6eccd31b3034884fab4b5b44d4341",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_959_mv2/ab_gacha_959_mv2.mp4",
+          "sha256": "ab5ac3815a4c70380c3f3db79ea7a7fb46a8e5f2799fa6509d4fa02356343ab1",
+          "size": 2035290
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_959_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d182257bd3098a56a72c9487e21f1e1f",
+      "catalogFileSize": 3978579,
+      "downloadedBytes": 3978579,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_959_mv3",
+        "sha256": "da4993786387f81144b867f780d5f1367be3b30bac97efd6ffb6de912821045c",
+        "size": 3978579
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_959_mv3/MovieBundleBuildData.json",
+          "sha256": "d131c332dd0fd112aa20f88e4ca960188fc837862ff1c993195f1be88f53a781",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_959_mv3/ab_gacha_959_mv3.mp4",
+          "sha256": "3475959ee10054174f3fbd805abb7a900cfcddda68cdb35f541a7bad87807884",
+          "size": 3441589
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_959_mv4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "32e01cf38297aa113d003fe38a63ee28",
+      "catalogFileSize": 3973726,
+      "downloadedBytes": 3973726,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_959_mv4",
+        "sha256": "b79d6e7c6eec7190de459b8c667b39e29874665b8541e0de80dacabeac5f1737",
+        "size": 3973726
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_959_mv4/MovieBundleBuildData.json",
+          "sha256": "b69684e90ed317bf6478c384a418990e7dbdc542ef8b89c99c78fbd96706d5f0",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_959_mv4/ab_gacha_959_mv4.mp4",
+          "sha256": "8604568a913191075f821d1c6e32c24a0dde4e48e2697438124d836bc77c7259",
+          "size": 3352040
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_959_mv5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bcda1d365306b108dca1f1a3d082ed10",
+      "catalogFileSize": 2016536,
+      "downloadedBytes": 2016536,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_959_mv5",
+        "sha256": "84e4250840a493de012e896cf59e6d78f6fcecb8b0818b6a1a4af68398abe5b0",
+        "size": 2016536
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_959_mv5/MovieBundleBuildData.json",
+          "sha256": "1045281721caff96c1b4bd1df697e53bbbb23b206c12288efee1909e34077ea3",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_959_mv5/ab_gacha_959_mv5.mp4",
+          "sha256": "d84c178a68c4081a6540699a1501b72b46a282d75ce425dfd60c20fcc6e0f80f",
+          "size": 1559538
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_964_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bc1442e37b4bfa27bb175ac96fc4136e",
+      "catalogFileSize": 4592427,
+      "downloadedBytes": 4592427,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_964_mv1",
+        "sha256": "91bca402658cb504cff82511f18096adcd448c146f40e1d3cf98d91115ee3a93",
+        "size": 4592427
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_964_mv1/MovieBundleBuildData.json",
+          "sha256": "a9c83ba0372608a6a78e4be1eb8da34c1ff06b7eaf19528e982620ca7a033588",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_964_mv1/ab_gacha_964_mv1.mp4",
+          "sha256": "1532ab859dd372cce46dc293af50de3225645c93ce657d15cf13ad417aa279d9",
+          "size": 4068739
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_964_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "3c182ef0e57d6f05de28d33f614326a5",
+      "catalogFileSize": 5596006,
+      "downloadedBytes": 5596006,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_964_mv2",
+        "sha256": "10ecd1a172a0bbc30d7aa8e76ebb2dacb1c116725850e8b8ef9a2d1035451f47",
+        "size": 5596006
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_964_mv2/MovieBundleBuildData.json",
+          "sha256": "b7aa69fd65d52b8b39b7c24febea385ca240ab5548d2d31237a02d784d2e22c6",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_964_mv2/ab_gacha_964_mv2.mp4",
+          "sha256": "ee7ed7701f7b55aa76e6d8941180fd7f097b10d13e031e21c9ba4aea6ae3821e",
+          "size": 4737938
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_964_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0df2b835c63797d001e5b464a6991aac",
+      "catalogFileSize": 5353315,
+      "downloadedBytes": 5353315,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_964_mv3",
+        "sha256": "a61da3e85cc2ca02c1e56c106f62c2a5aa3fcee01b0eb38e3bf853633a7d4010",
+        "size": 5353315
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_964_mv3/MovieBundleBuildData.json",
+          "sha256": "c0a800ed04d59705867823a04836e240152b7cdbef7f8ac0259ac6a073094f1d",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_964_mv3/ab_gacha_964_mv3.mp4",
+          "sha256": "9fd216b5c3c68b8666fa439d0f59781f70f1354515349f4357031c61714e6279",
+          "size": 4544063
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_965_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b48e4f3e404e5473d296c1a2f0ec4f98",
+      "catalogFileSize": 5128027,
+      "downloadedBytes": 5128027,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_965_mv1",
+        "sha256": "eb9d0bb27d7dc18e41f676d1c28fd80f1f819df251f6903219cdb49d5403beca",
+        "size": 5128027
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_965_mv1/MovieBundleBuildData.json",
+          "sha256": "b2de3eb0c52d9d4881beed398743ac35d65cfb106815d89c605563b722e43216",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_965_mv1/ab_gacha_965_mv1.mp4",
+          "sha256": "33b243e94161b19f6e4a4238228155cf49b1b2ad98ac47973d80c4c26b229edc",
+          "size": 4516649
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_966_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e5503075cad5f7f1539b2654e76472fb",
+      "catalogFileSize": 5226661,
+      "downloadedBytes": 5226661,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_966_mv1",
+        "sha256": "2ee0d3a86b09be7a6bb9913120dea509d71878a9bdcc7ee849586e2a6bc92125",
+        "size": 5226661
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_966_mv1/MovieBundleBuildData.json",
+          "sha256": "f0c1a0e4700f7a668c7c8a5716b2329f3964ca4631d4a13fa97f8f71e68325c3",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_966_mv1/ab_gacha_966_mv1.mp4",
+          "sha256": "935234d5abeea84276e4df15986cc06cd765f858fb6449c1e4d71300cebe232a",
+          "size": 4352998
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_966_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "933faae7346100db9ede46b5dcb9569c",
+      "catalogFileSize": 3580258,
+      "downloadedBytes": 3580258,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_966_mv2",
+        "sha256": "2b653d0c8f188ec4259d80124852a1abcaede205fb594cb77078579011a5a6ec",
+        "size": 3580258
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_966_mv2/MovieBundleBuildData.json",
+          "sha256": "238af0e8b1d41206e8995a2293178118bb2ffcdbee45fd275a46e8c842cd8a34",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_966_mv2/ab_gacha_966_mv2.mp4",
+          "sha256": "af42ee078c3530e2284d3558805e0d76247c0e56f95de7aea4f743b093bea0e5",
+          "size": 2923931
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_967_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2d4f4d9f6888b3429d286e083623be17",
+      "catalogFileSize": 4027906,
+      "downloadedBytes": 4027906,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_967_mv1",
+        "sha256": "e25980f409717ae22493bbe9e639de44c0f910fd7c6867fbc0c0237ab46c5af8",
+        "size": 4027906
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_967_mv1/MovieBundleBuildData.json",
+          "sha256": "c2779d79f34fcfe5dae716758238aa40a34a288270854a8dde9bd53552826160",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_967_mv1/ab_gacha_967_mv1.mp4",
+          "sha256": "649615650b8aadc490dbf6b45d1750e45a1bb26f1d73e271a42c4ad312507649",
+          "size": 3616713
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_967_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "03e9b52f9707afde03e992d9df0a83d3",
+      "catalogFileSize": 4797575,
+      "downloadedBytes": 4797575,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_967_mv2",
+        "sha256": "0609f6f86e3dd4e4843652f7aa342439d9bdfbb0eaa8a2597d2a9476beff8fd5",
+        "size": 4797575
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_967_mv2/MovieBundleBuildData.json",
+          "sha256": "3194c1e79a3159f7368d7b023b88a979b37cfe64f2ffe9e6d7e159b20b04871e",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_967_mv2/ab_gacha_967_mv2.mp4",
+          "sha256": "8e5f66788fb70dcb883e18a17594f736a207793e0397428c79102afc12a1e136",
+          "size": 4529085
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_967_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ab1a0836870606459e198c1feca9bf79",
+      "catalogFileSize": 4563891,
+      "downloadedBytes": 4563891,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_967_mv3",
+        "sha256": "1b803044172fee11b299c5f506eb1001be2a77911fc219f2745011b20f874e6c",
+        "size": 4563891
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_967_mv3/MovieBundleBuildData.json",
+          "sha256": "cd5b91de0d99e9d0aff4cf188b04664c3603a3fbe18ea2560b6c80dc25cad5f2",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_967_mv3/ab_gacha_967_mv3.mp4",
+          "sha256": "136870191c3082ad7908e1e06ad50c12c41af123af3f255622be1f58c17100c0",
+          "size": 4316729
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_970_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b9db314c1806ea49d272780a8bb9c304",
+      "catalogFileSize": 2942238,
+      "downloadedBytes": 2942238,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_970_mv1",
+        "sha256": "3d619482ec571266ef3a939a6c6368cd524fea24d7400afbbb4dff3caf46b683",
+        "size": 2942238
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_970_mv1/MovieBundleBuildData.json",
+          "sha256": "3edcc337025d3307ee70387ee550999cfce9a36d8fcefb88e51daec2778abb27",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_970_mv1/ab_gacha_970_mv1.mp4",
+          "sha256": "de7b8848d05de23ec9bad81de488a29e13f0a82a5ce10942cabddcfad48d751c",
+          "size": 2593018
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_970_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5dcfc48a012d98b9cf32b891716e3cfa",
+      "catalogFileSize": 3074778,
+      "downloadedBytes": 3074778,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_970_mv2",
+        "sha256": "124163d09af022a56eb57c0c2ec6626b429b06edcc64c59bc99b59f94eee1096",
+        "size": 3074778
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_970_mv2/MovieBundleBuildData.json",
+          "sha256": "3a7c94aa01e4351d9b58a7dc6643ddb1fc4c40f6a05e48086a4070460b219706",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_970_mv2/ab_gacha_970_mv2.mp4",
+          "sha256": "ecb6b3c97cfd8f8f76b250f1d5be7180d97a1329c41ab6cddf57a7314f91c0a8",
+          "size": 2828086
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_970_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "402c7507f1f881de0bbadfc2ec823052",
+      "catalogFileSize": 3218761,
+      "downloadedBytes": 3218761,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_970_mv3",
+        "sha256": "c015567cb0220551fa07a3ebc36ce66aaa53b8f487738b32a36bce94001709c0",
+        "size": 3218761
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_970_mv3/MovieBundleBuildData.json",
+          "sha256": "a171c61fc0552e36ba73bf68af47ba44d2fd6b325b17df19728c0cb4c0b0d625",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_970_mv3/ab_gacha_970_mv3.mp4",
+          "sha256": "c5d3105d78570a78d8870a4ee7cf0c404ceb45f38fbf8f70bb5e24c66e3a395f",
+          "size": 2916999
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_976_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6f37c314ad4f9ad3e701649b2198ef45",
+      "catalogFileSize": 4315130,
+      "downloadedBytes": 4315130,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_976_mv1",
+        "sha256": "a1e32129ef1fbca8648b4a9a6b8b89dfece5b1ed35ea7fe7b5db540038e6f049",
+        "size": 4315130
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_976_mv1/MovieBundleBuildData.json",
+          "sha256": "0f11333fbd7ec53b850b052728f728eafcb0e6acdc2d3d631fc1e151d8f9caba",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_976_mv1/ab_gacha_976_mv1.mp4",
+          "sha256": "7c4fe405ae8fecac7751bfff9140349fdb5789dd0bdfcb9f9358f07f07bd136b",
+          "size": 3594009
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_976_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d02160187cb8f72124a602eda72e6339",
+      "catalogFileSize": 4329313,
+      "downloadedBytes": 4329313,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_976_mv2",
+        "sha256": "ecc82d3aefb154e8eada28fe4c99d6041344ae38606e02f1d5e140ef16fc2ad4",
+        "size": 4329313
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_976_mv2/MovieBundleBuildData.json",
+          "sha256": "bdf48260b7a3c3ae7326fc9ae734376b63591b1aa119fd02e315c7272eb7df87",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_976_mv2/ab_gacha_976_mv2.mp4",
+          "sha256": "4982c27d9c1564db6a4b7a2e575cd4443dba9fb0ecfb16b762e081c669a0896a",
+          "size": 3904706
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_976_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "36d38b8cbaa6ced31e50705fe8e39508",
+      "catalogFileSize": 4204951,
+      "downloadedBytes": 4204951,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_976_mv3",
+        "sha256": "7d5b8f0c7420ba559b031fc9e468530df6b534e3968fdf976c91efc3875bbc15",
+        "size": 4204951
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_976_mv3/MovieBundleBuildData.json",
+          "sha256": "7fa2bb6ae49899aa8c3f84e6fb4a26071202f989fa0f123e23badf9dcdbebd42",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_976_mv3/ab_gacha_976_mv3.mp4",
+          "sha256": "f32b80393d4db34675816b66d2ca536d24c5d084c5f3dbc7f01543edb081256c",
+          "size": 3441578
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_976_mv4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "81066a9dd202c03ee80769effb729824",
+      "catalogFileSize": 4397884,
+      "downloadedBytes": 4397884,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_976_mv4",
+        "sha256": "f8a434a7d490bef275f6839c91e82d898a0aef4983e6d70407a14cc51b7c018d",
+        "size": 4397884
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_976_mv4/MovieBundleBuildData.json",
+          "sha256": "a055043b18631b58f9fa9e2d821b9666e62408d539cdec101eb72b717dcceba2",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_976_mv4/ab_gacha_976_mv4.mp4",
+          "sha256": "54ddb34f087fc65a9f9b745b361c0060560fcd4212bb99d108a235154171b3d4",
+          "size": 3697543
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_976_mv5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "869c5a74ed30684ebdbb9992cf2a5048",
+      "catalogFileSize": 4388566,
+      "downloadedBytes": 4388566,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_976_mv5",
+        "sha256": "fde4d30d1db97286663b6aba08d987a74c7a3ddbb6c9b0fc7c40dc225ab780e5",
+        "size": 4388566
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_976_mv5/MovieBundleBuildData.json",
+          "sha256": "e78b8eecc876d5886b51866ff90dcd1f20baf249964e2c2d9636c57f5cd9001a",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_976_mv5/ab_gacha_976_mv5.mp4",
+          "sha256": "23bc9d63ba0b754fffc819aacecd71f55dd2c63e6b8f24ad43c4b532773fc21a",
+          "size": 3677909
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_979_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8a5ebfb66c1fc87bcc74b4bcf94a5c90",
+      "catalogFileSize": 6311191,
+      "downloadedBytes": 6311191,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_979_mv1",
+        "sha256": "3a0c377d92d3306b34c1137bc0aae2726ca975b0c466f8b78fc89a9c89e80fd3",
+        "size": 6311191
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_979_mv1/MovieBundleBuildData.json",
+          "sha256": "e7f9b3e97a702d0e24ffd24c8781ed9fc9277dd0161e8d164da18d1bd91361f2",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_979_mv1/ab_gacha_979_mv1.mp4",
+          "sha256": "8a6ef532c91d619f4f8c411f5e2b9cb985c490c35ce34baf7badba2929e5417e",
+          "size": 5748009
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_981_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1416349186c425f23c37c32091126800",
+      "catalogFileSize": 3168906,
+      "downloadedBytes": 3168906,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_981_mv1",
+        "sha256": "baea4791b3ba277d06f2741caa91246f07e9902f5d87612aa256da5a7f671b01",
+        "size": 3168906
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_981_mv1/MovieBundleBuildData.json",
+          "sha256": "a14987b64dc43876740c9651ff57891b60b507cd0981f0211792ce08573318db",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_981_mv1/ab_gacha_981_mv1.mp4",
+          "sha256": "b63ab7ebcbd41566a9204b27b635529cad19c4c0e7112d32475238a1da009359",
+          "size": 2662286
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_981_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "383fee955e9d2c58369b726292a401cc",
+      "catalogFileSize": 2705753,
+      "downloadedBytes": 2705753,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_981_mv2",
+        "sha256": "0e3e893fb3edcdf5535a4781d6f8ef19f297e33d6904ded8a69f202c398354b5",
+        "size": 2705753
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_981_mv2/MovieBundleBuildData.json",
+          "sha256": "0f1fec441ef85ae0d33ef10379c42e2014231c539bbd47868472deca02ffd093",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_981_mv2/ab_gacha_981_mv2.mp4",
+          "sha256": "98e3ac730cf67bf0689294e21d1e3bd3a94a2f6310a918c7c76f402d9b31712a",
+          "size": 2152547
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_981_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "93221c2bc6d21fb21a35c880b2d615d3",
+      "catalogFileSize": 3190450,
+      "downloadedBytes": 3190450,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_981_mv3",
+        "sha256": "8e19ad6f589239316972bffea177634f87edab1db30b9c41b512cbd6f847e8a6",
+        "size": 3190450
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_981_mv3/MovieBundleBuildData.json",
+          "sha256": "d21277a0073381b0c995eb9205fca1d86f3ee5e8be015f3d52bb3fb007b651f2",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_981_mv3/ab_gacha_981_mv3.mp4",
+          "sha256": "66a4b3d353ba269f68a90eaf6e5f1fe6a515a7e83ee6db7258f5f1d480212731",
+          "size": 2774220
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_983_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fefff5f94beebd095a1559817f91a842",
+      "catalogFileSize": 5093071,
+      "downloadedBytes": 5093071,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_983_mv1",
+        "sha256": "0071d0e3ec2314fe2f90d2539a9d02c8040e45dbdfa533a92f6f55051f6f63b7",
+        "size": 5093071
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_983_mv1/MovieBundleBuildData.json",
+          "sha256": "88510e7c5410ac32fd96551319968434978d31abdc407905e3971b3481f9c13d",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_983_mv1/ab_gacha_983_mv1.mp4",
+          "sha256": "7054b2304960ccc556c5b976561e19f03d97d9f85170afd534b43534d608adb7",
+          "size": 4247368
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_986_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "430cdbf294cc1e6f3687cb4549af51c1",
+      "catalogFileSize": 4010651,
+      "downloadedBytes": 4010651,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_986_mv1",
+        "sha256": "0c6c28062483ef7cc5d4bd440fa2c6e3b5d4c62f1413cd235463d29d2b2e9a0f",
+        "size": 4010651
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_986_mv1/MovieBundleBuildData.json",
+          "sha256": "f315f1bff94280b659dd2307563e356c2a509455240a4cd9021d2cab55c6b93c",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_986_mv1/ab_gacha_986_mv1.mp4",
+          "sha256": "2d0a543ce640bb34f32f4da125c5c263e0850f6f9fe556f1e4136b7d084abaf4",
+          "size": 3458555
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_986_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "69bed7fd02556f6a6d99508614aa90fb",
+      "catalogFileSize": 5623103,
+      "downloadedBytes": 5623103,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_986_mv2",
+        "sha256": "e7973832e335f67e27b2a4d7117b29cf072d50b2e005d8a6a95bbbc03dac8c17",
+        "size": 5623103
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_986_mv2/MovieBundleBuildData.json",
+          "sha256": "d0eb53b0a89683547fe5c806dae9642a55186a3aaabdba8ef6ed186ada9a8b87",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_986_mv2/ab_gacha_986_mv2.mp4",
+          "sha256": "abbe1425c23472252f71fe467397317442874169cd23fc536fd279c75b2bebbc",
+          "size": 4709729
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_986_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7c9ac7848c6db479323ae8cbb04e496c",
+      "catalogFileSize": 6201903,
+      "downloadedBytes": 6201903,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_986_mv3",
+        "sha256": "f96ca3fa1717eb934998b16018e7537b7ed3ec4ebc83195e78a49e2088a94c53",
+        "size": 6201903
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_986_mv3/MovieBundleBuildData.json",
+          "sha256": "0842fb1d2dea42a8ccf407ced4458f2cf370f00800c3bc8c0efb9141b50ff8fc",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_986_mv3/ab_gacha_986_mv3.mp4",
+          "sha256": "82ce87e9c600b28c70a60ea091021dc5b8b03e1b056a53cfd68c8b5f2278836a",
+          "size": 5305071
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_990_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "0fc11114f6097734c5bbcfdd5712267a",
+      "catalogFileSize": 5972421,
+      "downloadedBytes": 5972421,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_990_mv1",
+        "sha256": "f240379e0b6adb55f0fa3e6688309bec6fc148bd4520d3198887e000aaf78cc2",
+        "size": 5972421
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_990_mv1/MovieBundleBuildData.json",
+          "sha256": "f7a8a035c99e728c2012a92654b7f15772ae5cf7ce6a89f4621be498fb621a52",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_990_mv1/ab_gacha_990_mv1.mp4",
+          "sha256": "febc510b78d0495e158f98cd2eddba3d5f3fa8d00595f1fcf70debe43c0ca256",
+          "size": 5315503
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_990_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "047f61df439d18c7aca8f9de9b3dd53e",
+      "catalogFileSize": 7691653,
+      "downloadedBytes": 7691653,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_990_mv2",
+        "sha256": "767467750f5d74473cc96e232a14144a212ea781a103e5dcfec6347fd59f7bea",
+        "size": 7691653
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_990_mv2/MovieBundleBuildData.json",
+          "sha256": "e43cc90ca0d18b460f716e3d485507f51a790b73667cd49ad39624bbfc76e7ff",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_990_mv2/ab_gacha_990_mv2.mp4",
+          "sha256": "e0f230e24a70f4ae57b752c6785ceb813ee4a6444ee5773f1361e52246d39f82",
+          "size": 6692647
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_990_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cc9d093355ac66afa181747aec3fb44b",
+      "catalogFileSize": 7012859,
+      "downloadedBytes": 7012859,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_990_mv3",
+        "sha256": "29bf719b957fbef4e4dd028765a2adfd92d67ae9837e4aa72163bf3cbcca8bb6",
+        "size": 7012859
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_990_mv3/MovieBundleBuildData.json",
+          "sha256": "1da511b74e35c7dbf8cf38dc83d997d2ae107a7ffb0bffcba7de42b86c75f569",
+          "size": 587
+        },
+        {
+          "path": "movie/gacha/ab_gacha_990_mv3/ab_gacha_990_mv3.mp4",
+          "sha256": "df32edb018ef524b24b597524205d206f3e5e8e126a011d17de7a15f8bd7fc35",
+          "size": 6322292
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_990_mv4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a188d031b5c99a7270842b17fa364897",
+      "catalogFileSize": 5631584,
+      "downloadedBytes": 5631584,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_990_mv4",
+        "sha256": "a1ad61ad1ef48321c508b0969794b46c987fb4a52f6cae06371e2a8fc260eef0",
+        "size": 5631584
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_990_mv4/MovieBundleBuildData.json",
+          "sha256": "a1781d48e11adac6833b2dbb8ae85866f1d40fa84e9fd8b72e478b3929ea9517",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_990_mv4/ab_gacha_990_mv4.mp4",
+          "sha256": "ba0da5378f1f50b87ec47c64da2eb3118d309565a85a916357feba19dff2847d",
+          "size": 4868815
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_990_mv5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "9646fc8b4835d7d278294f6501e9c595",
+      "catalogFileSize": 5128059,
+      "downloadedBytes": 5128059,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_990_mv5",
+        "sha256": "307032dddadc3d21270003e3381e1b5ea86adacb249fbe1b86aebffac76af292",
+        "size": 5128059
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_990_mv5/MovieBundleBuildData.json",
+          "sha256": "882f3017e8cc38edefbaba78ed5c567b21720c2036c1f1aab67d546b9d6813c8",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_990_mv5/ab_gacha_990_mv5.mp4",
+          "sha256": "2914ebbd40def374d54c23dcd7e3d2c0b7e4f289fb35a8878ca98c2e42bd501d",
+          "size": 4472172
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_995_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e8322b558a147b58d22a880468f50850",
+      "catalogFileSize": 6131508,
+      "downloadedBytes": 6131508,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_995_mv1",
+        "sha256": "cee197ecabd915aa1d74ff27bdf2745d0c59d46a5bb04c689b240cd7e347a119",
+        "size": 6131508
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_995_mv1/MovieBundleBuildData.json",
+          "sha256": "6ff265cd85c35d4a78b5cc554098b373f44755581fd6df489fd8dd99a3418f92",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_995_mv1/ab_gacha_995_mv1.mp4",
+          "sha256": "f499addc1bf4e8b32a56968903a4fafe5d22120576e3e1b82755afc46d44d36b",
+          "size": 5680257
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_996_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6f8bb28555480fe6e72085cb8ee8f485",
+      "catalogFileSize": 5741820,
+      "downloadedBytes": 5741820,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_996_mv1",
+        "sha256": "6ba4969d27d696f375f9a255fb45a2ef449ca7367032cd7e81781b543668d34f",
+        "size": 5741820
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_996_mv1/MovieBundleBuildData.json",
+          "sha256": "9e767737958acef857716e6ae467041eb5456cc1da9941bb73435f7ed416df36",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_996_mv1/ab_gacha_996_mv1.mp4",
+          "sha256": "33c9c9c83c9a24b18ac67a0cf61bef1a60e8b3f6ccc7722789fa1d183faecf0f",
+          "size": 5130090
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_996_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "bfe83a7e5058d1f3dca53d2c188589c3",
+      "catalogFileSize": 4827001,
+      "downloadedBytes": 4827001,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_996_mv2",
+        "sha256": "56a333fae58c66b58fde5b85a597dad89c3feaa3e71d485e28ae47477c987666",
+        "size": 4827001
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_996_mv2/MovieBundleBuildData.json",
+          "sha256": "1fcf2c3950a9a51865ddb94e60df3b40402acccc0b4d4960989c41d55dfc8e84",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_996_mv2/ab_gacha_996_mv2.mp4",
+          "sha256": "c42f6893dcf4d682ce1c83a338b8a2ed8bde59529f89311c4fb1fe5e7e77fc17",
+          "size": 4261307
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_996_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "7eee48d301dccf21c26debcf3460a52a",
+      "catalogFileSize": 6238646,
+      "downloadedBytes": 6238646,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_996_mv3",
+        "sha256": "133dd0966e557e73d4aea82ae67b24f89d12f1ad3d74ccf4f061b3106fd8f88f",
+        "size": 6238646
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_996_mv3/MovieBundleBuildData.json",
+          "sha256": "738463ae95662000e64e2eada9e3b58afab43241a34070fc08e3efa9578dcd2a",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_996_mv3/ab_gacha_996_mv3.mp4",
+          "sha256": "0ec350ccf1a490a10dee39ce28f49c87b45ee312c89795d0cfddf7b2ffdac8ed",
+          "size": 5335705
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_999_mv1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dc4186969d88bf87f1f1f220ee69e12b",
+      "catalogFileSize": 3582490,
+      "downloadedBytes": 3582490,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_999_mv1",
+        "sha256": "68243e1357898c8ad34df0ae4f4f9008327ae98b7f4616827702856589348f4a",
+        "size": 3582490
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_999_mv1/MovieBundleBuildData.json",
+          "sha256": "c479cc868ae0b1bb9b8287972dd95ef5ede3136c2cb2c66a90cc12b14a6d789e",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_999_mv1/ab_gacha_999_mv1.mp4",
+          "sha256": "7310fe2b4b4d4dc2872ac74d62c0f97f38a9f790874f28d491991c8b62057168",
+          "size": 2823141
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_999_mv2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "635a4f8813e151b2d15f10b00a3eeb69",
+      "catalogFileSize": 3706013,
+      "downloadedBytes": 3706013,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_999_mv2",
+        "sha256": "f72bcc572d956637bead8835ebb96dcf14ef9fd233e1a36a36bd0860246ad832",
+        "size": 3706013
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_999_mv2/MovieBundleBuildData.json",
+          "sha256": "1b4fb21420e1067af0174719eb75978fddc9a94545d03e1a7d98f83e90ceb00b",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_999_mv2/ab_gacha_999_mv2.mp4",
+          "sha256": "8d838da9e35db1aee12b0f6b62eb60236985b0b3d48d6d0f646b77cef02e341c",
+          "size": 3645099
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_999_mv3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "09a1d43bfd22d671fb0d616c4af86614",
+      "catalogFileSize": 4262185,
+      "downloadedBytes": 4262185,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_999_mv3",
+        "sha256": "fea5605d6f37de23964f76f9baba6f952318d547760cd2ce9b069fcac45219d2",
+        "size": 4262185
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_999_mv3/MovieBundleBuildData.json",
+          "sha256": "be2c592707390c06575f9e18f6c03726e0a3a612c8764670f50f03dcb7df4cce",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_999_mv3/ab_gacha_999_mv3.mp4",
+          "sha256": "3c9ec7710ec1002fbf8ffdc54e002ea40c76712ce4dc1be79240b26ed21fef6b",
+          "size": 4118038
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_999_mv4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "ee15ae3380c97a7f489798982caa959f",
+      "catalogFileSize": 4818696,
+      "downloadedBytes": 4818696,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_999_mv4",
+        "sha256": "6a24b90179173ec93b399e98732edf4326fb67c750342f29a619ceedab3ff272",
+        "size": 4818696
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_999_mv4/MovieBundleBuildData.json",
+          "sha256": "93a327b294f8cac7797b337be8a713e2c3779e74ac7997e0651d2652a4d8464a",
+          "size": 502
+        },
+        {
+          "path": "movie/gacha/ab_gacha_999_mv4/ab_gacha_999_mv4.mp4",
+          "sha256": "78a0e81968ade281e1a6575feabcc29801c92ecd59ed03156e5ca7327bf3c7e9",
+          "size": 4709867
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_999_mv5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4d59484de3ea9522951459d4efb86a04",
+      "catalogFileSize": 3291782,
+      "downloadedBytes": 3291782,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_999_mv5",
+        "sha256": "b205aa7ba9f72249b6dee4d771819e449100ca76890a21286cbf681b4254f47c",
+        "size": 3291782
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_999_mv5/MovieBundleBuildData.json",
+          "sha256": "dff32005c9dede2acb5f6a6ee5ff524590a1a941605bd378621ba4d0dc7ea485",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_999_mv5/ab_gacha_999_mv5.mp4",
+          "sha256": "ed6491a7661ead35ec67c76e38ac53676da7a793f697823f5b78d849a1ca3fac",
+          "size": 2746942
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "movie/gacha/ab_gacha_999_mv6",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a499db489ac848612046201f5ba1ddd4",
+      "catalogFileSize": 3163516,
+      "downloadedBytes": 3163516,
+      "bundleFile": {
+        "path": "bundles/movie/gacha/ab_gacha_999_mv6",
+        "sha256": "2ecbd2ec189de82150739c77b64c9f32ae7f78e9b3ff5d54c325a9a749fd3687",
+        "size": 3163516
+      },
+      "outputs": [
+        {
+          "path": "movie/gacha/ab_gacha_999_mv6/MovieBundleBuildData.json",
+          "sha256": "651efc505dbb8b9569e2f564babb90efdd10157630b8b319a57e943b7cd143ce",
+          "size": 417
+        },
+        {
+          "path": "movie/gacha/ab_gacha_999_mv6/ab_gacha_999_mv6.mp4",
+          "sha256": "fd9a06110b64736aac61a3f66168ed41120d0bc7bfca94ad97b31200905737eb",
+          "size": 2823763
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
