@@ -1,0 +1,3282 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-virtual-live-mc-voice-release",
+  "kind": "virtual_live",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-16T23:06:15.664553+09:00",
+  "repository": "Untitled-World/untitled-virtual-live-mc-voice-release",
+  "publicationCommit": "4533742afc8f75b12f0213d2833bdf15c85b90be",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "73ddae2c3c7f63cf47aed5f7f9d4e35a",
+      "catalogFileSize": 443352,
+      "downloadedBytes": 443352,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_1",
+        "sha256": "af9aee6c53c4baf68f954223e6c1d95d838228d07304f70a2ec73ea50dfbc48f",
+        "size": 443352
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_01_21_piapro.wav",
+          "sha256": "5dde7a3f87dcb3246fa87a219ceed22921cb7472e00837785d2cdd5707a2df1e",
+          "size": 315656
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_02_21_piapro.wav",
+          "sha256": "b2a0e864931cd69fbb0e3cfb9be4bde7a76e64e9eead73111990845e2a0dba1c",
+          "size": 371960
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_03_21_piapro.wav",
+          "sha256": "bee246bf7be56bcfba99aae86fde4cd4f756b80d38eedf48865a6f17d5d5ad97",
+          "size": 282498
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_04_21_piapro.wav",
+          "sha256": "c237ffac722dd0bcdf4131cc612862a1432bce5af3f7ca310cefb03422ab1cf2",
+          "size": 612150
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_05_21_piapro.wav",
+          "sha256": "c74884c8c4c2d0d65e130e55d4075d6358ade77253d0356b60cd00c9f98d99a4",
+          "size": 453968
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_06_22_piapro.wav",
+          "sha256": "744597b3a33e2dd2ef1e43657ccddba30ca935d4e815d18555a99790816e9fee",
+          "size": 701326
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_06a_22_piapro.wav",
+          "sha256": "e2d0f5d51c2dd9b4bb2105452d6cf9297d0afef61a1c6e298e3d455f50ea6e00",
+          "size": 352844
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_06b_22_piapro.wav",
+          "sha256": "c015e924c21003ecaa9ff0672857136130717ae7c576445ec437dc632c9b8c32",
+          "size": 323452
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_07_25_piapro.wav",
+          "sha256": "20decfafc598d4aa5a9ac115a450319064f6dcc6c46434dd69df8e7bb8f3704d",
+          "size": 279382
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_08_25_piapro.wav",
+          "sha256": "f3727d5b80533006341c5144ded0c035d76be2fda2f0b2c445c860e0f8537b94",
+          "size": 363804
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/voice_mc_release_01_1_09_24_piapro.wav",
+          "sha256": "6c1229eb8b6f9645242e6c108a08e3359b29c66e74fb71adecd5871cf9be37ba",
+          "size": 443862
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_1/SoundBundleBuildData.json",
+          "sha256": "246cfc8f0d9d64c7c0d20ea8c3adf2177b7eefc19e2efab713c0707a49a9eec5",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b7bbc4ab3f2b1fea3045ca818b314cf6",
+      "catalogFileSize": 290083,
+      "downloadedBytes": 290083,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_2",
+        "sha256": "11254aeb5ec58f9aac394038375bc7ab0738df8a0e1bb50db9687fe2056666a1",
+        "size": 290083
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_2/SoundBundleBuildData.json",
+          "sha256": "ff3c7551c85a0c02e6da64f97f945d05ecd956a3ff21ee51d3eb1903b12782c7",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_2/voice_selfep_piapro_21_10.wav",
+          "sha256": "37e93b1d2c47f4b2702febb3580b035ac0354707c6433f48bb4abc02a9b5fd87",
+          "size": 407422
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_2/voice_mc_release_01_2_01_24_piapro.wav",
+          "sha256": "103dab5249bd4c6fabc4d9a97513c9e50537929a2e5bd3db8bad1e2f09478cef",
+          "size": 465588
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_2/voice_mc_release_01_2_02_21_piapro.wav",
+          "sha256": "c47e225ea5cd2dd6f195fa6ca09f7fd977e4481579095ca86ddb85141e68dc65",
+          "size": 549192
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_2/voice_mc_release_01_2_03_21_piapro.wav",
+          "sha256": "9a1d72f16ffb0fba3f09c82e93e293afa24d931a5897d5668d8c631c7e71cb37",
+          "size": 657536
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_2/voice_mc_release_01_2_04_22_piapro.wav",
+          "sha256": "f99c3559923a6c38e93807805fc15702e010cad7bbe06b8b915fbde492c00fb8",
+          "size": 418214
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_2/voice_mc_release_01_2_05_21_piapro.wav",
+          "sha256": "233212eeef6622d4a664a6c24146d244729fe8f3c2123960c44bdd48c68f4e28",
+          "size": 429474
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "90d226514c74992a16563f7c5c0141cd",
+      "catalogFileSize": 96022,
+      "downloadedBytes": 96022,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_3",
+        "sha256": "4400da5e7d33ca8cc4366d81fa39bb271a8f6e11dfb5d926918914976f739a08",
+        "size": 96022
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_3/SoundBundleBuildData.json",
+          "sha256": "eb1ffe397f055fceb7723aae790631c9f2f708dcaeb14961f2e9106b322df454",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_3/voice_mc_release_01_3_01_22_piapro.wav",
+          "sha256": "a3f5a3f6f5bc5d7878bbfa2f0f7770bebf3cea32fa89fb68a442625254c10f83",
+          "size": 168778
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_3/voice_mc_release_01_3_02_24_piapro.wav",
+          "sha256": "27b6b7bdaa4e41858fed5803e51f4c9c447f555fec3f8b1f3fd965eb6ef3ad0f",
+          "size": 257680
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_3/voice_mc_release_01_3_03_25_piapro.wav",
+          "sha256": "417bec1041dc860d0046ab4be62df7d70f160594f96a216a8415ca3be5281c21",
+          "size": 513638
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "925da4ef08d5ab531f168ae31bdb98cd",
+      "catalogFileSize": 195147,
+      "downloadedBytes": 195147,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_4",
+        "sha256": "db57cb5ca203296472caf1d3afe1f3e419f732d3bf60028d15ff72e7e7232f32",
+        "size": 195147
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_4/voice_mc_release_01_4_01_23_piapro.wav",
+          "sha256": "1b837efb7c1ae021618c02177efcfcd7098a21e992b33c3a17c3a74dfd619f0a",
+          "size": 534172
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_4/voice_mc_release_01_4_02_22_piapro.wav",
+          "sha256": "3e83ddf1ad7b965e1bf20b799f5bbf60be03164c61134680e26d062b0f0b2aea",
+          "size": 399116
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_4/voice_mc_release_01_4_03_21_piapro.wav",
+          "sha256": "cb68d04187db182b520331476ad3796d6de05cc18a54668cffedf4140912e398",
+          "size": 334772
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_4/voice_mc_release_01_4_04_26_piapro.wav",
+          "sha256": "248844871f5bc572b2e03c2a0c0e605241db9346ae6d5349d9e8ef54874917b8",
+          "size": 143942
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_4/voice_mc_release_01_4_05_26_piapro.wav",
+          "sha256": "a2b4c027d238b7f80ecd7d48a4deed2127bb386ef901f1b8a62ce243275e1c2e",
+          "size": 273640
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_4/voice_mc_release_01_4_06_23_piapro.wav",
+          "sha256": "362b817f69443f1b2de5c928d6f6ade266ff5e4f53c5938c198767bcaa78c67e",
+          "size": 278782
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_4/SoundBundleBuildData.json",
+          "sha256": "612a62969d0443167c413ae65a14342570a03bbfa657b1313661c3c3fec7611c",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_5",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c6548d51d029d393961a52a4b51d9843",
+      "catalogFileSize": 171360,
+      "downloadedBytes": 171360,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_5",
+        "sha256": "a56d0847cd43353d546c9a6637fa70cac6b8a3349b7afafc7fb59eea53da8d38",
+        "size": 171360
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_5/partvoice_12_021_piapro.wav",
+          "sha256": "c4d6a22056fecd8957925cf9a2a6221d603bad1ea27defb1d3e8794bcfbe71a3",
+          "size": 17664
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_5/voice_mc_release_01_5_01_23_piapro.wav",
+          "sha256": "d013fda11018815d157314633ccaf77a8386e622a0e4105c0e68f92cb41070ec",
+          "size": 323708
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_5/voice_mc_release_01_5_02_26_piapro.wav",
+          "sha256": "ef9f1810df0812a979599642701a146caa471490ec55503917bb9921046024a0",
+          "size": 330494
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_5/voice_mc_release_01_5_03_25_piapro.wav",
+          "sha256": "0322a6dda66a3dd4aeb92de4c0d2f3fda3df711a66f44459dc4293706ce1438f",
+          "size": 401332
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_5/voice_mc_release_01_5_04_22_piapro.wav",
+          "sha256": "8e4f222dff65784fc0858a9c315b48b0f3c5010649c524f8ab4ed738a7e69d42",
+          "size": 631932
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_5/SoundBundleBuildData.json",
+          "sha256": "c3ef643dde8450e6349ef8c2df0e70a42191905c22e38e096f6c25e636c6f280",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_6",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "fb05597bd63139004f2f52be94740e5b",
+      "catalogFileSize": 73473,
+      "downloadedBytes": 73473,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_6",
+        "sha256": "2aa7eb70ca46af73d0c0d0baf1a4812e80d2463e8dce5923f5811d72dbb3448e",
+        "size": 73473
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_6/voice_mc_release_01_6_01_21_piapro.wav",
+          "sha256": "0b30b3dd04907023eeb15966ee93841c6eacbda8749381741dfc7b2544011d96",
+          "size": 582176
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_6/voice_mc_release_01_6_02_26_piapro.wav",
+          "sha256": "039ad3e5bb70257b711d4cdd6ec7cda7e9650b8d2bf6e0a493f7316b57eaa02e",
+          "size": 122060
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_6/SoundBundleBuildData.json",
+          "sha256": "3996f756c0287e258e5c2c2d41ad9a4e641a5e30e054c2c97190454343d30209",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_7",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c961a4774a83853adc0d1a78e3e063bd",
+      "catalogFileSize": 307186,
+      "downloadedBytes": 307186,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_7",
+        "sha256": "6037516076f2e2f4f64582dccceb644a3786c797bbb0ca08b995a4305de66557",
+        "size": 307186
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/SoundBundleBuildData.json",
+          "sha256": "73175729bdd6f157c8e7681c1b920e3732ea4e9abf36d67c71397f75e77ecbdf",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_01_24_piapro.wav",
+          "sha256": "ecafb2cf101e66b40511007ff1f1743f008ec19d3e4427454dc69c5e471a8f99",
+          "size": 490264
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_02_22_piapro.wav",
+          "sha256": "1d9bdb4120466797f339ab48543ba1b4a482d6fe439b7f22f2582fbf186cdc6a",
+          "size": 321354
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_03_22_piapro.wav",
+          "sha256": "b8d8dcd1a95c7b056abc402b163c533b9a61ebaee19998a12807c2e14b6ae868",
+          "size": 388922
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_04_23_piapro.wav",
+          "sha256": "a220cafd8f93edf8a9f90940ab4b4dddbfdae512d2ece059615514a83228ff13",
+          "size": 564154
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_05_25_piapro.wav",
+          "sha256": "52a26716a545ce3fe5628ecbaf42d9b892a0d4fd3c06a53b71b72e498529bbcd",
+          "size": 323940
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_06_26_piapro.wav",
+          "sha256": "b5876543a6af874898f10b600ab6450b072a75f3079c7f669f5ed2f7ec920aae",
+          "size": 327788
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_07_24_piapro.wav",
+          "sha256": "09a92ed98d6c192aafb5bd08fa9e06e98ceb002d94310fec0ec4f58b91a05e2b",
+          "size": 463626
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_7/voice_mc_release_01_7_08_24_piapro.wav",
+          "sha256": "fcfad564566f28f6c896d86d713ef2afe6e4ad94ad756b7e3dc45d9d61fb54b6",
+          "size": 232250
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_8",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8666f335aa2abfdd88c8a144421689ae",
+      "catalogFileSize": 193699,
+      "downloadedBytes": 193699,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_8",
+        "sha256": "7ec80456e065bdaa00260cbdd058fcc10b801dfd4dd4ee2b50e3eed1152407a9",
+        "size": 193699
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8/SoundBundleBuildData.json",
+          "sha256": "e84601f5616c2e76f299a005a1c74c3aebd6e24947779c517a913e099830c973",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8/voice_mc_release_01_8_01_21_piapro.wav",
+          "sha256": "9b933064541c04836252996702ac0e234fe31bc2ebc761576ba9befe1962f454",
+          "size": 381256
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8/voice_mc_release_01_8_02_21_piapro.wav",
+          "sha256": "64e77134936faf025132c55a739e4f6ca83063975d82491dd0da5af6e76db49f",
+          "size": 563190
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8/voice_mc_release_01_8_03_21_piapro.wav",
+          "sha256": "520d729a27ee8909ae187481c84819cdaf04568663e978fc0383552f0110220b",
+          "size": 736178
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8/voice_mc_release_07_4_13_21_piapro.wav",
+          "sha256": "ae3ab1e2127cbc493c6a9f6bb464da991e06776daaed0f33ea1df6449be911ce",
+          "size": 267280
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_01_8b",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c5f257dc81daf201449a97d6201e015e",
+      "catalogFileSize": 193778,
+      "downloadedBytes": 193778,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_01_8b",
+        "sha256": "d9af26b68b02bc2536b8a565214aca5291c994ee84ee187bcb797f2f299aa9a9",
+        "size": 193778
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8b/voice_mc_release_01_8_01_21_piapro.wav",
+          "sha256": "9b933064541c04836252996702ac0e234fe31bc2ebc761576ba9befe1962f454",
+          "size": 381256
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8b/voice_mc_release_01_8_02_21_piapro.wav",
+          "sha256": "64e77134936faf025132c55a739e4f6ca83063975d82491dd0da5af6e76db49f",
+          "size": 563190
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8b/voice_mc_release_01_8_03_21_piapro.wav",
+          "sha256": "520d729a27ee8909ae187481c84819cdaf04568663e978fc0383552f0110220b",
+          "size": 736178
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8b/voice_mc_release_07_4_13_21_piapro.wav",
+          "sha256": "ae3ab1e2127cbc493c6a9f6bb464da991e06776daaed0f33ea1df6449be911ce",
+          "size": 267280
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_01_8b/SoundBundleBuildData.json",
+          "sha256": "e67a9739172bc9afa8865313a145b9660c8e00b997cc82deb923c940a26ecb6b",
+          "size": 394
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_02_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "d06309f9dee7b01f048e6f26fd6540e3",
+      "catalogFileSize": 570771,
+      "downloadedBytes": 570771,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_02_1",
+        "sha256": "6786d7f4f94735d7fb6eab242ca722c5fc5ec128ed09cd6f1ac175722b437c79",
+        "size": 570771
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/SoundBundleBuildData.json",
+          "sha256": "cc5ef1a44c5bc04413c94b215a09ec74d2edc7d36e1d5fe531bdbbc87ab6b2f5",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/system_livestart_002_002.wav",
+          "sha256": "13522e439ec2fc4b1840cde40d74d6ebcab9fbc85320dd38795cbb739e843190",
+          "size": 310124
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_01_02.wav",
+          "sha256": "54120681a87b1cad3a5606a9bf3ee266ef723743fbf88df3b849cc1a7ba9c628",
+          "size": 613186
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_02_24_band.wav",
+          "sha256": "94baeea797cc1f09c0521002106a4c1ae5e1a76eb4158b721cd9ac60f1765c08",
+          "size": 388936
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_03_04.wav",
+          "sha256": "2684ed05c026b726321396bb51028ffac63f65f2d19068665b6299488fb59b86",
+          "size": 423580
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_04_03.wav",
+          "sha256": "d7e7159261b643324e89650d52b97534702157aada2009a3dafb9e91c2598eaa",
+          "size": 507644
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_05_21_band.wav",
+          "sha256": "8e1ac780b234e2c8b1ddc70155a2043ec187710874af938ba7006fd25db1b045",
+          "size": 332054
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_06_01.wav",
+          "sha256": "185eb774d0b9230e5a3cfb2b9692b459cce535c06d1f2796348b5bf24e32434e",
+          "size": 448096
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_07_01.wav",
+          "sha256": "3a2c8c21347f50c42c4abd3603fbf9afcc9d136847b29c65b9dc929f66a7c7b4",
+          "size": 664246
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_08_01.wav",
+          "sha256": "33a25ac1e8ea9c3f6f59b36ce888657614516c31a8f1258a47a5417d65ad2594",
+          "size": 662378
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_09_02.wav",
+          "sha256": "bbb10e0f590e9ff883e3896c8da225966728ad868248c01899bc3431c42ea4ed",
+          "size": 372198
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_10_21_band.wav",
+          "sha256": "e80591477c529eec6cd0cefd2e39e8e79b9eff5979f80270ea8c136dbbb46a97",
+          "size": 476468
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_11_01.wav",
+          "sha256": "7ba65d9fa50518ddd3a584e4775b6eac9813d35fa11226b65b367da7a993f41e",
+          "size": 53580
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_12_21_band.wav",
+          "sha256": "6556742386f6034c07ffe0445e96c09c0c15c7693eafb59725b8395cfb682e6d",
+          "size": 416702
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_1/voice_mc_release_02_1_13_01.wav",
+          "sha256": "ba3f2ce8758016f169c06f2bd8ffc1bfa62f0cd4311ca3449fcf00034429e36d",
+          "size": 84964
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_02_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "150208093388441b6bbf7cc673f505fc",
+      "catalogFileSize": 392943,
+      "downloadedBytes": 392943,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_02_2",
+        "sha256": "f09d935314f9598f0d74a75d15e90bc808084c558520947b9748b7469fa10c4e",
+        "size": 392943
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_01_21_band.wav",
+          "sha256": "0b2fa51e8c1df1dcfa30f971b7943ac70eb5763a2eceb324bb0752f228da7b18",
+          "size": 305582
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_02_01.wav",
+          "sha256": "3e14b4e4ea70521b568db69c946cb13a2c0179f4d26dd73c3c8b50ddd6e628ab",
+          "size": 56610
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_03_02.wav",
+          "sha256": "1bbaf8ffe5a3b3c1bdd16b15b972d25b492e3e9fd562e5585eff9cf82dc3f5e2",
+          "size": 212512
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_04_01.wav",
+          "sha256": "c740b2a466660c5774d4736e3e9a7fbcbe3d28f981b8a4b3f9938e196fa04bcd",
+          "size": 823532
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_05_04.wav",
+          "sha256": "0fba6738c9c9598409caf05896b53e97ddf667d4dc619e81f125fe3439a7525b",
+          "size": 149988
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_06_02.wav",
+          "sha256": "a8ea31b8d2ed8a7402af044350db89a3d4c22187d4cca17b18a5bee5747dde89",
+          "size": 649212
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_07_01.wav",
+          "sha256": "25e752e5d2b4e8957ac482a4b09e3a592fb5236ca0cb155f72ff48784f2a8e6c",
+          "size": 284958
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_08_02.wav",
+          "sha256": "fbc00b4d74b99d89f35bf2f80fb48ea9efcd1feac3936974e86e3139c2536d93",
+          "size": 743720
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_09_03.wav",
+          "sha256": "37c7c4a3812cf9fcc5fe59dd5ba405b1733dc4ddb8a66d05db0a0495f4946fb1",
+          "size": 314062
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/voice_mc_release_02_2_10_01.wav",
+          "sha256": "af26e947746cdd926ed063fd4d6c74ecf021809b2b3f4263d9ed76d213f47f4d",
+          "size": 399714
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_2/SoundBundleBuildData.json",
+          "sha256": "b64ecb701db893fb36a13b83cfd633ac36020c004df8fe86abd741c9a76694fd",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_02_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "e120be45c723c8e47a0f63d478a94324",
+      "catalogFileSize": 504005,
+      "downloadedBytes": 504005,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_02_3",
+        "sha256": "519d3121cf76da240862c74de0948bb4fedd7be08b31a706cd24bf41087b4f23",
+        "size": 504005
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/SoundBundleBuildData.json",
+          "sha256": "098536ae7dd95b36d65a823e4df6b06e7a8c5cdcef286271b877848fc0617f7e",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_01_01.wav",
+          "sha256": "8e0ebe35025779be3dbbe8f7bfdcf89f545a14a97e7225e521eda11cd29dccb0",
+          "size": 313132
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_02_02.wav",
+          "sha256": "39b490b015bc2ffef66208d0ccc9530cfdf4647a0c610230b6764cafccdaddd9",
+          "size": 483914
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_03_24_band.wav",
+          "sha256": "e80e4355c9e7423209de4f56e40e9827b86fc21deddecbcd280dcd4c8338e895",
+          "size": 199324
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_04_24_band.wav",
+          "sha256": "9f0dc383336dd58c3501698033602666c002ca526efac0cf27227cc9450a173b",
+          "size": 432154
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_05_02.wav",
+          "sha256": "c2900a8572ced2a5e40da9c99385a7fd3185ff28e4c6e60c3bb1df21826b65b1",
+          "size": 682522
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_06_02.wav",
+          "sha256": "855efde7322d3858b78224b8983c6234c12787853a1b7c4a2bbcf6b035e48507",
+          "size": 842268
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_07_02.wav",
+          "sha256": "d27eec53e56337cbf6696de02fc2a2aa64ab843b89103063c89b78cb4a1da879",
+          "size": 199312
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_08_01.wav",
+          "sha256": "1f45f3df7ed3a4e6aef93c65671fe71bd83c7fb81995332e24f0ea49e8980131",
+          "size": 357842
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_09_24_band.wav",
+          "sha256": "011c2f735f806a12192659a6a5420f2d5453c79509244901615456b18ae09fca",
+          "size": 451102
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_10_21_band.wav",
+          "sha256": "6af5b631a9858ca28130fb871e9fe02000fb22751ebe43621fa621460665b8b9",
+          "size": 467682
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_02_3_11_24_band.wav",
+          "sha256": "7a7f9298edb286759029a82bbfea3f7b77a664f4d90711a978ddec6a7adf2ecc",
+          "size": 160232
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_02_3/voice_mc_release_response_band_01_01.wav",
+          "sha256": "a41116747454c9f7ba7351d3cd156bfa83dd568e2c9d23ddd8e2c93d273d6b09",
+          "size": 505484
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_03_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "6a46ad5669b7e533c3cb80ed1c661c0b",
+      "catalogFileSize": 643128,
+      "downloadedBytes": 643128,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_03_1",
+        "sha256": "fddf26881a75f397b7c002101569dc58a72165c4fcd57ea61615856aa61cb0be",
+        "size": 643128
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/SoundBundleBuildData.json",
+          "sha256": "08bbcf4b278eaed724b217b9b66edd0d94c3e33514584afd0fe04ab7c050b9bc",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_01_05.wav",
+          "sha256": "1cfc0db7a91251a02d72eb32b77251990c39a433e4263a53f1027aac0fddca70",
+          "size": 841114
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_02_22_idol.wav",
+          "sha256": "672c505d39f7f353a5170b7f95a3084295c92991795dea8f57c951f68f5615e3",
+          "size": 453346
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_03_05.wav",
+          "sha256": "7a41dabdcec67f712bc796f16fab69c5c4b0c0c29a681838bb1a56932be02be3",
+          "size": 559382
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_04_05.wav",
+          "sha256": "1ffd439a017fc33b856d2b15d0bbb83f194443107470b276a9d0880fe8ac1631",
+          "size": 661472
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_05_07.wav",
+          "sha256": "5d7091a5887863698c450e2ea0fd688b2f6996bddbd932c27643157e8c9e3fcf",
+          "size": 761384
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_06_08.wav",
+          "sha256": "4efe72f997da99400fb3d84bb93cfd4e5185e8f32b3231657877c4765593b4db",
+          "size": 565332
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_07_06.wav",
+          "sha256": "6422aa68f1a4234cbd0870b41227314b04ccdccee2b1b8c06b1eca53586dc14e",
+          "size": 418000
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_08_05.wav",
+          "sha256": "ef8b14d39971ca0bcea5baf78b9ec31fe251c812b11bb17e82de663f1b1df46b",
+          "size": 455158
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_09_07.wav",
+          "sha256": "843a9362d943b2036ea5d6e66b25e84b2630645d4c281b352bbe40ffef250bb8",
+          "size": 490192
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_10_22_idol.wav",
+          "sha256": "a93b7cb8653faabea111ec2570068c53d98d0b1f252829d5f0edce35bcca4729",
+          "size": 315458
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_11_07.wav",
+          "sha256": "b7f00be65ca4e730c38cff71068388f3bc8e42875aa54db2294482c184162756",
+          "size": 484062
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_12_05.wav",
+          "sha256": "0556ff3516ed7f7c7e38f323e0e21202fd3725cdf6c3a30fc7765c91feb94d53",
+          "size": 264102
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_1/voice_mc_release_03_1_13_05.wav",
+          "sha256": "528f73139bf21a1aec598a0f01e3b95a43cb27e86e02b8fe3ee4fe99b14b5642",
+          "size": 230130
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_03_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2ab58d1adfa6247afd446a2a851afcea",
+      "catalogFileSize": 414548,
+      "downloadedBytes": 414548,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_03_2",
+        "sha256": "8777644c7161b89e5c0a00b7f59775b918cadd45a46cebf4f5f077c589b509a5",
+        "size": 414548
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_ms_idol6_32_21_idol.wav",
+          "sha256": "7db4f7fd7197c0865eb20d4e95e2fca3c8c4c9967931fe33824ba999eb140f2c",
+          "size": 252064
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/system_result_clear_021_idol_004.wav",
+          "sha256": "bd7f23c7eb4827d7a3662a560df02101be41105295e0b623125822146ee57813",
+          "size": 213252
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_01_05.wav",
+          "sha256": "066427b568dfcafe79c485740368b6085f5c99aedeb41ddc31a39e53393530e9",
+          "size": 276998
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_03_08.wav",
+          "sha256": "3e4489ce725bc2a51709e8489906586ddaef5bf180b80a6db82f4804a593ad37",
+          "size": 184672
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_04_21_idol.wav",
+          "sha256": "56c0f1af0b80a543c75a45750136817b0dc4eb88208ecd43a8aa36283a0267d0",
+          "size": 277764
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_05_05.wav",
+          "sha256": "d917f6cd895cb8c5fd447d703eaddf9b878416f21eb4d9d9806d27f233564647",
+          "size": 602824
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_06_21_idol.wav",
+          "sha256": "97a11c8362be95d78c9302d2c248303f47db0f306194589213d480e7fc9b1d13",
+          "size": 332656
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_07_22_idol.wav",
+          "sha256": "8df30f00cbe9331ace0cae39a14c11ef055e20f510007317c51e28a25cda0304",
+          "size": 445114
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_08_06.wav",
+          "sha256": "aeabdb1bed16b8c440ff53c332e713e1c04e3a095fd1e0f925ef65f4bdc2050c",
+          "size": 505272
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_09_07.wav",
+          "sha256": "be5d530fb16aaf517ae49e1818bf6db13e7737b0bd55bb0efa87e427344b7009",
+          "size": 537186
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_09a_22.wav",
+          "sha256": "dfe4429dbcf26364b1fb5c998d6195a7b50ff93a71caf45b12aadfbb90ec6761",
+          "size": 69426
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_10_05.wav",
+          "sha256": "804f16ae5af8ec8d688a7a69c1c6085ea06889db6a6f9d4dcdf0b1017afd48bf",
+          "size": 306644
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_11_07.wav",
+          "sha256": "07d663c5bee5596a9fe421d0b2754da4f023f0c82585b7a9b089e47432d5c171",
+          "size": 81518
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/voice_mc_release_03_2_11_08.wav",
+          "sha256": "f159adf8705e19084b7679d44dd5a8096bf3b4459e828bee3f79efa60c5c8049",
+          "size": 108168
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_2/SoundBundleBuildData.json",
+          "sha256": "0454054bb7cba55dc9adc07d55dcc79e330fd7c53d6c77cd56a45cab9ed18906",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_03_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "60974bf19d2c208b147ec0e52288235d",
+      "catalogFileSize": 778005,
+      "downloadedBytes": 778005,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_03_3",
+        "sha256": "434825be812f160c98bfdc5a790ba098ddd7bfe19dc4948ebc78597f19f6d5d9",
+        "size": 778005
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/SoundBundleBuildData.json",
+          "sha256": "c3f5ba0f099958a2654ad75e53739a07a52cfc7c390b3b9e8ab025049b5da3b6",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_01_05.wav",
+          "sha256": "0cbf7b53654b1b016c92a5e6a4457ad82b8d6f82ffa5dd477af9ac3aa0707b28",
+          "size": 753518
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_02_05.wav",
+          "sha256": "2c89adb6ff571e3f28e59ab99b130346441db9fb525d66ec257de80ec370f969",
+          "size": 175842
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_03_21_idol.wav",
+          "sha256": "a7484ed4a183439316590ec9edc001d63e7e4da97fe9d70ad5aedb3af79bf927",
+          "size": 318900
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_04_05.wav",
+          "sha256": "285d86e4014e32489695fc1ae73ab33da397f09b90448a57f3147a6a05763469",
+          "size": 373958
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_05_06.wav",
+          "sha256": "051e446fb2d22aea40c6cc58f2959dbf18dc05fdf33f5c40da4650c929e732d2",
+          "size": 225156
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_06_08.wav",
+          "sha256": "e18b8e23d4dbe6e8389ea6f3b49c93d08a2b1092196c5ac5248884d83f67b21e",
+          "size": 473070
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_07_07.wav",
+          "sha256": "98ae3f85720c40ba744371776f6ca9e1c80db28e3f8a392482e32b29990ace9b",
+          "size": 682580
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_08_06.wav",
+          "sha256": "7870a825366c1745b6b05716a23c2c01d20b571910bf1a91c7f72125fda7d399",
+          "size": 784026
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_09_06.wav",
+          "sha256": "b6a5ffa662fcc24e7a4767d73376d7b2d422d9d26a70ddb52a31d5a84a76a4fd",
+          "size": 129436
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_10_05.wav",
+          "sha256": "b8d61646bac738aa756261b4f699105b85aa3047b5888a6b2511653f0e098dce",
+          "size": 99202
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_11_05.wav",
+          "sha256": "0d18c9026d80783adfa6088d050a2ddd4f639ea36d95f4b3575d135dceb33b2f",
+          "size": 774772
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_12_05.wav",
+          "sha256": "ad10fddd7b9b2234609404c68c9437a71b2a15bc321b97f581e97b58bc96279e",
+          "size": 357104
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_12_06.wav",
+          "sha256": "94cd6c95fa2322c85f644df5e0bd24ba3783ab6ba44ca879c3f99347184e31b6",
+          "size": 354116
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_12_07.wav",
+          "sha256": "4939a0b226fca056b566a9e3e2f760171bfe2bc6de150394128f27aed6f8ed59",
+          "size": 361760
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_12_08.wav",
+          "sha256": "1a6ad13741d5a589685098c844a3656d6c8f81d7622a331a49d40431b23fbd48",
+          "size": 361530
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_12_90.wav",
+          "sha256": "4939a0b226fca056b566a9e3e2f760171bfe2bc6de150394128f27aed6f8ed59",
+          "size": 361760
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_13_05.wav",
+          "sha256": "cf0613a2d1ab8684f1c22525fb266474f2d173621e584198fdb90dc87bc2d11e",
+          "size": 413776
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_14_22_idol.wav",
+          "sha256": "e5a80d3e18e2bc6604a0bc017c8d229546df3ae7f4906322be801c0b8b15288d",
+          "size": 214960
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_15_21_idol.wav",
+          "sha256": "d025ed7091556f5f8b414fb3c304bee4a2c2b47c02f4efeb3f91a621dfe877ae",
+          "size": 382462
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_16_05.wav",
+          "sha256": "e9c3e483fb7562b9d056941202ef3c5a3ab36df18d3f6dc5ea62d19ce71070aa",
+          "size": 142004
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_03_3/voice_mc_release_03_3_17_22.wav",
+          "sha256": "c5fbf50426aac1699946dfe7c15c4e9196b5a9ca324c3ba17b4dd8d042599127",
+          "size": 130424
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_04_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "dcccb5788f0ffdbc96b5d3d7c5e9351e",
+      "catalogFileSize": 430674,
+      "downloadedBytes": 430674,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_04_1",
+        "sha256": "860cb54ea521086bd53ddd7b29ee4b6237cb462c1160ef48531ada4a641dcbb5",
+        "size": 430674
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/SoundBundleBuildData.json",
+          "sha256": "b845b22692fdb170ca3eb81250b1b4b496f0ab5e3e6712ae82e9071b01d7e30a",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_01_10.wav",
+          "sha256": "97324c5cf806a96ab4a60378237db695197e630863fd1e0c47ce99a1493d2a90",
+          "size": 443400
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_02_09.wav",
+          "sha256": "143d7abaaa16b09e8abf8a40b1ee68a59c0ad9b3ea0308a8dd7ab7bef6db6654",
+          "size": 907610
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_03_10.wav",
+          "sha256": "6afff70e9c07cd4a6f15451273ee3ac79b5eb8a10c8b0e955e40350f04330357",
+          "size": 538332
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_04_09.wav",
+          "sha256": "2680ddbe06ab601b6e93b1f2f106cb1fcd2eebc06347b3803ce0b11c2291c1c0",
+          "size": 382134
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_05_09.wav",
+          "sha256": "13b3e24bff8dd8a293fd5333ef3b27b253a4886e8d3283e68d7e78bdc3bb83a0",
+          "size": 557020
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_06_22_street.wav",
+          "sha256": "fba92851492ec643c8ca6cf84849fabb0169615d884b8051ba121545617a8c1e",
+          "size": 463908
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_07_10.wav",
+          "sha256": "a0ed2d3253481f0120d8f752348b002492edd73a162534e46e4ee4692ede6798",
+          "size": 194920
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_08_23_street.wav",
+          "sha256": "0cd3240c379cdf3173719e58a2e9855df210d7841f7a571ae0f6c07658ad3828",
+          "size": 272450
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_09_10.wav",
+          "sha256": "1238147d7bfb9ddd41616645d9ddb2ae26d577eecc5150e4c8d193c95f5c04ff",
+          "size": 193172
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_10_90_len.wav",
+          "sha256": "e957f8ef10fe1a15428143a46f7dc1f74a4831b1febd722b65a1abe0db73a158",
+          "size": 84474
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_10_90_rin.wav",
+          "sha256": "3a5be16981d52012098d5da3e82a9d334f62a5861bb7f045fe79fd71bcb1ee8c",
+          "size": 83116
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_1/voice_mc_release_04_1_11_10.wav",
+          "sha256": "e5dcb9c12d7631a9815a9cc497dd976b3f1015682b79488bcddcd4ad2496f666",
+          "size": 214540
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_04_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "74f0ac81a0346ab8d02248878c6beb62",
+      "catalogFileSize": 548661,
+      "downloadedBytes": 548661,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_04_2",
+        "sha256": "c572e84d3ccfa819c6f8c26195e8be118dbe5e3ddaf1836e4c150870f6e07007",
+        "size": 548661
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_card_10_02a_42_09.wav",
+          "sha256": "dcdb670a6e4667fc8392c76c383b7959246a5cb3e46a9a3dbee8777fef768fb7",
+          "size": 200188
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_01_09.wav",
+          "sha256": "54c061e1336263cb88ca7b4348d98a50aed972dff30ab811ad04ee39b104c380",
+          "size": 402498
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_02_23_street.wav",
+          "sha256": "1cf711beba82eaa31966a949b7bb540f5c35cd07a8dd013daf747a7ed47874ff",
+          "size": 739564
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_03_22_street.wav",
+          "sha256": "5ab6b7640dc8df25074dee2ae0a4249503e7885760d111c334a9b713ac84c2d0",
+          "size": 188194
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_04_09.wav",
+          "sha256": "2b1180eafe6caea23f42e34cb0e8dac04d9ee1c8f65ad4c47d6420c772818271",
+          "size": 403404
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_05_21_street.wav",
+          "sha256": "f70751a4db6dff48804615d379c8d1de74154005cc01a1f703c68dbc51696be1",
+          "size": 416652
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_06_09.wav",
+          "sha256": "57392e291204e7fefc16347be8b37e62c32f5cd3e07e53f30ecf1275299847a9",
+          "size": 345174
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_07_11.wav",
+          "sha256": "762456eeef672ed7050c3771394906a12bdd4b78a8b0c679b6d244af15a8ab08",
+          "size": 241380
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_08_10.wav",
+          "sha256": "e2d7e2bf9ad20f769dfa3b56b4665d22394d66d4d39ed783a54c87331a163a77",
+          "size": 163844
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_09_12.wav",
+          "sha256": "221213dcfc13a775ccc279ca452e644396c298c58a3ccb3fb279a85844cdc8a7",
+          "size": 236624
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_10_09.wav",
+          "sha256": "cb1f4deb5fe52a8d8d6fbf146ca739acde0243414f27e3dffb7808600f7df778",
+          "size": 417474
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_11_11.wav",
+          "sha256": "affed0ab67fc9a9b1ca9983924fcaedaecad66767a10aa0e7b66997e35043697",
+          "size": 859910
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_12_09.wav",
+          "sha256": "6708289474d57911da34f63b418b1001b22e0f8b86d2926ce32962b1371b58f8",
+          "size": 67390
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_13_10.wav",
+          "sha256": "562ae57c2cb790f5ba951e1f11e0c80e85b193acc9542555d2e51c793b3917bf",
+          "size": 554010
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_14_21_street.wav",
+          "sha256": "2aec804e5064a9153f100a10ebd14fa664efdc07b7291e5a59d77680c3f6ca1b",
+          "size": 123920
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/voice_mc_release_04_2_15_10.wav",
+          "sha256": "17d1aa5eea24e9623e5a2ee0cccc511a43b601c7a55e7562cd1a33981b4d3d6d",
+          "size": 170956
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_2/SoundBundleBuildData.json",
+          "sha256": "3dc7de7d074fe0381df77bc69401914406d31e498300fca207ffe5507df8dd76",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_04_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "5bab8efa29518d055d753f00964b2d6a",
+      "catalogFileSize": 788912,
+      "downloadedBytes": 788912,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_04_3",
+        "sha256": "0b4440e80a1bd3688c923b173d2acafc24bcf7a0152fd4045cd36655bc143002",
+        "size": 788912
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_ms_street7_41_09.wav",
+          "sha256": "36755aeac88e92bbc8347336ff123d72d6ca03716c8fa1df8a064863ff3f6d8b",
+          "size": 63548
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/system_result_clear_010_002.wav",
+          "sha256": "5fd82e04e674ecde450d7ccb797a342296912b30585ce31faf3f7248f44ccbc6",
+          "size": 213616
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_19_09_0.wav",
+          "sha256": "63d7dcb777286530407af4a673a424974432fcb8276b8d6da01e9af26e595a2c",
+          "size": 233710
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_01_10.wav",
+          "sha256": "006d41e462870c7bebc53f09bf4516d6a638e4c197db7af9c8b7003c2799ffd8",
+          "size": 482892
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_02_12.wav",
+          "sha256": "88d8afacc02b7caf6d6296c9b5128035ee8fff28e73f07740248fefd3cd97872",
+          "size": 375222
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_03_11.wav",
+          "sha256": "13a9ac00ef1c55e233072f48ac4a885d72e9cde8154e992422ab57dbbc940417",
+          "size": 429438
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_04_09.wav",
+          "sha256": "627428e48bd15bf775071c05bf08ddcb203dd5cbfbbf30991c38f7870915f486",
+          "size": 457488
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_05_10.wav",
+          "sha256": "477ba1b79f3026ac0c3d1bee60b1e33f32c662cd64c800d6f2f2c339414babf4",
+          "size": 336300
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_06_21_street.wav",
+          "sha256": "000b62e1c1186eb080de7cdaf4751aecce052d5774e8e54c5fd914d253cb445b",
+          "size": 203628
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_07_21_street.wav",
+          "sha256": "c575d2bb88a77febffde7832dc861ed81791499e01cd11b43d3d9f9b95605114",
+          "size": 554600
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_08_09.wav",
+          "sha256": "8e45ef9354837bd0af4c8617d9e1b67ee29938a7e5343bb46c3c14597bc25e27",
+          "size": 611124
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_09_25_street.wav",
+          "sha256": "6db41eeac13097c66e7ca7dadafa2959de1e4329e8d2f47fb8f0f4a0201f9bfb",
+          "size": 300362
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_10_25_street.wav",
+          "sha256": "db466636aeeae538a351c57f2ac043208808aa3a2565b51065f9ab4910b3d058",
+          "size": 528510
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_11_10.wav",
+          "sha256": "735e23d6fa6a3793b8860b4024b9cf7182a7b11dea85b5abc8cf8137d4b77478",
+          "size": 671646
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_12_25_street.wav",
+          "sha256": "835d10a028667016c167250aab0b4e54fa0ccd315bedeab10813b7e055098ae8",
+          "size": 615628
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_13_10.wav",
+          "sha256": "82ad16f04255b8fd54ae3c48b7f3615f0768349aab5e2a8169a5eaa2ca4f4972",
+          "size": 271112
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_14_25_street.wav",
+          "sha256": "3cadff5b038deded7bf9938fb9eac3dcaa995a142dc9280f1afb5d3dd3f81d53",
+          "size": 208190
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_15_11.wav",
+          "sha256": "bbaca6c5c51c71f22a850e245ecd71432490a8f668b1c3556dc384f02a440c85",
+          "size": 355372
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_16_12.wav",
+          "sha256": "a8aace1f7fa56f21506c6a3d709fca42f74edc4999d62b8f7f6d3bffb3fa9413",
+          "size": 255710
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_17_11.wav",
+          "sha256": "acfc0cdabad66ee9717f92fe1983d49923e0eebddc002f54b5e3a028b147ecf6",
+          "size": 206604
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_18_21_street.wav",
+          "sha256": "e5dceef94484d0f33dfd6f70dc61e90e5a90422cf41e3bde6c61bc90030416a0",
+          "size": 360364
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/voice_mc_release_04_3_19_09.wav",
+          "sha256": "63d7dcb777286530407af4a673a424974432fcb8276b8d6da01e9af26e595a2c",
+          "size": 233710
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_04_3/SoundBundleBuildData.json",
+          "sha256": "35e513e8dcda00a58ed6b15211b2b4f0512e82a89497713f7057fcaf07dae325",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_05_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "64f52e983fbfc602bd7891aeef97186f",
+      "catalogFileSize": 660229,
+      "downloadedBytes": 660229,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_05_1",
+        "sha256": "7b0fffe80b0e7f2569927f431bbfa73fecd8d2433ad34d51ec8cbe80e2271c28",
+        "size": 660229
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/SoundBundleBuildData.json",
+          "sha256": "0225de4dd80fdda11dbb7615939df069f53f1c7b2653f5db4c2ce60ced34e7e8",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/system_livestart_013_001.wav",
+          "sha256": "5f5a9d848752c06045c91bf0a450606188b5e7f1f5a93a86c8d076a4ccb5f3fb",
+          "size": 215482
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_01_13.wav",
+          "sha256": "8ab6e8bcc98c9c04182861fb287b9bdae051d28116c6e1839624fb11d254f707",
+          "size": 512172
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_02_14.wav",
+          "sha256": "2f35eecbccf0ff9c230459b6424c0ce740399eaf6487b8fe154c2531419f03b9",
+          "size": 466906
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_03_16.wav",
+          "sha256": "0d0f0847b978ae769f4a6f34e1316336c1f6df0c8ffcc43213c8a0a8d844d434",
+          "size": 599844
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_04_15.wav",
+          "sha256": "9bb001c99e89239fb5d0afa948382f5b2660c83d77782e5465de9f8715e130cc",
+          "size": 380562
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_05_21_wonder.wav",
+          "sha256": "870a17d868593d38eb7a748d1240d06fd73744ffb59c572f4375a29e183de3a7",
+          "size": 337996
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_06_26_wonder.wav",
+          "sha256": "8e8b2790f0eb64718ca4ba478618d15caa16a595389e7b024e805a1f3b5928ac",
+          "size": 407444
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_07_22_wonder.wav",
+          "sha256": "80851e22c068f3d42e52a0111345b290294b0698fd74f558d08e0a340b7b1fb4",
+          "size": 297642
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_08_13.wav",
+          "sha256": "ce10c02f920e7cfd4b86d7e4e1aa3e6f75d66069d9c67f6808955c5e4de38690",
+          "size": 231334
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_09_22_wonder.wav",
+          "sha256": "b28772434624a70c8e40e06a38f0e86a0042cfa61b76a943254a86c926d72918",
+          "size": 442068
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_10_22_wonder.wav",
+          "sha256": "daa900bd30187293a11d26461ed47ffe66ad0d5f938d0075162100abcd936ebd",
+          "size": 386902
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_11_13.wav",
+          "sha256": "77aa29eea5e48b3f862b67d1716212c0fb0d210d38586e904fc880bb35115d37",
+          "size": 345988
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_12_13.wav",
+          "sha256": "2dfa38899b92901e658d87cc044042f2700c8e9eecfe348f0131f4feb92fd9b6",
+          "size": 582028
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_13_21_wonder.wav",
+          "sha256": "c9e110986d65a1ae7294065b5ce7e09545677b6dccc7b721c0b6517b44eb466b",
+          "size": 403056
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_14_13.wav",
+          "sha256": "bd790b4e473ac2f2ab2e3da6213d99e86da851ed4620cc5ae1de70ba138ec87c",
+          "size": 593384
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_15_14.wav",
+          "sha256": "80b9fdd019cb23b162f0919f134958d0deeb83ff794b0067e4bf0df81fabe849",
+          "size": 119868
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_15_15.wav",
+          "sha256": "b908acec9428bf812d43a0ce7afc61b9dc9a82cb7a2f89c82d5f35ade13b2f19",
+          "size": 115118
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_15_16.wav",
+          "sha256": "858e7b319da03413fcbd1be6c188b237d44725281fc7f912fa4da4d4cc85cbb8",
+          "size": 93996
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_1/voice_mc_release_05_1_15_90.wav",
+          "sha256": "865534d07b433cefe08bd2215b11c4b69fef58e8a00a5e001e36687ce1d95d24",
+          "size": 119868
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_05_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cf0684bda5cdcd602dbf38634fcb3351",
+      "catalogFileSize": 333743,
+      "downloadedBytes": 333743,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_05_2",
+        "sha256": "5dda35a3c5e4fad23c3458a055f0da11dd782c315aa03fb87fa5d4eb23435b60",
+        "size": 333743
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/SoundBundleBuildData.json",
+          "sha256": "4501c02fc93c3485f334b00f9430b553ad74867b449ebfdec168d6e1fc914dc4",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_01_22_wonder.wav",
+          "sha256": "5923eb4572b8a0c711961310dbe11dd8b2366d8f0055537d4a932ca00d82a151",
+          "size": 332924
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_02_13.wav",
+          "sha256": "7c898036d703ad62b1d3f744d268d8e4c437e954b3452155ca379e7b2411999a",
+          "size": 512496
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_03_15.wav",
+          "sha256": "5cd7395ac5581bffc477ac299154027a753918966533a5ab425d6dc626191eae",
+          "size": 315618
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_04_21_wonder.wav",
+          "sha256": "91e98f6367722470dd4398930127f9c80d73ab5e3cfe30b0b4ce6220c6147e9e",
+          "size": 546368
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_05_14.wav",
+          "sha256": "4855aad35a4b36d35bac758e330babad7b52c7cd250f21c8d3d0c983412d4c48",
+          "size": 270346
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_06_16.wav",
+          "sha256": "1ca1a0aaf8593144c661093374b90f62a2254d545800b870293000bb81e1161d",
+          "size": 590776
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_07_22_wonder.wav",
+          "sha256": "e863adecd6999103025c4b0e359b3fa9915ce24c84d13fc288c1f78c29b254fd",
+          "size": 303276
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_2/voice_mc_release_05_2_08_13.wav",
+          "sha256": "ca3eca807bde798ef321bbbf53affbd7bed5552eff56d1f62c1b0a4e2bc4c477",
+          "size": 465776
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_05_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8e83a17d365d1c65f576de90d5d4f452",
+      "catalogFileSize": 727905,
+      "downloadedBytes": 727905,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_05_3",
+        "sha256": "dede66129f5ea3d54a5a3675776501e897e7ea8b10b68745f6452b985d78c101",
+        "size": 727905
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/SoundBundleBuildData.json",
+          "sha256": "0d84707332983eae31a5dbaf8c5f5a785bb618e620763ed4f06ce717e5aa9f5c",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_01_22_wonder.wav",
+          "sha256": "f572350307ba27939ca1079ca07e41f549b687b0a2a1f5bdbce39d801f37fb6a",
+          "size": 368744
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_02_16.wav",
+          "sha256": "d0c8be9d1bde8463e6db376cefe0d8b0891bfc2109247a9bdeb59efe568b0b06",
+          "size": 303386
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_03_13.wav",
+          "sha256": "8119930af080953655f3af54f150af39c7ee52cdb0251b837014fd35bfd0ac0f",
+          "size": 451646
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_04_22_wonder.wav",
+          "sha256": "03fb1f8f3996c083e90eda841c916ada22d5396a0ddc341bbd28794232005931",
+          "size": 371664
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_05_13.wav",
+          "sha256": "85855f16d3fb1886a9a875c70dca9fa303c297ebf92c98dc8e3a351cd50d47a9",
+          "size": 921846
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_06_14.wav",
+          "sha256": "9165954ea3eaba8342e5eecfcb8b49f4e7570d10978bb98888e15f1d0769494b",
+          "size": 856580
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_07_26_wonder.wav",
+          "sha256": "0c721d97cd5ad15ee89cf46c63f4150a118fc935555d111fc7dc42f297dd6f90",
+          "size": 214098
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_08_26_wonder.wav",
+          "sha256": "2d6a67b18e06fa0eefea9bd947677824f6aec7a3e5a7c2236e9eb3258d67f02b",
+          "size": 474840
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_09_14.wav",
+          "sha256": "89e413d0675d2a2dd4822ffe33141e5f667f3c9bb3b545d905a9bfa9a3715883",
+          "size": 210938
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_10_14.wav",
+          "sha256": "0a5ab8453a9eecf34d7478e896f3afc862bfe93793dbf58f6bc96c672f3eeb5c",
+          "size": 908320
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_11_26_wonder.wav",
+          "sha256": "d0962d2357e8fcd5a193cb4f9e49b0c08513071cbe95d8e8195fa58480354f01",
+          "size": 353024
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_12_21_wonder.wav",
+          "sha256": "7864ace36d6a6a0962d382cb86c9deea21fffa732cc7145ca91b1974c9d8b978",
+          "size": 324470
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_13_14.wav",
+          "sha256": "797bdd9bf22f5a0efa049470f3a3bfebad195d71e873cbf092bc35079d2944a4",
+          "size": 540116
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_14_15.wav",
+          "sha256": "3edf995123bf7858e2beb550fe19d324e1ef06d15f6cdbf7dddac1b85302be81",
+          "size": 409378
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_15_13.wav",
+          "sha256": "787d971af1c5bea79fcdca0193206681592a3123864aaa7df1f02fdabbb5cecd",
+          "size": 600240
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_05_3/voice_mc_release_05_3_16_14.wav",
+          "sha256": "fb1de9043d790ad9974afaaf5857db241304d1ad298fefc2af250fd4d66095b1",
+          "size": 103064
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_06_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "18436319281c5a0b5400c40f7209cd3f",
+      "catalogFileSize": 571129,
+      "downloadedBytes": 571129,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_06_1",
+        "sha256": "8e18cb2c8fb0e72794311cb495d6431f1c579bd44cbae9c4be5968c5cde5760e",
+        "size": 571129
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_card_20_01a_05_17.wav",
+          "sha256": "1ac4bf4ea4df9d19453834e4448298ec5d121edcc94060a1b292b765a1856821",
+          "size": 32294
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_ms_night5_19_17.wav",
+          "sha256": "381d0384fb64e9ef0bdbfcbc21103fbf8cd2823770526cce7f50738496877ea8",
+          "size": 111268
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_01_17.wav",
+          "sha256": "471d233c6bc2cef5a08169b6599151b44ba271f99c417dbef21790f93ba21d95",
+          "size": 159148
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_02_18.wav",
+          "sha256": "9042b11cb0c8615b02d5ae7e73368669a1f88cee7c58c283cae6ff54e6c0d461",
+          "size": 523216
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_03_17.wav",
+          "sha256": "6e5fafbd726ea76ffd39dd49a7b23098e0348729b1b7310a3efc0b3e3655720c",
+          "size": 568698
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_04_18.wav",
+          "sha256": "300aebf77f9cc3cbcbcd0e054f0ab2ca9ca09e71fb453cb70b192b9dfced2d91",
+          "size": 300190
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_05_18.wav",
+          "sha256": "0df4bb842549c5bd88d540c5a531f89c121fe0dbf4f9c0b3d8ab73e2a7fce2ad",
+          "size": 674174
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_06_18.wav",
+          "sha256": "05f80ec6fc3288e6132c01666d265f126fea7e1f70b94bf32a344cdc9b57a40f",
+          "size": 357134
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_07_18.wav",
+          "sha256": "3d9cd89237b0009497dc8e8822c7eb5253f1de3142985159afafa9c2a502b957",
+          "size": 405760
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_08_17.wav",
+          "sha256": "3f6f20fbd9c57512577e91d017f6f953f2a14fde7ffa0c0a3208c44e8c89ea27",
+          "size": 267892
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_09_18.wav",
+          "sha256": "04cd0e654d84fb53355a439fd9f20fee222850c3f2f9bd48938f409d1e871c3f",
+          "size": 600296
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_10_21_night.wav",
+          "sha256": "259dba945937fd7f9a2e4e81620912aa5f314974c1bfc498a5af593008d5d3bd",
+          "size": 56114
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_11_21_night.wav",
+          "sha256": "9610c71728b779c87df282d9e7a0dcd9a26bfc54f2ff2936def6d7fcad4d6496",
+          "size": 487048
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_12_17.wav",
+          "sha256": "6742a551ffd46f0c49257c7b87d17ea51603095a41e72bf3d9213f2327c2f06d",
+          "size": 651996
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_13_18.wav",
+          "sha256": "e9d45e37b8a1c82fabec2a186f266351806c5e75ce74d8ca26c3e678eaab9cc8",
+          "size": 272668
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/voice_mc_release_06_1_14_17.wav",
+          "sha256": "520d5744c4963aa1a9ddb864fac9ded14b4bc717efcb54b2fe330c87c04abd3b",
+          "size": 271556
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_1/SoundBundleBuildData.json",
+          "sha256": "7ac656e72d5a80c717de32bcda17e3a38581edd24a3639dea86630298f582d89",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_06_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c1b703a08c9e6182da29cd301bececaf",
+      "catalogFileSize": 402637,
+      "downloadedBytes": 402637,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_06_2",
+        "sha256": "2a3250fea77bed8193d777cf18432ca62541d31aa907d327ae4646121c67200c",
+        "size": 402637
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_01_19.wav",
+          "sha256": "1705648e559643ca93f305ac1cedb309364783bd43bcbc9d03b3f17cfe7d8ee7",
+          "size": 408324
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_02_20.wav",
+          "sha256": "b0758483f5bc4509567d16c4cde93b79666b189c284a4c99f4f497e66bcbd04f",
+          "size": 466938
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_03_21_night.wav",
+          "sha256": "9f1639b2b4025a561e03b36d2888caaf6c66547554a61ce0a1d6d8cb9ab08e2b",
+          "size": 349360
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_04_20.wav",
+          "sha256": "1e076ff819981cb1339db42292c571894aef7a5791bbfe8c5586317a761035bc",
+          "size": 229622
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_05_21_night.wav",
+          "sha256": "bded513125f2f5813273d87ad0058066716d56e3c6c1a2751504f209b33fa492",
+          "size": 688252
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_06_20.wav",
+          "sha256": "adf3f1e3660cfd4ff78c4fd4c51153220b3419eb5412dc6c94feb28d0b335177",
+          "size": 410866
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_07_19.wav",
+          "sha256": "b4e91d5a9425aecde3bb8ed41a4b42fb8ee635670979bb448ade5ee50a9e16e3",
+          "size": 295278
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_08_21_night.wav",
+          "sha256": "6bb1547f6f9a2ce1029462f0ff97b4cf7734a5b9d44172adcd78c3ee01c4120d",
+          "size": 390686
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_09_18.wav",
+          "sha256": "78f79e3154acee4d230704e849fe2c85b70d8e7ae3853f2412b320147e319495",
+          "size": 371582
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/voice_mc_release_06_2_10_17.wav",
+          "sha256": "98dfd4d04cc0260958dc46c4dafbe8d977b586664a1e07974cfa17d844e83619",
+          "size": 441460
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_2/SoundBundleBuildData.json",
+          "sha256": "7342c8522100f936f992d62ae557b3590ceec79e2571b5d9d4a8802ff4678567",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_06_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "8248db84fc9aa89772e092a9e27514ef",
+      "catalogFileSize": 743847,
+      "downloadedBytes": 743847,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_06_3",
+        "sha256": "5c54a0203d71fdad2d0e56f96b8027db18eb94e3627e4011ee209cfe62808a4a",
+        "size": 743847
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/SoundBundleBuildData.json",
+          "sha256": "dcb15621fa0ad9fe74b56d7f0f0fce12f0cec19766d22a35e2d6f0f1c9b022fb",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_ev_night_01_response_02_18.wav",
+          "sha256": "cc3169a166c1415f1fc4aff68d19b291f6c4aebc5c48de5570b20a980e69cf98",
+          "size": 297336
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_01_19.wav",
+          "sha256": "bf51ad49274c2c6baa0fd078f66ceeb92ada72a780ae50cde830970c0049f309",
+          "size": 571768
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_02_21_night.wav",
+          "sha256": "9774faef5669fa198ec406e89f3af62f1d062ec3d7069d3b8777da01ee6f186f",
+          "size": 252874
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_03_21_night.wav",
+          "sha256": "a53b7e23d7d789a20dcae84df61346d00ef66a0840a66fb5c44b2ff7c113d88f",
+          "size": 520524
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_04_17.wav",
+          "sha256": "74fd80911d110648fe4857b82a35c565f3bc443b42e875f0e96f0d07063084f3",
+          "size": 840928
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_05_21_night.wav",
+          "sha256": "f50e86001de34efddc11d43d841a14fa88bec0dd1fed222d611b6aec517d4f39",
+          "size": 195000
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_06_18.wav",
+          "sha256": "07e729c1a1bf67a3d0564c4f24c5fb24209effc66e186be2faa6ef160f75374e",
+          "size": 224204
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_07_17.wav",
+          "sha256": "b9872864ba91f2508a40bc9bd0316635c6d3997bd941a256e9a86c31ca5d9fcd",
+          "size": 78826
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_08_18.wav",
+          "sha256": "92b3311e01db8494b01800642f410c51d9106889a631a9dad4088d3a876763df",
+          "size": 219860
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_09_19.wav",
+          "sha256": "15ce945b0b1bd3bd2299e012a1bcf1f73c88aade27a806129644fb5f02390065",
+          "size": 410622
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_10_20.wav",
+          "sha256": "1886e4496813ee3a25f1759b6899b933c7276e4681a0e61a47d07025b20f84f3",
+          "size": 377588
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_11_17.wav",
+          "sha256": "608b4ed859721ceab6aca50a1077d837d3064c02f464f9bd76344b3e5078935b",
+          "size": 472084
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_12_17.wav",
+          "sha256": "5bad40deb71b03cacc3a9a6c503250839d24ba957ee30080ab8fe0d0ac1abd17",
+          "size": 668720
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_13_17.wav",
+          "sha256": "91c57c4df86a528c6ca6642d69b74c89f2f91c4ad8e62b2c738fa5486a317018",
+          "size": 534126
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_14_18.wav",
+          "sha256": "860d8ff4f7b7b403492b9e6ad6fa571b8c06f9cf4f00266c82c1fcf881d63c95",
+          "size": 224232
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_15_20.wav",
+          "sha256": "352e1fafcb98c7375d36e378fc425966af7e06a47117cc0e612eae1caa19128b",
+          "size": 363138
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_16_21_night.wav",
+          "sha256": "541f42e242ad199a5941faa54ff07e6fe78c1d41130100cfd3f806fa5bf4d44e",
+          "size": 222114
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_17_17.wav",
+          "sha256": "fa2645622e80391f0c27d9535f4d74f2d352d762932fdcf3385c75bf6dddd97c",
+          "size": 205290
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_06_3_18_17.wav",
+          "sha256": "661a13382416cbed0630ff582690cb13e174b19738796765fbced16e82319fa1",
+          "size": 274408
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_06_3/voice_mc_release_response_night_01_17.wav",
+          "sha256": "66a864ebd8d84e509f56959c24f840a4c644ea1fb826bdedbf1b7df2f8f17b27",
+          "size": 668516
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_07_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "68acf232b4fd1c90837219d41e31470a",
+      "catalogFileSize": 254890,
+      "downloadedBytes": 254890,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_07_1",
+        "sha256": "86fb74cec11ffb7016872dd77579796277f89c744ead834eed72819edf3f8183",
+        "size": 254890
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_1/voice_mc_release_07_1_01_21_piapro.wav",
+          "sha256": "94e10ccbdf7ebd2e0f32557e2fb4c915923796e16d593c321339b56903c68983",
+          "size": 422732
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_1/voice_mc_release_07_1_02_21_piapro.wav",
+          "sha256": "780d47b598fffbadaa21da1cf445159b1706d3c94161b159e81c4b285d44e47b",
+          "size": 626964
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_1/voice_mc_release_07_1_03_21_piapro.wav",
+          "sha256": "dc29bfc309402ac54e59e6e555f7b8291f361718ad29a1f4d66d876a96ea4a4d",
+          "size": 291234
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_1/voice_mc_release_07_1_04_21_piapro.wav",
+          "sha256": "7cc1e80b7fae11b912af961f3e7c9d8d9d34fd0b43561c59181cef620ab92365",
+          "size": 507642
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_1/voice_mc_release_07_1_05_21_piapro.wav",
+          "sha256": "4eb14eaf339132ee4edee089819af782cf27c1d3c3f59c037acd488a93b4d6f9",
+          "size": 344784
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_1/voice_mc_release_07_1_06_21_piapro.wav",
+          "sha256": "3ece681d63809d2166a35209bb0f720086ba7c60dc5f528d7e4b1a7a9e220688",
+          "size": 386680
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_1/SoundBundleBuildData.json",
+          "sha256": "f2f87266dd50fe7a60475284ec7673924ccd60ddffa41445ba11b465685287ef",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_07_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b8090f02d350789bcb685b04a5f563ac",
+      "catalogFileSize": 577573,
+      "downloadedBytes": 577573,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_07_2",
+        "sha256": "f17283b5e81df8df194fecddd3f22f07d71ddafe4e1aa23bea86a3beb39504ca",
+        "size": 577573
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_ms_idol8_63_05.wav",
+          "sha256": "fa0fe5fc745b61ff0d4a857c2216540cdee0319b34b3bed98a6ea34eedb0794c",
+          "size": 44394
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_ms_idol18_16_05.wav",
+          "sha256": "ee8c944187964a2178a45c425cc61dd5efdb59ae5d9434f2f15fb7a4f4ac99cd",
+          "size": 210234
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_ms_street7_41_09.wav",
+          "sha256": "36755aeac88e92bbc8347336ff123d72d6ca03716c8fa1df8a064863ff3f6d8b",
+          "size": 63548
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/system_logbo_005_002.wav",
+          "sha256": "d674485d8fe0884d3e22d95692f2babdb0d570a451401cffa83ed4abc02b0c1e",
+          "size": 191850
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_01_21_piapro.wav",
+          "sha256": "4c6cd0642adcef6f991bdfb8ee09484e9ff60ce6207d1191b69774700c9b4b60",
+          "size": 128586
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_02_21_piapro.wav",
+          "sha256": "1966f9817330f09c6c25990212b9adf75d1a5c6ad774f946879b8ffbe4361f92",
+          "size": 466626
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_03_05.wav",
+          "sha256": "8f1d66ab65015be43c18d3556bfaccd4dee6202239f1fcdab6f9d8272ac6d5bc",
+          "size": 634564
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_04_09.wav",
+          "sha256": "0e0bc57b085ac411783f8e391b2d8544f88591e8921696a0bc5ccdf3d88629ce",
+          "size": 340798
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_05_21_piapro.wav",
+          "sha256": "50ae6e93dd61b14fc54f58670c2af0a82e36c1e03d4b489f31f255ef338955b5",
+          "size": 260016
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_06_05.wav",
+          "sha256": "754cec749d379229bd52273af179a4c5b80a697f10c3abc57648f67b93fd986e",
+          "size": 187160
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_07_21_piapro.wav",
+          "sha256": "034565bf44825c5087470785b14b1268e5527c6d9d3012b3b36d83178d236385",
+          "size": 711728
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_08_21_piapro.wav",
+          "sha256": "801c5eeab746db6172671a4d1b4334656a9034509b104b801bdf35b786bd12cc",
+          "size": 301092
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_09_09.wav",
+          "sha256": "f9b60b98c8504b1fefd8abf3df0df39fc3f8365b605bcdf57bf47cd93d158c12",
+          "size": 704112
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_09a_09.wav",
+          "sha256": "ac5ccd0a47a8f7e8412e13d450a488251e9d7564799df4953ff391609ade7e3c",
+          "size": 468490
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_10_21_piapro.wav",
+          "sha256": "41fb5e3e93c5aa7b719409f2217e6befdd9eb12e0b11e91759bd08576cd873b7",
+          "size": 397336
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_11_05.wav",
+          "sha256": "6c80db4b32bfe12dac1017a4ad148418ef33d6309e776da0ae5c886f3cf8a62f",
+          "size": 421460
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/voice_mc_release_07_2_12_21_piapro.wav",
+          "sha256": "90360162f2cc63488812f0064dbf9b9c5dab865ef56561404919293cbe686c52",
+          "size": 318962
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_2/SoundBundleBuildData.json",
+          "sha256": "6610e3f168dfa5b97aee44eb9c28b27d8044415f79a9de434664b62484a1ad6b",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_07_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "25e2b4d7bf3df3a94bd91726c88c6abd",
+      "catalogFileSize": 690321,
+      "downloadedBytes": 690321,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_07_3",
+        "sha256": "11d8ff92cebd1cc63eb17c544ef4aebe993463d03f40269fc1a5a38db9c1b95b",
+        "size": 690321
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_selfep_piapro_21_10.wav",
+          "sha256": "37e93b1d2c47f4b2702febb3580b035ac0354707c6433f48bb4abc02a9b5fd87",
+          "size": 407422
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_ms_idol8_63_05.wav",
+          "sha256": "fa0fe5fc745b61ff0d4a857c2216540cdee0319b34b3bed98a6ea34eedb0794c",
+          "size": 44394
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_ms_wonder11_51_13.wav",
+          "sha256": "3f832090840757bd7a8650f537e0869ec2b2fa7183e5942bf5b7640ee1443ba6",
+          "size": 812308
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_04_3_19_09.wav",
+          "sha256": "63d7dcb777286530407af4a673a424974432fcb8276b8d6da01e9af26e595a2c",
+          "size": 233710
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/system_logbo_005_002.wav",
+          "sha256": "d674485d8fe0884d3e22d95692f2babdb0d570a451401cffa83ed4abc02b0c1e",
+          "size": 191850
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_01_09.wav",
+          "sha256": "707668cdef0dd3495529571d39941bc80c29d6ff24c2a623323b39d292ed0cb6",
+          "size": 396090
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_02_05.wav",
+          "sha256": "7d3630efcfe23ab1f10273fe9a16ca85104f27845dbb4ab78aa48c95c0e11b62",
+          "size": 307504
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_03_21_piapro.wav",
+          "sha256": "3aed9cda789bf71176fa28759da5c624f28cdf80a2df43cbde8fdd70710529ed",
+          "size": 418598
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_04_01.wav",
+          "sha256": "7e71800d91c5a98927b3aabf391f1fa43513d4eb26d5a4b209a1793209ebee6b",
+          "size": 365450
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_05_13.wav",
+          "sha256": "24b7d60e164e0dcd3b431a5f2a3dc106bdae72581fcc66faae656ab71b87f80e",
+          "size": 269372
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_06_21_piapro.wav",
+          "sha256": "58ace4308d38c9ee2fc4dc7cff9d8b68dc796e314b8a885c67e8a3f54bc83afa",
+          "size": 329740
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_07_17.wav",
+          "sha256": "30cda75c5a76582b08c86d2be966aaccb28c1dd4671156aaf099ba79bc01fb45",
+          "size": 122778
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_08_21_piapro.wav",
+          "sha256": "988b2c65e500e5c3639ec741aac481ac91db6a8c2df6316bca5f76afdf2cbeef",
+          "size": 405378
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_09_13.wav",
+          "sha256": "687c829bee90d81c451398d1e27997d5126e6939d3f9eadc307d200169e88e35",
+          "size": 563516
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_10_13.wav",
+          "sha256": "5f864f33d9a0c040c68232e3038bd3523a3baf707bd2a111ca8c259a655d56fa",
+          "size": 454174
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_10a_13.wav",
+          "sha256": "c5892d2fde04f99d8e23aeec2226f380464fdd633bc98907277418d94b3162f9",
+          "size": 287188
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_11_17.wav",
+          "sha256": "1e5d3e7218dd2f5f6fa05cf12980a4cec380171ddfa9a9aaa6e227cd7ca5358a",
+          "size": 588226
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_12_21_piapro.wav",
+          "sha256": "7d52cb47b748fcb7afc1d01e826e8d59b01ffd9f8c2cb00b46ac62a29f1908b1",
+          "size": 19314
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_13_17.wav",
+          "sha256": "3e023e9775347e97b7cd8aec90c13d7129d0534c5ee171aa7378e20972d16403",
+          "size": 196740
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_14_21_piapro.wav",
+          "sha256": "5edfb59641d1cb7c20b34dd194dfe0e942204606f142293cccdce7afb720b2f4",
+          "size": 169474
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_15_01.wav",
+          "sha256": "36bd36ea17d7836fb8244f8e9cd3e5cbb036aecedaf45ed1ef810f5a14166f7e",
+          "size": 236920
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/voice_mc_release_07_3_16_21_piapro.wav",
+          "sha256": "79e8b5b995de41f03794f3f4a91ad8b4eab72d549e87d5c26d6cda3492a5fd5e",
+          "size": 137568
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_3/SoundBundleBuildData.json",
+          "sha256": "b5656939e9396ed277acd4fc31c98ea10fbd8be31b4b39b1f662f2e3974696c4",
+          "size": 392
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/mc_release_07_4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1f5bb03b72d85aa7a34e73da284e51da",
+      "catalogFileSize": 536683,
+      "downloadedBytes": 536683,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/mc_release_07_4",
+        "sha256": "ec1c51054be4a1fa626924e3b20dca033cf5277f97428c51075f4407ab7d4704",
+        "size": 536683
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/SoundBundleBuildData.json",
+          "sha256": "025fb27fb8c9f2f681bfd259c0f58532303d9bf5cfbd2d5832b7394b123b8b67",
+          "size": 392
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_01_13.wav",
+          "sha256": "07372d06688eabf4759dbd7480573161071837682b9743e7759e339c80f6ee91",
+          "size": 376884
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_02_17.wav",
+          "sha256": "8067331f89c076c0a5afe47130f94131f08e9afd588e28246ee1598131a4fbc3",
+          "size": 491794
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_03_21_piapro.wav",
+          "sha256": "5661ab58739a23bd542d50fe46e9500e532c4e68d5fd58be89ebbf98372ffbf2",
+          "size": 150856
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_04_01.wav",
+          "sha256": "0c06e3ffce24b2679c9a5ba0997588743a411ace329fd731944d0e089eddaca5",
+          "size": 918132
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_05_21_piapro.wav",
+          "sha256": "3ecc365aec58a4e6a02d3e6a565636306c3f6ed22f08e185891a30a11fe0b003",
+          "size": 244180
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_06_13.wav",
+          "sha256": "7391293f455cf3cb6bc66abc9c0440f24e495d51990b95655f6b31895fdd2456",
+          "size": 482786
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_07_17.wav",
+          "sha256": "1fdb9910a08d0eeb6f45fc3bfae92f5ad821ef63766d4a924a052113b1601b27",
+          "size": 123614
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_08_01.wav",
+          "sha256": "72f098fdb5b4991e8430eddd01c0d8b66766db1fcf14f6b3f85e1a1ef8f5fd7e",
+          "size": 451924
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_09_21_piapro.wav",
+          "sha256": "4ab06197b7cea182949fef921fd1f4d6aad0d00d6dc2faa910628167756613ed",
+          "size": 518042
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_10_21_piapro.wav",
+          "sha256": "52fefa011d23d78640c458292ea37e665893c0b2e046da89b47a86335d4e2a9a",
+          "size": 899250
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_11_21_piapro.wav",
+          "sha256": "13f6546b49f0cc1f352ab964ee1d69eeab6fa884c9b5cc20cd61e048746f4f9d",
+          "size": 164808
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_12_21_piapro.wav",
+          "sha256": "041d83a3ca5c867426cb012fddf787072222ed71d36090360bc35d552ee3d530",
+          "size": 331874
+        },
+        {
+          "path": "virtual_live/mc/voice/mc_release_07_4/voice_mc_release_07_4_13_21_piapro.wav",
+          "sha256": "ae3ab1e2127cbc493c6a9f6bb464da991e06776daaed0f33ea1df6449be911ce",
+          "size": 267280
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_02_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "84d9ec2607513228f1c0ee2b4ff9ea1c",
+      "catalogFileSize": 381070,
+      "downloadedBytes": 381070,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_02_1",
+        "sha256": "536dfd302612d6e9340d8ab5ede5761baf010b212b5de3fc88c5adac5b010c3c",
+        "size": 381070
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_01_02.wav",
+          "sha256": "c20c833827933f4c85dd4f23213357d2217ae160d6f93ba26e48d06c5814e8d1",
+          "size": 613186
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_03_04.wav",
+          "sha256": "2684ed05c026b726321396bb51028ffac63f65f2d19068665b6299488fb59b86",
+          "size": 423580
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_04_03.wav",
+          "sha256": "ca55de179378cba36ed664b46c7879f00c44d8f1bb66fa6e6e1799d354c87f27",
+          "size": 507644
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_06_01.wav",
+          "sha256": "185eb774d0b9230e5a3cfb2b9692b459cce535c06d1f2796348b5bf24e32434e",
+          "size": 448096
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_07_01.wav",
+          "sha256": "3a2c8c21347f50c42c4abd3603fbf9afcc9d136847b29c65b9dc929f66a7c7b4",
+          "size": 664246
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_08_01.wav",
+          "sha256": "33a25ac1e8ea9c3f6f59b36ce888657614516c31a8f1258a47a5417d65ad2594",
+          "size": 662378
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_09_02.wav",
+          "sha256": "c8fcb263b3b72089e43946cbe42b4bfd918b2822e33ad91c60a8b883cfb512f6",
+          "size": 372198
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_11_01.wav",
+          "sha256": "7ba65d9fa50518ddd3a584e4775b6eac9813d35fa11226b65b367da7a993f41e",
+          "size": 53580
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/voice_mc_release_02_1_13_01.wav",
+          "sha256": "8f6b9319a3b896abb2cf8bb4d2a3c41df98f3b6ec16ba3032edc4530952f0e23",
+          "size": 84964
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_1/SoundBundleBuildData.json",
+          "sha256": "62af73cbde665cdcc2903a64c9263c929b9712542af315c5c614b9b736c1abae",
+          "size": 404
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_02_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f43019196455df1a229ab7f2ec405b80",
+      "catalogFileSize": 363241,
+      "downloadedBytes": 363241,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_02_2",
+        "sha256": "071ad7da7b0f43cadc86cfb3fd18563038f6f7cd22fb82e3229137ee394f3d4f",
+        "size": 363241
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/SoundBundleBuildData.json",
+          "sha256": "5e7b83e82820f8ac2f2abc510f887e0c84935d949d9ba7c561a962217f90ba69",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_02_01.wav",
+          "sha256": "3e14b4e4ea70521b568db69c946cb13a2c0179f4d26dd73c3c8b50ddd6e628ab",
+          "size": 56610
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_03_02.wav",
+          "sha256": "9b6bf9f2c0cf83ea59d2f45c4288f0b793f3d533d8539268a659d51b8cd2dac3",
+          "size": 212512
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_04_01.wav",
+          "sha256": "cfa53cd5e24d10721f29457d95cfe8672f77246f99b343b7c2b62d75b60f25cf",
+          "size": 823532
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_05_04.wav",
+          "sha256": "0fba6738c9c9598409caf05896b53e97ddf667d4dc619e81f125fe3439a7525b",
+          "size": 149988
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_06_02.wav",
+          "sha256": "4da7685eb05845bd67d87c1d2f80aead91b1c11173039c368f90bdd8956122ad",
+          "size": 649212
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_07_01.wav",
+          "sha256": "25e752e5d2b4e8957ac482a4b09e3a592fb5236ca0cb155f72ff48784f2a8e6c",
+          "size": 284958
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_08_02.wav",
+          "sha256": "a66a9a98d232d3b1fc0cbfb83d969900f8c77e99899cb7ff84b8f4109241d6bb",
+          "size": 743720
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_09_03.wav",
+          "sha256": "c97aff542ecbd522dbbd8e562cbc40bb110ff049891e8294825c467c0080cbd7",
+          "size": 314062
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_2/voice_mc_release_02_2_10_01.wav",
+          "sha256": "b679a5d4601deb6e7d0d4629010630b75fe01336825a426cf7024986070ab759",
+          "size": 399714
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_02_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b578e97b86c0c22fdd8c64f1d0ca8ca0",
+      "catalogFileSize": 287510,
+      "downloadedBytes": 287510,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_02_3",
+        "sha256": "d234df6420f6779d3e822a7962d31926a6b20bd2da5420fc0edfc669ae4e1c57",
+        "size": 287510
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_3/SoundBundleBuildData.json",
+          "sha256": "11fd5575070287b3d96bc8dc26590fa9e66bbd8f9beb646d145cce99422f8c06",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_3/voice_mc_release_02_3_01_01.wav",
+          "sha256": "8e0ebe35025779be3dbbe8f7bfdcf89f545a14a97e7225e521eda11cd29dccb0",
+          "size": 313132
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_3/voice_mc_release_02_3_02_02.wav",
+          "sha256": "39b490b015bc2ffef66208d0ccc9530cfdf4647a0c610230b6764cafccdaddd9",
+          "size": 483914
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_3/voice_mc_release_02_3_05_02.wav",
+          "sha256": "0981503eccb9c60dc812c92559aa242523556ee8adfa7a6d165f4c7ff4820f10",
+          "size": 682522
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_3/voice_mc_release_02_3_06_02.wav",
+          "sha256": "62d628cfa335eb3d3f914065a02122dc389f6392ff270eb03d064e862da5fec6",
+          "size": 842268
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_3/voice_mc_release_02_3_07_02.wav",
+          "sha256": "d27eec53e56337cbf6696de02fc2a2aa64ab843b89103063c89b78cb4a1da879",
+          "size": 199312
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_02_3/voice_mc_release_02_3_08_01.wav",
+          "sha256": "1f45f3df7ed3a4e6aef93c65671fe71bd83c7fb81995332e24f0ea49e8980131",
+          "size": 357842
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_03_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "98e4c6b4da38aa54d4fcbd3d95f5ed8a",
+      "catalogFileSize": 270813,
+      "downloadedBytes": 270813,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_03_1",
+        "sha256": "a6bac963ccda807ec932e5cf7e73cdad9674f214cd72bb8385763e0e5d6460f8",
+        "size": 270813
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_1/voice_mc_release_03_1_05_07.wav",
+          "sha256": "5d7091a5887863698c450e2ea0fd688b2f6996bddbd932c27643157e8c9e3fcf",
+          "size": 761384
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_1/voice_mc_release_03_1_06_08.wav",
+          "sha256": "a9b01b0c295a4f0156ded49c147efc2b0f157b48b547a9dee77287a8429e6541",
+          "size": 565332
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_1/voice_mc_release_03_1_07_06.wav",
+          "sha256": "6422aa68f1a4234cbd0870b41227314b04ccdccee2b1b8c06b1eca53586dc14e",
+          "size": 418000
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_1/voice_mc_release_03_1_09_07.wav",
+          "sha256": "843a9362d943b2036ea5d6e66b25e84b2630645d4c281b352bbe40ffef250bb8",
+          "size": 490192
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_1/voice_mc_release_03_1_11_07.wav",
+          "sha256": "b7f00be65ca4e730c38cff71068388f3bc8e42875aa54db2294482c184162756",
+          "size": 484062
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_1/SoundBundleBuildData.json",
+          "sha256": "5a49051ef69fe2722cc8b4235c1bf906090a135492829507fc2c54584231b759",
+          "size": 404
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_03_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "c3cdf6ab53802a703c247bda32fcdf23",
+      "catalogFileSize": 124732,
+      "downloadedBytes": 124732,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_03_2",
+        "sha256": "3373f4574ca87168a778a90e7c918e735d93eef1ad9a2a8d466fa0469b296890",
+        "size": 124732
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_2/voice_mc_release_03_2_03_08.wav",
+          "sha256": "023d9362b69bf204b02e4b228fb86ba9b6c603ef9c9f264ac90642b8a0a4354d",
+          "size": 184672
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_2/voice_mc_release_03_2_08_06.wav",
+          "sha256": "aeabdb1bed16b8c440ff53c332e713e1c04e3a095fd1e0f925ef65f4bdc2050c",
+          "size": 505272
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_2/voice_mc_release_03_2_09_07.wav",
+          "sha256": "be5d530fb16aaf517ae49e1818bf6db13e7737b0bd55bb0efa87e427344b7009",
+          "size": 537186
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_2/SoundBundleBuildData.json",
+          "sha256": "b9480cd822897d22d10a8e06543c4a1b338fa64e575b5e62dc1f41672cee5342",
+          "size": 404
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_03_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a8cd3f7614863ad28b4ab98831aee7b0",
+      "catalogFileSize": 265052,
+      "downloadedBytes": 265052,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_03_3",
+        "sha256": "6ab11514dc6426c7452b97ea0e9445990418afc756bec10f5bdae0e06651b581",
+        "size": 265052
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_3/voice_mc_release_03_3_05_06.wav",
+          "sha256": "051e446fb2d22aea40c6cc58f2959dbf18dc05fdf33f5c40da4650c929e732d2",
+          "size": 225156
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_3/voice_mc_release_03_3_06_08.wav",
+          "sha256": "2a569c260882cedf3555610731c18b087620b67a5a30ffefea28a98448106fe6",
+          "size": 473070
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_3/voice_mc_release_03_3_07_07.wav",
+          "sha256": "98ae3f85720c40ba744371776f6ca9e1c80db28e3f8a392482e32b29990ace9b",
+          "size": 682580
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_3/voice_mc_release_03_3_08_06.wav",
+          "sha256": "2c61988150cc3990d1fa7b06e75f6ccf05c43af74e2d9a5e4fb6faba61dfb756",
+          "size": 784026
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_3/voice_mc_release_03_3_09_06.wav",
+          "sha256": "b6a5ffa662fcc24e7a4767d73376d7b2d422d9d26a70ddb52a31d5a84a76a4fd",
+          "size": 129436
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_3/voice_mc_release_03_3_12_90.wav",
+          "sha256": "4f66f6a83eab5fd8c50d5e85ba3a57f954689cd418188416be3d44cd165e84f3",
+          "size": 361760
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_03_3/SoundBundleBuildData.json",
+          "sha256": "aec549509c5f36cfa889602b30cd721001dd13f574e6b7f50fca2bccceba4e20",
+          "size": 404
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_04_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "743e714d656141ae3dafbe0abda55979",
+      "catalogFileSize": 342427,
+      "downloadedBytes": 342427,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_04_1",
+        "sha256": "a01ae1d579e044ebcf9475b3e06de89d04dc0cb5159f4f5f7d3235acdbd76c55",
+        "size": 342427
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/SoundBundleBuildData.json",
+          "sha256": "55598ca49bc2c55d313dbe015dc3583a7409aec3ef3799fe9be688fb58fe1560",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_01_10.wav",
+          "sha256": "97324c5cf806a96ab4a60378237db695197e630863fd1e0c47ce99a1493d2a90",
+          "size": 443400
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_02_09.wav",
+          "sha256": "143d7abaaa16b09e8abf8a40b1ee68a59c0ad9b3ea0308a8dd7ab7bef6db6654",
+          "size": 907610
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_03_10.wav",
+          "sha256": "6afff70e9c07cd4a6f15451273ee3ac79b5eb8a10c8b0e955e40350f04330357",
+          "size": 538332
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_04_09.wav",
+          "sha256": "2680ddbe06ab601b6e93b1f2f106cb1fcd2eebc06347b3803ce0b11c2291c1c0",
+          "size": 382134
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_05_09.wav",
+          "sha256": "13b3e24bff8dd8a293fd5333ef3b27b253a4886e8d3283e68d7e78bdc3bb83a0",
+          "size": 557020
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_07_10.wav",
+          "sha256": "7308dbc568e88f05364717fc0cd9d586e020932b7549cb9489ddd93a144a8f21",
+          "size": 194920
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_09_10.wav",
+          "sha256": "f0faa0aba89c62ba4a1315fc178aee4a19510c9acbc9c177d99ee250c335de5f",
+          "size": 193172
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_1/voice_mc_release_04_1_11_10.wav",
+          "sha256": "0c2367791435f4f8c9859708030030ccf47c7261908c05d0e1604f2c41d99354",
+          "size": 214540
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_04_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "1c6dfc15e2850ce874167b267e14d39e",
+      "catalogFileSize": 385593,
+      "downloadedBytes": 385593,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_04_2",
+        "sha256": "ec9eb45e007e6c9f401a24d8394109d451fb7e7e2af95dd5b1713e3022d0f619",
+        "size": 385593
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_01_09.wav",
+          "sha256": "54c061e1336263cb88ca7b4348d98a50aed972dff30ab811ad04ee39b104c380",
+          "size": 402498
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_04_09.wav",
+          "sha256": "b91995f630aaaf5523092602d5dedc8eb97499d466efaf33edc21b5a7b3cfca2",
+          "size": 403404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_06_09.wav",
+          "sha256": "57392e291204e7fefc16347be8b37e62c32f5cd3e07e53f30ecf1275299847a9",
+          "size": 345174
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_07_11.wav",
+          "sha256": "762456eeef672ed7050c3771394906a12bdd4b78a8b0c679b6d244af15a8ab08",
+          "size": 241380
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_08_10.wav",
+          "sha256": "a08dd82e2de718071e6fa8578f925882cec3979b7ebe036be4d803adb484e328",
+          "size": 163844
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_09_12.wav",
+          "sha256": "05cc38695b4cc3627730e3c9fcd0f4c925253468cc4854b4151e708c6ca689ec",
+          "size": 236624
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_10_09.wav",
+          "sha256": "cb1f4deb5fe52a8d8d6fbf146ca739acde0243414f27e3dffb7808600f7df778",
+          "size": 417474
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_11_11.wav",
+          "sha256": "affed0ab67fc9a9b1ca9983924fcaedaecad66767a10aa0e7b66997e35043697",
+          "size": 859910
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_12_09.wav",
+          "sha256": "775433e51ed48e4b70dbc80678e3ca592743420817c494c4dabd8ce853d0dd35",
+          "size": 67390
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_13_10.wav",
+          "sha256": "880144eedf3d4e53b908d141a234ad1d2da0ab222a82f0e8499f17de3f742e7b",
+          "size": 554010
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/voice_mc_release_04_2_15_10.wav",
+          "sha256": "55befe123df36df5ca035bbaf6d7dd4cbc4beb7522bda48756654633b5201f43",
+          "size": 170956
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_2/SoundBundleBuildData.json",
+          "sha256": "925849b80058dfdd2728fcc5cc278918dd7c55ffcbce1f6aec2826c0ea186ae5",
+          "size": 404
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_04_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "de977d7840b73478680ceabe50c1e167",
+      "catalogFileSize": 443975,
+      "downloadedBytes": 443975,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_04_3",
+        "sha256": "54a0eecb3f71b979797b8bd6acfd2584dbe1e2b67e33db246cd2334067f69d45",
+        "size": 443975
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/SoundBundleBuildData.json",
+          "sha256": "3ba675236a45ea7030f7597d6d08fde3bc3b3044d058cd040652af9ed1c4e98d",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_01_10.wav",
+          "sha256": "762eac28162cc6e7f05b3922fe9239d770188fd9dc3fbaee02c1d5e165ed295b",
+          "size": 482892
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_02_12.wav",
+          "sha256": "a91f94fcb6eaca928faeaf80c9db8fba0b651325baad5f1e5d4d614aa364368b",
+          "size": 375222
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_03_11.wav",
+          "sha256": "13a9ac00ef1c55e233072f48ac4a885d72e9cde8154e992422ab57dbbc940417",
+          "size": 429438
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_04_09.wav",
+          "sha256": "222ca6eeb5c4d15a64b1c7ad8f0a37f6d5c9fedbd62f3e76d00a2641f19e4016",
+          "size": 457488
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_05_10.wav",
+          "sha256": "109f0d5a242b06fb522ebce563e744f36561ef76293e352a0b251c1d5adfa549",
+          "size": 336300
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_08_09.wav",
+          "sha256": "8e45ef9354837bd0af4c8617d9e1b67ee29938a7e5343bb46c3c14597bc25e27",
+          "size": 611124
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_11_10.wav",
+          "sha256": "2cd40b81c2ccbccc288d8e4f97c6804e5d5f87b1d4ce61d416fa515f4045e486",
+          "size": 671646
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_13_10.wav",
+          "sha256": "82ad16f04255b8fd54ae3c48b7f3615f0768349aab5e2a8169a5eaa2ca4f4972",
+          "size": 271112
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_15_11.wav",
+          "sha256": "bbaca6c5c51c71f22a850e245ecd71432490a8f668b1c3556dc384f02a440c85",
+          "size": 355372
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_16_12.wav",
+          "sha256": "94757dbbf6ab671088cdcb4ced6e8374ad719531427c9e580cb6faf61fafbca9",
+          "size": 255710
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_04_3/voice_mc_release_04_3_17_11.wav",
+          "sha256": "3be7970a090b97441e98bb184e2a5a6aa264929d3f4bb03ba45c75456bc47142",
+          "size": 206604
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_05_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "06fb63c7a6ede5e9a9dd1768964fc288",
+      "catalogFileSize": 382725,
+      "downloadedBytes": 382725,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_05_1",
+        "sha256": "61f97abb20a34810928dcdd57d62f2360b7e80fac10eb980620720945aae49ef",
+        "size": 382725
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/SoundBundleBuildData.json",
+          "sha256": "96430c9c2f39ca7cd447bfba338483cde39c639c2f0248439e2a2f0e2a00b109",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_01_13.wav",
+          "sha256": "8ab6e8bcc98c9c04182861fb287b9bdae051d28116c6e1839624fb11d254f707",
+          "size": 512172
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_02_14.wav",
+          "sha256": "2f35eecbccf0ff9c230459b6424c0ce740399eaf6487b8fe154c2531419f03b9",
+          "size": 466906
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_03_16.wav",
+          "sha256": "0d0f0847b978ae769f4a6f34e1316336c1f6df0c8ffcc43213c8a0a8d844d434",
+          "size": 599844
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_04_15.wav",
+          "sha256": "30175b9d6c6daca36834f82d423ff5fd8a95acb36941bcda23de23517515f3f9",
+          "size": 380562
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_08_13.wav",
+          "sha256": "e4e91fb7d405417ed150b1e60f717b7deef86bcaf68a5a1f2d016d39b883b6c1",
+          "size": 231334
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_11_13.wav",
+          "sha256": "5e8573345592f2cc38ab246f9339082acc57321c3a2cfcfc17b91a2c6c5a4935",
+          "size": 345988
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_12_13.wav",
+          "sha256": "ebbbb3fadccdc030236191b00e0b0817f67c40b5ae9f242271f9d2d48c82bdb2",
+          "size": 582028
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_14_13.wav",
+          "sha256": "5b9248ad4d869936c48bd947b12a17b401bccc3333ba936275d559bb6f671493",
+          "size": 593384
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_1/voice_mc_release_05_1_15_90.wav",
+          "sha256": "c713ea917218c8f56090afa8cfe0156b2ebef3ff4f98bd0a1961f6fdeac41bb7",
+          "size": 119868
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_05_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "cb8da8a2aa3834cdcfb940485ebbc494",
+      "catalogFileSize": 217259,
+      "downloadedBytes": 217259,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_05_2",
+        "sha256": "12788591eb3f64e3f31adb0c360945f5d91aab4d113638d3495a88f936a13e44",
+        "size": 217259
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_2/SoundBundleBuildData.json",
+          "sha256": "2dffb6878777f9b323846631f056a74af5b6c9f6abb0f4895986fcdcb8e0148f",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_2/voice_mc_release_05_2_02_13.wav",
+          "sha256": "8eb0c452b5f7c65508d05ec5db7fde3e2bf8aa808f67b355cdabbea9929872d4",
+          "size": 512496
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_2/voice_mc_release_05_2_03_15.wav",
+          "sha256": "e846c3bd6fdf799c852c93b5314347c95fde40d05cbba4cdb8a2a3435626fdbc",
+          "size": 315618
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_2/voice_mc_release_05_2_05_14.wav",
+          "sha256": "fe70687ad5197f2297e2d2b6ab192d1e66411677c80853b2810d26a5aeb43ee4",
+          "size": 270346
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_2/voice_mc_release_05_2_06_16.wav",
+          "sha256": "1ca1a0aaf8593144c661093374b90f62a2254d545800b870293000bb81e1161d",
+          "size": 590776
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_2/voice_mc_release_05_2_08_13.wav",
+          "sha256": "d5c493dd8c3d8d35b635eda57c2ca25525850dfbe8c46405cf32ed531f11e1d2",
+          "size": 465776
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_05_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4090197daf749b36737685483cd465ec",
+      "catalogFileSize": 459311,
+      "downloadedBytes": 459311,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_05_3",
+        "sha256": "2cb702bf0e827e6b1a98102f8214b25e70688f2da145a7fdd499109be012d9ac",
+        "size": 459311
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/SoundBundleBuildData.json",
+          "sha256": "84af70d5de03cb149e66869cd90e29d677cbc16569a9839bc64df90aedb45e5f",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_02_16.wav",
+          "sha256": "d0c8be9d1bde8463e6db376cefe0d8b0891bfc2109247a9bdeb59efe568b0b06",
+          "size": 303386
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_03_13.wav",
+          "sha256": "367af7befed68b5849815747ae9477134aeb71bdaf7b79f856845ca46af8bd5a",
+          "size": 451646
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_05_13.wav",
+          "sha256": "fd734df5f819401d07c739605df4bfc22c57d472153bafb0f5362c7b6ce080fa",
+          "size": 921846
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_06_14.wav",
+          "sha256": "89b81b005f3f34345893f543d358d66c04b23c9e05554749a96b5473a37b33d3",
+          "size": 856580
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_09_14.wav",
+          "sha256": "170b5c761f040c157640e22b509834c4f5dbcd437d915263aabf7296bd2aea31",
+          "size": 210938
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_10_14.wav",
+          "sha256": "d8a8a329d2efb9127b38c4107a3653629f4177a144773f180a95f8d0666cf8cd",
+          "size": 908320
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_13_14.wav",
+          "sha256": "dc33ab72f5e2e0820f72a77736919e59ad5aeaf17312abb01e28bc35847de203",
+          "size": 540116
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_05_3/voice_mc_release_05_3_14_15.wav",
+          "sha256": "db5651b5a34274c46e2d76a164803061bf386fee6cad68beaba0268c98f9cb8d",
+          "size": 409378
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_06_1",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "a4989d452a636e05e4d440c2583d5729",
+      "catalogFileSize": 503557,
+      "downloadedBytes": 503557,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_06_1",
+        "sha256": "734a0fc004d07d0f5327971c8008b1273d87ed214c4f4e15395dbc408318dbf6",
+        "size": 503557
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_01_17.wav",
+          "sha256": "471d233c6bc2cef5a08169b6599151b44ba271f99c417dbef21790f93ba21d95",
+          "size": 159148
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_02_18.wav",
+          "sha256": "9042b11cb0c8615b02d5ae7e73368669a1f88cee7c58c283cae6ff54e6c0d461",
+          "size": 523216
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_03_17.wav",
+          "sha256": "6e5fafbd726ea76ffd39dd49a7b23098e0348729b1b7310a3efc0b3e3655720c",
+          "size": 568698
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_04_18.wav",
+          "sha256": "300aebf77f9cc3cbcbcd0e054f0ab2ca9ca09e71fb453cb70b192b9dfced2d91",
+          "size": 300190
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_05_18.wav",
+          "sha256": "0df4bb842549c5bd88d540c5a531f89c121fe0dbf4f9c0b3d8ab73e2a7fce2ad",
+          "size": 674174
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_06_18.wav",
+          "sha256": "05f80ec6fc3288e6132c01666d265f126fea7e1f70b94bf32a344cdc9b57a40f",
+          "size": 357134
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_07_18.wav",
+          "sha256": "3d9cd89237b0009497dc8e8822c7eb5253f1de3142985159afafa9c2a502b957",
+          "size": 405760
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_08_17.wav",
+          "sha256": "3f6f20fbd9c57512577e91d017f6f953f2a14fde7ffa0c0a3208c44e8c89ea27",
+          "size": 267892
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_09_18.wav",
+          "sha256": "04cd0e654d84fb53355a439fd9f20fee222850c3f2f9bd48938f409d1e871c3f",
+          "size": 600296
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_12_17.wav",
+          "sha256": "6742a551ffd46f0c49257c7b87d17ea51603095a41e72bf3d9213f2327c2f06d",
+          "size": 651996
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_13_18.wav",
+          "sha256": "e9d45e37b8a1c82fabec2a186f266351806c5e75ce74d8ca26c3e678eaab9cc8",
+          "size": 272668
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/voice_mc_release_06_1_14_17.wav",
+          "sha256": "520d5744c4963aa1a9ddb864fac9ded14b4bc717efcb54b2fe330c87c04abd3b",
+          "size": 271556
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_1/SoundBundleBuildData.json",
+          "sha256": "a5222b808f536203411ccc099e61c163d9bcc974792200399c179cd1730d469d",
+          "size": 404
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_06_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "b7ca2bc00e026bf88c636a27f25e3d46",
+      "catalogFileSize": 262833,
+      "downloadedBytes": 262833,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_06_2",
+        "sha256": "c2020407a1f6cdc421498a1efa31393ab00ca1823c2a536ce95eac604f4c79bd",
+        "size": 262833
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/SoundBundleBuildData.json",
+          "sha256": "a1c7395b12a89ffe214e4d679ac5703936cc1fb339cba3faab9c89a89db39913",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/voice_mc_release_06_2_01_19.wav",
+          "sha256": "1705648e559643ca93f305ac1cedb309364783bd43bcbc9d03b3f17cfe7d8ee7",
+          "size": 408324
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/voice_mc_release_06_2_02_20.wav",
+          "sha256": "550f655fc964312f7a825c4467c695dd788da73748a20e2536e95ef1ba81c846",
+          "size": 466938
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/voice_mc_release_06_2_04_20.wav",
+          "sha256": "1e076ff819981cb1339db42292c571894aef7a5791bbfe8c5586317a761035bc",
+          "size": 229622
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/voice_mc_release_06_2_06_20.wav",
+          "sha256": "adf3f1e3660cfd4ff78c4fd4c51153220b3419eb5412dc6c94feb28d0b335177",
+          "size": 410866
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/voice_mc_release_06_2_07_19.wav",
+          "sha256": "b4e91d5a9425aecde3bb8ed41a4b42fb8ee635670979bb448ade5ee50a9e16e3",
+          "size": 295278
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/voice_mc_release_06_2_09_18.wav",
+          "sha256": "78f79e3154acee4d230704e849fe2c85b70d8e7ae3853f2412b320147e319495",
+          "size": 371582
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_2/voice_mc_release_06_2_10_17.wav",
+          "sha256": "98dfd4d04cc0260958dc46c4dafbe8d977b586664a1e07974cfa17d844e83619",
+          "size": 441460
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_06_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "20c1212cad376ee0bdd29ad2812a0f8d",
+      "catalogFileSize": 542887,
+      "downloadedBytes": 542887,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_06_3",
+        "sha256": "9e1774bc40d96865a9a0b28ad44c760b78f90dfdf0c0b17b046028e5441d9457",
+        "size": 542887
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/SoundBundleBuildData.json",
+          "sha256": "ae231af1720511f744282b15d3f057f03955b21f71df32900a01e9bf499a1bf3",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_01_19.wav",
+          "sha256": "bf51ad49274c2c6baa0fd078f66ceeb92ada72a780ae50cde830970c0049f309",
+          "size": 571768
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_04_17.wav",
+          "sha256": "74fd80911d110648fe4857b82a35c565f3bc443b42e875f0e96f0d07063084f3",
+          "size": 840928
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_06_18.wav",
+          "sha256": "07e729c1a1bf67a3d0564c4f24c5fb24209effc66e186be2faa6ef160f75374e",
+          "size": 224204
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_07_17.wav",
+          "sha256": "b9872864ba91f2508a40bc9bd0316635c6d3997bd941a256e9a86c31ca5d9fcd",
+          "size": 78826
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_08_18.wav",
+          "sha256": "92b3311e01db8494b01800642f410c51d9106889a631a9dad4088d3a876763df",
+          "size": 219860
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_09_19.wav",
+          "sha256": "15ce945b0b1bd3bd2299e012a1bcf1f73c88aade27a806129644fb5f02390065",
+          "size": 410622
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_10_20.wav",
+          "sha256": "1886e4496813ee3a25f1759b6899b933c7276e4681a0e61a47d07025b20f84f3",
+          "size": 377588
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_11_17.wav",
+          "sha256": "608b4ed859721ceab6aca50a1077d837d3064c02f464f9bd76344b3e5078935b",
+          "size": 472084
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_12_17.wav",
+          "sha256": "5bad40deb71b03cacc3a9a6c503250839d24ba957ee30080ab8fe0d0ac1abd17",
+          "size": 668720
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_13_17.wav",
+          "sha256": "91c57c4df86a528c6ca6642d69b74c89f2f91c4ad8e62b2c738fa5486a317018",
+          "size": 534126
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_14_18.wav",
+          "sha256": "860d8ff4f7b7b403492b9e6ad6fa571b8c06f9cf4f00266c82c1fcf881d63c95",
+          "size": 224232
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_15_20.wav",
+          "sha256": "5e1d1f47cecbeffb63a70ea346820edec0c2c98907940fda78ba02cc97e70325",
+          "size": 363138
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_17_17.wav",
+          "sha256": "fa2645622e80391f0c27d9535f4d74f2d352d762932fdcf3385c75bf6dddd97c",
+          "size": 205290
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_06_3/voice_mc_release_06_3_18_17.wav",
+          "sha256": "661a13382416cbed0630ff582690cb13e174b19738796765fbced16e82319fa1",
+          "size": 274408
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_07_2",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "13b7f8b181eb325d8d0844ddd938827f",
+      "catalogFileSize": 107703,
+      "downloadedBytes": 107703,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_07_2",
+        "sha256": "2125c3e8e87e3f61dadcf2f899aafd2a156d37c7fdca67b57a2a898d6ba36d96",
+        "size": 107703
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_2/SoundBundleBuildData.json",
+          "sha256": "f5bf1d07e7a9b06ea97d8ab9be2b69fdb1b81e104f9ff99919578b97ea098873",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_2/voice_mc_release_07_2_04_09.wav",
+          "sha256": "0e0bc57b085ac411783f8e391b2d8544f88591e8921696a0bc5ccdf3d88629ce",
+          "size": 340798
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_2/voice_mc_release_07_2_09_09.wav",
+          "sha256": "f9b60b98c8504b1fefd8abf3df0df39fc3f8365b605bcdf57bf47cd93d158c12",
+          "size": 704112
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_07_3",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "4a51cb58710bc30ab861147dd6ab6420",
+      "catalogFileSize": 320237,
+      "downloadedBytes": 320237,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_07_3",
+        "sha256": "7bf3a016dd0e4837e9759f71b23dc02545fd7c5bc68d6831390e7d20c25c708b",
+        "size": 320237
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/SoundBundleBuildData.json",
+          "sha256": "9dae39162a9da94a68c13d56d6a240162ec0e5402aacdecb911be94e37a674a8",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_01_09.wav",
+          "sha256": "707668cdef0dd3495529571d39941bc80c29d6ff24c2a623323b39d292ed0cb6",
+          "size": 396090
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_04_01.wav",
+          "sha256": "7e71800d91c5a98927b3aabf391f1fa43513d4eb26d5a4b209a1793209ebee6b",
+          "size": 365450
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_05_13.wav",
+          "sha256": "25dee0a9d0a3452a3acc45d33addd1d436a7eda01317fec983cd41dc6b6c6869",
+          "size": 269372
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_07_17.wav",
+          "sha256": "30cda75c5a76582b08c86d2be966aaccb28c1dd4671156aaf099ba79bc01fb45",
+          "size": 122778
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_09_13.wav",
+          "sha256": "10d85310da63506c859636f4912f3c172d234e761cddcc65d364bfb23a4b43f9",
+          "size": 563516
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_10_13.wav",
+          "sha256": "04878784068ea96475d1c5f39853c297c0a5abb9e45e0b6271aad21dee733b29",
+          "size": 454174
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_11_17.wav",
+          "sha256": "1e5d3e7218dd2f5f6fa05cf12980a4cec380171ddfa9a9aaa6e227cd7ca5358a",
+          "size": 588226
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_13_17.wav",
+          "sha256": "3e023e9775347e97b7cd8aec90c13d7129d0534c5ee171aa7378e20972d16403",
+          "size": 196740
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_3/voice_mc_release_07_3_15_01.wav",
+          "sha256": "36bd36ea17d7836fb8244f8e9cd3e5cbb036aecedaf45ed1ef810f5a14166f7e",
+          "size": 236920
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "bundleName": "virtual_live/mc/voice/voice_mc_release_07_4",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "546ce54f363b9be2eb8e934362428cb9",
+      "catalogFileSize": 285468,
+      "downloadedBytes": 285468,
+      "bundleFile": {
+        "path": "bundles/virtual_live/mc/voice/voice_mc_release_07_4",
+        "sha256": "1a17347f902864c12b48c8ad9ea2c3b299ae958848bd4a4d73c56ecec23fb2b9",
+        "size": 285468
+      },
+      "outputs": [
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_4/SoundBundleBuildData.json",
+          "sha256": "ff1882d65030beffcc7d850e5a160f48eec2af6db647552e0c80a587a1876565",
+          "size": 404
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_4/voice_mc_release_07_4_01_13.wav",
+          "sha256": "4fe3dc9e8ffb441fe7785ab5b67276cfa488c649d46afe52a4f456d9857f4ec5",
+          "size": 376884
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_4/voice_mc_release_07_4_02_17.wav",
+          "sha256": "8067331f89c076c0a5afe47130f94131f08e9afd588e28246ee1598131a4fbc3",
+          "size": 491794
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_4/voice_mc_release_07_4_04_01.wav",
+          "sha256": "5197320c1ed213dcef4c953274505eed7da6347f0e3a3b488fe87c93d2c9f2ff",
+          "size": 918132
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_4/voice_mc_release_07_4_06_13.wav",
+          "sha256": "9742a965022c025a5dc28c7c992706b70280f25120958d0f7e0c51a620101dbc",
+          "size": 482786
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_4/voice_mc_release_07_4_07_17.wav",
+          "sha256": "1fdb9910a08d0eeb6f45fc3bfae92f5ad821ef63766d4a924a052113b1601b27",
+          "size": 123614
+        },
+        {
+          "path": "virtual_live/mc/voice/voice_mc_release_07_4/voice_mc_release_07_4_08_01.wav",
+          "sha256": "b0ff99ed14ec3acbf817a954369a35e160044a644459214e8b2a4ced73873111",
+          "size": 451924
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
