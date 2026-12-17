@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-live-mv-0821-0840",
+  "kind": "live",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-18T02:02:36.246276+09:00",
+  "repository": "Untitled-World/untitled-live-mv-0821-0840",
+  "publicationCommit": "9c0bdaf38012b5d931e6b70644d98f32a1830481",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "live/2dmode/original_mv/0830",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "f6cb260eadeac7390ca33dc2122be27f",
+      "catalogFileSize": 15055478,
+      "downloadedBytes": 15055478,
+      "bundleFile": {
+        "path": "bundles/live/2dmode/original_mv/0830",
+        "sha256": "b91a35d67d91781e00f80c319bfec4779166066420c7081f561d200189fabf98",
+        "size": 15055478
+      },
+      "outputs": [
+        {
+          "path": "live/2dmode/original_mv/0830/MovieBundleBuildData.json",
+          "sha256": "bde3f15189dd8154927a023220b6061238fe6daaa0be9270daf7e59c9025dd27",
+          "size": 317
+        },
+        {
+          "path": "live/2dmode/original_mv/0830/0830.mp4",
+          "sha256": "becce457a5fbe148b141f7cdc9620c8a94c39736dd20cfefc863b03b29f87d5d",
+          "size": 5930721
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}

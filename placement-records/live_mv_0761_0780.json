@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "parent": "untitled-live-mv-0761-0780",
+  "kind": "live",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-12-18T02:02:36.246276+09:00",
+  "repository": "Untitled-World/untitled-live-mv-0761-0780",
+  "publicationCommit": "48929e12d980c7737557a8ad7bfc1dbbf836472f",
+  "extractor": "UnityPy 1.25.4",
+  "records": [
+    {
+      "bundleName": "live/2dmode/sekai_mv/0765",
+      "sourceAssetVersion": "7.1.0.95",
+      "catalogHash": "2dee860363b8ab2fc08f5b6986c615ec",
+      "catalogFileSize": 11747625,
+      "downloadedBytes": 11747625,
+      "bundleFile": {
+        "path": "bundles/live/2dmode/sekai_mv/0765",
+        "sha256": "e02ed8aa1b5c11d88e59ffa632dfe7afa2f49697ecf5cd242121843c5cb5562f",
+        "size": 11747625
+      },
+      "outputs": [
+        {
+          "path": "live/2dmode/sekai_mv/0765/MovieBundleBuildData.json",
+          "sha256": "6a99a3573cb2afbde030fdc0fbe1b4214981e5f82881ac781e0c34d20f4a851b",
+          "size": 317
+        },
+        {
+          "path": "live/2dmode/sekai_mv/0765/0765.mp4",
+          "sha256": "887b0ad537af78f9b6c8cdf2f36678fefa118b852f07c017d91cf02afbb985ed",
+          "size": 5026158
+        }
+      ],
+      "status": "ready"
+    }
+  ]
+}
